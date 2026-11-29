@@ -1,0 +1,81 @@
+name: Deploy offline explorer to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/leaves/**"
+      - "web/**"
+      - "src/build_corpus_data.py"
+      - "src/build_portable_app.py"
+      - "src/vendor_paper.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # Primary archival scan source (updated to Zenodo record URL once DOI is published)
+  SCANS_ARCHIVE_URL: "https://github.com/haberlah/cotgrave-sherwood-1673/releases/download/v1.0.0/cotgrave-sherwood-1673-offline-app-v1.0.0.zip"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies
+        run: python3 -m pip install --upgrade pip Pillow
+
+      - name: Fetch 815 WebP leaf scans into dist/images/leaves
+        run: |
+          mkdir -p dist/images/leaves /tmp/scans
+          curl -fSL "$SCANS_ARCHIVE_URL" -o /tmp/scans/bundle.zip
+          unzip -q -j /tmp/scans/bundle.zip '*/images/leaves/*.webp' -d dist/images/leaves
+          rm -rf /tmp/scans
+          echo "Extracted $(ls dist/images/leaves/*.webp | wc -l) WebP scans"
+
+      - name: Build corpus index and Paper web application
+        run: make build-fast
+
+      - name: Stage slim Pages output (web app + 815 WebP scans only)
+        run: |
+          mkdir -p _site/data
+          touch _site/.nojekyll
+          cp dist/index.html _site/index.html
+          cp -r dist/assets _site/assets
+          cp -r dist/images _site/images
+          cp dist/data/meta.json _site/data/meta.json
+          du -sh _site
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
