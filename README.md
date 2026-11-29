@@ -1,5 +1,7 @@
 # Cotgrave & Sherwood (1673): A French and English Dictionary
 
+[![Live Explorer](https://img.shields.io/badge/live%20explorer-haberlah.github.io-9c2b2e)](https://haberlah.github.io/cotgrave-sherwood-1673/)
+[![CI](https://github.com/haberlah/cotgrave-sherwood-1673/actions/workflows/ci.yml/badge.svg)](https://github.com/haberlah/cotgrave-sherwood-1673/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/haberlah/cotgrave-sherwood-1673?label=release)](https://github.com/haberlah/cotgrave-sherwood-1673/releases)
 [![Entries](https://img.shields.io/badge/entries-104%2C481-9c2b2e)](docs/SCHEMA.md)
 [![Leaves](https://img.shields.io/badge/leaves-815%20%2F%20815-2f6f4e)](docs/METHODOLOGY.md)
@@ -8,11 +10,13 @@
 
 Complete machine-readable diplomatic transcription, structured database suite, and offline browser explorer for the 1673 London edition of Randle Cotgrave and Robert Sherwood's *A French and English Dictionary* (edited by James Howell). All 815 leaves and 104,481 bilingual entries have been transcribed from the 800 PPI Internet Archive microfilm scans, audited across 5 automated quality gates with 0 placeholder tokens, and packaged for offline research on macOS, Windows, and Linux.
 
+**Try it now in your browser:** <https://haberlah.github.io/cotgrave-sherwood-1673/>
+
 ![1673 FR-EN offline explorer showing Part I Cotgrave entry Consonance alongside the highlighted 1673 column scan](docs/screenshots/hero-light.png)
 
 ## Quick start
 
-Choose the format that fits your workflow from the [latest GitHub Release](https://github.com/haberlah/cotgrave-sherwood-1673/releases/latest) (all assets include SHA-256 verification digests in `SHA256SUMS.txt`):
+Browse directly online at <https://haberlah.github.io/cotgrave-sherwood-1673/>, or download an archival package from the [latest GitHub Release](https://github.com/haberlah/cotgrave-sherwood-1673/releases/latest) (all assets include SHA-256 verification digests in `SHA256SUMS.txt`):
 
 ### Browse offline in any web browser (no installation)
 
