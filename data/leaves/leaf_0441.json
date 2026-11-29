@@ -1,0 +1,2008 @@
+{
+  "leaf_num": 441,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PAR",
+    "PAR",
+    "PAS"
+  ],
+  "signature": null,
+  "catchword": "that's",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PAR",
+      "printed_line_count": 88,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Parricider. To murther his own father; alſo, to commit any hainous, or unnatural murther.",
+          "headword_as_printed": "Parricider",
+          "headword_normalised": "Parricider",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To murther his own father; alſo, to commit any hainous, or unnatural murther.",
+          "cross_references": [],
+          "y_span": [
+            112,
+            133
+          ]
+        },
+        {
+          "raw_entry": "Parrin : m. A Godfather.",
+          "headword_as_printed": "Parrin",
+          "headword_normalised": "Parrin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Godfather.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Parrodelle : f. as Parodelle.",
+          "headword_as_printed": "Parrodelle",
+          "headword_normalised": "Parrodelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Parodelle.",
+          "cross_references": [
+            "Parodelle"
+          ],
+          "y_span": [
+            138,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Parroquet, as Perroquet.",
+          "headword_as_printed": "Parroquet",
+          "headword_normalised": "Parroquet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Perroquet.",
+          "cross_references": [
+            "Perroquet"
+          ],
+          "y_span": [
+            148,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Parſervir. To ſerve throughly, to ſerve long and well; whence,",
+          "headword_as_printed": "Parſervir",
+          "headword_normalised": "Parservir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſerve throughly, to ſerve long and well; whence,",
+          "cross_references": [],
+          "y_span": [
+            156,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Mal ſert qui ne parſert; Prov.",
+          "headword_as_printed": "Mal ſert qui ne parſert",
+          "headword_normalised": "Mal sert qui ne parsert",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Parſervir",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            175,
+            184
+          ]
+        },
+        {
+          "raw_entry": "Parſimonie : f. Parſimony, ſparing, thrift, good husbandry.",
+          "headword_as_printed": "Parſimonie",
+          "headword_normalised": "Parsimonie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parſimony, ſparing, thrift, good husbandry.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Parſonnier : m. A partener, or coparcener.",
+          "headword_as_printed": "Parſonnier",
+          "headword_normalised": "Parsonnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A partener, or coparcener.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Parſoy. à Parſoy. Apart, alone, by himſelf; alſo, from him, by his intreaty or means.",
+          "headword_as_printed": "Parſoy. à Parſoy",
+          "headword_normalised": "Parsoy. à Parsoy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Apart, alone, by himſelf; alſo, from him, by his intreaty or means.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Part : m. A birth, or bringing forth, as of children; the fruit of a womans womb; any brood, or litter.",
+          "headword_as_printed": "Part",
+          "headword_normalised": "Part",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A birth, or bringing forth, as of children; the fruit of a womans womb; any brood, or litter.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            257
+          ]
+        },
+        {
+          "raw_entry": "Part : f. A part, ſhare, portion, piece; a joynt, limb, quarter; alſo, a party, or ſide; alſo, a place, coaſt, or country.",
+          "headword_as_printed": "Part",
+          "headword_normalised": "Part",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A part, ſhare, portion, piece; a joynt, limb, quarter; alſo, a party, or ſide; alſo, a place, coaſt, or country.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            283
+          ]
+        },
+        {
+          "raw_entry": "À part. Apart, aſide, out of the way, out of high ways; alone, in private, ſecretly by himſelf.",
+          "headword_as_printed": "À part",
+          "headword_normalised": "À part",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "Apart, aſide, out of the way, out of high ways; alone, in private, ſecretly by himſelf.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Se retirer à part. To retire, or withdraw himſelf; to get him out of all company.",
+          "headword_as_printed": "Se retirer à part",
+          "headword_normalised": "Se retirer à part",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "To retire, or withdraw himſelf; to get him out of all company.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            319
+          ]
+        },
+        {
+          "raw_entry": "De ſa part elle eſt pucelle. For all him, or for any thing he hath done, ſhe is a maid.",
+          "headword_as_printed": "De ſa part elle eſt pucelle",
+          "headword_normalised": "De sa part elle est pucelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "For all him, or for any thing he hath done, ſhe is a maid.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            337
+          ]
+        },
+        {
+          "raw_entry": "En bonne part. Il a le cœur aſſis en bonne part. There is great metal, good ſtuff, much vertue, in him.",
+          "headword_as_printed": "En bonne part. Il a le cœur aſſis en bonne part",
+          "headword_normalised": "En bonne part. Il a le cœur assis en bonne part",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "There is great metal, good ſtuff, much vertue, in him.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Quelque part. Somewhere, ſomewhither;",
+          "headword_as_printed": "Quelque part",
+          "headword_normalised": "Quelque part",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "Somewhere, ſomewhither;",
+          "cross_references": [],
+          "y_span": [
+            360,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Quelque part que. Whereſoever, or whitherſoever that.",
+          "headword_as_printed": "Quelque part que",
+          "headword_normalised": "Quelque part que",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "Whereſoever, or whitherſoever that.",
+          "cross_references": [],
+          "y_span": [
+            369,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Faire la part au plus eſloigné; ou, au plus ieune. To make one but a very ſlight ſhare, to give him what he liſt himſelf, or nothing ſo much as his due.",
+          "headword_as_printed": "Faire la part au plus eſloigné; ou, au plus ieune",
+          "headword_normalised": "Faire la part au plus esloigné; ou, au plus ieune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "To make one but a very ſlight ſhare, to give him what he liſt himſelf, or nothing ſo much as his due.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            424
+          ]
+        },
+        {
+          "raw_entry": "L'homme qui a de l'art poſſede ſa part; Prov. The skilful gets a ſhare in every thing.",
+          "headword_as_printed": "L'homme qui a de l'art poſſede ſa part",
+          "headword_normalised": "L'homme qui a de l'art possede sa part",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "The skilful gets a ſhare in every thing.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Qui n'y eſt n'y a ſa part; Prov. He that's not there, gets nothing there.",
+          "headword_as_printed": "Qui n'y eſt n'y a ſa part",
+          "headword_normalised": "Qui n'y est n'y a sa part",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part",
+          "target_gloss": "He that's not there, gets nothing there.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Partage : m. A partage, partition, or parting; a ſharing, dividing, or diviſion.",
+          "headword_as_printed": "Partage",
+          "headword_normalised": "Partage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A partage, partition, or parting; a ſharing, dividing, or diviſion.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            478
+          ]
+        },
+        {
+          "raw_entry": "En matiere criminelle n'y a partage. Id eſt, paribus numero ſententiis ea ſuperat quæ pro reo facit; or A quo ſententiarum numero reus abſolvitur.",
+          "headword_as_printed": "En matiere criminelle n'y a partage",
+          "headword_normalised": "En matiere criminelle n'y a partage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partage",
+          "target_gloss": "Id eſt, paribus numero ſententiis ea ſuperat quæ pro reo facit; or A quo ſententiarum numero reus abſolvitur.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Partageable : com. Partible, dividable.",
+          "headword_as_printed": "Partageable",
+          "headword_normalised": "Partageable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Partible, dividable.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Partager. To part, ſever, divide, ſhare out.",
+          "headword_as_printed": "Partager",
+          "headword_normalised": "Partager",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To part, ſever, divide, ſhare out.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Partant. (Partic.) Parting, departing, going from.",
+          "headword_as_printed": "Partant",
+          "headword_normalised": "Partant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "(Partic.)",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parting, departing, going from.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            551
+          ]
+        },
+        {
+          "raw_entry": "Partant. Therefore; on this condition.",
+          "headword_as_printed": "Partant",
+          "headword_normalised": "Partant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Therefore; on this condition.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Parterre : m. A floor, alſo, a plain cloſe, or any even plot, or piece of ground; and hence, a Garden, or the part of a Garden, which conſiſts of beds, and borders of herbs, and flowers, without any tree among them.",
+          "headword_as_printed": "Parterre",
+          "headword_normalised": "Parterre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A floor, alſo, a plain cloſe, or any even plot, or piece of ground; and hence, a Garden, or the part of a Garden, which conſiſts of beds, and borders of herbs, and flowers, without any tree among them.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            604
+          ]
+        },
+        {
+          "raw_entry": "Parti : m. A match, bargain, condition, or offer conditional; and hence, a marriage; a husband or wife; and a means, fortune, eſtate; alſo, a party, or ſide.",
+          "headword_as_printed": "Parti",
+          "headword_normalised": "Parti",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A match, bargain, condition, or offer conditional; and hence, a marriage; a husband or wife; and a means, fortune, eſtate; alſo, a party, or ſide.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Prendre parti. To bethink himſelf, to pauſe upon; to be adviſed, or take deliberation in a matter.",
+          "headword_as_printed": "Prendre parti",
+          "headword_normalised": "Prendre parti",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Parti",
+          "target_gloss": "To bethink himſelf, to pauſe upon; to be adviſed, or take deliberation in a matter.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Tenons nous en parti avec le ciel. Let us hold quarter, or continue our league, with heaven; let us hold with Religion, cheriſh Devotion, keep God on our ſide.",
+          "headword_as_printed": "Tenons nous en parti avec le ciel",
+          "headword_normalised": "Tenons nous en parti avec le ciel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Parti",
+          "target_gloss": "Let us hold quarter, or continue our league, with heaven; let us hold with Religion, cheriſh Devotion, keep God on our ſide.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Parti : m. ie : f. Parted, divided, ſevered, diſtinguiſhed; alſo, gone, departed.",
+          "headword_as_printed": "Parti",
+          "headword_normalised": "Parti",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parted, divided, ſevered, diſtinguiſhed; alſo, gone, departed.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Procez parti. The Court divided in opinion.",
+          "headword_as_printed": "Procez parti",
+          "headword_normalised": "Procez parti",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Parti",
+          "target_gloss": "The Court divided in opinion.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Partiaire : com. in parts, for parts, of parts.",
+          "headword_as_printed": "Partiaire",
+          "headword_normalised": "Partiaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "in parts, for parts, of parts.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            727
+          ]
+        },
+        {
+          "raw_entry": "Campagne partiaire. A Commons, or common Field, (wherein every commoner is ſtinted.)",
+          "headword_as_printed": "Campagne partiaire",
+          "headword_normalised": "Campagne partiaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partiaire",
+          "target_gloss": "A Commons, or common Field, (wherein every commoner is ſtinted.)",
+          "cross_references": [],
+          "y_span": [
+            726,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Compaigne partiaire. Company ingaged together; or whereof every one hath a ſhare in the particular ſute, or buſineſs managed by them.",
+          "headword_as_printed": "Compaigne partiaire",
+          "headword_normalised": "Compaigne partiaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partiaire",
+          "target_gloss": "Company ingaged together; or whereof every one hath a ſhare in the particular ſute, or buſineſs managed by them.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            773
+          ]
+        },
+        {
+          "raw_entry": "Meſtayer partiaire. A Farmer which is to yield his Landlord a certain part of the Fruits gotten in his Farm.",
+          "headword_as_printed": "Meſtayer partiaire",
+          "headword_normalised": "Mestayer partiaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partiaire",
+          "target_gloss": "A Farmer which is to yield his Landlord a certain part of the Fruits gotten in his Farm.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Partial : m. ale : f. Solitary, private, retired, unſociable, all for himſelf; alſo, partial, unequal, factious, more affected to one than another.",
+          "headword_as_printed": "Partial",
+          "headword_normalised": "Partial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solitary, private, retired, unſociable, all for himſelf; alſo, partial, unequal, factious, more affected to one than another.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Partialiſer. To partialize it; to ſide, bandy, be partial, or factious; to take parts.",
+          "headword_as_printed": "Partialiſer",
+          "headword_normalised": "Partialiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To partialize it; to ſide, bandy, be partial, or factious; to take parts.",
+          "cross_references": [],
+          "y_span": [
+            823,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Partialité : f. Partiality, unindifferency, ſiding, factiouſneſs; alſo, a faction.",
+          "headword_as_printed": "Partialité",
+          "headword_normalised": "Partialité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Partiality, unindifferency, ſiding, factiouſneſs; alſo, a faction.",
+          "cross_references": [],
+          "y_span": [
+            841,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Participant : m. A partner, partaker, or ſharer with; a complice, companion, aſſociate, confederate, acceſſory, adherent.",
+          "headword_as_printed": "Participant",
+          "headword_normalised": "Participant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A partner, partaker, or ſharer with; a complice, companion, aſſociate, confederate, acceſſory, adherent.",
+          "cross_references": [],
+          "y_span": [
+            859,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PAR",
+      "printed_line_count": 87,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Participant : m. ante : f. Participant, partaking, or ſharing, with; adherent, or adhering unto.",
+          "headword_as_printed": "Participant",
+          "headword_normalised": "Participant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Participant, partaking, or ſharing, with; adherent, or adhering unto.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            137
+          ]
+        },
+        {
+          "raw_entry": "Participe : m. A Participle (in Grammar.)",
+          "headword_as_printed": "Participe",
+          "headword_normalised": "Participe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Participle (in Grammar.)",
+          "cross_references": [],
+          "y_span": [
+            136,
+            147
+          ]
+        },
+        {
+          "raw_entry": "Participer. To participate, ſhare, communicate with; alſo, to partake, or take part with, or take the part of; to adhere, or cleave unto.",
+          "headword_as_printed": "Participer",
+          "headword_normalised": "Participer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To participate, ſhare, communicate with; alſo, to partake, or take part with, or take the part of; to adhere, or cleave unto.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            173
+          ]
+        },
+        {
+          "raw_entry": "Participial : m. ale : f. Participial; of, or belonging to, a Participle.",
+          "headword_as_printed": "Participial",
+          "headword_normalised": "Participial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Participial; of, or belonging to, a Participle.",
+          "cross_references": [],
+          "y_span": [
+            171,
+            191
+          ]
+        },
+        {
+          "raw_entry": "Participialement. As a Participle.",
+          "headword_as_printed": "Participialement",
+          "headword_normalised": "Participialement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "As a Participle.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Particulariſé : m. ée : f. Particulariſed, particularly mentioned; ſevered, ſhared, diſtinguiſhed.",
+          "headword_as_printed": "Particulariſé",
+          "headword_normalised": "Particularisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Particulariſed, particularly mentioned; ſevered, ſhared, diſtinguiſhed.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Particulariſer, To particularize; to make peculiar, or private; to diſtinguiſh, or ſever from others; to name ſpecially, to mention particularly.",
+          "headword_as_printed": "Particulariſer",
+          "headword_normalised": "Particulariser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To particularize; to make peculiar, or private; to diſtinguiſh, or ſever from others; to name ſpecially, to mention particularly.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Particularité : f. A particularity; a ſpecial, private, peculiar, or odd thing.",
+          "headword_as_printed": "Particularité",
+          "headword_normalised": "Particularité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A particularity; a ſpecial, private, peculiar, or odd thing.",
+          "cross_references": [],
+          "y_span": [
+            260,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Particulier : m. ere : f. Particular, private, peculiar, proper, ones own; alſo, diſtinct, ſeveral, ſpecial,; odd, ſingular.",
+          "headword_as_printed": "Particulier",
+          "headword_normalised": "Particulier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Particular, private, peculiar, proper, ones own; alſo, diſtinct, ſeveral, ſpecial,; odd, ſingular.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Particulierement. Particularly, ſpecially, peculiarly; ſingularly; diſtinctly, ſeverally.",
+          "headword_as_printed": "Particulierement",
+          "headword_normalised": "Particulierement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Particularly, ſpecially, peculiarly; ſingularly; diſtinctly, ſeverally.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            326
+          ]
+        },
+        {
+          "raw_entry": "Partie : f. A part, ſhare, portion; piece, joynt, member; alſo, a party, ſide, faction; and a match, or ſet, at game; alſo, a bargain, or contract; alſo, a party, client, or ſuitor in Law; alſo, an Advocate, or Counſellor at Law; alſo, an Accompt; or a head, or ſum, in an accompt.",
+          "headword_as_printed": "Partie",
+          "headword_normalised": "Partie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A part, ſhare, portion; piece, joynt, member; alſo, a party, ſide, faction; and a match, or ſet, at game; alſo, a bargain, or contract; alſo, a party, client, or ſuitor in Law; alſo, an Advocate, or Counſellor at Law; alſo, an Accompt; or a head, or ſum, in an accompt.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Parties. Parts, conditions, qualities; alſo, a Taylors Bill.",
+          "headword_as_printed": "Parties",
+          "headword_normalised": "Parties",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parts, conditions, qualities; alſo, a Taylors Bill.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            397
+          ]
+        },
+        {
+          "raw_entry": "Parties caſuelles. Mony made of the ſale of Offices; alſo, (but leſs properly) all caſualties, as Eſcheats, &c. and caſual forfeitures, as fines upon penal Statutes, forfeitures by unlawful Uſury, &c.",
+          "headword_as_printed": "Parties caſuelles",
+          "headword_normalised": "Parties casuelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Parties",
+          "target_gloss": "Mony made of the ſale of Offices; alſo, (but leſs properly) all caſualties, as Eſcheats, &c. and caſual forfeitures, as fines upon penal Statutes, forfeitures by unlawful Uſury, &c.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            442
+          ]
+        },
+        {
+          "raw_entry": "Partie civile & formée. He that purſues a criminal action, only, in reſpect of, or to get ſome amends for, the wrong done to himſelf.",
+          "headword_as_printed": "Partie civile & formée",
+          "headword_normalised": "Partie civile & formée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partie",
+          "target_gloss": "He that purſues a criminal action, only, in reſpect of, or to get ſome amends for, the wrong done to himſelf.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            469
+          ]
+        },
+        {
+          "raw_entry": "Partie civile, & intereſſée. The ſame.",
+          "headword_as_printed": "Partie civile, & intereſſée",
+          "headword_normalised": "Partie civile, & interessée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partie",
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            478
+          ]
+        },
+        {
+          "raw_entry": "En partie. Partly, in part, not altogether.",
+          "headword_as_printed": "En partie",
+          "headword_normalised": "En partie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partie",
+          "target_gloss": "Partly, in part, not altogether.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Prins à Partie. Sued, accuſed, or called in queſtion; oppoſed, withſtood, or undertaken, as an adverſary.",
+          "headword_as_printed": "Prins à Partie",
+          "headword_normalised": "Prins à Partie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partie",
+          "target_gloss": "Sued, accuſed, or called in queſtion; oppoſed, withſtood, or undertaken, as an adverſary.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Il plaidoye beau, qui plaidoye ſans partie; Prov. He fairly pleads that finds no adverſary.",
+          "headword_as_printed": "Il plaidoye beau, qui plaidoye ſans partie; Prov.",
+          "headword_normalised": "Il plaidoye beau, qui plaidoye sans partie; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partie",
+          "target_gloss": "He fairly pleads that finds no adverſary.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Un partie n'eſt point le tout; Prov. A part is not the whole; a piecing no perfection.",
+          "headword_as_printed": "Un partie n'eſt point le tout; Prov.",
+          "headword_normalised": "Un partie n'est point le tout; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partie",
+          "target_gloss": "A part is not the whole; a piecing no perfection.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Partiere, as Partiaire.",
+          "headword_as_printed": "Partiere",
+          "headword_normalised": "Partiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Partiaire.",
+          "cross_references": [
+            "Partiaire"
+          ],
+          "y_span": [
+            546,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Partiment : m. A parting, dividing, ſundering, ſevering; alſo, a parting, or departing.",
+          "headword_as_printed": "Partiment",
+          "headword_normalised": "Partiment",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A parting, dividing, ſundering, ſevering; alſo, a parting, or departing.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Partir. To part, ſunder, divide, ſever; alſo, to part, depart, remove, or go from.",
+          "headword_as_printed": "Partir",
+          "headword_normalised": "Partir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To part, ſunder, divide, ſever; alſo, to part, depart, remove, or go from.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Partir le gaſteau. See Gaſteau.",
+          "headword_as_printed": "Partir le gaſteau",
+          "headword_normalised": "Partir le gasteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partir",
+          "target_gloss": "See Gaſteau.",
+          "cross_references": [
+            "Gaſteau"
+          ],
+          "y_span": [
+            616,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Partir de la main. To part from the hand, to ſet or put on freely; (a Riders phraſe.)",
+          "headword_as_printed": "Partir de la main",
+          "headword_normalised": "Partir de la main",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partir",
+          "target_gloss": "To part from the hand, to ſet or put on freely; (a Riders phraſe.)",
+          "cross_references": [],
+          "y_span": [
+            626,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Partir les oreilles. To hear both ſides.",
+          "headword_as_printed": "Partir les oreilles",
+          "headword_normalised": "Partir les oreilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partir",
+          "target_gloss": "To hear both ſides.",
+          "cross_references": [],
+          "y_span": [
+            681,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Partir du poing. A Hawk to covet freely; or go from the hand as ſoon as ſhe ſpies her game.",
+          "headword_as_printed": "Partir du poing",
+          "headword_normalised": "Partir du poing",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partir",
+          "target_gloss": "A Hawk to covet freely; or go from the hand as ſoon as ſhe ſpies her game.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Le chanteau part le vilain. See Vilain.",
+          "headword_as_printed": "Le chanteau part le vilain",
+          "headword_normalised": "Le chanteau part le vilain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partir",
+          "target_gloss": "See Vilain.",
+          "cross_references": [
+            "Vilain"
+          ],
+          "y_span": [
+            706,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Ce n'eſt pas tout de courir, il faut partir à temps; Prov. A cauſe muſt be as well begun ſeaſonably, as followed ſeriouſly.",
+          "headword_as_printed": "Ce n'eſt pas tout de courir, il faut partir à temps; Prov.",
+          "headword_normalised": "Ce n'est pas tout de courir, il faut partir à temps; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Partir",
+          "target_gloss": "A cauſe muſt be as well begun ſeaſonably, as followed ſeriouſly.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Partiſan : m. A partner, partaker; aſſociate, confederate; acceſſory, adherent.",
+          "headword_as_printed": "Partiſan",
+          "headword_normalised": "Partisan",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A partner, partaker; aſſociate, confederate; acceſſory, adherent.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            728
+          ]
+        },
+        {
+          "raw_entry": "Partiſſement : m. as Partiment.",
+          "headword_as_printed": "Partiſſement",
+          "headword_normalised": "Partissement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Partiment.",
+          "cross_references": [
+            "Partiment"
+          ],
+          "y_span": [
+            725,
+            736
+          ]
+        },
+        {
+          "raw_entry": "Partiſſeur : m. A parter, divider, ſharer, diſtributer, ſeverer, ſunderer.",
+          "headword_as_printed": "Partiſſeur",
+          "headword_normalised": "Partisseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A parter, divider, ſharer, diſtributer, ſeverer, ſunderer.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Partizant; as Participant.",
+          "headword_as_printed": "Partizant",
+          "headword_normalised": "Partizant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Participant.",
+          "cross_references": [
+            "Participant"
+          ],
+          "y_span": [
+            734,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Part-prenant : m. A partaker, ſharer, contributer, in a charge to be paid, or ſervice to be yielded; a purchaſer, that ſo contributes; and hence,",
+          "headword_as_printed": "Part-prenant",
+          "headword_normalised": "Part-prenant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A partaker, ſharer, contributer, in a charge to be paid, or ſervice to be yielded; a purchaſer, that ſo contributes; and hence,",
+          "cross_references": [],
+          "y_span": [
+            734,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Tenir comme part-prenant. A purchaſer to hold part of a Fief by contribution with others in the charge, or duties, whereto the whole is liable.",
+          "headword_as_printed": "Tenir comme part-prenant",
+          "headword_normalised": "Tenir comme part-prenant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Part-prenant",
+          "target_gloss": "A purchaſer to hold part of a Fief by contribution with others in the charge, or duties, whereto the whole is liable.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Partroublé : m. ée : f. Extreamly troubled, moleſted, vexed, annoyed, perplexed.",
+          "headword_as_printed": "Partroublé",
+          "headword_normalised": "Partroublé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Extreamly troubled, moleſted, vexed, annoyed, perplexed.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            817
+          ]
+        },
+        {
+          "raw_entry": "Partroublement : m. An extream trouble, or ſore troubling.",
+          "headword_as_printed": "Partroublement",
+          "headword_normalised": "Partroublement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An extream trouble, or ſore troubling.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Partuer. To kill outright.",
+          "headword_as_printed": "Partuer",
+          "headword_normalised": "Partuer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To kill outright.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Party. Look Parti; alſo, a departure, or departing; a parting or going away.",
+          "headword_as_printed": "Party",
+          "headword_normalised": "Party",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Parti; alſo, a departure, or departing; a parting or going away.",
+          "cross_references": [
+            "Parti"
+          ],
+          "y_span": [
+            841,
+            861
+          ]
+        },
+        {
+          "raw_entry": "Parvenche, as Pervenche.",
+          "headword_as_printed": "Parvenche",
+          "headword_normalised": "Parvenche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pervenche.",
+          "cross_references": [
+            "Pervenche"
+          ],
+          "y_span": [
+            859,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Parvenir. To atchieve, attain, arrive, or",
+          "headword_as_printed": "Parvenir",
+          "headword_normalised": "Parvenir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To atchieve, attain, arrive, or",
+          "cross_references": [],
+          "y_span": [
+            867,
+            879
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "PAS",
+      "printed_line_count": 87,
+      "leading_continuation_text": "come unto ; alſo, to chieve, thrive, come up, or come forward in the world.",
+      "entries": [
+        {
+          "raw_entry": "Parvis : m. The porch of a Church ; alſo, (or more properly) the utter court of a Palace, or great houſe.",
+          "headword_as_printed": "Parvis",
+          "headword_normalised": "Parvis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The porch of a Church ; alſo, (or more properly) the utter court of a Palace, or great houſe.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            154
+          ]
+        },
+        {
+          "raw_entry": "Parvité : f. Smalneſs, littleneſs.",
+          "headword_as_printed": "Parvité",
+          "headword_normalised": "Parvité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smalneſs, littleneſs.",
+          "cross_references": [],
+          "y_span": [
+            152,
+            164
+          ]
+        },
+        {
+          "raw_entry": "Parure : f. A decking, tricking, trimming ; alſo, array, apparel, attire ; alſo, a Livery, or ſuit of apparel.",
+          "headword_as_printed": "Parure",
+          "headword_normalised": "Parure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A decking, tricking, trimming ; alſo, array, apparel, attire ; alſo, a Livery, or ſuit of apparel.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            190
+          ]
+        },
+        {
+          "raw_entry": "Pas : m. A pace, a ſtep, or ſtride ; a meaſure of two foot and a half ; or (as in ſome places) of three and a half ; or (as among the old Romans) of five ; alſo, a foot, or footing ; alſo, a pace, gate, or ordinary train in going ; alſo, a ſtrait, narrow paſſage, or ſtrait path ; and ſuch a paſſage kept by one, or more Knights againſt al comers ; and thence alſo, a Tournay.",
+          "headword_as_printed": "Pas",
+          "headword_normalised": "Pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pace, a ſtep, or ſtride ; a meaſure of two foot and a half ; or (as in ſome places) of three and a half ; or (as among the old Romans) of five ; alſo, a foot, or footing ; alſo, a pace, gate, or ordinary train in going ; alſo, a ſtrait, narrow paſſage, or ſtrait path ; and ſuch a paſſage kept by one, or more Knights againſt al comers ; and thence alſo, a Tournay.",
+          "cross_references": [],
+          "y_span": [
+            186,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Le pas. The ſtrait between Calis and Dover.",
+          "headword_as_printed": "Le pas",
+          "headword_normalised": "Le pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "The ſtrait between Calis and Dover.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Pas d'Abbé. Look Abbé.",
+          "headword_as_printed": "Pas d'Abbé",
+          "headword_normalised": "Pas d'Abbé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Look Abbé.",
+          "cross_references": [
+            "Abbé"
+          ],
+          "y_span": [
+            267,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Pas d'Aſne. Fole-foot, Colts-foot, Horſe-foot, Hall-foot, an herb ; alſo, a faſhion of a Port, or Upſet, in the mouth of a Bit ; alſo, a certain iron ring in the forecaſtle of a Ship.",
+          "headword_as_printed": "Pas d'Aſne",
+          "headword_normalised": "Pas d'Asne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Fole-foot, Colts-foot, Horſe-foot, Hall-foot, an herb ; alſo, a faſhion of a Port, or Upſet, in the mouth of a Bit ; alſo, a certain iron ring in the forecaſtle of a Ship.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Pas de cheval. as Pas d'Aſne (in the firſt ſence.)",
+          "headword_as_printed": "Pas de cheval",
+          "headword_normalised": "Pas de cheval",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "as Pas d'Aſne (in the firſt ſence.)",
+          "cross_references": [
+            "Pas d'Aſne"
+          ],
+          "y_span": [
+            320,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Pas de Clerc. A fooliſh trick, ſimple part, groſs overſight, fond prank.",
+          "headword_as_printed": "Pas de Clerc",
+          "headword_normalised": "Pas de Clerc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "A fooliſh trick, ſimple part, groſs overſight, fond prank.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Pas d'eſcreviſſe. A recoiling ; a going, or giving back.",
+          "headword_as_printed": "Pas d'eſcreviſſe",
+          "headword_normalised": "Pas d'escrevisse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "A recoiling ; a going, or giving back.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Pas Geometrique. A fadom ; or five feet, of four handfuls to the foot.",
+          "headword_as_printed": "Pas Geometrique",
+          "headword_normalised": "Pas Geometrique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "A fadom ; or five feet, of four handfuls to the foot.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Pas de larron. See Larron.",
+          "headword_as_printed": "Pas de larron",
+          "headword_normalised": "Pas de larron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "See Larron.",
+          "cross_references": [
+            "Larron"
+          ],
+          "y_span": [
+            438,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Pas de Lion. Lions foot, Lions paw, great Sanicle, our Ladies mantle.",
+          "headword_as_printed": "Pas de Lion",
+          "headword_normalised": "Pas de Lion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Lions foot, Lions paw, great Sanicle, our Ladies mantle.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            466
+          ]
+        },
+        {
+          "raw_entry": "Le pas de la mort. The path of death ; a ſtep unto it, or the point of it.",
+          "headword_as_printed": "Le pas de la mort",
+          "headword_normalised": "Le pas de la mort",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "The path of death ; a ſtep unto it, or the point of it.",
+          "cross_references": [],
+          "y_span": [
+            465,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Trois pas, & un ſaut. The Almond, or Alman, leap.",
+          "headword_as_printed": "Trois pas, & un ſaut",
+          "headword_normalised": "Trois pas, & un saut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "The Almond, or Alman, leap.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            486
+          ]
+        },
+        {
+          "raw_entry": "Un pas, & un ſaut. A Pace, and a Leap ; a Manage, or Air in Horſemanſhip, termed otherwiſe, the Paſſaſalto, a Gallop Galliard.",
+          "headword_as_printed": "Un pas, & un ſaut",
+          "headword_normalised": "Un pas, & un saut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "A Pace, and a Leap ; a Manage, or Air in Horſemanſhip, termed otherwiſe, the Paſſaſalto, a Gallop Galliard.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Lettres de pas. Paſſes, or Paſsoorts.",
+          "headword_as_printed": "Lettres de pas",
+          "headword_normalised": "Lettres de pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Paſſes, or Paſsports.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Un faux pas. A ſlip, or miſs, in footing ; and hence, a fault, error, or miſtaking ; alſo, a falſe, or hollow piece of ground that ſinks under a mans foot as he goes.",
+          "headword_as_printed": "Un faux pas",
+          "headword_normalised": "Un faux pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "A ſlip, or miſs, in footing ; and hence, a fault, error, or miſtaking ; alſo, a falſe, or hollow piece of ground that ſinks under a mans foot as he goes.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Mauvais pas. Ill way.",
+          "headword_as_printed": "Mauvais pas",
+          "headword_normalised": "Mauvais pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Ill way.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            520
+          ]
+        },
+        {
+          "raw_entry": "Plus viſte que le pas. Exceeding faſt, or as faſt as his legs would carry him.",
+          "headword_as_printed": "Plus viſte que le pas",
+          "headword_normalised": "Plus viste que le pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Exceeding faſt, or as faſt as his legs would carry him.",
+          "cross_references": [],
+          "y_span": [
+            517,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Aller à pas menu. To go nicely, tread gingerly, mince it like a maid.",
+          "headword_as_printed": "Aller à pas menu",
+          "headword_normalised": "Aller à pas menu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "To go nicely, tread gingerly, mince it like a maid.",
+          "cross_references": [],
+          "y_span": [
+            534,
+            555
+          ]
+        },
+        {
+          "raw_entry": "Aller le pas. To pace, or go a foot pace. To walk fair and ſoftly, or fair and leiſurely.",
+          "headword_as_printed": "Aller le pas",
+          "headword_normalised": "Aller le pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "To pace, or go a foot pace. To walk fair and ſoftly, or fair and leiſurely.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Courir en deux pas un ſaut. To run ſpeedily, ſwiftly, in haſte, apace.",
+          "headword_as_printed": "Courir en deux pas un ſaut",
+          "headword_normalised": "Courir en deux pas un saut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "To run ſpeedily, ſwiftly, in haſte, apace.",
+          "cross_references": [],
+          "y_span": [
+            571,
+            591
+          ]
+        },
+        {
+          "raw_entry": "I'auray fait en deux pas & un ſaut. I ſhall have diſpatched in a trice.",
+          "headword_as_printed": "I'auray fait en deux pas & un ſaut",
+          "headword_normalised": "I'auray fait en deux pas & un saut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "I ſhall have diſpatched in a trice.",
+          "cross_references": [],
+          "y_span": [
+            588,
+            609
+          ]
+        },
+        {
+          "raw_entry": "Entamer le pas. To begin, or break the ice ; to lead the way, or the dance : to make an entry, or overture, unto.",
+          "headword_as_printed": "Entamer le pas",
+          "headword_normalised": "Entamer le pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "To begin, or break the ice ; to lead the way, or the dance : to make an entry, or overture, unto.",
+          "cross_references": [],
+          "y_span": [
+            606,
+            636
+          ]
+        },
+        {
+          "raw_entry": "Fermer le pas à. To ſtop the way, to interrupt or ſtay the proceeding of.",
+          "headword_as_printed": "Fermer le pas à",
+          "headword_normalised": "Fermer le pas à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "To ſtop the way, to interrupt or ſtay the proceeding of.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            655
+          ]
+        },
+        {
+          "raw_entry": "La Mort l'attend à deux pas pres. Death is et his elbow, within an inch of him, ready to ſeize on him.",
+          "headword_as_printed": "La Mort l'attend à deux pas pres",
+          "headword_normalised": "La Mort l'attend à deux pas pres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Death is et his elbow, within an inch of him, ready to ſeize on him.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Paſſer le pas. To go the way of all fleſh; to die.",
+          "headword_as_printed": "Paſſer le pas",
+          "headword_normalised": "Passer le pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "To go the way of all fleſh; to die.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            690
+          ]
+        },
+        {
+          "raw_entry": "Plaindre ſes pas. Look Plaindre.",
+          "headword_as_printed": "Plaindre ſes pas",
+          "headword_normalised": "Plaindre ses pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Look Plaindre.",
+          "cross_references": [
+            "Plaindre"
+          ],
+          "y_span": [
+            688,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Tailler le pas à. as Entamer le pas. To begin unto.",
+          "headword_as_printed": "Tailler le pas à",
+          "headword_normalised": "Tailler le pas à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "as Entamer le pas. To begin unto.",
+          "cross_references": [
+            "Entamer le pas"
+          ],
+          "y_span": [
+            696,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Pas à pas le bœuf prend le lievre ; Prov. Step after ſtep the Oxe doth catch a Hare ; by diligence, and continuance in a direct courſe the dulleſt wit comes to great knowledge.",
+          "headword_as_printed": "Pas à pas le bœuf prend le lievre",
+          "headword_normalised": "Pas à pas le bœuf prend le lievre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Step after ſtep the Oxe doth catch a Hare ; by diligence, and continuance in a direct courſe the dulleſt wit comes to great knowledge.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            753
+          ]
+        },
+        {
+          "raw_entry": "Pas à pas on va bien loing ; Prov. Step after ſtep goes far.",
+          "headword_as_printed": "Pas à pas on va bien loing",
+          "headword_normalised": "Pas à pas on va bien loing",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Step after ſtep goes far.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Pas. (A particle that ever inforces, or adds weight unto, a Negative ;) not at all, no way poſſibly, by no manner of means.",
+          "headword_as_printed": "Pas",
+          "headword_normalised": "Pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A particle that ever inforces, or adds weight unto, a Negative ;) not at all, no way poſſibly, by no manner of means.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Non pas ? Art thou not? is it not? are we not, &c.",
+          "headword_as_printed": "Non pas ?",
+          "headword_normalised": "Non pas ?",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pas",
+          "target_gloss": "Art thou not? is it not? are we not, &c.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Paſcage : m. Graſing, feeding, or paſturing of Cattel.",
+          "headword_as_printed": "Paſcage",
+          "headword_normalised": "Pascage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Graſing, feeding, or paſturing of Cattel.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Paſcal, as Paſchal.",
+          "headword_as_printed": "Paſcal",
+          "headword_normalised": "Pascal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Paſchal.",
+          "cross_references": [
+            "Paſchal"
+          ],
+          "y_span": [
+            822,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Paſchal : m. ale : f. Paſchal ; of, in, or belonging to the Feaſt of Eaſter.",
+          "headword_as_printed": "Paſchal",
+          "headword_normalised": "Paschal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſchal ; of, in, or belonging to the Feaſt of Eaſter.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            852
+          ]
+        },
+        {
+          "raw_entry": "L'Agneau paſchal. The Paſchal Lamb ; or the Paſsover.",
+          "headword_as_printed": "L'Agneau paſchal",
+          "headword_normalised": "L'Agneau paschal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſchal",
+          "target_gloss": "The Paſchal Lamb ; or the Paſsover.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Paſchier : m. A Paſture Ground; or a ground that's",
+          "headword_as_printed": "Paſchier",
+          "headword_normalised": "Paschier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Paſture Ground; or a ground that's",
+          "cross_references": [],
+          "y_span": [
+            858,
+            869
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Parvenir",
+      "headword_normalised": "Parvenir",
+      "merged_raw_entry": "Parvenir. To atchieve, attain, arrive, or come unto ; alſo, to chieve, thrive, come up, or come forward in the world.",
+      "merged_target_gloss": "To atchieve, attain, arrive, or come unto ; alſo, to chieve, thrive, come up, or come forward in the world."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n441/mode/1up",
+    "width": 6170,
+    "height": 10352,
+    "deskew_deg": 0.2,
+    "frame": {
+      "x_left": 840,
+      "x_div1": 2520,
+      "x_div2": 4188,
+      "x_right": 5816,
+      "y_frame_top": 568,
+      "y_header_bot": 848,
+      "y_frame_bot": 9172
+    },
+    "vision_col_lines": [
+      88,
+      87,
+      86
+    ]
+  }
+}

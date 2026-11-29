@@ -1,0 +1,2276 @@
+{
+  "leaf_num": 80,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BED",
+    "BEG",
+    "BEL"
+  ],
+  "signature": "I",
+  "catchword": "Beli-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BED",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Becaſſe : f. A Woodcock. See Beccaſſe.",
+          "headword_as_printed": "Becaſſe",
+          "headword_normalised": "Becasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Woodcock. See Beccaſſe.",
+          "cross_references": [
+            "Beccaſſe"
+          ],
+          "y_span": [
+            118,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Becaſſeau, Becaſſine, & Becaſſon. A Snite, or Snipe.",
+          "headword_as_printed": "Becaſſeau, Becaſſine, & Becaſſon",
+          "headword_normalised": "Becasseau, Becassine, & Becasson",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Snite, or Snipe.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            208
+          ]
+        },
+        {
+          "raw_entry": "Beccane. A kind of black grape which yieldeth an excellent wine.",
+          "headword_as_printed": "Beccane",
+          "headword_normalised": "Beccane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of black grape which yieldeth an excellent wine.",
+          "cross_references": [],
+          "y_span": [
+            204,
+            226
+          ]
+        },
+        {
+          "raw_entry": "Beccard. The female Salmon.",
+          "headword_as_printed": "Beccard",
+          "headword_normalised": "Beccard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The female Salmon.",
+          "cross_references": [],
+          "y_span": [
+            223,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſe : f. A Wood-cock.",
+          "headword_as_printed": "Beccaſſe",
+          "headword_normalised": "Beccasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Wood-cock.",
+          "cross_references": [],
+          "y_span": [
+            239,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſe de mer. The Sea-pye ; alſo, a kind of fiſh.",
+          "headword_as_printed": "Beccaſſe de mer",
+          "headword_normalised": "Beccasse de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Beccaſſe",
+          "target_gloss": "The Sea-pye ; alſo, a kind of fiſh.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſe petite. A Snite, or Snipe.",
+          "headword_as_printed": "Beccaſſe petite",
+          "headword_normalised": "Beccasse petite",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Beccaſſe",
+          "target_gloss": "A Snite, or Snipe.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſé : m. ée : f. Gulled, abuſed, woodcockiſed, made a woodcock.",
+          "headword_as_printed": "Beccaſſé",
+          "headword_normalised": "Beccassé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gulled, abuſed, woodcockiſed, made a woodcock.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſeau : m. A Snite ; alſo , a little woodcock.",
+          "headword_as_printed": "Beccaſſeau",
+          "headword_normalised": "Beccasseau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Snite ; alſo , a little woodcock.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſine : as Beccaſſeau. A ſnite, or Snipe.",
+          "headword_as_printed": "Beccaſſine",
+          "headword_normalised": "Beccassine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beccaſſeau. A ſnite, or Snipe.",
+          "cross_references": [
+            "Beccaſſeau"
+          ],
+          "y_span": [
+            257,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Beccaſſon : m. The ſame.",
+          "headword_as_printed": "Beccaſſon",
+          "headword_normalised": "Beccasson",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Becceu : m. ue : f. Beaked, having a beak ; beak-like ; ſharp, or hooked, as a birds bill.",
+          "headword_as_printed": "Becceu",
+          "headword_normalised": "Becceu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beaked, having a beak ; beak-like ; ſharp, or hooked, as a birds bill.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Addition beccuë. The elbows termed ſo by ſome Anatomiſts.",
+          "headword_as_printed": "Addition beccuë",
+          "headword_normalised": "Addition beccuë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Becceu",
+          "target_gloss": "The elbows termed ſo by ſome Anatomiſts.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            294
+          ]
+        },
+        {
+          "raw_entry": "† Beccuſſe : f. A tumult, uprore, hurry, hurliburly.",
+          "headword_as_printed": "Beccuſſe",
+          "headword_normalised": "Beccusse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tumult, uprore, hurry, hurliburly.",
+          "cross_references": [],
+          "y_span": [
+            292,
+            311
+          ]
+        },
+        {
+          "raw_entry": "† Becdaſſe. ¶ Rab. as Beccaſſe.",
+          "headword_as_printed": "Becdaſſe",
+          "headword_normalised": "Becdasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "¶ Rab. as Beccaſſe.",
+          "cross_references": [
+            "Beccaſſe"
+          ],
+          "y_span": [
+            307,
+            323
+          ]
+        },
+        {
+          "raw_entry": "† Becdoye. A Dolphin.",
+          "headword_as_printed": "Becdoye",
+          "headword_normalised": "Becdoye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Dolphin.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            329
+          ]
+        },
+        {
+          "raw_entry": "Becfigue. The dainty little bird, called by ſome, Gnat-ſnapper, or fig-eater ; (I rather think, that wanting the bird, as we do, we want alſo a name for it.)",
+          "headword_as_printed": "Becfigue",
+          "headword_normalised": "Becfigue",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The dainty little bird, called by ſome, Gnat-ſnapper, or fig-eater ; (I rather think, that wanting the bird, as we do, we want alſo a name for it.)",
+          "cross_references": [],
+          "y_span": [
+            326,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Beche : f. A Spade, or an inſtrument of husbandry , &c. having a crooked, or in-bending, and beak-like head ; and uſed for the opening, or breaking up of hard and ſtony ground, wherein the Baſque (or ſpade) cannot enter.",
+          "headword_as_printed": "Beche",
+          "headword_normalised": "Beche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Spade, or an inſtrument of husbandry , &c. having a crooked, or in-bending, and beak-like head ; and uſed for the opening, or breaking up of hard and ſtony ground, wherein the Baſque (or ſpade) cannot enter.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Bechebois : m. A Speight, or wood-pecker.",
+          "headword_as_printed": "Bechebois",
+          "headword_normalised": "Bechebois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Speight, or wood-pecker.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            415
+          ]
+        },
+        {
+          "raw_entry": "Bechée : f. A beak full, or bill full of ; alſo, the pecking of an angry bird.",
+          "headword_as_printed": "Bechée",
+          "headword_normalised": "Bechée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A beak full, or bill full of ; alſo, the pecking of an angry bird.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Becher : as Beſcher.",
+          "headword_as_printed": "Becher",
+          "headword_normalised": "Becher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beſcher.",
+          "cross_references": [
+            "Beſcher"
+          ],
+          "y_span": [
+            429,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Bechet : as Brochet. A pike-fiſh.",
+          "headword_as_printed": "Bechet",
+          "headword_normalised": "Bechet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Brochet. A pike-fiſh.",
+          "cross_references": [
+            "Brochet"
+          ],
+          "y_span": [
+            439,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Bechevet teſte. à teſte Bechevet. The play with pins, called heads and points ; alſo, the lying in two in a bed, the one right, the other with his head at his feet. See Beſchevet.",
+          "headword_as_printed": "Bechevet teſte. à teſte Bechevet",
+          "headword_normalised": "Bechevet teste. à teste Bechevet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The play with pins, called heads and points ; alſo, the lying in two in a bed, the one right, the other with his head at his feet. See Beſchevet.",
+          "cross_references": [
+            "Beſchevet"
+          ],
+          "y_span": [
+            445,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Becheur : as Beſcheur.",
+          "headword_as_printed": "Becheur",
+          "headword_normalised": "Becheur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beſcheur.",
+          "cross_references": [
+            "Beſcheur"
+          ],
+          "y_span": [
+            481,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Bechique : f. A medicine for the Cough.",
+          "headword_as_printed": "Bechique",
+          "headword_normalised": "Bechique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A medicine for the Cough.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            502
+          ]
+        },
+        {
+          "raw_entry": "† Bechiſtre. A tempeſt or ſtorm.",
+          "headword_as_printed": "Bechiſtre",
+          "headword_normalised": "Bechistre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tempeſt or ſtorm.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Bechu : m. uë : f. Beaked, having a beak, like a bird, hooked, or ſharp as a beak.",
+          "headword_as_printed": "Bechu",
+          "headword_normalised": "Bechu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beaked, having a beak, like a bird, hooked, or ſharp as a beak.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Bechus. A kind of deformed thing in the ſea, that's neither fiſh nor plant, yet ſeems to move of it ſelf. † Langued.",
+          "headword_as_printed": "Bechus",
+          "headword_normalised": "Bechus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of deformed thing in the ſea, that's neither fiſh nor plant, yet ſeems to move of it ſelf. † Langued.",
+          "cross_references": [],
+          "y_span": [
+            525,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Becquade : f. A peck, job, or bob with a beak.",
+          "headword_as_printed": "Becquade",
+          "headword_normalised": "Becquade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A peck, job, or bob with a beak.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            570
+          ]
+        },
+        {
+          "raw_entry": "†Becque : f. A ditch, or trench made upon the highway (alſo, as Beche. ¶ Norm.",
+          "headword_as_printed": "Becque",
+          "headword_normalised": "Becque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ditch, or trench made upon the highway (alſo, as Beche. ¶ Norm.",
+          "cross_references": [
+            "Beche"
+          ],
+          "y_span": [
+            569,
+            591
+          ]
+        },
+        {
+          "raw_entry": "Becqué. Beaked ; a term of Heraldry.",
+          "headword_as_printed": "Becqué",
+          "headword_normalised": "Becqué",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beaked ; a term of Heraldry.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Becquebo. A Wood-pecker, or Highaw.",
+          "headword_as_printed": "Becquebo",
+          "headword_normalised": "Becquebo",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Wood-pecker, or Highaw.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            607
+          ]
+        },
+        {
+          "raw_entry": "Becquée : as Bechée.",
+          "headword_as_printed": "Becquée",
+          "headword_normalised": "Becquée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bechée.",
+          "cross_references": [
+            "Bechée"
+          ],
+          "y_span": [
+            603,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Becquefigue : as Becfique.",
+          "headword_as_printed": "Becquefigue",
+          "headword_normalised": "Becquefigue",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Becfique.",
+          "cross_references": [
+            "Becfique"
+          ],
+          "y_span": [
+            613,
+            622
+          ]
+        },
+        {
+          "raw_entry": "Becquer. To peck , or bob, with the beak.",
+          "headword_as_printed": "Becquer",
+          "headword_normalised": "Becquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To peck , or bob, with the beak.",
+          "cross_references": [],
+          "y_span": [
+            621,
+            634
+          ]
+        },
+        {
+          "raw_entry": "Becquet. The name of an apple that's good to be eaten raw ; alſo, a pike (fiſh ;) Look Bequet ; or a little parcel of ground.",
+          "headword_as_printed": "Becquet",
+          "headword_normalised": "Becquet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of an apple that's good to be eaten raw ; alſo, a pike (fiſh ;) Look Bequet ; or a little parcel of ground.",
+          "cross_references": [
+            "Bequet"
+          ],
+          "y_span": [
+            630,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Becquetant : m. ante : f. Pecking as a bird ; alſo, nodding with the head ; alſo, playing, or checking like a horſe, with the mouth.",
+          "headword_as_printed": "Becquetant",
+          "headword_normalised": "Becquetant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pecking as a bird ; alſo, nodding with the head ; alſo, playing, or checking like a horſe, with the mouth.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Faim becquetante. Biting, or pricking hunger.",
+          "headword_as_printed": "Faim becquetante",
+          "headword_normalised": "Faim becquetante",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Becquetant",
+          "target_gloss": "Biting, or pricking hunger.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            694
+          ]
+        },
+        {
+          "raw_entry": "Becqueté : m. ée : f. Pecked, or jobbed at.",
+          "headword_as_printed": "Becqueté",
+          "headword_normalised": "Becqueté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pecked, or jobbed at.",
+          "cross_references": [],
+          "y_span": [
+            691,
+            702
+          ]
+        },
+        {
+          "raw_entry": "Becquetement : m. A peaking, alſo, a nodding ; alſo, a checking with the mouth.",
+          "headword_as_printed": "Becquetement",
+          "headword_normalised": "Becquetement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A peaking, alſo, a nodding ; alſo, a checking with the mouth.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            720
+          ]
+        },
+        {
+          "raw_entry": "Becqueter. To peck like a bird ; alſo, to nod with the head;alſo, a horſe to play,or check with the mouth.",
+          "headword_as_printed": "Becqueter",
+          "headword_normalised": "Becqueter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To peck like a bird ; alſo, to nod with the head;alſo, a horſe to play,or check with the mouth.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Becquillon : m. A little back , or bill.",
+          "headword_as_printed": "Becquillon",
+          "headword_normalised": "Becquillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little back , or bill.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            755
+          ]
+        },
+        {
+          "raw_entry": "Becu : as Bechu.",
+          "headword_as_printed": "Becu",
+          "headword_normalised": "Becu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bechu.",
+          "cross_references": [
+            "Bechu"
+          ],
+          "y_span": [
+            749,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Bedacier : m. ere : f. Beadle-like ; of, or belonging to a beadle.",
+          "headword_as_printed": "Bedacier",
+          "headword_normalised": "Bedacier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beadle-like ; of, or belonging to a beadle.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Bedaine : f. A ſhort bar of ſteel, or of Iron ; alſo, a forked arrow for a Croſs-bow ; alſo, ill luck ; alſo, a fat guts, or gorbelly ; alſo, the belly, and hense ;",
+          "headword_as_printed": "Bedaine",
+          "headword_normalised": "Bedaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhort bar of ſteel, or of Iron ; alſo, a forked arrow for a Croſs-bow ; alſo, ill luck ; alſo, a fat guts, or gorbelly ; alſo, the belly, and hense ;",
+          "cross_references": [],
+          "y_span": [
+            775,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Prendre bedaine ſur la plaine. To take the meaſure of his belly on the ground ; or to fall on his belly.",
+          "headword_as_printed": "Prendre bedaine ſur la plaine",
+          "headword_normalised": "Prendre bedaine sur la plaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bedaine",
+          "target_gloss": "To take the meaſure of his belly on the ground ; or to fall on his belly.",
+          "cross_references": [],
+          "y_span": [
+            810,
+            837
+          ]
+        },
+        {
+          "raw_entry": "† Bedar. bois b. ou vedat. An incloſed wood; a wood that lies not open, or is not common.",
+          "headword_as_printed": "Bedar",
+          "headword_normalised": "Bedar",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "bois b. ou vedat. An incloſed wood; a wood that lies not open, or is not common.",
+          "cross_references": [],
+          "y_span": [
+            836,
+            858
+          ]
+        },
+        {
+          "raw_entry": "† Bedaud : m. A fadle, minion, favourite ; a",
+          "headword_as_printed": "Bedaud",
+          "headword_normalised": "Bedaud",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fadle, minion, favourite ; a",
+          "cross_references": [],
+          "y_span": [
+            854,
+            868
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "BEG",
+      "printed_line_count": 86,
+      "leading_continuation_text": "dilling, or darling.",
+      "entries": [
+        {
+          "raw_entry": "Mon petit bedaud. My pretty ape, my little bully.",
+          "headword_as_printed": "Mon petit bedaud",
+          "headword_normalised": "Mon petit bedaud",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bedaud",
+          "target_gloss": "My pretty ape, my little bully.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            147
+          ]
+        },
+        {
+          "raw_entry": "Bedeau : m. A Beadle, a Verger; alſo, (in Normandy, and other places) an under Bayliff, or yeoman to a Sergeant; or Catch-pole inferiour to the Sergeant.",
+          "headword_as_printed": "Bedeau",
+          "headword_normalised": "Bedeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Beadle, a Verger; alſo, (in Normandy, and other places) an under Bayliff, or yeoman to a Sergeant; or Catch-pole inferiour to the Sergeant.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Bedegar : m. Our Ladies thiſtle.",
+          "headword_as_printed": "Bedegar",
+          "headword_normalised": "Bedegar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Our Ladies thiſtle.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Bedengue. A certain apple that yields moſt excellent Cydar.",
+          "headword_as_printed": "Bedengue",
+          "headword_normalised": "Bedengue",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain apple that yields moſt excellent Cydar.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            208
+          ]
+        },
+        {
+          "raw_entry": "† Bedier : m. A dolt, ſot, cokes, ninny, noddy.",
+          "headword_as_printed": "Bedier",
+          "headword_normalised": "Bedier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dolt, ſot, cokes, ninny, noddy.",
+          "cross_references": [],
+          "y_span": [
+            205,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Deniers avancent les bediers ; Prov. Money advanceth Meacocks.",
+          "headword_as_printed": "Deniers avancent les bediers",
+          "headword_normalised": "Deniers avancent les bediers",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bedier",
+          "target_gloss": "Money advanceth Meacocks.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Bedon : m. A Tabret; alſo, the belly.",
+          "headword_as_printed": "Bedon",
+          "headword_normalised": "Bedon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Tabret; alſo, the belly.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Mon bedon. My pretty rogue, my ſweet bully.",
+          "headword_as_printed": "Mon bedon",
+          "headword_normalised": "Mon bedon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bedon",
+          "target_gloss": "My pretty rogue, my ſweet bully.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            256
+          ]
+        },
+        {
+          "raw_entry": "Ce que dit le bedon, il faut le croire ; Prov. The belly muſt alſo be liſtned unto; the appetite bears great ſway in all humane actions.",
+          "headword_as_printed": "Ce que dit le bedon, il faut le croire",
+          "headword_normalised": "Ce que dit le bedon, il faut le croire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bedon",
+          "target_gloss": "The belly muſt alſo be liſtned unto; the appetite bears great ſway in all humane actions.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Bedondaine : f. That part of the belly which is between the Navel and privities.",
+          "headword_as_printed": "Bedondaine",
+          "headword_normalised": "Bedondaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "That part of the belly which is between the Navel and privities.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Bedonner. To play upon a Taber.",
+          "headword_as_printed": "Bedonner",
+          "headword_normalised": "Bedonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play upon a Taber.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            306
+          ]
+        },
+        {
+          "raw_entry": "† Bedonal : as Bedonau.",
+          "headword_as_printed": "Bedonal",
+          "headword_normalised": "Bedonal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bedonau.",
+          "cross_references": [
+            "Bedonau"
+          ],
+          "y_span": [
+            301,
+            312
+          ]
+        },
+        {
+          "raw_entry": "† Bedonau. A young Brock, or Badger; alſo, a ſea-cob, or ſea-gull.",
+          "headword_as_printed": "Bedonau",
+          "headword_normalised": "Bedonau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A young Brock, or Badger; alſo, a ſea-cob, or ſea-gull.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Bedone. A Gray, Brock, Baſon, Badger.",
+          "headword_as_printed": "Bedone",
+          "headword_normalised": "Bedone",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Gray, Brock, Baſon, Badger.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Bée : f. The bleating of a ſheep; alſo, a hole, overture, or opening in the wall, or other part of a houſe, &c.",
+          "headword_as_printed": "Bée",
+          "headword_normalised": "Bée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bleating of a ſheep; alſo, a hole, overture, or opening in the wall, or other part of a houſe, &c.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Bée, gueule bée. Gaping with an open mouth.",
+          "headword_as_printed": "Bée, gueule bée",
+          "headword_normalised": "Bée, gueule bée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bée",
+          "target_gloss": "Gaping with an open mouth.",
+          "cross_references": [],
+          "y_span": [
+            361,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Beelant. A ſheep. ¶ Barr.",
+          "headword_as_printed": "Beelant",
+          "headword_normalised": "Beelant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſheep. ¶ Barr.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            391
+          ]
+        },
+        {
+          "raw_entry": "Beellement : m. A bleating; or, the cry of a ſheep.",
+          "headword_as_printed": "Beellement",
+          "headword_normalised": "Beellement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bleating; or, the cry of a ſheep.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Beeller. To bleat, or cry, like a ſheep.",
+          "headword_as_printed": "Beeller",
+          "headword_normalised": "Beeller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bleat, or cry, like a ſheep.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Beement : m. A gaping.",
+          "headword_as_printed": "Beement",
+          "headword_normalised": "Beement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A gaping.",
+          "cross_references": [],
+          "y_span": [
+            411,
+            425
+          ]
+        },
+        {
+          "raw_entry": "Been ; m. An Arabian plant, of two kinds, viz. a white, and a red one; (which difference is bred only by their roots.)",
+          "headword_as_printed": "Been",
+          "headword_normalised": "Been",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Arabian plant, of two kinds, viz. a white, and a red one; (which difference is bred only by their roots.)",
+          "cross_references": [],
+          "y_span": [
+            422,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Been blanc. The white (Arabian) Bene; ſome of our modern Herbaliſts call frothy Poppy, or ſpatling Poppy, white Bene.",
+          "headword_as_printed": "Been blanc",
+          "headword_normalised": "Been blanc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Been",
+          "target_gloss": "The white (Arabian) Bene; ſome of our modern Herbaliſts call frothy Poppy, or ſpatling Poppy, white Bene.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Been rouge. The red (Arabian) Bene; the ſame Herbaliſts call, red Valerian, or Cow-baſil; and others, Lime-wort, or Catch-flie, red Bene; all improperly.",
+          "headword_as_printed": "Been rouge",
+          "headword_normalised": "Been rouge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Been",
+          "target_gloss": "The red (Arabian) Bene; the ſame Herbaliſts call, red Valerian, or Cow-baſil; and others, Lime-wort, or Catch-flie, red Bene; all improperly.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Béer. To gape, or open the mouth very wide; Look Bayer.",
+          "headword_as_printed": "Béer",
+          "headword_normalised": "Béer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To gape, or open the mouth very wide; Look Bayer.",
+          "cross_references": [
+            "Bayer"
+          ],
+          "y_span": [
+            509,
+            528
+          ]
+        },
+        {
+          "raw_entry": "Béer contre un four. Is, in effect, as much as, To halt before a cripple, or ſpeak Latine before Clerks.",
+          "headword_as_printed": "Béer contre un four",
+          "headword_normalised": "Béer contre un four",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Béer",
+          "target_gloss": "Is, in effect, as much as, To halt before a cripple, or ſpeak Latine before Clerks.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Befflé : m. ée : f. Deceived, mocked, gulled.",
+          "headword_as_printed": "Befflé",
+          "headword_normalised": "Befflé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deceived, mocked, gulled.",
+          "cross_references": [],
+          "y_span": [
+            552,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Beffler. To deceive, mock, or gull, with fair words, &c.",
+          "headword_as_printed": "Beffler",
+          "headword_normalised": "Beffler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To deceive, mock, or gull, with fair words, &c.",
+          "cross_references": [],
+          "y_span": [
+            570,
+            589
+          ]
+        },
+        {
+          "raw_entry": "Beffleries : f. Fooleries, mockeries, gudgeons, gulleries..",
+          "headword_as_printed": "Beffleries",
+          "headword_normalised": "Beffleries",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fooleries, mockeries, gudgeons, gulleries..",
+          "cross_references": [],
+          "y_span": [
+            587,
+            606
+          ]
+        },
+        {
+          "raw_entry": "Beffroy : m. A Beacon, or a watch-tower, from which things may be diſcerned far off; alſo, an allarum Bell; alſo, a ſudden fear; alſo, a place wherein wild beaſts are kept. Look Baffroy.",
+          "headword_as_printed": "Beffroy",
+          "headword_normalised": "Beffroy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Beacon, or a watch-tower, from which things may be diſcerned far off; alſo, an allarum Bell; alſo, a ſudden fear; alſo, a place wherein wild beaſts are kept. Look Baffroy.",
+          "cross_references": [
+            "Baffroy"
+          ],
+          "y_span": [
+            605,
+            642
+          ]
+        },
+        {
+          "raw_entry": "Begauder. To loyter.",
+          "headword_as_printed": "Begauder",
+          "headword_normalised": "Begauder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To loyter.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Begayement : m. A fambling, or maffling in the mouth; and (moſt properly) the imperfect pronunciation of a child, that begins, or but learns to ſpeak.",
+          "headword_as_printed": "Begayement",
+          "headword_normalised": "Begayement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fambling, or maffling in the mouth; and (moſt properly) the imperfect pronunciation of a child, that begins, or but learns to ſpeak.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Beguayer. To famble, fumble, maffle, in the mouth; to ſpeak imperfectly, or as a child, that but begins to ſpeak.",
+          "headword_as_printed": "Beguayer",
+          "headword_normalised": "Beguayer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To famble, fumble, maffle, in the mouth; to ſpeak imperfectly, or as a child, that but begins to ſpeak.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Begude : f. A Cote, Cottage, thatched ſhed, or ſhelter.",
+          "headword_as_printed": "Begude",
+          "headword_normalised": "Begude",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cote, Cottage, thatched ſhed, or ſhelter.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            728
+          ]
+        },
+        {
+          "raw_entry": "Begue : f. A Sea-mew.",
+          "headword_as_printed": "Begue",
+          "headword_normalised": "Begue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Sea-mew.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Begue : com. Fambling, fumbling, maffling in the mouth; imperfectly, or childiſhly ſpeaking.",
+          "headword_as_printed": "Begue",
+          "headword_normalised": "Begue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fambling, fumbling, maffling in the mouth; imperfectly, or childiſhly ſpeaking.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Navire begue. A Ship, whoſe ſtem, beak, or noſe is pointed with iron, or braſs.",
+          "headword_as_printed": "Navire begue",
+          "headword_normalised": "Navire begue",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Begue",
+          "target_gloss": "A Ship, whoſe ſtem, beak, or noſe is pointed with iron, or braſs.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            773
+          ]
+        },
+        {
+          "raw_entry": "Beguée : m. as Beguer.",
+          "headword_as_printed": "Beguée",
+          "headword_normalised": "Beguée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beguer.",
+          "cross_references": [
+            "Beguer"
+          ],
+          "y_span": [
+            769,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Beguet : m. A Sergeant or officer, that executes the Commandements given, and Commiſſions ſent out by the publick Magiſtrate. ¶ Bearnois.",
+          "headword_as_printed": "Beguet",
+          "headword_normalised": "Beguet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Sergeant or officer, that executes the Commandements given, and Commiſſions ſent out by the publick Magiſtrate. ¶ Bearnois.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Begueyement : as Begayement.",
+          "headword_as_printed": "Begueyement",
+          "headword_normalised": "Begueyement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Begayement.",
+          "cross_references": [
+            "Begayement"
+          ],
+          "y_span": [
+            813,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Beguyer : as Begueayer.",
+          "headword_as_printed": "Beguyer",
+          "headword_normalised": "Beguyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Begueayer.",
+          "cross_references": [
+            "Begueayer"
+          ],
+          "y_span": [
+            822,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Beguin : m. A Biggin for a child.",
+          "headword_as_printed": "Beguin",
+          "headword_normalised": "Beguin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Biggin for a child.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            842
+          ]
+        },
+        {
+          "raw_entry": "Beguines : f. An order of Nunnes, or religi- women, who commonly be all old, or well in years.",
+          "headword_as_printed": "Beguines",
+          "headword_normalised": "Beguines",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An order of Nunnes, or religi- women, who commonly be all old, or well in years.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            865
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "BEL",
+      "printed_line_count": 77,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Beguiner. To put on a Biggin.",
+          "headword_as_printed": "Beguiner",
+          "headword_normalised": "Beguiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To put on a Biggin.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            136
+          ]
+        },
+        {
+          "raw_entry": "† Beguoyement : as Begayement.",
+          "headword_as_printed": "Beguoyement",
+          "headword_normalised": "Beguoyement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Begayement.",
+          "cross_references": [
+            "Begayement"
+          ],
+          "y_span": [
+            131,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Behen. A very cordial root ; of two ſorts, white, and red. Look Ben.",
+          "headword_as_printed": "Behen",
+          "headword_normalised": "Behen",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A very cordial root ; of two ſorts, white, and red. Look Ben.",
+          "cross_references": [
+            "Ben"
+          ],
+          "y_span": [
+            140,
+            162
+          ]
+        },
+        {
+          "raw_entry": "† Behiſtre. A horrible ſtorm, or tempeſt in the air. ¶ Pic.",
+          "headword_as_printed": "Behiſtre",
+          "headword_normalised": "Behistre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A horrible ſtorm, or tempeſt in the air. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            189
+          ]
+        },
+        {
+          "raw_entry": "† Behiſtreux : m. euſe : f. Tempeſtuous, raging, ſtormy.",
+          "headword_as_printed": "Behiſtreux",
+          "headword_normalised": "Behistreux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tempeſtuous, raging, ſtormy.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            194
+          ]
+        },
+        {
+          "raw_entry": "† Behourd : m. A Juſte, or Tourney of many together with launces and batleaxes ; alſo, a buſtling, or bluſtring noiſe.",
+          "headword_as_printed": "Behourd",
+          "headword_normalised": "Behourd",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Juſte, or Tourney of many together with launces and batleaxes ; alſo, a buſtling, or bluſtring noiſe.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            222
+          ]
+        },
+        {
+          "raw_entry": "† Behourdir. To juſt together with launces, &c. to make a buſtling, or bluſtring noiſe.",
+          "headword_as_printed": "Behourdir",
+          "headword_normalised": "Behourdir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To juſt together with launces, &c. to make a buſtling, or bluſtring noiſe.",
+          "cross_references": [],
+          "y_span": [
+            217,
+            241
+          ]
+        },
+        {
+          "raw_entry": "† Behourdis : m. A buſtling, rumbling, juſting of any men together ; alſo, a bluſtring of winds.",
+          "headword_as_printed": "Behourdis",
+          "headword_normalised": "Behourdis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A buſtling, rumbling, juſting of any men together ; alſo, a bluſtring of winds.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Feu de behourdis. A bone-fire.",
+          "headword_as_printed": "Feu de behourdis",
+          "headword_normalised": "Feu de behourdis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Behourdis",
+          "target_gloss": "A bone-fire.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            275
+          ]
+        },
+        {
+          "raw_entry": "† Bejaunage : m. Simplicity, want of experience, lack of knowledge, unskilfulneſs ; doltiſhneſs, ſottiſhneſs.",
+          "headword_as_printed": "Bejaunage",
+          "headword_normalised": "Bejaunage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simplicity, want of experience, lack of knowledge, unskilfulneſs ; doltiſhneſs, ſottiſhneſs.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            328
+          ]
+        },
+        {
+          "raw_entry": "† Bejaune : m. A novice ; a late Prentice to, or young beginner in, a Trade, or Art ; alſo, a ſimple, ignorant, unexperienced aſs ; a rude, unfaſhioned, home-bred hoydon ; a ſot, ninny, doult, noddy ; one that's blankt and hath nought to ſay, when he hath moſt need to ſpeak.",
+          "headword_as_printed": "Bejaune",
+          "headword_normalised": "Bejaune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A novice ; a late Prentice to, or young beginner in, a Trade, or Art ; alſo, a ſimple, ignorant, unexperienced aſs ; a rude, unfaſhioned, home-bred hoydon ; a ſot, ninny, doult, noddy ; one that's blankt and hath nought to ſay, when he hath moſt need to ſpeak.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Payer ſon bejoune. To pay his welcom ; a fee exacted by ſcholars, of ſuch as are newly admitted into their ſociety.",
+          "headword_as_printed": "Payer ſon bejoune",
+          "headword_normalised": "Payer son bejoune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bejaune",
+          "target_gloss": "To pay his welcom ; a fee exacted by ſcholars, of ſuch as are newly admitted into their ſociety.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Bejaunerie : f. as Bejaunage.",
+          "headword_as_printed": "Bejaunerie",
+          "headword_normalised": "Bejaunerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bejaunage.",
+          "cross_references": [
+            "Bejaunage"
+          ],
+          "y_span": [
+            381,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Bejauniſe : f. Simplicity , young ignorance, unskilfulneſs , want of experience ; ſottiſhneſs, doltiſhneſs.",
+          "headword_as_printed": "Bejauniſe",
+          "headword_normalised": "Bejaunise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simplicity , young ignorance, unskilfulneſs , want of experience ; ſottiſhneſs, doltiſhneſs.",
+          "cross_references": [],
+          "y_span": [
+            392,
+            410
+          ]
+        },
+        {
+          "raw_entry": "† Beignet : Corruptly, for Bignet. ¶ Rab.",
+          "headword_as_printed": "Beignet",
+          "headword_normalised": "Beignet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corruptly, for Bignet. ¶ Rab.",
+          "cross_references": [
+            "Bignet"
+          ],
+          "y_span": [
+            410,
+            421
+          ]
+        },
+        {
+          "raw_entry": "† Beille : as Begue.",
+          "headword_as_printed": "Beille",
+          "headword_normalised": "Beille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Begue.",
+          "cross_references": [
+            "Begue"
+          ],
+          "y_span": [
+            417,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Beillottes : f. Akorns ; or Oak-apples.",
+          "headword_as_printed": "Beillottes",
+          "headword_normalised": "Beillottes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Akorns ; or Oak-apples.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Beille : m. Th'Orelop, under hatches of a Ship.",
+          "headword_as_printed": "Beille",
+          "headword_normalised": "Beille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Th'Orelop, under hatches of a Ship.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Bel : m. belle : f. Fair, &c. as Beau.",
+          "headword_as_printed": "Bel",
+          "headword_normalised": "Bel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. belle : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fair, &c. as Beau.",
+          "cross_references": [
+            "Beau"
+          ],
+          "y_span": [
+            442,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Belaud, as Bedaud ; Or a fedle, minion, favourite.",
+          "headword_as_printed": "Belaud",
+          "headword_normalised": "Belaud",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bedaud ; Or a fedle, minion, favourite.",
+          "cross_references": [
+            "Bedaud"
+          ],
+          "y_span": [
+            460,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Beelnne. A certain little, skale-leſs, great-headed, ſmall-mouth, and ſharp-beaked fiſh of the Mediterranean, or Grecian ſea ; and there but rare ; in our ſea never ſeen.",
+          "headword_as_printed": "Beelnne",
+          "headword_normalised": "Beelnne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain little, skale-leſs, great-headed, ſmall-mouth, and ſharp-beaked fiſh of the Mediterranean, or Grecian ſea ; and there but rare ; in our ſea never ſeen.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Beler : as Beeller. To blayte.",
+          "headword_as_printed": "Beler",
+          "headword_normalised": "Beler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beeller. To blayte.",
+          "cross_references": [
+            "Beeller"
+          ],
+          "y_span": [
+            511,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Beleter : as Beeller.",
+          "headword_as_printed": "Beleter",
+          "headword_normalised": "Beleter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beeller.",
+          "cross_references": [
+            "Beeller"
+          ],
+          "y_span": [
+            520,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Belette : f. A Weeſil.",
+          "headword_as_printed": "Belette",
+          "headword_normalised": "Belette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Weeſil.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Belette ictide. Authors agree not what beaſt this is ; The old ones, and moſt of their interpreters, hold it to be the Ferret ; others, a Fitch, or Full-mart ; others (moſt probably) an Otter, or water Weeſil.",
+          "headword_as_printed": "Belette ictide",
+          "headword_normalised": "Belette ictide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Belette",
+          "target_gloss": "Authors agree not what beaſt this is ; The old ones, and moſt of their interpreters, hold it to be the Ferret ; others, a Fitch, or Full-mart ; others (moſt probably) an Otter, or water Weeſil.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            583
+          ]
+        },
+        {
+          "raw_entry": "† Beliard : m. A Ramme.",
+          "headword_as_printed": "Beliard",
+          "headword_normalised": "Beliard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Ramme.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            593
+          ]
+        },
+        {
+          "raw_entry": "Belic. A kind of red, or gueules, in Blazon.",
+          "headword_as_printed": "Belic",
+          "headword_normalised": "Belic",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of red, or gueules, in Blazon.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Belier . m. A Ramme ; alſo, the ancient Engine of battery ſo called.",
+          "headword_as_printed": "Belier",
+          "headword_normalised": "Belier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Ramme ; alſo, the ancient Engine of battery ſo called.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Belier marin. The ſea Ramme ; a great and ravenous fiſh, enemy to fiſhermen.",
+          "headword_as_printed": "Belier marin",
+          "headword_normalised": "Belier marin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Belier",
+          "target_gloss": "The ſea Ramme ; a great and ravenous fiſh, enemy to fiſhermen.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Beliers d'un preſſoüer. The branches ; the two greateſt beams of a Preſs.",
+          "headword_as_printed": "Beliers d'un preſſoüer",
+          "headword_normalised": "Beliers d'un pressoüer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Belier",
+          "target_gloss": "The branches ; the two greateſt beams of a Preſs.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Chiches de belier. Rams, Citches, black Citches.",
+          "headword_as_printed": "Chiches de belier",
+          "headword_normalised": "Chiches de belier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Belier",
+          "target_gloss": "Rams, Citches, black Citches.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            666
+          ]
+        },
+        {
+          "raw_entry": "Couille de belier. A ball made of a Rammes cod.",
+          "headword_as_printed": "Couille de belier",
+          "headword_normalised": "Couille de belier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Belier",
+          "target_gloss": "A ball made of a Rammes cod.",
+          "cross_references": [],
+          "y_span": [
+            659,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Belin : as Belier A Ramme.",
+          "headword_as_printed": "Belin",
+          "headword_normalised": "Belin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Belier A Ramme.",
+          "cross_references": [
+            "Belier"
+          ],
+          "y_span": [
+            677,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Maſcher en belin. To mumble, as one that wants teeth.",
+          "headword_as_printed": "Maſcher en belin",
+          "headword_normalised": "Mascher en belin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Belin",
+          "target_gloss": "To mumble, as one that wants teeth.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            705
+          ]
+        },
+        {
+          "raw_entry": "† Beliné : m. ée : f. Rammed ; alſo, cozened, beguiled, gulled.",
+          "headword_as_printed": "Beliné",
+          "headword_normalised": "Beliné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rammed ; alſo, cozened, beguiled, gulled.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            724
+          ]
+        },
+        {
+          "raw_entry": "† Beliner. To ramme ; alſo, to cozen, beguil, deceive, gull.",
+          "headword_as_printed": "Beliner",
+          "headword_normalised": "Beliner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ramme ; alſo, to cozen, beguil, deceive, gull.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            742
+          ]
+        },
+        {
+          "raw_entry": "† Belinge : m. as Tiretaine. ¶ Norm.",
+          "headword_as_printed": "Belinge",
+          "headword_normalised": "Belinge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Tiretaine. ¶ Norm.",
+          "cross_references": [
+            "Tiretaine"
+          ],
+          "y_span": [
+            739,
+            751
+          ]
+        },
+        {
+          "raw_entry": "Beliſtraille : f. A crue of beggars ; a baſe or beggarly crue.",
+          "headword_as_printed": "Beliſtraille",
+          "headword_normalised": "Belistraille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A crue of beggars ; a baſe or beggarly crue.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Beliſtre : m. A beggar, vagabond, ſcowndrel, ragamuffian, poor knave, needy rogue.",
+          "headword_as_printed": "Beliſtre",
+          "headword_normalised": "Belistre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A beggar, vagabond, ſcowndrel, ragamuffian, poor knave, needy rogue.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Beliſtreau : m. A little, or young beggar.",
+          "headword_as_printed": "Beliſtreau",
+          "headword_normalised": "Belistreau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little, or young beggar.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Beliſtréement. Beggarly, beggingly, baſely, vagabond-like.",
+          "headword_as_printed": "Beliſtréement",
+          "headword_normalised": "Belistréement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beggarly, beggingly, baſely, vagabond-like.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            809
+          ]
+        },
+        {
+          "raw_entry": "Beliſtrer. To beg from door to door ; to play the beggar, or baſe fellow.",
+          "headword_as_printed": "Beliſtrer",
+          "headword_normalised": "Belistrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To beg from door to door ; to play the beggar, or baſe fellow.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Beliſtrerie : f. Begging, beggary, beggarlineſs ; alſo, a lewd, baſe, or filthy act ; alſo, a thing of little, or no worth.",
+          "headword_as_printed": "Beliſtrerie",
+          "headword_normalised": "Belistrerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Begging, beggary, beggarlineſs ; alſo, a lewd, baſe, or filthy act ; alſo, a thing of little, or no worth.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Beliſtreſſe : f. A woman beggar ; a Doxie, Morte, baſe Quean.",
+          "headword_as_printed": "Beliſtreſſe",
+          "headword_normalised": "Belistresse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A woman beggar ; a Doxie, Morte, baſe Quean.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            871
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Bedaud",
+      "headword_normalised": "Bedaud",
+      "merged_raw_entry": "† Bedaud : m. A fadle, minion, favourite ; a dilling, or darling.",
+      "merged_target_gloss": "A fadle, minion, favourite ; a dilling, or darling."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n80/mode/1up",
+    "width": 6185,
+    "height": 10369,
+    "deskew_deg": -0.64,
+    "frame": {
+      "x_left": 436,
+      "x_div1": 2104,
+      "x_div2": 3768,
+      "x_right": 5432,
+      "y_frame_top": 908,
+      "y_header_bot": 1172,
+      "y_frame_bot": 9072
+    },
+    "vision_col_lines": [
+      85,
+      85,
+      78
+    ]
+  }
+}

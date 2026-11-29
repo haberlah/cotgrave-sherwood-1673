@@ -1,0 +1,1965 @@
+{
+  "leaf_num": 54,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "ARC",
+    "ARE",
+    "ARG"
+  ],
+  "signature": null,
+  "catchword": "l'Argent",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "ARC",
+      "printed_line_count": 83,
+      "leading_continuation_text": "a Gentleman of birth and breeding; or ſuch a one as hath been Captain, Lieutenant, Enſign, or Sergeant Major of a foot company ſix years together; and whoſoeuer will be a Gendarme, muſt formerly have been an Archer of at the leaſt a years continuance (if the ordinance be duly obſerved.)",
+      "entries": [
+        {
+          "raw_entry": "Archers du guet. The ordinary watch-men of the town of Paris; (who are not Bourguers, but a kind of Souldiers; both appointed, and payed by the King.)",
+          "headword_as_printed": "Archers du guet",
+          "headword_normalised": "Archers du guet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Archer",
+          "target_gloss": "The ordinary watch-men of the town of Paris; (who are not Bourguers, but a kind of Souldiers; both appointed, and payed by the King.)",
+          "cross_references": [],
+          "y_span": [
+            184,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Franc archer. Look Franc.",
+          "headword_as_printed": "Franc archer",
+          "headword_normalised": "Franc archer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Archer",
+          "target_gloss": "Look Franc.",
+          "cross_references": [
+            "Franc"
+          ],
+          "y_span": [
+            220,
+            232
+          ]
+        },
+        {
+          "raw_entry": "Archerie: m. A match of ſhooting; alſo, a field, or ground to ſhoot in.",
+          "headword_as_printed": "Archerie",
+          "headword_normalised": "Archerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A match of ſhooting; alſo, a field, or ground to ſhoot in.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            251
+          ]
+        },
+        {
+          "raw_entry": "Archerot: m. A little Archer, a young Bowman.",
+          "headword_as_printed": "Archerot",
+          "headword_normalised": "Archerot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Archer, a young Bowman.",
+          "cross_references": [],
+          "y_span": [
+            246,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Archet: m. The bow of a Viol, &c.",
+          "headword_as_printed": "Archet",
+          "headword_normalised": "Archet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bow of a Viol, &c.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            275
+          ]
+        },
+        {
+          "raw_entry": "Archetype: m. A principal type, figure, form; the chief pattern, mould, modell, example, or ſample, whereby a thing is framed; an authentick, or original draught.",
+          "headword_as_printed": "Archetype",
+          "headword_normalised": "Archetype",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A principal type, figure, form; the chief pattern, mould, modell, example, or ſample, whereby a thing is framed; an authentick, or original draught.",
+          "cross_references": [],
+          "y_span": [
+            272,
+            311
+          ]
+        },
+        {
+          "raw_entry": "† Archiatre: m. A principal Phyſitian.",
+          "headword_as_printed": "Archiatre",
+          "headword_normalised": "Archiatre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A principal Phyſitian.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Archidiacre. An Arch-Deacon.",
+          "headword_as_printed": "Archidiacre",
+          "headword_normalised": "Archidiacre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Arch-Deacon.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Archiaduc. An Arch-Duke.",
+          "headword_as_printed": "Archiaduc",
+          "headword_normalised": "Archiaduc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Arch-Duke.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Archier: m. as Archer.",
+          "headword_as_printed": "Archier",
+          "headword_normalised": "Archier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Archer.",
+          "cross_references": [
+            "Archer"
+          ],
+          "y_span": [
+            335,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Archives: m. The Rolls (for the Crown) or, a place wherein all the Records, Charters, and Evidences that concern the King, or belong unto the Crown, are kept in cheſts and boxes.",
+          "headword_as_printed": "Archives",
+          "headword_normalised": "Archives",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Rolls (for the Crown) or, a place wherein all the Records, Charters, and Evidences that concern the King, or belong unto the Crown, are kept in cheſts and boxes.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Archimandrite: m. An Abbot; a General, or Governour of Hermits; a Superintendent, or Overſeer, of ſuch as reſide in deſart caves, and dens.",
+          "headword_as_printed": "Archimandrite",
+          "headword_normalised": "Archimandrite",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Abbot; a General, or Governour of Hermits; a Superintendent, or Overſeer, of ſuch as reſide in deſart caves, and dens.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            414
+          ]
+        },
+        {
+          "raw_entry": "Archimarmitoneraſtique: m. An Abbey-lubber, or Arch-frequenter of the Cloyſter beef-pot, or beef-boyler.",
+          "headword_as_printed": "Archimarmitoneraſtique",
+          "headword_normalised": "Archimarmitonerastique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Abbey-lubber, or Arch-frequenter of the Cloyſter beef-pot, or beef-boyler.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Archimbaud. A proper name for a man.",
+          "headword_as_printed": "Archimbaud",
+          "headword_normalised": "Archimbaud",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A proper name for a man.",
+          "cross_references": [],
+          "y_span": [
+            436,
+            450
+          ]
+        },
+        {
+          "raw_entry": "C'eſt la famille d'Archimbaud, plus y en a & pis vaut; Prov. (ſaid of a ſtate, or family, that's peſtered with rake-hells.)",
+          "headword_as_printed": "C'eſt la famille d'Archimbaud, plus y en a & pis vaut",
+          "headword_normalised": "C'est la famille d'Archimbaud, plus y en a & pis vaut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Archimbaud",
+          "target_gloss": "(ſaid of a ſtate, or family, that's peſtered with rake-hells.)",
+          "cross_references": [],
+          "y_span": [
+            445,
+            475
+          ]
+        },
+        {
+          "raw_entry": "Architecte: m. An Architect; a Governour, overſeer, directer; a chief deviſer, contriver, or framer of buildings; a work-maſter, or maſter-workman, in points of Architecture.",
+          "headword_as_printed": "Architecte",
+          "headword_normalised": "Architecte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Architect; a Governour, overſeer, directer; a chief deviſer, contriver, or framer of buildings; a work-maſter, or maſter-workman, in points of Architecture.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Architecté: m. ée: f. Built, contrived, framed, faſhioned; ſet, or made up, as a houſe, &c.",
+          "headword_as_printed": "Architecté",
+          "headword_normalised": "Architecté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Built, contrived, framed, faſhioned; ſet, or made up, as a houſe, &c.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Architecter. To govern, overſee, direct a building; alſo, to contrive, deviſe, frame, faſhion; make, or ſet up, artificially, a building, &c.",
+          "headword_as_printed": "Architecter",
+          "headword_normalised": "Architecter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To govern, overſee, direct a building; alſo, to contrive, deviſe, frame, faſhion; make, or ſet up, artificially, a building, &c.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            562
+          ]
+        },
+        {
+          "raw_entry": "Architectonique: com. Architective; belonging to an Architect, or Architecture.",
+          "headword_as_printed": "Architectonique",
+          "headword_normalised": "Architectonique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Architective; belonging to an Architect, or Architecture.",
+          "cross_references": [],
+          "y_span": [
+            559,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Architecture: f. Architecture; the art, or ſcience of building; the framing, or building of a houſe, &c. alſo, the frame of a houſe, or building; an edifice, or building.",
+          "headword_as_printed": "Architecture",
+          "headword_normalised": "Architecture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Architecture; the art, or ſcience of building; the framing, or building of a houſe, &c. alſo, the frame of a houſe, or building; an edifice, or building.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            616
+          ]
+        },
+        {
+          "raw_entry": "Architrave: m. The Architrave (of pillars, or ſtone-work;) the reaſon peece, or maſter-beam (in buildings of timber.)",
+          "headword_as_printed": "Architrave",
+          "headword_normalised": "Architrave",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Architrave (of pillars, or ſtone-work;) the reaſon peece, or maſter-beam (in buildings of timber.)",
+          "cross_references": [],
+          "y_span": [
+            611,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Archives: as Archifs.",
+          "headword_as_printed": "Archives",
+          "headword_normalised": "Archives",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Archifs.",
+          "cross_references": [
+            "Archifs"
+          ],
+          "y_span": [
+            638,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Archool. Duſt; (of Alchool, an Arabian word.)",
+          "headword_as_printed": "Archool",
+          "headword_normalised": "Archool",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Duſt; (of Alchool, an Arabian word.)",
+          "cross_references": [
+            "Alchool"
+          ],
+          "y_span": [
+            646,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Archure: f. A mill-hoop, or mill-caſe; the open cheſt that holds the mill-ſtones.",
+          "headword_as_printed": "Archure",
+          "headword_normalised": "Archure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mill-hoop, or mill-caſe; the open cheſt that holds the mill-ſtones.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Arçoir: as hier au ſoir. Yeſternight; (a ruſtical word.)",
+          "headword_as_printed": "Arçoir",
+          "headword_normalised": "Arçoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as hier au ſoir. Yeſternight; (a ruſtical word.)",
+          "cross_references": [
+            "hier au ſoir"
+          ],
+          "y_span": [
+            680,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Arçon: m. The arſon, or bow of a ſaddle.",
+          "headword_as_printed": "Arçon",
+          "headword_normalised": "Arçon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The arſon, or bow of a ſaddle.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Faire vuider les arçons. To caſt off horſe-back, or out of the ſaddle.",
+          "headword_as_printed": "Faire vuider les arçons",
+          "headword_normalised": "Faire vuider les arçons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Arçon",
+          "target_gloss": "To caſt off horſe-back, or out of the ſaddle.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            728
+          ]
+        },
+        {
+          "raw_entry": "Arçon: f. A burning, or ſetting on fire.",
+          "headword_as_printed": "Arçon",
+          "headword_normalised": "Arçon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A burning, or ſetting on fire.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            736
+          ]
+        },
+        {
+          "raw_entry": "Arçonné: m. ée: f. Set on horſeback, or between the ſaddle bows; ſetled, or ſet faſt in a ſaddle.",
+          "headword_as_printed": "Arçonné",
+          "headword_normalised": "Arçonné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Set on horſeback, or between the ſaddle bows; ſetled, or ſet faſt in a ſaddle.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Arçonner. To faſten, ſettle, or ſet ſure; as the breech between the bows of a ſaddle.",
+          "headword_as_printed": "Arçonner",
+          "headword_normalised": "Arçonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To faſten, ſettle, or ſet ſure; as the breech between the bows of a ſaddle.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Arçonner une vigne. To underprop a vine both before and behind.",
+          "headword_as_printed": "Arçonner une vigne",
+          "headword_normalised": "Arçonner une vigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Arçonner",
+          "target_gloss": "To underprop a vine both before and behind.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Arçonneux: m. euſe: f. Of, or belonging to a ſaddle-bow; alſo, fit to hang, or to be carried at a ſaddle-bow; whence;",
+          "headword_as_printed": "Arçonneux",
+          "headword_normalised": "Arçonneux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to a ſaddle-bow; alſo, fit to hang, or to be carried at a ſaddle-bow; whence;",
+          "cross_references": [],
+          "y_span": [
+            795,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Malette arçonneuſe. A cap-caſe; male, budget, &c.",
+          "headword_as_printed": "Malette arçonneuſe",
+          "headword_normalised": "Malette arçonneuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Arçonneux",
+          "target_gloss": "A cap-caſe; male, budget, &c.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Arçonnier: m. ere: f. as Arçonneux.",
+          "headword_as_printed": "Arçonnier",
+          "headword_normalised": "Arçonnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Arçonneux.",
+          "cross_references": [
+            "Arçonneux"
+          ],
+          "y_span": [
+            838,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Arcotic: m. ique: f. Benumming, ſtupifying.",
+          "headword_as_printed": "Arcotic",
+          "headword_normalised": "Arcotic",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ique: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Benumming, ſtupifying.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Arcou: m. A kind of laten, or copper, where-",
+          "headword_as_printed": "Arcou",
+          "headword_normalised": "Arcou",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of laten, or copper, where-",
+          "cross_references": [],
+          "y_span": [
+            862,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "ARE",
+      "printed_line_count": 85,
+      "leading_continuation_text": "of kettles are made.",
+      "entries": [
+        {
+          "raw_entry": "Arctique : com. Northern, or Northernly.",
+          "headword_as_printed": "Arctique",
+          "headword_normalised": "Arctique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Northern, or Northernly.",
+          "cross_references": [],
+          "y_span": [
+            133,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Cercle Arctique. A circle in our Hemiſphere, called, the Pole-artick.",
+          "headword_as_printed": "Cercle Arctique",
+          "headword_normalised": "Cercle Arctique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Arctique",
+          "target_gloss": "A circle in our Hemiſphere, called, the Pole-artick.",
+          "cross_references": [],
+          "y_span": [
+            141,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Arcture : m. The Star Boötes (which followeth Charles wain.)",
+          "headword_as_printed": "Arcture",
+          "headword_normalised": "Arcture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Star Boötes (which followeth Charles wain.)",
+          "cross_references": [],
+          "y_span": [
+            158,
+            178
+          ]
+        },
+        {
+          "raw_entry": "† Arcuer. To arch ; bow, bend ; grow compaſs, or crooked like an arch.",
+          "headword_as_printed": "Arcuer",
+          "headword_normalised": "Arcuer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To arch ; bow, bend ; grow compaſs, or crooked like an arch.",
+          "cross_references": [],
+          "y_span": [
+            174,
+            196
+          ]
+        },
+        {
+          "raw_entry": "† Arcure : f. An arching, bought, or bow ; compaſs, or, bowing.",
+          "headword_as_printed": "Arcure",
+          "headword_normalised": "Arcure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An arching, bought, or bow ; compaſs, or, bowing.",
+          "cross_references": [],
+          "y_span": [
+            193,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Ardamment. Ardently, hotly, fervently, earneſtly, eagerly, vehemently ; with great heat ; paſſion, or deſire.",
+          "headword_as_printed": "Ardamment",
+          "headword_normalised": "Ardamment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ardently, hotly, fervently, earneſtly, eagerly, vehemently ; with great heat ; paſſion, or deſire.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            240
+          ]
+        },
+        {
+          "raw_entry": "Ardans : m. S. Hermes fires ; the flittering, or going fires, flaſhes, or flames, which be ſeen by night, and near unto waters.",
+          "headword_as_printed": "Ardans",
+          "headword_normalised": "Ardans",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S. Hermes fires ; the flittering, or going fires, flaſhes, or flames, which be ſeen by night, and near unto waters.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Ardant : m. ante : f. Ardent, hot, burning ; fervent ; eager, earneſt, greedy, vehement, moſt affectionate.",
+          "headword_as_printed": "Ardant",
+          "headword_normalised": "Ardant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ardent, hot, burning ; fervent ; eager, earneſt, greedy, vehement, moſt affectionate.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Chambre ardante. Look Chambre.",
+          "headword_as_printed": "Chambre ardante",
+          "headword_normalised": "Chambre ardante",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ardant",
+          "target_gloss": "Look Chambre.",
+          "cross_references": [
+            "Chambre"
+          ],
+          "y_span": [
+            290,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Eau ardant. Aqua, or aquavitæ.",
+          "headword_as_printed": "Eau ardant",
+          "headword_normalised": "Eau ardant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ardant",
+          "target_gloss": "Aqua, or aquavitæ.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Feu ardant. White Vine, white Briony, wild Nep' Tetterberry ; The Wallons, ſays Gerard, call Garden-Nightſhade, feu ardant.",
+          "headword_as_printed": "Feu ardant",
+          "headword_normalised": "Feu ardant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ardant",
+          "target_gloss": "White Vine, white Briony, wild Nep' Tetterberry ; The Wallons, ſays Gerard, call Garden-Nightſhade, feu ardant.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Vin ardant. Aquavitæ.",
+          "headword_as_printed": "Vin ardant",
+          "headword_normalised": "Vin ardant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ardant",
+          "target_gloss": "Aquavitæ.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Ardent. as Ardant.",
+          "headword_as_printed": "Ardent",
+          "headword_normalised": "Ardent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Ardant.",
+          "cross_references": [
+            "Ardant"
+          ],
+          "y_span": [
+            342,
+            353
+          ]
+        },
+        {
+          "raw_entry": "† Ardentement. as Ardamment.",
+          "headword_as_printed": "Ardentement",
+          "headword_normalised": "Ardentement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Ardamment.",
+          "cross_references": [
+            "Ardamment"
+          ],
+          "y_span": [
+            351,
+            362
+          ]
+        },
+        {
+          "raw_entry": "Ardeur : f. Ardour ; heat, burning ; fervency ; eagerneſs, earneſtneſs, vehemency ; greedineſs ; exceeding affection, extreme paſſion.",
+          "headword_as_printed": "Ardeur",
+          "headword_normalised": "Ardeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ardour ; heat, burning ; fervency ; eagerneſs, earneſtneſs, vehemency ; greedineſs ; exceeding affection, extreme paſſion.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            387
+          ]
+        },
+        {
+          "raw_entry": "† Ardid. as Ardit.",
+          "headword_as_printed": "Ardid",
+          "headword_normalised": "Ardid",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Ardit.",
+          "cross_references": [
+            "Ardit"
+          ],
+          "y_span": [
+            385,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Ardille : f. Clay, loam, tough mould.",
+          "headword_as_printed": "Ardille",
+          "headword_normalised": "Ardille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Clay, loam, tough mould.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Ardillé : m. ée : f. Dawbed, or done over with clay.",
+          "headword_as_printed": "Ardillé",
+          "headword_normalised": "Ardillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dawbed, or done over with clay.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Ardiller. To clay ; to dawb, or do over with clay.",
+          "headword_as_printed": "Ardiller",
+          "headword_normalised": "Ardiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To clay ; to dawb, or do over with clay.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            432
+          ]
+        },
+        {
+          "raw_entry": "Ardiller : m. ere : f. Clay, clay-like ; of clay.",
+          "headword_as_printed": "Ardiller",
+          "headword_normalised": "Ardiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Clay, clay-like ; of clay.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Terre ardilliere. Tough earth, or clay, whereof brick, and tile may be made.",
+          "headword_as_printed": "Terre ardilliere",
+          "headword_normalised": "Terre ardilliere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ardiller",
+          "target_gloss": "Tough earth, or clay, whereof brick, and tile may be made.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            475
+          ]
+        },
+        {
+          "raw_entry": "Ardillon : m. The tongue of a buckle.",
+          "headword_as_printed": "Ardillon",
+          "headword_normalised": "Ardillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The tongue of a buckle.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Ardit : m. as Liard : A coin that is worth iij d. Tourn. ¶ Gaſcon.",
+          "headword_as_printed": "Ardit",
+          "headword_normalised": "Ardit",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Liard : A coin that is worth iij d. Tourn. ¶ Gaſcon.",
+          "cross_references": [
+            "Liard"
+          ],
+          "y_span": [
+            481,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Ardoir. To burn, or be on fire ; to be enflamed, or kindled ; (hence) alſo, to be very earneſt, or hot in a matter ; to love exceedingly ; deſire fervently, covet vehemently, long for very much ; alſo, to enflame, or ſet on fire ; as in the Proverb. L'argent ardgent.",
+          "headword_as_printed": "Ardoir",
+          "headword_normalised": "Ardoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To burn, or be on fire ; to be enflamed, or kindled ; (hence) alſo, to be very earneſt, or hot in a matter ; to love exceedingly ; deſire fervently, covet vehemently, long for very much ; alſo, to enflame, or ſet on fire ; as in the Proverb. L'argent ardgent.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Ardoiſe : f. A ſlate.",
+          "headword_as_printed": "Ardoiſe",
+          "headword_normalised": "Ardoise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſlate.",
+          "cross_references": [],
+          "y_span": [
+            567,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Ardoiſé : m. ée : f. Slated, covered with ſlates ; alſo, ſlaty, or of ſlate.",
+          "headword_as_printed": "Ardoiſé",
+          "headword_normalised": "Ardoisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Slated, covered with ſlates ; alſo, ſlaty, or of ſlate.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Ardoiſeux : m. euſe : f. Full of, or, filled with ſlates.",
+          "headword_as_printed": "Ardoiſeux",
+          "headword_normalised": "Ardoiseux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of, or, filled with ſlates.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Ardoiſiere : f. A ſlate-pit, ſlate-quarry, ground full of ſlates.",
+          "headword_as_printed": "Ardoiſiere",
+          "headword_normalised": "Ardoisiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſlate-pit, ſlate-quarry, ground full of ſlates.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Ardoiſin : m. ine : f. Slaty, or, of ſlate.",
+          "headword_as_printed": "Ardoiſin",
+          "headword_normalised": "Ardoisin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Slaty, or, of ſlate.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Ardoiſe : f. A little brook, or reyne, that gently runs along a field.",
+          "headword_as_printed": "Ardoiſe",
+          "headword_normalised": "Ardoise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little brook, or reyne, that gently runs along a field.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Ardre : as, Ardoir.",
+          "headword_as_printed": "Ardre",
+          "headword_normalised": "Ardre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as, Ardoir.",
+          "cross_references": [
+            "Ardoir"
+          ],
+          "y_span": [
+            646,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Ardu : m. uë : f. Hard ; painful, difficult, great, ample, high, ſteep, dangerous ; hard to get on, or come to.",
+          "headword_as_printed": "Ardu",
+          "headword_normalised": "Ardu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hard ; painful, difficult, great, ample, high, ſteep, dangerous ; hard to get on, or come to.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            683
+          ]
+        },
+        {
+          "raw_entry": "† Ardy. as Ardit.",
+          "headword_as_printed": "Ardy",
+          "headword_normalised": "Ardy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Ardit.",
+          "cross_references": [
+            "Ardit"
+          ],
+          "y_span": [
+            681,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Arechal, fil d'arechal. as Archal.",
+          "headword_as_printed": "Arechal, fil d'arechal",
+          "headword_normalised": "Arechal, fil d'arechal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Archal.",
+          "cross_references": [
+            "Archal"
+          ],
+          "y_span": [
+            689,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Areille : as Oreille. ¶ Norm.",
+          "headword_as_printed": "Areille",
+          "headword_normalised": "Areille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Oreille. ¶ Norm.",
+          "cross_references": [
+            "Oreille"
+          ],
+          "y_span": [
+            699,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Arene : f. Sand, gravel.",
+          "headword_as_printed": "Arene",
+          "headword_normalised": "Arene",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sand, gravel.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Aréne. A theatre for Fencers ; a place to jeſt in, ſtrowed with gravel ; and hence was the ſtately Amphitheatre of Niſmes, called, des Arenes.",
+          "headword_as_printed": "Aréne",
+          "headword_normalised": "Aréne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A theatre for Fencers ; a place to jeſt in, ſtrowed with gravel ; and hence was the ſtately Amphitheatre of Niſmes, called, des Arenes.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Areneux : m. euſe : f. Sandy, gravelly, full of ſand, or of gravel.",
+          "headword_as_printed": "Areneux",
+          "headword_normalised": "Areneux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sandy, gravelly, full of ſand, or of gravel.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Arenger. Seek Arranger.",
+          "headword_as_printed": "Arenger",
+          "headword_normalised": "Arenger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Arranger.",
+          "cross_references": [
+            "Arranger"
+          ],
+          "y_span": [
+            768,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Areniere : f. A ſand-pit, or gravel-pit, a place whereout ſand or gravel is digged.",
+          "headword_as_printed": "Areniere",
+          "headword_normalised": "Areniere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſand-pit, or gravel-pit, a place whereout ſand or gravel is digged.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Arentelles : f. Goſſymere ; the long, white, and cobweb-like exhalation, that flies in the air in Sunny, and Summer-daies.",
+          "headword_as_printed": "Arentelles",
+          "headword_normalised": "Arentelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goſſymere ; the long, white, and cobweb-like exhalation, that flies in the air in Sunny, and Summer-daies.",
+          "cross_references": [],
+          "y_span": [
+            793,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Arenuleux : m. euſe : f. Full of ſmall gravel, or ſand.",
+          "headword_as_printed": "Arenuleux",
+          "headword_normalised": "Arenuleux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of ſmall gravel, or ſand.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            840
+          ]
+        },
+        {
+          "raw_entry": "† Arer. To plough, till, eare the ground.",
+          "headword_as_printed": "Arer",
+          "headword_normalised": "Arer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To plough, till, eare the ground.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            849
+          ]
+        },
+        {
+          "raw_entry": "† Arere : f. A plough.",
+          "headword_as_printed": "Arere",
+          "headword_normalised": "Arere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A plough.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            858
+          ]
+        },
+        {
+          "raw_entry": "† Ares-metys. Preſently, even now, by and by.",
+          "headword_as_printed": "Ares-metys",
+          "headword_normalised": "Ares-metys",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſently, even now, by and by.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            874
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "ARG",
+      "printed_line_count": 86,
+      "leading_continuation_text": "¶ Gaſc. ¶ Rab.",
+      "entries": [
+        {
+          "raw_entry": "Areſte : f. The ſmall bone of a fiſh; alſo, the eyle, awne, or beard of an ear of corn ; alſo, the edge, or out-ſtanding ridge of a ſtone, or ſtone-wall.",
+          "headword_as_printed": "Areſte",
+          "headword_normalised": "Areste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſmall bone of a fiſh; alſo, the eyle, awne, or beard of an ear of corn ; alſo, the edge, or out-ſtanding ridge of a ſtone, or ſtone-wall.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Areſte du dos. The back-bone; or the ridge of the back.",
+          "headword_as_printed": "Areſte du dos.",
+          "headword_normalised": "Areste du dos.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Areſte",
+          "target_gloss": "The back-bone; or the ridge of the back.",
+          "cross_references": [],
+          "y_span": [
+            166,
+            187
+          ]
+        },
+        {
+          "raw_entry": "Areſte d'un eſpée, &c. The creſt of a ſword, &c. a ſharp riſing in the middle thereof.",
+          "headword_as_printed": "Areſte d'un eſpée, &c.",
+          "headword_normalised": "Areste d'un espee, &c.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Areſte",
+          "target_gloss": "The creſt of a ſword, &c. a ſharp riſing in the middle thereof.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Areſteux : m. euſe : f. Full of ſmall bones, as a fiſh.",
+          "headword_as_printed": "Areſteux",
+          "headword_normalised": "Aresteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of ſmall bones, as a fiſh.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            222
+          ]
+        },
+        {
+          "raw_entry": "Areteuſe : The herb Sorrel.",
+          "headword_as_printed": "Areteuſe",
+          "headword_normalised": "Areteuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Sorrel.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            230
+          ]
+        },
+        {
+          "raw_entry": "Arex. Now, preſently, by and by. ¶ Gaſc. ¶ Rab.",
+          "headword_as_printed": "Arex",
+          "headword_normalised": "Arex",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Now, preſently, by and by. ¶ Gaſc. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            231,
+            248
+          ]
+        },
+        {
+          "raw_entry": "Arfie : f. A horn-fiſh, hornbeak, Snacot-fiſh, Gane-fiſh, Piper-fiſh.",
+          "headword_as_printed": "Arfie",
+          "headword_normalised": "Arfie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A horn-fiſh, hornbeak, Snacot-fiſh, Gane-fiſh, Piper-fiſh.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Argalice : f. A Raddiſh-root.",
+          "headword_as_printed": "Argalice",
+          "headword_normalised": "Argalice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Raddiſh-root.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Argalie : f. A (Chirurgions) ſquirt, or ſiringe; or the inſtrument wherewith he ſearcheth the paſſages of the urine, or bladder.",
+          "headword_as_printed": "Argalie",
+          "headword_normalised": "Argalie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A (Chirurgions) ſquirt, or ſiringe; or the inſtrument wherewith he ſearcheth the paſſages of the urine, or bladder.",
+          "cross_references": [],
+          "y_span": [
+            272,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Arganete. A wire-drawers bench.",
+          "headword_as_printed": "Arganete",
+          "headword_normalised": "Arganete",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wire-drawers bench.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Argatile. A kind of titling, or titmouſe.",
+          "headword_as_printed": "Argatile",
+          "headword_normalised": "Argatile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of titling, or titmouſe.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Arge. A lightning, which blaſteth, and maketh black.",
+          "headword_as_printed": "Arge",
+          "headword_normalised": "Arge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lightning, which blaſteth, and maketh black.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Argenocher. as Arche-nocher ; Or, unto the Argonauts, who ſailed with Jaſon for the Golden Fleece.",
+          "headword_as_printed": "Argenocher",
+          "headword_normalised": "Argenocher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Arche-nocher ; Or, unto the Argonauts, who ſailed with Jaſon for the Golden Fleece.",
+          "cross_references": [
+            "Arche-nocher"
+          ],
+          "y_span": [
+            331,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Argent : m. Silver ; alſo, money, coyn, chink, gilt; alſo, argent, in Blaſon.",
+          "headword_as_printed": "Argent",
+          "headword_normalised": "Argent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Silver ; alſo, money, coyn, chink, gilt; alſo, argent, in Blaſon.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            381
+          ]
+        },
+        {
+          "raw_entry": "Argent aqueux. Quick-ſilver.",
+          "headword_as_printed": "Argent aqueux.",
+          "headword_normalised": "Argent aqueux.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Quick-ſilver.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            388
+          ]
+        },
+        {
+          "raw_entry": "Argent de cendrée. Fine, or, purified ſilver, of xj d. eighteen grains fineneſs ; this the finers make at firſt into wedges, and mark them with their puncheons, thereby undertaking for the goodneſs, and value thereof.",
+          "headword_as_printed": "Argent de cendrée.",
+          "headword_normalised": "Argent de cendree.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Fine, or, purified ſilver, of xj d. eighteen grains fineneſs ; this the finers make at firſt into wedges, and mark them with their puncheons, thereby undertaking for the goodneſs, and value thereof.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            432
+          ]
+        },
+        {
+          "raw_entry": "Argent comptant. Ready money; whence;",
+          "headword_as_printed": "Argent comptant.",
+          "headword_normalised": "Argent comptant.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Ready money; whence;",
+          "cross_references": [],
+          "y_span": [
+            429,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Argent comptant porte medicine; Prov. Ready money is a ready medicine; or procures any medicine.",
+          "headword_as_printed": "Argent comptant porte medicine;",
+          "headword_normalised": "Argent comptant porte medicine;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. Ready money is a ready medicine; or procures any medicine.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            466
+          ]
+        },
+        {
+          "raw_entry": "Argent de Cour. Silver of xj d. allay (twelve grains baſer than Argent le roy) heretofore the proportion for all kind of Goldſmiths work.",
+          "headword_as_printed": "Argent de Cour.",
+          "headword_normalised": "Argent de Cour.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Silver of xj d. allay (twelve grains baſer than Argent le roy) heretofore the proportion for all kind of Goldſmiths work.",
+          "cross_references": [
+            "Argent le roy"
+          ],
+          "y_span": [
+            463,
+            493
+          ]
+        },
+        {
+          "raw_entry": "Argent mignon : as Argent comptant.",
+          "headword_as_printed": "Argent mignon",
+          "headword_normalised": "Argent mignon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "as Argent comptant.",
+          "cross_references": [
+            "Argent comptant"
+          ],
+          "y_span": [
+            489,
+            502
+          ]
+        },
+        {
+          "raw_entry": "Argent le Roy. The Kings ſilver ; the ſilver that is uſed now adaies, for coyn, and Gold-ſmiths work; ſix grains in the penny-weight baſer than Argent de Cendrée ; (it comes to 47 s. 6 d. Tournois the ounce.",
+          "headword_as_printed": "Argent le Roy.",
+          "headword_normalised": "Argent le Roy.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "The Kings ſilver ; the ſilver that is uſed now adaies, for coyn, and Gold-ſmiths work; ſix grains in the penny-weight baſer than Argent de Cendrée ; (it comes to 47 s. 6 d. Tournois the ounce.",
+          "cross_references": [
+            "Argent de Cendrée"
+          ],
+          "y_span": [
+            499,
+            543
+          ]
+        },
+        {
+          "raw_entry": "Faire de l'argent avec les dents. To grow rich by faring hard ; by ſtarving the belly to ſtuff the purſe.",
+          "headword_as_printed": "Faire de l'argent avec les dents.",
+          "headword_normalised": "Faire de l'argent avec les dents.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "To grow rich by faring hard ; by ſtarving the belly to ſtuff the purſe.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            570
+          ]
+        },
+        {
+          "raw_entry": "A beau ieu bel argent. Roundly, in good earneſt, without faining dalliance, or delay ; alſo, as good as is brought, one for another.",
+          "headword_as_printed": "A beau ieu bel argent.",
+          "headword_normalised": "A beau ieu bel argent.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Roundly, in good earneſt, without faining dalliance, or delay ; alſo, as good as is brought, one for another.",
+          "cross_references": [],
+          "y_span": [
+            567,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Du temps qu'on ſe cacha, pour preſter de l'argent.. In good old times, when men were loath to publiſh their own goodneſs, or the neceſſities of others.",
+          "headword_as_printed": "Du temps qu'on ſe cacha, pour preſter de l'argent..",
+          "headword_normalised": "Du temps qu'on se cacha, pour prester de l'argent..",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "In good old times, when men were loath to publiſh their own goodneſs, or the neceſſities of others.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            630
+          ]
+        },
+        {
+          "raw_entry": "I'en puis parler pour mon argent. I know it to my coſt ; I can ſpeak of what I have paid for.",
+          "headword_as_printed": "I'en puis parler pour mon argent.",
+          "headword_normalised": "I'en puis parler pour mon argent.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "I know it to my coſt ; I can ſpeak of what I have paid for.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Il veut avoir drap & argent enſemble. He will have both my cloath, and his own coyn ; (appliable to an unreaſonable chapman, hard bargainer, ſore dealer.)",
+          "headword_as_printed": "Il veut avoir drap & argent enſemble.",
+          "headword_normalised": "Il veut avoir drap & argent ensemble.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "He will have both my cloath, and his own coyn ; (appliable to an unreaſonable chapman, hard bargainer, ſore dealer.)",
+          "cross_references": [],
+          "y_span": [
+            654,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Le terme vaut l'argent. The Term is worth the money ; (a phraſe moſt uſed by thoſe whom the benefit of a little time makes to neglect the payments, or puniſhments whereto they be ſubject.)",
+          "headword_as_printed": "Le terme vaut l'argent.",
+          "headword_normalised": "Le terme vaut l'argent.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "The Term is worth the money ; (a phraſe moſt uſed by thoſe whom the benefit of a little time makes to neglect the payments, or puniſhments whereto they be ſubject.)",
+          "cross_references": [],
+          "y_span": [
+            689,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Argent ardgent ; Prov. Money burns many, (viz. the love thereof enflames their hearts.)",
+          "headword_as_printed": "Argent ardgent ;",
+          "headword_normalised": "Argent ardgent ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. Money burns many, (viz. the love thereof enflames their hearts.)",
+          "cross_references": [],
+          "y_span": [
+            733,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Argent contant porte medicine ; Prov. Ready money is a ready medicine.",
+          "headword_as_printed": "Argent contant porte medicine ;",
+          "headword_normalised": "Argent contant porte medicine ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. Ready money is a ready medicine.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Argent faict guerre ; Prov. viz. It moves men to begin, and enables them to follow it.",
+          "headword_as_printed": "Argent faict guerre ;",
+          "headword_normalised": "Argent faict guerre ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. viz. It moves men to begin, and enables them to follow it.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            789
+          ]
+        },
+        {
+          "raw_entry": "Argent faict perdre, & pendre gent ; Prov. Look Perdre, or Pendre.",
+          "headword_as_printed": "Argent faict perdre, & pendre gent ;",
+          "headword_normalised": "Argent faict perdre, & pendre gent ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. Look Perdre, or Pendre.",
+          "cross_references": [
+            "Perdre",
+            "Pendre"
+          ],
+          "y_span": [
+            786,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Argent faict rage, & amour mariage ; Prov. Coyn moves men unto rage, love unto marriage.",
+          "headword_as_printed": "Argent faict rage, & amour mariage ;",
+          "headword_normalised": "Argent faict rage, & amour mariage ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. Coyn moves men unto rage, love unto marriage.",
+          "cross_references": [],
+          "y_span": [
+            828,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Argent faict tout ; Prov. All (earthly) things are commanded, and compaſſed by it.",
+          "headword_as_printed": "Argent faict tout ;",
+          "headword_normalised": "Argent faict tout ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. All (earthly) things are commanded, and compaſſed by it.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Argent frais, & nouveau ruine le Iouvenceau ; Prov. The abundant, or free uſe of money, ruins youth.",
+          "headword_as_printed": "Argent frais, & nouveau ruine le Iouvenceau ;",
+          "headword_normalised": "Argent frais, & nouveau ruine le Iouvenceau ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Argent",
+          "target_gloss": "Prov. The abundant, or free uſe of money, ruins youth.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            874
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Arcou",
+      "headword_normalised": "Arcou",
+      "merged_raw_entry": "Arcou: m. A kind of laten, or copper, whereof kettles are made.",
+      "merged_target_gloss": "A kind of laten, or copper, whereof kettles are made."
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Ares-metys",
+      "headword_normalised": "Ares-metys",
+      "merged_raw_entry": "† Ares-metys. Preſently, even now, by and by. ¶ Gaſc. ¶ Rab.",
+      "merged_target_gloss": "Preſently, even now, by and by. ¶ Gaſc. ¶ Rab."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n54/mode/1up",
+    "width": 6233,
+    "height": 10336,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 388,
+      "x_div1": 2052,
+      "x_div2": 3712,
+      "x_right": 5384,
+      "y_frame_top": 956,
+      "y_header_bot": 1216,
+      "y_frame_bot": 9116
+    },
+    "vision_col_lines": [
+      83,
+      85,
+      87
+    ]
+  }
+}

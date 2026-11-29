@@ -1,0 +1,2078 @@
+{
+  "leaf_num": 462,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PLE",
+    "PLE",
+    "PLI"
+  ],
+  "signature": null,
+  "catchword": "Plieur",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PLE",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Platin de fer. A cart-clout of iron.",
+          "headword_as_printed": "Platin de fer",
+          "headword_normalised": "Platin de fer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Platin",
+          "target_gloss": "A cart-clout of iron.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            122
+          ]
+        },
+        {
+          "raw_entry": "Platine : f. A flat or thin piece of wood, or metal; and hence, a ſpring-pin; or a thin plate of iron, put between the end of an iron pin, and a frame, to keep it the faſter; alſo, as Patine.",
+          "headword_as_printed": "Platine",
+          "headword_normalised": "Platine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flat or thin piece of wood, or metal; and hence, a ſpring-pin; or a thin plate of iron, put between the end of an iron pin, and a frame, to keep it the faſter; alſo, as Patine.",
+          "cross_references": [
+            "Patine"
+          ],
+          "y_span": [
+            119,
+            160
+          ]
+        },
+        {
+          "raw_entry": "Cautere à Platine. The plate-cauter. See Cautere.",
+          "headword_as_printed": "Cautere à Platine",
+          "headword_normalised": "Cautere à Platine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Platine",
+          "target_gloss": "The plate-cauter. See Cautere.",
+          "cross_references": [
+            "Cautere"
+          ],
+          "y_span": [
+            154,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Platis : m. A flat ſhelf, or ſhallow place in the water.",
+          "headword_as_printed": "Platis",
+          "headword_normalised": "Platis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flat ſhelf, or ſhallow place in the water.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Platte : f. A bleak (fiſh.)",
+          "headword_as_printed": "Platte",
+          "headword_normalised": "Platte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bleak (fiſh.)",
+          "cross_references": [],
+          "y_span": [
+            190,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Platteaux. Look Plateaux.",
+          "headword_as_printed": "Platteaux",
+          "headword_normalised": "Platteaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Plateaux.",
+          "cross_references": [
+            "Plateaux"
+          ],
+          "y_span": [
+            200,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Plattebande : f. A flat band, or bend.",
+          "headword_as_printed": "Plattebande",
+          "headword_normalised": "Plattebande",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flat band, or bend.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Platteforme, as Plateforme.",
+          "headword_as_printed": "Platteforme",
+          "headword_normalised": "Platteforme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Plateforme.",
+          "cross_references": [
+            "Plateforme"
+          ],
+          "y_span": [
+            217,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Plattiz. Look Platis.",
+          "headword_as_printed": "Plattiz",
+          "headword_normalised": "Plattiz",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Platis.",
+          "cross_references": [
+            "Platis"
+          ],
+          "y_span": [
+            227,
+            237
+          ]
+        },
+        {
+          "raw_entry": "Platuſe : f. A Plaice (fiſh.) ¶ Langued.",
+          "headword_as_printed": "Platuſe",
+          "headword_normalised": "Platuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Plaice (fiſh.) ¶ Langued.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            248
+          ]
+        },
+        {
+          "raw_entry": "† Plau : m. The South wind.",
+          "headword_as_printed": "Plau",
+          "headword_normalised": "Plau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The South wind.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            255
+          ]
+        },
+        {
+          "raw_entry": "Plauder. Seek Pelauder.",
+          "headword_as_printed": "Plauder",
+          "headword_normalised": "Plauder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Pelauder.",
+          "cross_references": [
+            "Pelauder"
+          ],
+          "y_span": [
+            254,
+            264
+          ]
+        },
+        {
+          "raw_entry": "† Plauton : m. A clue, or bottom.",
+          "headword_as_printed": "Plauton",
+          "headword_normalised": "Plauton",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A clue, or bottom.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Playe : f. A wound, bloodwipe, ſore cut, gaſh, inciſion, hurt; alſo, as Plage.",
+          "headword_as_printed": "Playe",
+          "headword_normalised": "Playe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wound, bloodwipe, ſore cut, gaſh, inciſion, hurt; alſo, as Plage.",
+          "cross_references": [
+            "Plage"
+          ],
+          "y_span": [
+            272,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Playe faitte à Juſtice. Tyranny, or injuſtice, curbing, or over-ruling juſtice.",
+          "headword_as_printed": "Playe faitte à Juſtice",
+          "headword_normalised": "Playe faitte à Justice",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Playe",
+          "target_gloss": "Tyranny, or injuſtice, curbing, or over-ruling juſtice.",
+          "cross_references": [],
+          "y_span": [
+            290,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Debonnaire Mire fait playe puante; Prov. &, un piteux medecin fait une mortelle playe; Prov. A pitiful Chirurgion makes a pitiful ſore.",
+          "headword_as_printed": "Debonnaire Mire fait playe puante; Prov. &, un piteux medecin fait une mortelle playe; Prov.",
+          "headword_normalised": "Debonnaire Mire fait playe puante; Prov. &, un piteux medecin fait une mortelle playe; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Playe",
+          "target_gloss": "A pitiful Chirurgion makes a pitiful ſore.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Playé : m. ée : f. Wounded; ſore cut, or hurt.",
+          "headword_as_printed": "Playé",
+          "headword_normalised": "Playé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wounded; ſore cut, or hurt.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Player. To wound, cut, gaſh, give a blood-wipe unto.",
+          "headword_as_printed": "Player",
+          "headword_normalised": "Player",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wound, cut, gaſh, give a blood-wipe unto.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Playt, as plait, (an old word.)",
+          "headword_as_printed": "Playt",
+          "headword_normalised": "Playt",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as plait, (an old word.)",
+          "cross_references": [
+            "plait"
+          ],
+          "y_span": [
+            379,
+            392
+          ]
+        },
+        {
+          "raw_entry": "Plect, & cheval de ſervice. Due in ſome places, and caſes, from the vaſſal to the Lord feudal (as under Service;) This word is alſo in the cuſtoms of Britany, ill printed for Plaid.",
+          "headword_as_printed": "Plect, & cheval de ſervice",
+          "headword_normalised": "Plect, & cheval de service",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Due in ſome places, and caſes, from the vaſſal to the Lord feudal (as under Service;) This word is alſo in the cuſtoms of Britany, ill printed for Plaid.",
+          "cross_references": [
+            "Service",
+            "Plaid"
+          ],
+          "y_span": [
+            452,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Plect de mortemain, 50 s. for a Maſure de terre, due unto Landlords in divers parts of Poictou) at the death, or change of their tenants.",
+          "headword_as_printed": "Plect de mortemain",
+          "headword_normalised": "Plect de mortemain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plect, & cheval de ſervice",
+          "target_gloss": "50 s. for a Maſure de terre, due unto Landlords in divers parts of Poictou) at the death, or change of their tenants.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Plectre : m. The quill, or bow, wherewith a Citron, or Viol is plaid on.",
+          "headword_as_printed": "Plectre",
+          "headword_normalised": "Plectre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The quill, or bow, wherewith a Citron, or Viol is plaid on.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Plege : m. A pledge, a ſurety, an undertaker for.",
+          "headword_as_printed": "Plege",
+          "headword_normalised": "Plege",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pledge, a ſurety, an undertaker for.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Plegement, as Pleigement.",
+          "headword_as_printed": "Plegement",
+          "headword_normalised": "Plegement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pleigement.",
+          "cross_references": [
+            "Pleigement"
+          ],
+          "y_span": [
+            530,
+            544
+          ]
+        },
+        {
+          "raw_entry": "Pleger. To undertake, be pledge, become ſurety for.",
+          "headword_as_printed": "Pleger",
+          "headword_normalised": "Pleger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To undertake, be pledge, become ſurety for.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Se pleger. To complain of; to commence a ſute, or bring an Action, againſt.",
+          "headword_as_printed": "Se pleger",
+          "headword_normalised": "Se pleger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleger",
+          "target_gloss": "To complain of; to commence a ſute, or bring an Action, againſt.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            595
+          ]
+        },
+        {
+          "raw_entry": "Pleger l'amende. To acknowledge his fault, and pray the favour of the Court before Judgment, thereby to leſſen his penalty or puniſhment.",
+          "headword_as_printed": "Pleger l'amende",
+          "headword_normalised": "Pleger l'amende",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleger",
+          "target_gloss": "To acknowledge his fault, and pray the favour of the Court before Judgment, thereby to leſſen his penalty or puniſhment.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Plegerie : f. Suretiſhip; an undertaking, or anſwering for.",
+          "headword_as_printed": "Plegerie",
+          "headword_normalised": "Plegerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Suretiſhip; an undertaking, or anſwering for.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Plegeur : m. A Plaintiff in an Action.",
+          "headword_as_printed": "Plegeur",
+          "headword_normalised": "Plegeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Plaintiff in an Action.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Pleïade : f. One of the ſeven Stars.",
+          "headword_as_printed": "Pleïade",
+          "headword_normalised": "Pleïade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One of the ſeven Stars.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Pleige : m. A Pledge, a Surety; one that undertakes, or anſwers, for another.",
+          "headword_as_printed": "Pleige",
+          "headword_normalised": "Pleige",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pledge, a Surety; one that undertakes, or anſwers, for another.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            632
+          ]
+        },
+        {
+          "raw_entry": "Pleigement : m. A pledging, undertaking, or anſwering for; alſo, a complaint preferred, ſute commenced, or action brought, upon an impeachment, or diſturbance, of poſſeſſion.",
+          "headword_as_printed": "Pleigement",
+          "headword_normalised": "Pleigement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pledging, undertaking, or anſwering for; alſo, a complaint preferred, ſute commenced, or action brought, upon an impeachment, or diſturbance, of poſſeſſion.",
+          "cross_references": [],
+          "y_span": [
+            655,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Pleiger. To be a pledge, or ſurety, to undertake, or anſwer, for; Look Pleger.",
+          "headword_as_printed": "Pleiger",
+          "headword_normalised": "Pleiger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To be a pledge, or ſurety, to undertake, or anſwer, for; Look Pleger.",
+          "cross_references": [
+            "Pleger"
+          ],
+          "y_span": [
+            664,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Qui pleige paye; Prov. A ſurety is ſure to pay.",
+          "headword_as_printed": "Qui pleige paye; Prov.",
+          "headword_normalised": "Qui pleige paye; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleiger",
+          "target_gloss": "A ſurety is ſure to pay.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Plein : m. A Plain. Look Plain.",
+          "headword_as_printed": "Plein",
+          "headword_normalised": "Plein",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Plain. Look Plain.",
+          "cross_references": [
+            "Plain"
+          ],
+          "y_span": [
+            691,
+            702
+          ]
+        },
+        {
+          "raw_entry": "Plein : m. eine : f. Full, whole, compleat, abſolute, large, ample, ſolid; alſo, gorged, ſtuft, repleniſhed, well furniſhed, ſtored, fraught with.",
+          "headword_as_printed": "Plein",
+          "headword_normalised": "Plein",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. eine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full, whole, compleat, abſolute, large, ample, ſolid; alſo, gorged, ſtuft, repleniſhed, well furniſhed, ſtored, fraught with.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Pleine. (Feminine.) The ſame; alſo, big-bellied, bag'd, or great with young; a word only for beaſts.)",
+          "headword_as_printed": "Pleine",
+          "headword_normalised": "Pleine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Feminine.) The ſame; alſo, big-bellied, bag'd, or great with young; a word only for beaſts.)",
+          "cross_references": [],
+          "y_span": [
+            753,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Pleines armes. Arms, or a Coat without difference; belongs to the chief, or eldeſt of a Houſe.",
+          "headword_as_printed": "Pleines armes",
+          "headword_normalised": "Pleines armes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleine",
+          "target_gloss": "Arms, or a Coat without difference; belongs to the chief, or eldeſt of a Houſe.",
+          "cross_references": [],
+          "y_span": [
+            779,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Pleine Cour. A Court Leet, or Baron, whereto a ſufficient number of Pairs, Aſſiſtants, or Hommes de fief, be ſutors.",
+          "headword_as_printed": "Pleine Cour",
+          "headword_normalised": "Pleine Cour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleine",
+          "target_gloss": "A Court Leet, or Baron, whereto a ſufficient number of Pairs, Aſſiſtants, or Hommes de fief, be ſutors.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            863
+          ]
+        },
+        {
+          "raw_entry": "Plein fief. Look Fief.",
+          "headword_as_printed": "Plein fief",
+          "headword_normalised": "Plein fief",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "Look Fief.",
+          "cross_references": [
+            "Fief"
+          ],
+          "y_span": [
+            861,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Pleine nuict. Dark night, bed-time, the ſecond watch of the night; En pleine nuict. When all was huſht, when every one was aſleep.",
+          "headword_as_printed": "Pleine nuict",
+          "headword_normalised": "Pleine nuict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleine",
+          "target_gloss": "Dark night, bed-time, the ſecond watch of the night; En pleine nuict. When all was huſht, when every one was aſleep.",
+          "cross_references": [],
+          "y_span": [
+            868,
+            884
+          ]
+        },
+        {
+          "raw_entry": "Pleine puiſſance. Abſolute, Monarchal, or Sovereign power.",
+          "headword_as_printed": "Pleine puiſſance",
+          "headword_normalised": "Pleine puissance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleine",
+          "target_gloss": "Abſolute, Monarchal, or Sovereign power.",
+          "cross_references": [],
+          "y_span": [
+            868,
+            884
+          ]
+        },
+        {
+          "raw_entry": "Plein relief. Seek Relief.",
+          "headword_as_printed": "Plein relief",
+          "headword_normalised": "Plein relief",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "Seek Relief.",
+          "cross_references": [
+            "Relief"
+          ],
+          "y_span": [
+            879,
+            887
+          ]
+        },
+        {
+          "raw_entry": "'A plein pied. Of an even ground; or with a level floor.",
+          "headword_as_printed": "'A plein pied",
+          "headword_normalised": "'A plein pied",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "Of an even ground; or with a level floor.",
+          "cross_references": [],
+          "y_span": [
+            879,
+            887
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PLE",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Mettre à plein pied. To raſe; to lay even, or level with the ground.",
+          "headword_as_printed": "Mettre à plein pied",
+          "headword_normalised": "Mettre à plein pied",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "To raſe; to lay even, or level with the ground.",
+          "cross_references": [],
+          "y_span": [
+            108,
+            129
+          ]
+        },
+        {
+          "raw_entry": "Mettre ſur le plein pied. To ſet full upon the legs; to ſettle, or give ſure footing unto.",
+          "headword_as_printed": "Mettre ſur le plein pied",
+          "headword_normalised": "Mettre sur le plein pied",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "To ſet full upon the legs; to ſettle, or give ſure footing unto.",
+          "cross_references": [],
+          "y_span": [
+            126,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Sain, & plein de vie. In health, and like to live.",
+          "headword_as_printed": "Sain, & plein de vie",
+          "headword_normalised": "Sain, & plein de vie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "In health, and like to live.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Tout plein d'autres choſes. Many other, or a great ſort of other things.",
+          "headword_as_printed": "Tout plein d'autres choſes",
+          "headword_normalised": "Tout plein d'autres choses",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "Many other, or a great ſort of other things.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Donner le plein & le rond à. To perfect, conſummate, accompliſh.",
+          "headword_as_printed": "Donner le plein & le rond à",
+          "headword_normalised": "Donner le plein & le rond à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "To perfect, conſummate, accompliſh.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Tel eſt plein qui ſe plaind; Prov. The wealthy churle complains of want.",
+          "headword_as_printed": "Tel eſt plein qui ſe plaind",
+          "headword_normalised": "Tel est plein qui se plaind",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "The wealthy churle complains of want.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            218
+          ]
+        },
+        {
+          "raw_entry": "On lie bien le ſac avant qu'il ſoit plein; Prov. An empty ſack will eaſily be tied; or, as under Sac.",
+          "headword_as_printed": "On lie bien le ſac avant qu'il ſoit plein",
+          "headword_normalised": "On lie bien le sac avant qu'il soit plein",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plein",
+          "target_gloss": "An empty ſack will eaſily be tied; or, as under Sac.",
+          "cross_references": [
+            "Sac"
+          ],
+          "y_span": [
+            216,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Pleinement. Fully, wholly, compleatly; abſolutely, throughly, ſoundly, abundantly, largely, amply.",
+          "headword_as_printed": "Pleinement",
+          "headword_normalised": "Pleinement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fully, wholly, compleatly; abſolutely, throughly, ſoundly, abundantly, largely, amply.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Plein-fief. Look Fief.",
+          "headword_as_printed": "Plein-fief",
+          "headword_normalised": "Plein-fief",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Fief.",
+          "cross_references": [
+            "Fief"
+          ],
+          "y_span": [
+            271,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Plein-foncé: m. ée: f. Spacious, big, full, wide, large; wherein there is ſtuff, or ſcope, enough.",
+          "headword_as_printed": "Plein-foncé",
+          "headword_normalised": "Plein-foncé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spacious, big, full, wide, large; wherein there is ſtuff, or ſcope, enough.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Pleintithe, as Pleintiſſe.",
+          "headword_as_printed": "Pleintithe",
+          "headword_normalised": "Pleintithe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pleintiſſe.",
+          "cross_references": [
+            "Pleintiſſe"
+          ],
+          "y_span": [
+            306,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Pleintiſſe: f. The full ſcope, or whole compaſs of.",
+          "headword_as_printed": "Pleintiſſe",
+          "headword_normalised": "Pleintisse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The full ſcope, or whole compaſs of.",
+          "cross_references": [],
+          "y_span": [
+            315,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Pleion: m. Long ſtraw ſoftned in water, thereby to be pliant, and fit for the binding of vines, &c.",
+          "headword_as_printed": "Pleion",
+          "headword_normalised": "Pleion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Long ſtraw ſoftned in water, thereby to be pliant, and fit for the binding of vines, &c.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            364
+          ]
+        },
+        {
+          "raw_entry": "† Plejure: f. A pledging; ſuretiſhip, undertaking, or anſwering for.",
+          "headword_as_printed": "Plejure",
+          "headword_normalised": "Plejure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pledging; ſuretiſhip, undertaking, or anſwering for.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Homme de plejure. A pledge, or ſurety; or a vaſſal who may be a bail, pledge, or ſurety for his Lord.",
+          "headword_as_printed": "Homme de plejure",
+          "headword_normalised": "Homme de plejure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plejure",
+          "target_gloss": "A pledge, or ſurety; or a vaſſal who may be a bail, pledge, or ſurety for his Lord.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            407
+          ]
+        },
+        {
+          "raw_entry": "Plenier: m. ere: f. as Planier.",
+          "headword_as_printed": "Plenier",
+          "headword_normalised": "Plenier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Planier.",
+          "cross_references": [
+            "Planier"
+          ],
+          "y_span": [
+            406,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Camelot plenier. Vnwater Chamlet.",
+          "headword_as_printed": "Camelot plenier",
+          "headword_normalised": "Camelot plenier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plenier",
+          "target_gloss": "Vnwater Chamlet.",
+          "cross_references": [],
+          "y_span": [
+            414,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Plenitude: f. Plenitude, fulneſs, wholeneſs; ſolidity, thickneſs, groſsneſs.",
+          "headword_as_printed": "Plenitude",
+          "headword_normalised": "Plenitude",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plenitude, fulneſs, wholeneſs; ſolidity, thickneſs, groſsneſs.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            445
+          ]
+        },
+        {
+          "raw_entry": "Plenté: f. Plenty, ſtore, abundance, fulneſs, enough.",
+          "headword_as_printed": "Plenté",
+          "headword_normalised": "Plenté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plenty, ſtore, abundance, fulneſs, enough.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            454
+          ]
+        },
+        {
+          "raw_entry": "† Pleonaſmique: com. Superfluous, redundant.",
+          "headword_as_printed": "Pleonaſmique",
+          "headword_normalised": "Pleonasmique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Superfluous, redundant.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            478
+          ]
+        },
+        {
+          "raw_entry": "† Pleſſé: m. ée: f. Plaſhed as young boughs.",
+          "headword_as_printed": "Pleſſé",
+          "headword_normalised": "Plessé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plaſhed as young boughs.",
+          "cross_references": [],
+          "y_span": [
+            477,
+            489
+          ]
+        },
+        {
+          "raw_entry": "† Pleſſer. To plaſh; to bow, fold, or plait young branches, one within another; alſo, to thicken a hedge, or cover a walk, by plaſhing.",
+          "headword_as_printed": "Pleſſer",
+          "headword_normalised": "Plesser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To plaſh; to bow, fold, or plait young branches, one within another; alſo, to thicken a hedge, or cover a walk, by plaſhing.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Pleſſis: m. The plaſhing of trees; the plaiting, or folding of their tender branches, one within another; alſo, a hedge, or walk of plaſhed trees, &c.",
+          "headword_as_printed": "Pleſſis",
+          "headword_normalised": "Plessis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The plaſhing of trees; the plaiting, or folding of their tender branches, one within another; alſo, a hedge, or walk of plaſhed trees, &c.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Plet, as Plaid; or, as Plect.",
+          "headword_as_printed": "Plet",
+          "headword_normalised": "Plet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Plaid; or, as Plect.",
+          "cross_references": [
+            "Plaid",
+            "Plect"
+          ],
+          "y_span": [
+            546,
+            561
+          ]
+        },
+        {
+          "raw_entry": "† Plethore: f. Fulneſs, or abundance of good humours in the body; alſo, head-ach by the ſuperfluity thereof.",
+          "headword_as_printed": "Plethore",
+          "headword_normalised": "Plethore",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fulneſs, or abundance of good humours in the body; alſo, head-ach by the ſuperfluity thereof.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            586
+          ]
+        },
+        {
+          "raw_entry": "† Plethorique: com. Fat, groſs, corpulent, overful of good humours.",
+          "headword_as_printed": "Plethorique",
+          "headword_normalised": "Plethorique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fat, groſs, corpulent, overful of good humours.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            604
+          ]
+        },
+        {
+          "raw_entry": "† Plevi: m. ie: f. Warranted; aſſured, whoſe goodneſs or ſufficiency is undertaken for.",
+          "headword_as_printed": "Plevi",
+          "headword_normalised": "Plevi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie: f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Warranted; aſſured, whoſe goodneſs or ſufficiency is undertaken for.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Fille plevie. Promiſed in marriage; affianced.",
+          "headword_as_printed": "Fille plevie",
+          "headword_normalised": "Fille plevie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plevi",
+          "target_gloss": "Promiſed in marriage; affianced.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            632
+          ]
+        },
+        {
+          "raw_entry": "Plevine, as Pleuvine.",
+          "headword_as_printed": "Plevine",
+          "headword_normalised": "Plevine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pleuvine.",
+          "cross_references": [
+            "Pleuvine"
+          ],
+          "y_span": [
+            628,
+            638
+          ]
+        },
+        {
+          "raw_entry": "† Pleviner. To plevine, warrant, be ſurety, give pledges, undertake, or promiſe, for.",
+          "headword_as_printed": "Pleviner",
+          "headword_normalised": "Pleviner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To plevine, warrant, be ſurety, give pledges, undertake, or promiſe, for.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            660
+          ]
+        },
+        {
+          "raw_entry": "Plevir. The ſame; &, Plevir l'emende; as Pleger l'emende.",
+          "headword_as_printed": "Plevir",
+          "headword_normalised": "Plevir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame; &, Plevir l'emende; as Pleger l'emende.",
+          "cross_references": [
+            "Pleger l'emende"
+          ],
+          "y_span": [
+            654,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Pleur: m. A tear, a tricle; alſo, weeping, or lamentation.",
+          "headword_as_printed": "Pleur",
+          "headword_normalised": "Pleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tear, a tricle; alſo, weeping, or lamentation.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Pleurable: com. Lamentable; fit to be wept, or wailed for.",
+          "headword_as_printed": "Pleurable",
+          "headword_normalised": "Pleurable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lamentable; fit to be wept, or wailed for.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Pleurant: m. ante: f. Weeping, whining, crying, ſhedding tears; wailing, lamenting.",
+          "headword_as_printed": "Pleurant",
+          "headword_normalised": "Pleurant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Weeping, whining, crying, ſhedding tears; wailing, lamenting.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            731
+          ]
+        },
+        {
+          "raw_entry": "Verre pleurant. Which being overful runs over.",
+          "headword_as_printed": "Verre pleurant",
+          "headword_normalised": "Verre pleurant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurant",
+          "target_gloss": "Which being overful runs over.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Pleurard: m. A weeper, crier, whiner, wailer.",
+          "headword_as_printed": "Pleurard",
+          "headword_normalised": "Pleurard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A weeper, crier, whiner, wailer.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            827
+          ]
+        },
+        {
+          "raw_entry": "Pleure: f. A thin, and ſmooth skin wherewith the inſide of the ribs is covered.",
+          "headword_as_printed": "Pleure",
+          "headword_normalised": "Pleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thin, and ſmooth skin wherewith the inſide of the ribs is covered.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Pleuré: m. ée: f. Wept, whined, cried for; deplored, bewailed, bemoaned.",
+          "headword_as_printed": "Pleuré",
+          "headword_normalised": "Pleuré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wept, whined, cried for; deplored, bewailed, bemoaned.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            863
+          ]
+        },
+        {
+          "raw_entry": "Pleurement: m. A weeping; a crying, whining, ſhedding of tears; a lamenting, wailing, howling.",
+          "headword_as_printed": "Pleurement",
+          "headword_normalised": "Pleurement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A weeping; a crying, whining, ſhedding of tears; a lamenting, wailing, howling.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            874
+          ]
+        },
+        {
+          "raw_entry": "Pleure-pain: m. A niggardly wretch; a puling micher or miſer; a miſerable houſe-keeper; one whom it grieves to beſtow any meat on himſelf, or but a mite on others.",
+          "headword_as_printed": "Pleure-pain",
+          "headword_normalised": "Pleure-pain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A niggardly wretch; a puling micher or miſer; a miſerable houſe-keeper; one whom it grieves to beſtow any meat on himſelf, or but a mite on others.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            883
+          ]
+        },
+        {
+          "raw_entry": "Pleurer. To weep, cry, whine, ſhed tears; to moan, lament, wail, howl.",
+          "headword_as_printed": "Pleurer",
+          "headword_normalised": "Pleurer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To weep, cry, whine, ſhed tears; to moan, lament, wail, howl.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "PLI",
+      "printed_line_count": 80,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Aſſez peut pleurer qui n'a nul qui l'appaiſe: Prov. He may weep his eyes out that hath none to appeaſe him.",
+          "headword_as_printed": "Aſſez peut pleurer qui n'a nul qui l'appaiſe",
+          "headword_normalised": "Assez peut pleurer qui n'a nul qui l'appaise",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "Prov. He may weep his eyes out that hath none to appeaſe him.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Autant pleure mal batu que bien batu. As much the ill, as the well, beaten crieth; (whence,) Mal batu longuement pleure; Prov.",
+          "headword_as_printed": "Autant pleure mal batu que bien batu",
+          "headword_normalised": "Autant pleure mal batu que bien batu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "As much the ill, as the well, beaten crieth; (whence,) Mal batu longuement pleure; Prov.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            166
+          ]
+        },
+        {
+          "raw_entry": "`A coeur dolent l'oeil pleure; prov. A weeping eye, a woful heart.",
+          "headword_as_printed": "`A coeur dolent l'oeil pleure",
+          "headword_normalised": "`A coeur dolent l'oeil pleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "prov. A weeping eye, a woful heart.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Bien courroucé de peu pleure; Prov. He that's angred agood can hardly weep.",
+          "headword_as_printed": "Bien courroucé de peu pleure",
+          "headword_normalised": "Bien courroucé de peu pleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "Prov. He that's angred agood can hardly weep.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Femme rit quand elle peut, & pleure quand elle veut; Prov. Look Femme.",
+          "headword_as_printed": "Femme rit quand elle peut, & pleure quand elle veut",
+          "headword_normalised": "Femme rit quand elle peut, & pleure quand elle veut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "Prov. Look Femme.",
+          "cross_references": [
+            "Femme"
+          ],
+          "y_span": [
+            197,
+            229
+          ]
+        },
+        {
+          "raw_entry": "La mere du timide ne ſçait que c'eſt de pleurer; Prov. The dame whoſe ſon's a coward ſeldom weeps.",
+          "headword_as_printed": "La mere du timide ne ſçait que c'eſt de pleurer",
+          "headword_normalised": "La mere du timide ne sçait que c'est de pleurer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "Prov. The dame whoſe ſon's a coward ſeldom weeps.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Les belles robbes pleurent ſur des eſpaules indignes; Prov. Fair garments weep upon unworthy ſhoulders.",
+          "headword_as_printed": "Les belles robbes pleurent ſur des eſpaules indignes",
+          "headword_normalised": "Les belles robbes pleurent sur des espaules indignes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "Prov. Fair garments weep upon unworthy ſhoulders.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Tel au matin rit qui au ſoir pleure; Prov. No glad man knows how ſoon he may be ſorry.",
+          "headword_as_printed": "Tel au matin rit qui au ſoir pleure",
+          "headword_normalised": "Tel au matin rit qui au soir pleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleurer",
+          "target_gloss": "Prov. No glad man knows how ſoon he may be ſorry.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Pleureſie : f. A Pleuriſie.",
+          "headword_as_printed": "Pleureſie",
+          "headword_normalised": "Pleuresie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pleuriſie.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            301
+          ]
+        },
+        {
+          "raw_entry": "Pleuretique : com. Sick of, or ſubject unto, a Pleuriſie.",
+          "headword_as_printed": "Pleuretique",
+          "headword_normalised": "Pleuretique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sick of, or ſubject unto, a Pleuriſie.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Membrane pleuretique, as Pleure.",
+          "headword_as_printed": "Membrane pleuretique",
+          "headword_normalised": "Membrane pleuretique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleuretique",
+          "target_gloss": "as Pleure.",
+          "cross_references": [
+            "Pleure"
+          ],
+          "y_span": [
+            316,
+            329
+          ]
+        },
+        {
+          "raw_entry": "Pleureur : m. A weeper, a crier.",
+          "headword_as_printed": "Pleureur",
+          "headword_normalised": "Pleureur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A weeper, a crier.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Pleureux : m. euſe : f. Ever weeping, full of tears.",
+          "headword_as_printed": "Pleureux",
+          "headword_normalised": "Pleureux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ever weeping, full of tears.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            353
+          ]
+        },
+        {
+          "raw_entry": "Pleuſt à Dieu. I would to God. Look Plaire.",
+          "headword_as_printed": "Pleuſt à Dieu",
+          "headword_normalised": "Pleust à Dieu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "I would to God. Look Plaire.",
+          "cross_references": [
+            "Plaire"
+          ],
+          "y_span": [
+            351,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Pleuvi : m. ie : f. as Plevi; alſo, quit, abſolved, releaſed,",
+          "headword_as_printed": "Pleuvi",
+          "headword_normalised": "Pleuvi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Plevi; alſo, quit, abſolved, releaſed,",
+          "cross_references": [
+            "Plevi"
+          ],
+          "y_span": [
+            368,
+            391
+          ]
+        },
+        {
+          "raw_entry": "† Pleuvine : f. A warrant, warranty, aſſurance, undertaking for, the goodneſs, or ſufficiency of.",
+          "headword_as_printed": "Pleuvine",
+          "headword_normalised": "Pleuvine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A warrant, warranty, aſſurance, undertaking for, the goodneſs, or ſufficiency of.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Pleuviner, as Pleviner; alſo, as Plouviner.",
+          "headword_as_printed": "Pleuviner",
+          "headword_normalised": "Pleuviner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pleviner; alſo, as Plouviner.",
+          "cross_references": [
+            "Pleviner",
+            "Plouviner"
+          ],
+          "y_span": [
+            415,
+            446
+          ]
+        },
+        {
+          "raw_entry": "† Pleuvir. To warrant, aſſure, undertake, paſs his promiſe, give his word for.",
+          "headword_as_printed": "Pleuvir",
+          "headword_normalised": "Pleuvir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To warrant, aſſure, undertake, paſs his promiſe, give his word for.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Pleuvir une fille. To affiance a maiden, to promiſe her in marriage. ¶ Pic.",
+          "headword_as_printed": "Pleuvir une fille",
+          "headword_normalised": "Pleuvir une fille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pleuvir",
+          "target_gloss": "To affiance a maiden, to promiſe her in marriage. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            473
+          ]
+        },
+        {
+          "raw_entry": "Pleuvoir. To rain. Seek Plouvoir.",
+          "headword_as_printed": "Pleuvoir",
+          "headword_normalised": "Pleuvoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rain. Seek Plouvoir.",
+          "cross_references": [
+            "Plouvoir"
+          ],
+          "y_span": [
+            469,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Pli : m. A plait, fold, lay; bought; wrinkle, crumple; alſo, a habit, or impreſſion.",
+          "headword_as_printed": "Pli",
+          "headword_normalised": "Pli",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A plait, fold, lay; bought; wrinkle, crumple; alſo, a habit, or impreſſion.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Pli du mitan. The cloſing of the middle of a Canon-bit.",
+          "headword_as_printed": "Pli du mitan",
+          "headword_normalised": "Pli du mitan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pli",
+          "target_gloss": "The cloſing of the middle of a Canon-bit.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Il a prins ſon pli. (ſaid of an obdurate, and incorrigible diſpoſition; or of one in whom a humour, whatſoever, is turned to a habit;) he will never be other then he is.",
+          "headword_as_printed": "Il a prins ſon pli",
+          "headword_normalised": "Il a prins son pli",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pli",
+          "target_gloss": "(ſaid of an obdurate, and incorrigible diſpoſition; or of one in whom a humour, whatſoever, is turned to a habit;) he will never be other then he is.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Les parlemens prindrent divers replis ſous tels, & tels rois, viz. Took divers forms under, got ſundry courſes of proceeding from, ſuch and ſuch Kings.",
+          "headword_as_printed": "Les parlemens prindrent divers replis ſous tels, & tels rois",
+          "headword_normalised": "Les parlemens prindrent divers replis sous tels, & tels rois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pli",
+          "target_gloss": "viz. Took divers forms under, got ſundry courſes of proceeding from, ſuch and ſuch Kings.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Pliable : com. Pliable, fit, or eaſie, to be folded, bowed, bent.",
+          "headword_as_printed": "Pliable",
+          "headword_normalised": "Pliable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pliable, fit, or eaſie, to be folded, bowed, bent.",
+          "cross_references": [],
+          "y_span": [
+            576,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Pliage : m. A folding, plying, plaiting, bending, bowing.",
+          "headword_as_printed": "Pliage",
+          "headword_normalised": "Pliage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A folding, plying, plaiting, bending, bowing.",
+          "cross_references": [],
+          "y_span": [
+            594,
+            614
+          ]
+        },
+        {
+          "raw_entry": "Pliaiſon : f. as Pliement.",
+          "headword_as_printed": "Pliaiſon",
+          "headword_normalised": "Pliaison",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pliement.",
+          "cross_references": [
+            "Pliement"
+          ],
+          "y_span": [
+            611,
+            622
+          ]
+        },
+        {
+          "raw_entry": "Plicature : f. A folding, plaiting, bowing, bending.",
+          "headword_as_printed": "Plicature",
+          "headword_normalised": "Plicature",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A folding, plaiting, bowing, bending.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Plie : f. A Plaice (fiſh, eſpecially, a great one.)",
+          "headword_as_printed": "Plie",
+          "headword_normalised": "Plie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Plaice (fiſh, eſpecially, a great one.)",
+          "cross_references": [],
+          "y_span": [
+            628,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Plié : m. ée : f. Folded, plaited, plied wried, bent, bowed; wrapped, or put up; alſo; wrinkled, or crumpled.",
+          "headword_as_printed": "Plié",
+          "headword_normalised": "Plié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Folded, plaited, plied wried, bent, bowed; wrapped, or put up; alſo; wrinkled, or crumpled.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Pliement : m. A folding, plaiting, plying bending, bowing; turning, wrying.",
+          "headword_as_printed": "Pliement",
+          "headword_normalised": "Pliement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A folding, plaiting, plying bending, bowing; turning, wrying.",
+          "cross_references": [],
+          "y_span": [
+            681,
+            704
+          ]
+        },
+        {
+          "raw_entry": "Plier. To fold, plait; ply, bend, bow, turn, wry, wrap up; alſo, to wrinkle.",
+          "headword_as_printed": "Plier",
+          "headword_normalised": "Plier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To fold, plait; ply, bend, bow, turn, wry, wrap up; alſo, to wrinkle.",
+          "cross_references": [],
+          "y_span": [
+            703,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Plier ſes cartes, To put up his cards.",
+          "headword_as_printed": "Plier ſes cartes",
+          "headword_normalised": "Plier ses cartes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plier",
+          "target_gloss": "To put up his cards.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Plier le coude. To keep his elbow in continual action; to lift the pot often to his head. See Coude.",
+          "headword_as_printed": "Plier le coude",
+          "headword_normalised": "Plier le coude",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plier",
+          "target_gloss": "To keep his elbow in continual action; to lift the pot often to his head. See Coude.",
+          "cross_references": [
+            "Coude"
+          ],
+          "y_span": [
+            728,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Plier le gantelet. To yield or ſubmit himſelf.",
+          "headword_as_printed": "Plier le gantelet",
+          "headword_normalised": "Plier le gantelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plier",
+          "target_gloss": "To yield or ſubmit himſelf.",
+          "cross_references": [],
+          "y_span": [
+            755,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Mieux vaut plier que rompre; Prov. Better bow then break, viz. Better to yield unto good advice, or the violent ſway of the time, then by following his own opinion, or humour, to draw on himſelf a certain deſtruction: And of an obſtinate, and incorrigible creature they ſay, Il rompera pluſtoſt qu'il ne pliera; and yet ſometimes it is applied unto a conſtant loſer, or hazarder of his life, in defence of a religious, and known truth.",
+          "headword_as_printed": "Mieux vaut plier que rompre",
+          "headword_normalised": "Mieux vaut plier que rompre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plier",
+          "target_gloss": "Prov. Better bow then break, viz. Better to yield unto good advice, or the violent ſway of the time, then by following his own opinion, or humour, to draw on himſelf a certain deſtruction: And of an obſtinate, and incorrigible creature they ſay, Il rompera pluſtoſt qu'il ne pliera; and yet ſometimes it is applied unto a conſtant loſer, or hazarder of his life, in defence of a religious, and known truth.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Plieur : m. A folder, plaiter, plier, bender, bower; alſo, a wrapper, folder, or putter up of.",
+          "headword_as_printed": "Plieur",
+          "headword_normalised": "Plieur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A folder, plaiter, plier, bender, bower; alſo, a wrapper, folder, or putter up of.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n462/mode/1up",
+    "width": 6177,
+    "height": 10352,
+    "deskew_deg": -0.44,
+    "frame": {
+      "x_left": 344,
+      "x_div1": 2020,
+      "x_div2": 3692,
+      "x_right": 5380,
+      "y_frame_top": 832,
+      "y_header_bot": 1096,
+      "y_frame_bot": 9228
+    },
+    "vision_col_lines": [
+      86,
+      82,
+      80
+    ]
+  }
+}

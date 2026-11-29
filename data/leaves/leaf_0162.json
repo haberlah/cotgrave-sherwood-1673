@@ -1,0 +1,1962 @@
+{
+  "leaf_num": 162,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "COR",
+    "COR",
+    "COR"
+  ],
+  "signature": "T 2",
+  "catchword": "Corroye:",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "COR",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Corniller. To jurr, or butt with the horns.",
+          "headword_as_printed": "Corniller",
+          "headword_normalised": "Corniller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To jurr, or butt with the horns.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            127
+          ]
+        },
+        {
+          "raw_entry": "Cornilles : f. Cornill berries.",
+          "headword_as_printed": "Cornilles",
+          "headword_normalised": "Cornilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cornill berries.",
+          "cross_references": [],
+          "y_span": [
+            122,
+            131
+          ]
+        },
+        {
+          "raw_entry": "Cornillier : m. The long cherry, wild cherry, or Cornill tree; Cornillier maſle.",
+          "headword_as_printed": "Cornillier",
+          "headword_normalised": "Cornillier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The long cherry, wild cherry, or Cornill tree; Cornillier maſle.",
+          "cross_references": [
+            "Cornillier maſle"
+          ],
+          "y_span": [
+            128,
+            149
+          ]
+        },
+        {
+          "raw_entry": "Cornillier femelle. Hounds-tree, Dogberry-tree, Pricktimber-tree ; Gaten, or Gater-tree.",
+          "headword_as_printed": "Cornillier femelle",
+          "headword_normalised": "Cornillier femelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornillier",
+          "target_gloss": "Hounds-tree, Dogberry-tree, Pricktimber-tree ; Gaten, or Gater-tree.",
+          "cross_references": [],
+          "y_span": [
+            146,
+            167
+          ]
+        },
+        {
+          "raw_entry": "Cornillier ſauvage. The ſame.",
+          "headword_as_printed": "Cornillier ſauvage",
+          "headword_normalised": "Cornillier sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornillier",
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Corniole : f. Part of a Stags throat ; or, as Gargatte, the uvula. See Gargatte.",
+          "headword_as_printed": "Corniole",
+          "headword_normalised": "Corniole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Part of a Stags throat ; or, as Gargatte, the uvula. See Gargatte.",
+          "cross_references": [
+            "Gargatte"
+          ],
+          "y_span": [
+            172,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Cornoaller : m. The Cornill-tree ; as Cornillier.",
+          "headword_as_printed": "Cornoaller",
+          "headword_normalised": "Cornoaller",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Cornill-tree ; as Cornillier.",
+          "cross_references": [
+            "Cornillier"
+          ],
+          "y_span": [
+            189,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Cornoalles : f. Cornill berries.",
+          "headword_as_printed": "Cornoalles",
+          "headword_normalised": "Cornoalles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cornill berries.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Cornoiller : as Cornillier.",
+          "headword_as_printed": "Cornoiller",
+          "headword_normalised": "Cornoiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cornillier.",
+          "cross_references": [
+            "Cornillier"
+          ],
+          "y_span": [
+            216,
+            226
+          ]
+        },
+        {
+          "raw_entry": "Cornoilles : f. Cornill berries.",
+          "headword_as_printed": "Cornoilles",
+          "headword_normalised": "Cornoilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cornill berries.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Cornoüaille : f. Cornwall ; one of the ſhires of England ; alſo, a part of Low Britain ; whence ;",
+          "headword_as_printed": "Cornoüaille",
+          "headword_normalised": "Cornoüaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cornwall ; one of the ſhires of England ; alſo, a part of Low Britain ; whence ;",
+          "cross_references": [],
+          "y_span": [
+            232,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Chevalier de Cornoüaille. A Cuckold, a horned beaſt, one of the forked, or cornuted Order.",
+          "headword_as_printed": "Chevalier de Cornoüaille",
+          "headword_normalised": "Chevalier de Cornoüaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornoüaille",
+          "target_gloss": "A Cuckold, a horned beaſt, one of the forked, or cornuted Order.",
+          "cross_references": [],
+          "y_span": [
+            259,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Eſtain de Cornoüaille. Seek Eſtaim.",
+          "headword_as_printed": "Eſtain de Cornoüaille",
+          "headword_normalised": "Estain de Cornoüaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornoüaille",
+          "target_gloss": "Seek Eſtaim.",
+          "cross_references": [
+            "Eſtaim"
+          ],
+          "y_span": [
+            284,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Voyager en Cornoüaille. To wear the horn, to be one of the head men of his pariſh.",
+          "headword_as_printed": "Voyager en Cornoüaille",
+          "headword_normalised": "Voyager en Cornoüaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornoüaille",
+          "target_gloss": "To wear the horn, to be one of the head men of his pariſh.",
+          "cross_references": [],
+          "y_span": [
+            294,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Cornu : m. A kind of Serpent ; as Serpent cornu.",
+          "headword_as_printed": "Cornu",
+          "headword_normalised": "Cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Serpent ; as Serpent cornu.",
+          "cross_references": [
+            "Serpent cornu"
+          ],
+          "y_span": [
+            311,
+            331
+          ]
+        },
+        {
+          "raw_entry": "Cornu : m. uë f. Horny, horned ; cornuted ; having horns ; bearing, or wearing horns ; alſo, crooked, or boughty, like a horn.",
+          "headword_as_printed": "Cornu",
+          "headword_normalised": "Cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Horny, horned ; cornuted ; having horns ; bearing, or wearing horns ; alſo, crooked, or boughty, like a horn.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Argument cornu. A fantaſtical, frivolous, impertinent, ill-made argument.",
+          "headword_as_printed": "Argument cornu",
+          "headword_normalised": "Argument cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A fantaſtical, frivolous, impertinent, ill-made argument.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Aſpic cornu. Look Aſpic.",
+          "headword_as_printed": "Aſpic cornu",
+          "headword_normalised": "Aspic cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "Look Aſpic.",
+          "cross_references": [
+            "Aſpic"
+          ],
+          "y_span": [
+            372,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Aſtre cornu. The Moon.",
+          "headword_as_printed": "Aſtre cornu",
+          "headword_normalised": "Astre cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "The Moon.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Baſton cornu. A battle-axe ( of the old faſhion.)",
+          "headword_as_printed": "Baſton cornu",
+          "headword_normalised": "Baston cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A battle-axe ( of the old faſhion.)",
+          "cross_references": [],
+          "y_span": [
+            388,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Bonnet cornu. A cornered, or ſquare cap.",
+          "headword_as_printed": "Bonnet cornu",
+          "headword_normalised": "Bonnet cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A cornered, or ſquare cap.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Pain cornu. A loaf that is not round, but made with corners, or faſhioned ill-favouredly, and with uneven ſides.",
+          "headword_as_printed": "Pain cornu",
+          "headword_normalised": "Pain cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A loaf that is not round, but made with corners, or faſhioned ill-favouredly, and with uneven ſides.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Perle cornuë. A ragged Pearl.",
+          "headword_as_printed": "Perle cornuë",
+          "headword_normalised": "Perle cornuë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A ragged Pearl.",
+          "cross_references": [],
+          "y_span": [
+            440,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Pois cornus. A kind of flat, or ſquare peaſon ; being either Sheeps Ciches, or Dodoneus his Cichelings, called alſo, flat peaſon.",
+          "headword_as_printed": "Pois cornus",
+          "headword_normalised": "Pois cornus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A kind of flat, or ſquare peaſon ; being either Sheeps Ciches, or Dodoneus his Cichelings, called alſo, flat peaſon.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Serpent cornu. A ſand-coloured Serpent, which hath two, or (as Julius Solinus reports) four ſnail-like horns on his head, and his hinder parts full of skales, which make him ſeem to hiſſe as he goes ; (his biting is almoſt incurable.)",
+          "headword_as_printed": "Serpent cornu",
+          "headword_normalised": "Serpent cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A ſand-coloured Serpent, which hath two, or (as Julius Solinus reports) four ſnail-like horns on his head, and his hinder parts full of skales, which make him ſeem to hiſſe as he goes ; (his biting is almoſt incurable.)",
+          "cross_references": [],
+          "y_span": [
+            475,
+            540
+          ]
+        },
+        {
+          "raw_entry": "Bailler des plus cornuës. Il vous en baillera, &c. He will tell you many a lowd lye.",
+          "headword_as_printed": "Bailler des plus cornuës",
+          "headword_normalised": "Bailler des plus cornuës",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "He will tell you many a lowd lye.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Fuſt il plus Diable qu'il n'eſt cornu. Were he more terrible in deed than he is in ſhew.",
+          "headword_as_printed": "Fuſt il plus Diable qu'il n'eſt cornu",
+          "headword_normalised": "Fust il plus Diable qu'il n'est cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "Were he more terrible in deed than he is in ſhew.",
+          "cross_references": [],
+          "y_span": [
+            543,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Je le rendray plus Diable qu'il n'eſt cornu. I will put him in greater fear than he puts others.",
+          "headword_as_printed": "Je le rendray plus Diable qu'il n'eſt cornu",
+          "headword_normalised": "Je le rendray plus Diable qu'il n'est cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "I will put him in greater fear than he puts others.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            591
+          ]
+        },
+        {
+          "raw_entry": "A l'enfourner on fait les pains cornus ; Prov. A careleſſe, erronious, or ignorant entrance into a buſineſſe, diſorders the whole courſe of it, and, in concluſion , mars it ; of the ſame ſenſe is ;",
+          "headword_as_printed": "A l'enfourner on fait les pains cornus",
+          "headword_normalised": "A l'enfourner on fait les pains cornus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "A careleſſe, erronious, or ignorant entrance into a buſineſſe, diſorders the whole courſe of it, and, in concluſion , mars it ; of the ſame ſenſe is ;",
+          "cross_references": [],
+          "y_span": [
+            589,
+            635
+          ]
+        },
+        {
+          "raw_entry": "Qui mal enfourne tire les pains cornus ; Prov. He that begins unfeatly, ends ill-favouredly.",
+          "headword_as_printed": "Qui mal enfourne tire les pains cornus",
+          "headword_normalised": "Qui mal enfourne tire les pains cornus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornu",
+          "target_gloss": "He that begins unfeatly, ends ill-favouredly.",
+          "cross_references": [],
+          "y_span": [
+            632,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Cornuaille : as Cornoüaille.",
+          "headword_as_printed": "Cornuaille",
+          "headword_normalised": "Cornuaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cornoüaille.",
+          "cross_references": [
+            "Cornoüaille"
+          ],
+          "y_span": [
+            658,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Cornuchet. A little Cornet.",
+          "headword_as_printed": "Cornuchet",
+          "headword_normalised": "Cornuchet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Cornet.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Enter en cornuchet. Look Enter.",
+          "headword_as_printed": "Enter en cornuchet",
+          "headword_normalised": "Enter en cornuchet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cornuchet",
+          "target_gloss": "Look Enter.",
+          "cross_references": [
+            "Enter"
+          ],
+          "y_span": [
+            675,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Cornuë : f. A kind of bending Limbeck (like a Bagpipe) of glaſſe, varniſhed, and leaded within ; uſed for the extracting of oyles out of hard and dry things, as wood, metals, &c. alſo, as Maſarmat, a kind of Gurnet.",
+          "headword_as_printed": "Cornuë",
+          "headword_normalised": "Cornuë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of bending Limbeck (like a Bagpipe) of glaſſe, varniſhed, and leaded within ; uſed for the extracting of oyles out of hard and dry things, as wood, metals, &c. alſo, as Maſarmat, a kind of Gurnet.",
+          "cross_references": [
+            "Maſarmat"
+          ],
+          "y_span": [
+            685,
+            731
+          ]
+        },
+        {
+          "raw_entry": "Cornüette : f. The ſmall Pulſe called Axe-ſeed, Axewort, Axefitch, and Hatchetfitch ; alſo, horned wild Cummin.",
+          "headword_as_printed": "Cornüette",
+          "headword_normalised": "Cornüette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſmall Pulſe called Axe-ſeed, Axewort, Axefitch, and Hatchetfitch ; alſo, horned wild Cummin.",
+          "cross_references": [],
+          "y_span": [
+            729,
+            755
+          ]
+        },
+        {
+          "raw_entry": "Corolaire : m. A Corollary ; a ſurpluſage, overplus, addition to, vantage above meaſure ; alſo, a ſmall gift, or largeſſe beſtowed on the people at publick feaſts, and playes.",
+          "headword_as_printed": "Corolaire",
+          "headword_normalised": "Corolaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Corollary ; a ſurpluſage, overplus, addition to, vantage above meaſure ; alſo, a ſmall gift, or largeſſe beſtowed on the people at publick feaſts, and playes.",
+          "cross_references": [],
+          "y_span": [
+            755,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Coronal : m. ale : f. Coronal, Crown-like ; of, or belonging to a Crown.",
+          "headword_as_printed": "Coronal",
+          "headword_normalised": "Coronal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coronal, Crown-like ; of, or belonging to a Crown.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            809
+          ]
+        },
+        {
+          "raw_entry": "Artere coronale. Seek Artere.",
+          "headword_as_printed": "Artere coronale",
+          "headword_normalised": "Artere coronale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Coronal",
+          "target_gloss": "Seek Artere.",
+          "cross_references": [
+            "Artere"
+          ],
+          "y_span": [
+            806,
+            817
+          ]
+        },
+        {
+          "raw_entry": "Commiſſure coronale. The Coronal Suture, or ſeame, which compaſſes the forehead, or forepart of the skull, in form of a half circle.",
+          "headword_as_printed": "Commiſſure coronale",
+          "headword_normalised": "Commissure coronale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Coronal",
+          "target_gloss": "The Coronal Suture, or ſeame, which compaſſes the forehead, or forepart of the skull, in form of a half circle.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Os coronal. Seek Os.",
+          "headword_as_printed": "Os coronal",
+          "headword_normalised": "Os coronal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Coronal",
+          "target_gloss": "Seek Os.",
+          "cross_references": [
+            "Os"
+          ],
+          "y_span": [
+            842,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Veine coronale. A branch of the hollow vein,",
+          "headword_as_printed": "Veine coronale",
+          "headword_normalised": "Veine coronale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Coronal",
+          "target_gloss": "A branch of the hollow vein,",
+          "cross_references": [],
+          "y_span": [
+            849,
+            861
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "COR",
+      "printed_line_count": 84,
+      "leading_continuation_text": "ſo tearmed, becauſe it invirons the heart in form of a Crown; there is alſo another of that name, a branch of the Spleen vein; as Stomachique.",
+      "entries": [
+        {
+          "raw_entry": "Coronne: f. A Crown, or Garland, &c. See Couronne.",
+          "headword_as_printed": "Coronne",
+          "headword_normalised": "Coronne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Crown, or Garland, &c. See Couronne.",
+          "cross_references": [
+            "Couronne"
+          ],
+          "y_span": [
+            145,
+            162
+          ]
+        },
+        {
+          "raw_entry": "Corp: m. A blackiſh ſea-fiſh, whoſe head ſhineth almoſt like gold; ſome tearm it a Cabot.",
+          "headword_as_printed": "Corp",
+          "headword_normalised": "Corp",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A blackiſh ſea-fiſh, whoſe head ſhineth almoſt like gold; ſome tearm it a Cabot.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            189
+          ]
+        },
+        {
+          "raw_entry": "Corpaut. A pot. ¶ Barrag.",
+          "headword_as_printed": "Corpaut",
+          "headword_normalised": "Corpaut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pot. ¶ Barrag.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Corporail: m. The Corporal; the fine linnen wherein the Sacrament is put.",
+          "headword_as_printed": "Corporail",
+          "headword_normalised": "Corporail",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Corporal; the fine linnen wherein the Sacrament is put.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Corporalier: m. A pix, or box for the foreſaid linnen, or Sacrament.",
+          "headword_as_printed": "Corporalier",
+          "headword_normalised": "Corporalier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pix, or box for the foreſaid linnen, or Sacrament.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Corporance: f. Corporature; the quantity, faſhion, or conſtitution of the body.",
+          "headword_as_printed": "Corporance",
+          "headword_normalised": "Corporance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corporature; the quantity, faſhion, or conſtitution of the body.",
+          "cross_references": [],
+          "y_span": [
+            231,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Corporel: m. elle: f. Corporall, bodily, perſonal.",
+          "headword_as_printed": "Corporel",
+          "headword_normalised": "Corporel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. elle: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corporall, bodily, perſonal.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Veine corporelle: as Mediane.",
+          "headword_as_printed": "Veine corporelle",
+          "headword_normalised": "Veine corporelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corporel",
+          "target_gloss": "as Mediane.",
+          "cross_references": [
+            "Mediane"
+          ],
+          "y_span": [
+            267,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Corporellement. Corporally, bodily, perſonally, in perſon; without Attorney, or Deputy.",
+          "headword_as_printed": "Corporellement",
+          "headword_normalised": "Corporellement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corporally, bodily, perſonally, in perſon; without Attorney, or Deputy.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Corporence: f. as Corporance.",
+          "headword_as_printed": "Corporence",
+          "headword_normalised": "Corporence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Corporance.",
+          "cross_references": [
+            "Corporance"
+          ],
+          "y_span": [
+            293,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Corporu: m. uë: f. Corpulent, big-bodied, groſſe, fleſhy, well fed, of a great ſtature.",
+          "headword_as_printed": "Corporu",
+          "headword_normalised": "Corporu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corpulent, big-bodied, groſſe, fleſhy, well fed, of a great ſtature.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Corps: m. A body, a corps; the whole bulk, or ſubſtance of; alſo, a volume; alſo, a company, or corporation; alſo, as Vaiſſeau corpulent; alſo, (in cloth, or ſtuff) ſubſtance, tack, ſtuffineſſe.",
+          "headword_as_printed": "Corps",
+          "headword_normalised": "Corps",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A body, a corps; the whole bulk, or ſubſtance of; alſo, a volume; alſo, a company, or corporation; alſo, as Vaiſſeau corpulent; alſo, (in cloth, or ſtuff) ſubſtance, tack, ſtuffineſſe.",
+          "cross_references": [
+            "Vaiſſeau corpulent"
+          ],
+          "y_span": [
+            318,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Le corps d'un arbre. The ſtock, or body of a tree.",
+          "headword_as_printed": "Le corps d'un arbre",
+          "headword_normalised": "Le corps d'un arbre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "The ſtock, or body of a tree.",
+          "cross_references": [],
+          "y_span": [
+            361,
+            381
+          ]
+        },
+        {
+          "raw_entry": "Un corps de cuiraſſe. A Corſelet.",
+          "headword_as_printed": "Un corps de cuiraſſe",
+          "headword_normalised": "Un corps de cuirasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "A Corſelet.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            391
+          ]
+        },
+        {
+          "raw_entry": "Corps de garde. A Court of gard, in a Camp, or Fort.",
+          "headword_as_printed": "Corps de garde",
+          "headword_normalised": "Corps de garde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "A Court of gard, in a Camp, or Fort.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            452
+          ]
+        },
+        {
+          "raw_entry": "Un corps d'hoſtel. The body, or heart of a houſe; that part wherein the chief rooms, and lodgings, are contrived.",
+          "headword_as_printed": "Un corps d'hoſtel",
+          "headword_normalised": "Un corps d'hostel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "The body, or heart of a houſe; that part wherein the chief rooms, and lodgings, are contrived.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Le corps d'un navire. The hull of a ſhip.",
+          "headword_as_printed": "Le corps d'un navire",
+          "headword_normalised": "Le corps d'un navire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "The hull of a ſhip.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Femme de corps. A Villaineſſe, or woman of a ſervile condition.",
+          "headword_as_printed": "Femme de corps",
+          "headword_normalised": "Femme de corps",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "A Villaineſſe, or woman of a ſervile condition.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            494
+          ]
+        },
+        {
+          "raw_entry": "A corps perdu. Deſperately, furiouſly, head-long, without any care of his own ſafety.",
+          "headword_as_printed": "A corps perdu",
+          "headword_normalised": "A corps perdu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "Deſperately, furiouſly, head-long, without any care of his own ſafety.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Droguer le corps. To make an Apothecaries ſhop of his belly.",
+          "headword_as_printed": "Droguer le corps",
+          "headword_normalised": "Droguer le corps",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "To make an Apothecaries ſhop of his belly.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            512
+          ]
+        },
+        {
+          "raw_entry": "Excuſer aucun par ſon corps. To fight in another mans quarrel; to defend another mans innocency with the hazard of his own body.",
+          "headword_as_printed": "Excuſer aucun par ſon corps",
+          "headword_normalised": "Excuser aucun par son corps",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "To fight in another mans quarrel; to defend another mans innocency with the hazard of his own body.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Logez ſous noſtre corps, viz. under our roof, or covert; at our charge, or allowance.",
+          "headword_as_printed": "Logez ſous noſtre corps, viz.",
+          "headword_normalised": "Logez sous nostre corps, viz.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "under our roof, or covert; at our charge, or allowance.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Marcher en corps: as la Cour marche en corps. All the Officers of the Court go along together.",
+          "headword_as_printed": "Marcher en corps",
+          "headword_normalised": "Marcher en corps",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "as la Cour marche en corps. All the Officers of the Court go along together.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            572
+          ]
+        },
+        {
+          "raw_entry": "Mettre corps & coeur. To labour tooth and nail, to endeavour by all means poſſible.",
+          "headword_as_printed": "Mettre corps & coeur",
+          "headword_normalised": "Mettre corps & coeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "To labour tooth and nail, to endeavour by all means poſſible.",
+          "cross_references": [],
+          "y_span": [
+            567,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Pendre au corps. To arreſt; or, take priſoner.",
+          "headword_as_printed": "Pendre au corps",
+          "headword_normalised": "Pendre au corps",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "To arreſt; or, take priſoner.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            598
+          ]
+        },
+        {
+          "raw_entry": "Bon chaſteau garde, qui ſçait ſon corps garder; Prov. Look Chaſteau.",
+          "headword_as_printed": "Bon chaſteau garde, qui ſçait ſon corps garder",
+          "headword_normalised": "Bon chasteau garde, qui sçait son corps garder",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "Look Chaſteau.",
+          "cross_references": [
+            "Chaſteau"
+          ],
+          "y_span": [
+            596,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Homme endormi corps enſeveli; Prov. There is no difference between a dead, and a ſleepy body; or, as good be dead outright, as alive, and do nought.",
+          "headword_as_printed": "Homme endormi corps enſeveli",
+          "headword_normalised": "Homme endormi corps enseveli",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "There is no difference between a dead, and a ſleepy body; or, as good be dead outright, as alive, and do nought.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Quand les biens viennent les corps faillent; Prov. Moſt mens lives are neer ſpent, before they have got any thing to ſpend.",
+          "headword_as_printed": "Quand les biens viennent les corps faillent",
+          "headword_normalised": "Quand les biens viennent les corps faillent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corps",
+          "target_gloss": "Moſt mens lives are neer ſpent, before they have got any thing to ſpend.",
+          "cross_references": [],
+          "y_span": [
+            649,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Corpſet: m. A little body; alſo, a pair of bodies; or, a womans bodies.",
+          "headword_as_printed": "Corpſet",
+          "headword_normalised": "Corpset",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little body; alſo, a pair of bodies; or, a womans bodies.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Corpulence: f. Corpulency, groſſneſſe, fatneſſe, bigneſſe of body.",
+          "headword_as_printed": "Corpulence",
+          "headword_normalised": "Corpulence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corpulency, groſſneſſe, fatneſſe, bigneſſe of body.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Corpulent: m. ente: f. Corpulent, groſſe, big-bodied, quarry, fat.",
+          "headword_as_printed": "Corpulent",
+          "headword_normalised": "Corpulent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ente: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corpulent, groſſe, big-bodied, quarry, fat.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Vaiſſeau corpulent. The body, or the lower part of a Limbeck; that which contains the ſtuff which is to be diſtilled.",
+          "headword_as_printed": "Vaiſſeau corpulent",
+          "headword_normalised": "Vaisseau corpulent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corpulent",
+          "target_gloss": "The body, or the lower part of a Limbeck; that which contains the ſtuff which is to be diſtilled.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Corratage: m. Brokage; alſo, horſe-ſcoorſing; alſo, couſenage; or, as Courretage.",
+          "headword_as_printed": "Corratage",
+          "headword_normalised": "Corratage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brokage; alſo, horſe-ſcoorſing; alſo, couſenage; or, as Courretage.",
+          "cross_references": [
+            "Courretage"
+          ],
+          "y_span": [
+            753,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Corraterie: f. A broking; alſo, horſe-ſcoorſing; alſo, couſening.",
+          "headword_as_printed": "Corraterie",
+          "headword_normalised": "Corraterie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A broking; alſo, horſe-ſcoorſing; alſo, couſening.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Corratier: m. A Broker; alſo, a horſe-ſcoorſer.",
+          "headword_as_printed": "Corratier",
+          "headword_normalised": "Corratier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Broker; alſo, a horſe-ſcoorſer.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Corraye: f. as Courroye; A thong, or belt of leather.",
+          "headword_as_printed": "Corraye",
+          "headword_normalised": "Corraye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Courroye; A thong, or belt of leather.",
+          "cross_references": [
+            "Courroye"
+          ],
+          "y_span": [
+            805,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Correct: m. correcte: f. Correct, congruous, perfect; good, pure, neat.",
+          "headword_as_printed": "Correct",
+          "headword_normalised": "Correct",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. correcte: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Correct, congruous, perfect; good, pure, neat.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Correctement. Correctly, purely, neatly, with congruity, without fault.",
+          "headword_as_printed": "Correctement",
+          "headword_normalised": "Correctement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Correctly, purely, neatly, with congruity, without fault.",
+          "cross_references": [],
+          "y_span": [
+            839,
+            862
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "COR",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Correcteur: m. A reformer, corrector, controler, amender, fault-finder.",
+          "headword_as_printed": "Correcteur",
+          "headword_normalised": "Correcteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A reformer, corrector, controler, amender, fault-finder.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Correcteur des comptes. An Officer that examines, and controlls, or paſſes the accounts of the Receivers, under-Treaſurers, and others the like accountants of the Exchequer; (there are four of them belonging to the Chamber of Accounts.)",
+          "headword_as_printed": "Correcteur des comptes",
+          "headword_normalised": "Correcteur des comptes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Correcteur",
+          "target_gloss": "An Officer that examines, and controlls, or paſſes the accounts of the Receivers, under-Treaſurers, and others the like accountants of the Exchequer; (there are four of them belonging to the Chamber of Accounts.)",
+          "cross_references": [],
+          "y_span": [
+            128,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Correction: f. A correction, reformation, controlement.",
+          "headword_as_printed": "Correction",
+          "headword_normalised": "Correction",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A correction, reformation, controlement.",
+          "cross_references": [],
+          "y_span": [
+            178,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Corregiole: f. as Corrigiole.",
+          "headword_as_printed": "Corregiole",
+          "headword_normalised": "Corregiole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Corrigiole.",
+          "cross_references": [
+            "Corrigiole"
+          ],
+          "y_span": [
+            198,
+            210
+          ]
+        },
+        {
+          "raw_entry": "† Correlaire : m. An addition, advantage, ſurpluſage, overplus of meaſure; or, as Corolaire.",
+          "headword_as_printed": "Correlaire",
+          "headword_normalised": "Correlaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An addition, advantage, ſurpluſage, overplus of meaſure; or, as Corolaire.",
+          "cross_references": [
+            "Corolaire"
+          ],
+          "y_span": [
+            204,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Correlatif: m. ive : f. Correlative.",
+          "headword_as_printed": "Correlatif",
+          "headword_normalised": "Correlatif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ive : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Correlative.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Corrente. A ſtrait of the ſea, as that of Gibraltar, of Magellan, &c. where commonly it runs violently.",
+          "headword_as_printed": "Corrente",
+          "headword_normalised": "Corrente",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtrait of the ſea, as that of Gibraltar, of Magellan, &c. where commonly it runs violently.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Correſpondance: f. A correſpondency; a mutual agreement, or anſwer; a reſemblance, or equality of humours, affections, qualities, quantity.",
+          "headword_as_printed": "Correſpondance",
+          "headword_normalised": "Correspondance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A correſpondency; a mutual agreement, or anſwer; a reſemblance, or equality of humours, affections, qualities, quantity.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Correſpondant: m. A ſurety.",
+          "headword_as_printed": "Correſpondant",
+          "headword_normalised": "Correspondant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſurety.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            326
+          ]
+        },
+        {
+          "raw_entry": "Correſpondant: m. ante: f. Correſpondent, anſwerable, or according unto; equal, or agreeable with, in all points.",
+          "headword_as_printed": "Correſpondant",
+          "headword_normalised": "Correspondant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Correſpondent, anſwerable, or according unto; equal, or agreeable with, in all points.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Correſpondre. To correſpond, hold correſpondency with; be correſpondent unto; to accord, conſent, agree all together; to run one and the ſame courſe together; or to reſemble, anſwer, equal; to be like, anſwerable, or equal in all points.",
+          "headword_as_printed": "Correſpondre",
+          "headword_normalised": "Correspondre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To correſpond, hold correſpondency with; be correſpondent unto; to accord, conſent, agree all together; to run one and the ſame courſe together; or to reſemble, anſwer, equal; to be like, anſwerable, or equal in all points.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Corret : m. An agnail, or little corn upon a toe.",
+          "headword_as_printed": "Corret",
+          "headword_normalised": "Corret",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An agnail, or little corn upon a toe.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Corriaſſe: as Coriace.",
+          "headword_as_printed": "Corriaſſe",
+          "headword_normalised": "Corriasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Coriace.",
+          "cross_references": [
+            "Coriace"
+          ],
+          "y_span": [
+            405,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Corridor. A curtain, in fortification.",
+          "headword_as_printed": "Corridor",
+          "headword_normalised": "Corridor",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A curtain, in fortification.",
+          "cross_references": [],
+          "y_span": [
+            415,
+            436
+          ]
+        },
+        {
+          "raw_entry": "Corrigé : m. ée : f. Corrected, amended, reformed; improved; redreſſed, ſtraightned.",
+          "headword_as_printed": "Corrigé",
+          "headword_normalised": "Corrigé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corrected, amended, reformed; improved; redreſſed, ſtraightned.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Corriger. To correct, amend, reform, redreß, better ſtraighten.",
+          "headword_as_printed": "Corriger",
+          "headword_normalised": "Corriger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To correct, amend, reform, redreß, better ſtraighten.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Corrigiole : f. Male Knot-graß, Swines-graß, Birds-tongue.",
+          "headword_as_printed": "Corrigiole",
+          "headword_normalised": "Corrigiole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Male Knot-graß, Swines-graß, Birds-tongue.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Corrion: m. A latchet, ſtrap; little thong, or belt of leather.",
+          "headword_as_printed": "Corrion",
+          "headword_normalised": "Corrion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A latchet, ſtrap; little thong, or belt of leather.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Corroboré : m. ée : f. Corroborated, ſtrengthened, fortified, confirmed.",
+          "headword_as_printed": "Corroboré",
+          "headword_normalised": "Corroboré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corroborated, ſtrengthened, fortified, confirmed.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            512
+          ]
+        },
+        {
+          "raw_entry": "Corroborer. To corroborate, ſtrengthen, fortifie, confirm.",
+          "headword_as_printed": "Corroborer",
+          "headword_normalised": "Corroborer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To corroborate, ſtrengthen, fortifie, confirm.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Corrodé : m. ée : f. Gnawn, worn, or fretted away, about the ſides.",
+          "headword_as_printed": "Corrodé",
+          "headword_normalised": "Corrodé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gnawn, worn, or fretted away, about the ſides.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            549
+          ]
+        },
+        {
+          "raw_entry": "Corroder. To gnaw, bite; wear, or fret away, about the ſides, or edges.",
+          "headword_as_printed": "Corroder",
+          "headword_normalised": "Corroder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To gnaw, bite; wear, or fret away, about the ſides, or edges.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Corrompable : com. Corrumpable, corruptible, pervertible, deprivable.",
+          "headword_as_printed": "Corrompable",
+          "headword_normalised": "Corrompable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corrumpable, corruptible, pervertible, deprivable.",
+          "cross_references": [],
+          "y_span": [
+            561,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Corrompereſſe: f. A corruptreß, a woman that mars others.",
+          "headword_as_printed": "Corrompereſſe",
+          "headword_normalised": "Corromperesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A corruptreß, a woman that mars others.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Corrompeur : m. A corrupter, depraver, defiler, miſleader, perverter.",
+          "headword_as_printed": "Corrompeur",
+          "headword_normalised": "Corrompeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A corrupter, depraver, defiler, miſleader, perverter.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Corrompeur de filles. A deflowrer of maids, a filthy leacher.",
+          "headword_as_printed": "Corrompeur de filles",
+          "headword_normalised": "Corrompeur de filles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corrompeur",
+          "target_gloss": "A deflowrer of maids, a filthy leacher.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            635
+          ]
+        },
+        {
+          "raw_entry": "Corrompeuſe : f. She that mars, or miſleads others.",
+          "headword_as_printed": "Corrompeuſe",
+          "headword_normalised": "Corrompeuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "She that mars, or miſleads others.",
+          "cross_references": [],
+          "y_span": [
+            632,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Corrompre. To corrupt, rot, putrifie, taint, mar, ſpill, ſpoyle; deprave, infect, viciate; invert, pervert, miſlead; alſo, to bribe, ſuborn, or win by gifts.",
+          "headword_as_printed": "Corrompre",
+          "headword_normalised": "Corrompre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To corrupt, rot, putrifie, taint, mar, ſpill, ſpoyle; deprave, infect, viciate; invert, pervert, miſlead; alſo, to bribe, ſuborn, or win by gifts.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Corrompu : m. A diſſolute youth, unthrifty pack, riotous yonker, looſe mate, notable wag, terrible wencher.",
+          "headword_as_printed": "Corrompu",
+          "headword_normalised": "Corrompu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A diſſolute youth, unthrifty pack, riotous yonker, looſe mate, notable wag, terrible wencher.",
+          "cross_references": [],
+          "y_span": [
+            684,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Corrompu : m. uë : f. Corrupted, tainted, putrified; marred, ſpoyled; infected, viciated; miſled, perverted; alſo, bribed; won, ſeduced, or ſuborned by bribes.",
+          "headword_as_printed": "Corrompu",
+          "headword_normalised": "Corrompu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corrupted, tainted, putrified; marred, ſpoyled; infected, viciated; miſled, perverted; alſo, bribed; won, ſeduced, or ſuborned by bribes.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Corrompu comme la feſſe d'un Poſtillon. Look Poſtillon.",
+          "headword_as_printed": "Corrompu comme la feſſe d'un Poſtillon",
+          "headword_normalised": "Corrompu comme la fesse d'un Postillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Corrompu",
+          "target_gloss": "Look Poſtillon.",
+          "cross_references": [
+            "Poſtillon"
+          ],
+          "y_span": [
+            746,
+            764
+          ]
+        },
+        {
+          "raw_entry": "† Corrompure : f. A corrupting, or corruption; alſo, waſte, loß, or ſpoyle, by corruption.",
+          "headword_as_printed": "Corrompure",
+          "headword_normalised": "Corrompure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A corrupting, or corruption; alſo, waſte, loß, or ſpoyle, by corruption.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            790
+          ]
+        },
+        {
+          "raw_entry": "Corroſé : m. ée : f. Corroded, fretted, bitten, gnawn, worn, or waſted about, or on the edges, or ſides.",
+          "headword_as_printed": "Corroſé",
+          "headword_normalised": "Corrosé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corroded, fretted, bitten, gnawn, worn, or waſted about, or on the edges, or ſides.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            817
+          ]
+        },
+        {
+          "raw_entry": "Corroſif: m. ive : f. Corroſive; biting, gnawing, or fretting away (on the edges, or ſides.)",
+          "headword_as_printed": "Corroſif",
+          "headword_normalised": "Corrosif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ive : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corroſive; biting, gnawing, or fretting away (on the edges, or ſides.)",
+          "cross_references": [],
+          "y_span": [
+            813,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Corroſion : f. A corroſion; a fretting, gnawing, or biting away (on the edges, or ſides.)",
+          "headword_as_printed": "Corroſion",
+          "headword_normalised": "Corrosion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A corroſion; a fretting, gnawing, or biting away (on the edges, or ſides.)",
+          "cross_references": [],
+          "y_span": [
+            831,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Corroſivité : f. as Corroſion; or corroſiveneß.",
+          "headword_as_printed": "Corroſivité",
+          "headword_normalised": "Corrosivité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Corroſion; or corroſiveneß.",
+          "cross_references": [
+            "Corroſion"
+          ],
+          "y_span": [
+            848,
+            861
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Veine coronale",
+      "headword_normalised": "Veine coronale",
+      "merged_raw_entry": "Veine coronale. A branch of the hollow vein, ſo tearmed, becauſe it invirons the heart in form of a Crown; there is alſo another of that name, a branch of the Spleen vein; as Stomachique.",
+      "merged_target_gloss": "A branch of the hollow vein, ſo tearmed, becauſe it invirons the heart in form of a Crown; there is alſo another of that name, a branch of the Spleen vein; as Stomachique."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n162/mode/1up",
+    "width": 6201,
+    "height": 10256,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 424,
+      "x_div1": 2060,
+      "x_div2": 3708,
+      "x_right": 5348,
+      "y_frame_top": 824,
+      "y_header_bot": 1088,
+      "y_frame_bot": 8896
+    },
+    "vision_col_lines": [
+      85,
+      84,
+      83
+    ]
+  }
+}

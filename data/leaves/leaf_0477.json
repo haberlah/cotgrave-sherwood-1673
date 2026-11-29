@@ -1,0 +1,1857 @@
+{
+  "leaf_num": 477,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PRE",
+    "PRE",
+    "PRE"
+  ],
+  "signature": null,
+  "catchword": "&",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PRE",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Les procez par eſcrit receus en la Cour ne ſe preſcrivent point. May at any time be revived, are never out of date, or outworn.",
+          "headword_as_printed": "Les procez par eſcrit receus en la Cour ne ſe preſcrivent point.",
+          "headword_normalised": "Les procez par escrit receus en la Cour ne se prescrivent point.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſcrire",
+          "target_gloss": "May at any time be revived, are never out of date, or outworn.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Preſeance : f. Precedence, or precedency ; a firſt, or former place, rank, ſeat ; a ſetting, or going, before others.",
+          "headword_as_printed": "Preſeance",
+          "headword_normalised": "Preseance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Precedence, or precedency ; a firſt, or former place, rank, ſeat ; a ſetting, or going, before others.",
+          "cross_references": [],
+          "y_span": [
+            151,
+            180
+          ]
+        },
+        {
+          "raw_entry": "Preſence : f. Preſence ; the aſpect, ſight, or countenance.",
+          "headword_as_printed": "Preſence",
+          "headword_normalised": "Presence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſence ; the aſpect, ſight, or countenance.",
+          "cross_references": [],
+          "y_span": [
+            177,
+            196
+          ]
+        },
+        {
+          "raw_entry": "En la preſence de. Before, before the face, or eyes ; in the very eye of ; he himſelf, &c. being by.",
+          "headword_as_printed": "En la preſence de.",
+          "headword_normalised": "En la presence de.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſence",
+          "target_gloss": "Before, before the face, or eyes ; in the very eye of ; he himſelf, &c. being by.",
+          "cross_references": [],
+          "y_span": [
+            196,
+            225
+          ]
+        },
+        {
+          "raw_entry": "Droict de preſence. Look under Droict.",
+          "headword_as_printed": "Droict de preſence.",
+          "headword_normalised": "Droict de presence.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſence",
+          "target_gloss": "Look under Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            222,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Preſent : m. A preſent, gift, offer.",
+          "headword_as_printed": "Preſent",
+          "headword_normalised": "Present",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſent, gift, offer.",
+          "cross_references": [],
+          "y_span": [
+            231,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Preſent : m. ente : f. Preſent ; ready in ſight, in view ; at hand, hard by ; in preſence, in his own perſon.",
+          "headword_as_printed": "Preſent",
+          "headword_normalised": "Present",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ente : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſent ; ready in ſight, in view ; at hand, hard by ; in preſence, in his own perſon.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            269
+          ]
+        },
+        {
+          "raw_entry": "'A tous preſens, & à venir. To all that are and ſhall be ; to all alive and like to be.",
+          "headword_as_printed": "'A tous preſens, & à venir.",
+          "headword_normalised": "'A tous presens, & à venir.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſent",
+          "target_gloss": "To all that are and ſhall be ; to all alive and like to be.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Par ces preſentes. By theſe preſents, or preſent letters ; Par la preſente. By the inſtant.",
+          "headword_as_printed": "Par ces preſentes.",
+          "headword_normalised": "Par ces presentes.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſent",
+          "target_gloss": "By theſe preſents, or preſent letters ; Par la preſente. By the inſtant.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Par le preſent. Now, for this time, at this ſeaſon.",
+          "headword_as_printed": "Par le preſent.",
+          "headword_normalised": "Par le present.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſent",
+          "target_gloss": "Now, for this time, at this ſeaſon.",
+          "cross_references": [],
+          "y_span": [
+            303,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Preſentation : f. A preſentation, a preſenting, ſhewing, repreſenting, ſetting forth.",
+          "headword_as_printed": "Preſentation",
+          "headword_normalised": "Presentation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſentation, a preſenting, ſhewing, repreſenting, ſetting forth.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Les preſentations. The introductions, or inrollments of bills, or of acts in a Court before pleading.",
+          "headword_as_printed": "Les preſentations.",
+          "headword_normalised": "Les presentations.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſentation",
+          "target_gloss": "The introductions, or inrollments of bills, or of acts in a Court before pleading.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            377
+          ]
+        },
+        {
+          "raw_entry": "La preſentation noſtre Dame. A holy day kept by the Church of Rome on the 21 of November.",
+          "headword_as_printed": "La preſentation noſtre Dame.",
+          "headword_normalised": "La presentation nostre Dame.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſentation",
+          "target_gloss": "A holy day kept by the Church of Rome on the 21 of November.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Preſenté : m. ée : f. Preſented, repreſented ; ſhewed, offered unto view ; alſo, offered.",
+          "headword_as_printed": "Preſenté",
+          "headword_normalised": "Presenté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſented, repreſented ; ſhewed, offered unto view ; alſo, offered.",
+          "cross_references": [],
+          "y_span": [
+            402,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Preſentement. Preſently, quickly, anon, at an inſtant, at hand, readily, ſpeedily, ſuddenly.",
+          "headword_as_printed": "Preſentement",
+          "headword_normalised": "Presentement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſently, quickly, anon, at an inſtant, at hand, readily, ſpeedily, ſuddenly.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Preſenter. To preſent ; repreſent ; ſhew, bring into preſence, offer unto view ; alſo, to offer.",
+          "headword_as_printed": "Preſenter",
+          "headword_normalised": "Presenter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To preſent ; repreſent ; ſhew, bring into preſence, offer unto view ; alſo, to offer.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Il craint ce coup de telle façon qu'il ne s'y preſente pas. He never offers to ſtop it, or make a ſtroke at it.",
+          "headword_as_printed": "Il craint ce coup de telle façon qu'il ne s'y preſente pas.",
+          "headword_normalised": "Il craint ce coup de telle façon qu'il ne s'y presente pas.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſenter",
+          "target_gloss": "He never offers to ſtop it, or make a ſtroke at it.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            484
+          ]
+        },
+        {
+          "raw_entry": "Preſentiment : m. A providence, or fore-feeling ; a perceiving or underſtanding of a thing beforehand.",
+          "headword_as_printed": "Preſentiment",
+          "headword_normalised": "Presentiment",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A providence, or fore-feeling ; a perceiving or underſtanding of a thing beforehand.",
+          "cross_references": [],
+          "y_span": [
+            481,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Preſervatif : m. A preſervative, defenſive ; counterpoiſon, antidote.",
+          "headword_as_printed": "Preſervatif",
+          "headword_normalised": "Preservatif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſervative, defenſive ; counterpoiſon, antidote.",
+          "cross_references": [],
+          "y_span": [
+            508,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Preſervatif : m. iue : f. Preſervative, preſerving.",
+          "headword_as_printed": "Preſervatif",
+          "headword_normalised": "Preservatif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſervative, preſerving.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            546
+          ]
+        },
+        {
+          "raw_entry": "Preſervé : m. ée : f. Preſerved, kept, ſaved, ſhielded, defended.",
+          "headword_as_printed": "Preſervé",
+          "headword_normalised": "Preservé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſerved, kept, ſaved, ſhielded, defended.",
+          "cross_references": [],
+          "y_span": [
+            543,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Preſerver. To preſerve, ſave, keep ; defend, ſhield.",
+          "headword_as_printed": "Preſerver",
+          "headword_normalised": "Preserver",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To preſerve, ſave, keep ; defend, ſhield.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Preſidence : f. A Preſidency ; the place, or office of a Preſident.",
+          "headword_as_printed": "Preſidence",
+          "headword_normalised": "Presidence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Preſidency ; the place, or office of a Preſident.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Preſident : m. A Preſident ; a Judge in a Court of Parliament, or high Court.",
+          "headword_as_printed": "Preſident",
+          "headword_normalised": "President",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Preſident ; a Judge in a Court of Parliament, or high Court.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            618
+          ]
+        },
+        {
+          "raw_entry": "Le premier Preſident. The Lord Chief Juſtice of one of thoſe Courts.",
+          "headword_as_printed": "Le premier Preſident.",
+          "headword_normalised": "Le premier President.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſident",
+          "target_gloss": "The Lord Chief Juſtice of one of thoſe Courts.",
+          "cross_references": [],
+          "y_span": [
+            614,
+            636
+          ]
+        },
+        {
+          "raw_entry": "Preſider. To preſide, govern, rule, ſway, command over, ſit in judgment on.",
+          "headword_as_printed": "Preſider",
+          "headword_normalised": "Presider",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To preſide, govern, rule, ſway, command over, ſit in judgment on.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Preſidial : m. ale : f. Preſidial ; belonging to a Preſident, or to a Preſidial Court.",
+          "headword_as_printed": "Preſidial",
+          "headword_normalised": "Presidial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſidial ; belonging to a Preſident, or to a Preſidial Court.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            670
+          ]
+        },
+        {
+          "raw_entry": "Sieges preſidiaux. Seats or Courts of Juſtice (eſtabliſhed about the year 1551. in divers good Towns of France) wherein civil cauſes (not exceeding 250 l. Tour. in mony, or 10 l. Tour. in rent) are heard and adjudged, Soveraignly, and without appeals, or by proviſion notwithſtanding appeals.",
+          "headword_as_printed": "Sieges preſidiaux.",
+          "headword_normalised": "Sieges presidiaux.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſidial",
+          "target_gloss": "Seats or Courts of Juſtice (eſtabliſhed about the year 1551. in divers good Towns of France) wherein civil cauſes (not exceeding 250 l. Tour. in mony, or 10 l. Tour. in rent) are heard and adjudged, Soveraignly, and without appeals, or by proviſion notwithſtanding appeals.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            734
+          ]
+        },
+        {
+          "raw_entry": "Preſidialement. Preſidially ; within preſidial juriſdiction, or compaſs.",
+          "headword_as_printed": "Preſidialement",
+          "headword_normalised": "Presidialement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſidially ; within preſidial juriſdiction, or compaſs.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Preſidialité : f. The Juriſdiction of a Preſidial Court.",
+          "headword_as_printed": "Preſidialité",
+          "headword_normalised": "Presidialité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Juriſdiction of a Preſidial Court.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Preſidiaux : m. The Officers of a Preſidial Seat, or Court.",
+          "headword_as_printed": "Preſidiaux",
+          "headword_normalised": "Presidiaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Officers of a Preſidial Seat, or Court.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            787
+          ]
+        },
+        {
+          "raw_entry": "Preſignifié : m. ée : f. Fore-ſhewed, foretold, ſignified beforehand.",
+          "headword_as_printed": "Preſignifié",
+          "headword_normalised": "Presignifié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fore-ſhewed, foretold, ſignified beforehand.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Preſle, as Prele.",
+          "headword_as_printed": "Preſle",
+          "headword_normalised": "Presle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Prele.",
+          "cross_references": [
+            "Prele"
+          ],
+          "y_span": [
+            803,
+            814
+          ]
+        },
+        {
+          "raw_entry": "† Preſme : m. A near, or next Kinſman by Father and Mother, or in a direct line.",
+          "headword_as_printed": "Preſme",
+          "headword_normalised": "Presme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A near, or next Kinſman by Father and Mother, or in a direct line.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Preſme d'Eſmeraude. A baſe, or courſe Emerauld ; whereof there be divers kinds : ſome tranſparent, as the green Jaſper ; others of a thick, or troubled mallow colour.",
+          "headword_as_printed": "Preſme d'Eſmeraude",
+          "headword_normalised": "Presme d'Esmeraude",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſme",
+          "target_gloss": "A baſe, or courſe Emerauld ; whereof there be divers kinds : ſome tranſparent, as the green Jaſper ; others of a thick, or troubled mallow colour.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Preſmeſſe : f. Near kindred, the being next of kin, or the priviledge of recovery, or diſingaging of land, due unto the next Kinſman.",
+          "headword_as_printed": "Preſmeſſe",
+          "headword_normalised": "Presmesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Near kindred, the being next of kin, or the priviledge of recovery, or diſingaging of land, due unto the next Kinſman.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            896
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PRE",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Preſomptif : m. iue : f. Likely, conjectural ; alſo, preſumptuous.",
+          "headword_as_printed": "Preſomptif",
+          "headword_normalised": "Presomptif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Likely, conjectural ; alſo, preſumptuous.",
+          "cross_references": [],
+          "y_span": [
+            122,
+            142
+          ]
+        },
+        {
+          "raw_entry": "Preſomption : f. Preſumption, ſaucineſs, malapertneſs, over-boldneſs ; alſo, a preſumption, ſuſpicion, gueſs, conjecture, fore-conceit.",
+          "headword_as_printed": "Preſomption",
+          "headword_normalised": "Presomption",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſumption, ſaucineſs, malapertneſs, over-boldneſs ; alſo, a preſumption, ſuſpicion, gueſs, conjecture, fore-conceit.",
+          "cross_references": [],
+          "y_span": [
+            139,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Preſomptions de droict. Preſumptions of right; or (as the Latine) præjudicia juris.",
+          "headword_as_printed": "Preſomptions de droict.",
+          "headword_normalised": "Presomptions de droict.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſomption",
+          "target_gloss": "Preſumptions of right; or (as the Latine) præjudicia juris.",
+          "cross_references": [],
+          "y_span": [
+            166,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Preſomptuëux : m. euſe : f. Preſumptuous, preſuming ; ſaucy, malapert, over-bold.",
+          "headword_as_printed": "Preſomptuëux",
+          "headword_normalised": "Presomptuëux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſumptuous, preſuming ; ſaucy, malapert, over-bold.",
+          "cross_references": [],
+          "y_span": [
+            184,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Preſ-prenant. Crediteur pr. An hard or ſtrict Creditor ; one that will be ſatisfied to the utmoſt.",
+          "headword_as_printed": "Preſ-prenant",
+          "headword_normalised": "Pres-prenant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crediteur pr. An hard or ſtrict Creditor ; one that will be ſatisfied to the utmoſt.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Preſque. Well nigh, well near, almoſt, in a manner ; (and with a Negative) ſcarce, hardly.",
+          "headword_as_printed": "Preſque",
+          "headword_normalised": "Presque",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Well nigh, well near, almoſt, in a manner ; (and with a Negative) ſcarce, hardly.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Preſſant : m. ante : f. Preſſing, inforcing, earneſt, urgent ; importunate, unmannerly, unreaſonable.",
+          "headword_as_printed": "Preſſant",
+          "headword_normalised": "Pressant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſſing, inforcing, earneſt, urgent ; importunate, unmannerly, unreaſonable.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Preſſe : f. A preaſe, throng, or crowd of people ; alſo, a Preſs to Print, or preſs things in ; alſo, a kind of greeniſh, and hard Peach, that's long in ripening, and whoſe pulp (in ſome places of a ruddy colour,) cleaves hard unto the ſtone.",
+          "headword_as_printed": "Preſſe",
+          "headword_normalised": "Presse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preaſe, throng, or crowd of people ; alſo, a Preſs to Print, or preſs things in ; alſo, a kind of greeniſh, and hard Peach, that's long in ripening, and whoſe pulp (in ſome places of a ruddy colour,) cleaves hard unto the ſtone.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Vin de grain eſt plus doux que n'eſt pas vin de preſſe ; Prov. Willing duties are more gracious then ſuch as be extorted.",
+          "headword_as_printed": "Vin de grain eſt plus doux que n'eſt pas vin de preſſe",
+          "headword_normalised": "Vin de grain est plus doux que n'est pas vin de presse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſe",
+          "target_gloss": "Willing duties are more gracious then ſuch as be extorted.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Preſſé : m. ée : f. Preſſed, ſqeezed, crowded, thruſt hard, or cloſe together ; ſtrained, urged, inforced, conſtrained ; importuned, hard laid to.",
+          "headword_as_printed": "Preſſé",
+          "headword_normalised": "Pressé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſſed, ſqeezed, crowded, thruſt hard, or cloſe together ; ſtrained, urged, inforced, conſtrained ; importuned, hard laid to.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Preſſé de ſon honneur. That muſt untruſs, that muſt immediately go to it.",
+          "headword_as_printed": "Preſſé de ſon honneur.",
+          "headword_normalised": "Pressé de son honneur.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſé",
+          "target_gloss": "That muſt untruſs, that muſt immediately go to it.",
+          "cross_references": [],
+          "y_span": [
+            382,
+            403
+          ]
+        },
+        {
+          "raw_entry": "C'eſt trop preſſé. That is too great extremity.",
+          "headword_as_printed": "C'eſt trop preſſé.",
+          "headword_normalised": "C'est trop pressé.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſé",
+          "target_gloss": "That is too great extremity.",
+          "cross_references": [],
+          "y_span": [
+            400,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Preſſeance : f. Precedence, or precedency.",
+          "headword_as_printed": "Preſſeance",
+          "headword_normalised": "Presseance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Precedence, or precedency.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Preſſement : m. A preſſing ; ſqueezing, thruſting cloſe together ; a ſtraining, urging, inforcing ; an importuning.",
+          "headword_as_printed": "Preſſement",
+          "headword_normalised": "Pressement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſſing ; ſqueezing, thruſting cloſe together ; a ſtraining, urging, inforcing ; an importuning.",
+          "cross_references": [],
+          "y_span": [
+            428,
+            457
+          ]
+        },
+        {
+          "raw_entry": "Preſſer. To preſs, to ſtrain, ſqueeze, crowd, or thruſt hard together ; alſo, to urge, inforce, conſtrain ; be inſtant upon, or earneſt with ; to importune, lay hard unto ; lie heavy on.",
+          "headword_as_printed": "Preſſer",
+          "headword_normalised": "Presser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To preſs, to ſtrain, ſqueeze, crowd, or thruſt hard together ; alſo, to urge, inforce, conſtrain ; be inſtant upon, or earneſt with ; to importune, lay hard unto ; lie heavy on.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Preſſer de quelque choſe. To accuſe, appeal, or appeach of, to charge home with.",
+          "headword_as_printed": "Preſſer de quelque choſe.",
+          "headword_normalised": "Presser de quelque chose.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſer",
+          "target_gloss": "To accuſe, appeal, or appeach of, to charge home with.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            509
+          ]
+        },
+        {
+          "raw_entry": "Trop preſſer fait le cheval reſtif ; Prov. Too much urging makes men deſperate, or froward ; extream importuning makes mens friends their enemies.",
+          "headword_as_printed": "Trop preſſer fait le cheval reſtif",
+          "headword_normalised": "Trop presser fait le cheval restif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſer",
+          "target_gloss": "Too much urging makes men deſperate, or froward ; extream importuning makes mens friends their enemies.",
+          "cross_references": [],
+          "y_span": [
+            508,
+            544
+          ]
+        },
+        {
+          "raw_entry": "Par trop preſſer l'anguille on la perd ; Pro. Seek Anguille.",
+          "headword_as_printed": "Par trop preſſer l'anguille on la perd",
+          "headword_normalised": "Par trop presser l'anguille on la perd",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Pro.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſer",
+          "target_gloss": "Seek Anguille.",
+          "cross_references": [
+            "Anguille"
+          ],
+          "y_span": [
+            541,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Preſſier : m. The tree that bears the Peach, called Preſſe.",
+          "headword_as_printed": "Preſſier",
+          "headword_normalised": "Pressier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The tree that bears the Peach, called Preſſe.",
+          "cross_references": [
+            "Preſſe"
+          ],
+          "y_span": [
+            560,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Preſſif : m. iue : f. Preſſive ; or, as Preſſant.",
+          "headword_as_printed": "Preſſif",
+          "headword_normalised": "Pressif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſſive ; or, as Preſſant.",
+          "cross_references": [
+            "Preſſant"
+          ],
+          "y_span": [
+            579,
+            598
+          ]
+        },
+        {
+          "raw_entry": "Preſſis : m. Culliſes, or ſtrained meats.",
+          "headword_as_printed": "Preſſis",
+          "headword_normalised": "Pressis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Culliſes, or ſtrained meats.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Preſſoir : m. A preſs, or preſſor, (wherewith the juyce of things is out-ſqueezed ;) alſo , the great and double ventricle made by Dura mater in the hinder part of the head.",
+          "headword_as_printed": "Preſſoir",
+          "headword_normalised": "Pressoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſs, or preſſor, (wherewith the juyce of things is out-ſqueezed ;) alſo , the great and double ventricle made by Dura mater in the hinder part of the head.",
+          "cross_references": [],
+          "y_span": [
+            605,
+            643
+          ]
+        },
+        {
+          "raw_entry": "De l'arbre d'un preſſoir le manche d'un cernier ; Prov. (Like our) from a Mill-poſt, to a pudding-prick.",
+          "headword_as_printed": "De l'arbre d'un preſſoir le manche d'un cernier",
+          "headword_normalised": "De l'arbre d'un pressoir le manche d'un cernier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſoir",
+          "target_gloss": "(Like our) from a Mill-poſt, to a pudding-prick.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Preſſoirage : m. A preſſing ; alſo , preſs-wine, or wine that is by preſſing wrung out of the grapes, already well drained by that which hath diſtilled from them ; and therefore cut all together before ſuch preſſing, thereby to get from them the reſt of their moiſture.",
+          "headword_as_printed": "Preſſoirage",
+          "headword_normalised": "Pressoirage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſſing ; alſo , preſs-wine, or wine that is by preſſing wrung out of the grapes, already well drained by that which hath diſtilled from them ; and therefore cut all together before ſuch preſſing, thereby to get from them the reſt of their moiſture.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            735
+          ]
+        },
+        {
+          "raw_entry": "† Preſſoiré : m. ée : f. Preſſed, wrung, ſtrained, ſqueezed out.",
+          "headword_as_printed": "Preſſoiré",
+          "headword_normalised": "Pressoiré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſſed, wrung, ſtrained, ſqueezed out.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            743
+          ]
+        },
+        {
+          "raw_entry": "† Preſſoirée : f. A preſſing, ſtraining, ſqueezing out ; or the liquor ſo preſſed.",
+          "headword_as_printed": "Preſſoirée",
+          "headword_normalised": "Pressoirée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſſing, ſtraining, ſqueezing out ; or the liquor ſo preſſed.",
+          "cross_references": [],
+          "y_span": [
+            740,
+            761
+          ]
+        },
+        {
+          "raw_entry": "† Preſſoirer. To preſs, wring, ſtrain, extort, or ſqueeze out juyce or liquor.",
+          "headword_as_printed": "Preſſoirer",
+          "headword_normalised": "Pressoirer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To preſs, wring, ſtrain, extort, or ſqueeze out juyce or liquor.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            779
+          ]
+        },
+        {
+          "raw_entry": "† Preſſoireur : m. A preſſor, ſtrainer, ſqueezer of juyce, or liquor out of things.",
+          "headword_as_printed": "Preſſoireur",
+          "headword_normalised": "Pressoireur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſſor, ſtrainer, ſqueezer of juyce, or liquor out of things.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            804
+          ]
+        },
+        {
+          "raw_entry": "† Preſſoirier : m. as Preſſoireur.",
+          "headword_as_printed": "Preſſoirier",
+          "headword_normalised": "Pressoirier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſſoireur.",
+          "cross_references": [
+            "Preſſoireur"
+          ],
+          "y_span": [
+            802,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Preſſoüoir : m. as Preſſoir. Alſo, a kind of frame, wherewith in France, they try draught horſes before they buy them.",
+          "headword_as_printed": "Preſſoüoir",
+          "headword_normalised": "Pressoüoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſſoir. Alſo, a kind of frame, wherewith in France, they try draught horſes before they buy them.",
+          "cross_references": [
+            "Preſſoir"
+          ],
+          "y_span": [
+            813,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Preſſurage : m. as Preſſoirage ; alſo, the fee that's due to the owner, or given for the uſe, of a common wine-preſs.",
+          "headword_as_printed": "Preſſurage",
+          "headword_normalised": "Pressurage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſſoirage ; alſo, the fee that's due to the owner, or given for the uſe, of a common wine-preſs.",
+          "cross_references": [
+            "Preſſoirage"
+          ],
+          "y_span": [
+            838,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Preſſure : f. as Preſure ; alſo, a preſſure, preſſing, thruſting, or twindging in of.",
+          "headword_as_printed": "Preſſure",
+          "headword_normalised": "Pressure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſure ; alſo, a preſſure, preſſing, thruſting, or twindging in of.",
+          "cross_references": [
+            "Preſure"
+          ],
+          "y_span": [
+            867,
+            887
+          ]
+        },
+        {
+          "raw_entry": "Preſſuré : m. ée : f. as Preſſoiré ; alſo, milked.",
+          "headword_as_printed": "Preſſuré",
+          "headword_normalised": "Pressuré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſſoiré ; alſo, milked.",
+          "cross_references": [
+            "Preſſoiré"
+          ],
+          "y_span": [
+            884,
+            894
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "PRE",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Preſſurer, as Preſſoirer ; alſo, to milk a Cow, &c.",
+          "headword_as_printed": "Preſſurer",
+          "headword_normalised": "Pressurer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſſoirer ; alſo, to milk a Cow, &c.",
+          "cross_references": [
+            "Preſſoirer"
+          ],
+          "y_span": [
+            131,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Preſſurier : m. A preſſer, or preſs-man ; one that works at a Wine-preſs.",
+          "headword_as_printed": "Preſſurier",
+          "headword_normalised": "Pressurier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A preſſer, or preſs-man ; one that works at a Wine-preſs.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Viſage de preſſurier. A drunken, crimſon, or high-coloured face.",
+          "headword_as_printed": "Viſage de preſſurier",
+          "headword_normalised": "Visage de pressurier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſſurier",
+          "target_gloss": "A drunken, crimſon, or high-coloured face.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            177
+          ]
+        },
+        {
+          "raw_entry": "Preſt : m. A loan, or lending of mony.",
+          "headword_as_printed": "Preſt",
+          "headword_normalised": "Prest",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A loan, or lending of mony.",
+          "cross_references": [],
+          "y_span": [
+            173,
+            187
+          ]
+        },
+        {
+          "raw_entry": "Preſt : m. eſte : f. Preſt, ready, full-dight, furniſhed, prepared, provided ; prompt , near at hand ; quick, nimble, fleet, wight.",
+          "headword_as_printed": "Preſt",
+          "headword_normalised": "Prest",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. eſte : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſt, ready, full-dight, furniſhed, prepared, provided ; prompt , near at hand ; quick, nimble, fleet, wight.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            215
+          ]
+        },
+        {
+          "raw_entry": "Preſt comme un chandelier. At hand quoth pickpurſe.",
+          "headword_as_printed": "Preſt comme un chandelier",
+          "headword_normalised": "Prest comme un chandelier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſt",
+          "target_gloss": "At hand quoth pickpurſe.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Il n'eſt pas preſt de ſortir, Iuſques. (Threatningly) he is not like to come out, until.",
+          "headword_as_printed": "Il n'eſt pas preſt de ſortir, Iuſques",
+          "headword_normalised": "Il n'est pas prest de sortir, Iusques",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſt",
+          "target_gloss": "(Threatningly) he is not like to come out, until.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Tel eſt houſé qui n'eſt pas preſt ; Prov. Some though they booted are , unready are. Look Houſé.",
+          "headword_as_printed": "Tel eſt houſé qui n'eſt pas preſt",
+          "headword_normalised": "Tel est housé qui n'est pas prest",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſt",
+          "target_gloss": "Some though they booted are , unready are. Look Houſé.",
+          "cross_references": [
+            "Houſé"
+          ],
+          "y_span": [
+            246,
+            275
+          ]
+        },
+        {
+          "raw_entry": "Viande d'ami eſt bien toſt preſte ; Prov. A friends repaſt is in a trice prepared.",
+          "headword_as_printed": "Viande d'ami eſt bien toſt preſte",
+          "headword_normalised": "Viande d'ami est bien tost preste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſt",
+          "target_gloss": "A friends repaſt is in a trice prepared.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            294
+          ]
+        },
+        {
+          "raw_entry": "Preſt. (Adverbially) as Preſtement.",
+          "headword_as_printed": "Preſt",
+          "headword_normalised": "Prest",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Adverbially) as Preſtement.",
+          "cross_references": [
+            "Preſtement"
+          ],
+          "y_span": [
+            292,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Preſtable : com. Lendable , which may be lent.",
+          "headword_as_printed": "Preſtable",
+          "headword_normalised": "Prestable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lendable , which may be lent.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Preſtance : f. Worthineſs, nobleneſs, excellency, greatneſs ; alſo, a preſence, repreſentation, or ſhew ; whence,",
+          "headword_as_printed": "Preſtance",
+          "headword_normalised": "Prestance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Worthineſs, nobleneſs, excellency, greatneſs ; alſo, a preſence, repreſentation, or ſhew ; whence,",
+          "cross_references": [],
+          "y_span": [
+            316,
+            348
+          ]
+        },
+        {
+          "raw_entry": "Un homme de belle preſtance. A comely, or perſonable man ; a man of a ſtately, and graceful behaviour.",
+          "headword_as_printed": "Un homme de belle preſtance",
+          "headword_normalised": "Un homme de belle prestance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſtance",
+          "target_gloss": "A comely, or perſonable man ; a man of a ſtately, and graceful behaviour.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Preſtation : f. as Preſt ; a loan; alſo, a lending; and a paying, or yielding of duties, rents, or ſervices.",
+          "headword_as_printed": "Preſtation",
+          "headword_normalised": "Prestation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Preſt ; a loan; alſo, a lending; and a paying, or yielding of duties, rents, or ſervices.",
+          "cross_references": [
+            "Preſt"
+          ],
+          "y_span": [
+            372,
+            396
+          ]
+        },
+        {
+          "raw_entry": "Preſté : m. ée : f. Lent; and thence, truſted, or let out to a day ; alſo, yielded, paid, given.",
+          "headword_as_printed": "Preſté",
+          "headword_normalised": "Presté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lent; and thence, truſted, or let out to a day ; alſo, yielded, paid, given.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Preſte-charitez. A detractor, or backbiter.",
+          "headword_as_printed": "Preſte-charitez",
+          "headword_normalised": "Preste-charitez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A detractor, or backbiter.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            430
+          ]
+        },
+        {
+          "raw_entry": "Preſtement. Promptly, readily, quickly, incontinently, ſoon out of hand.",
+          "headword_as_printed": "Preſtement",
+          "headword_normalised": "Prestement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Promptly, readily, quickly, incontinently, ſoon out of hand.",
+          "cross_references": [],
+          "y_span": [
+            428,
+            447
+          ]
+        },
+        {
+          "raw_entry": "Preſter. To lend ; alſo, to truſt out, or ſell unto days ; alſo, to yield, afford, or give ; alſo, to yield, or give back, as pliant, or ſoft things.",
+          "headword_as_printed": "Preſter",
+          "headword_normalised": "Prester",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To lend ; alſo, to truſt out, or ſell unto days ; alſo, to yield, afford, or give ; alſo, to yield, or give back, as pliant, or ſoft things.",
+          "cross_references": [],
+          "y_span": [
+            444,
+            485
+          ]
+        },
+        {
+          "raw_entry": "Preſter l'eſpaule à. To help, aſſiſt, ſuccour, ſupport.",
+          "headword_as_printed": "Preſter l'eſpaule à",
+          "headword_normalised": "Prester l'espaule à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſter",
+          "target_gloss": "To help, aſſiſt, ſuccour, ſupport.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Du temps qu'on ſe cachoit pour preſter argent. In the ancient and harmleſs age, when people had more care of the borrowers credit then of their own ſecurity.",
+          "headword_as_printed": "Du temps qu'on ſe cachoit pour preſter argent",
+          "headword_normalised": "Du temps qu'on se cachoit pour prester argent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſter",
+          "target_gloss": "In the ancient and harmleſs age, when people had more care of the borrowers credit then of their own ſecurity.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Au preſter ange, au rendre Diable ; Prov. Some when they would borrow adore , but when they ſhould pay , abhor a man : The like is,",
+          "headword_as_printed": "Au preſter ange, au rendre Diable",
+          "headword_normalised": "Au prester ange, au rendre Diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſter",
+          "target_gloss": "Some when they would borrow adore , but when they ſhould pay , abhor a man : The like is,",
+          "cross_references": [],
+          "y_span": [
+            533,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Au preſter couſin, au rendre fils de putain.",
+          "headword_as_printed": "Au preſter couſin, au rendre fils de putain",
+          "headword_normalised": "Au prester cousin, au rendre fils de putain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſter",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            558,
+            572
+          ]
+        },
+        {
+          "raw_entry": "Qui preſte à l'ami perd au double ; Prov. He that lends to his friend a double loſs incurs.",
+          "headword_as_printed": "Qui preſte à l'ami perd au double",
+          "headword_normalised": "Qui preste à l'ami perd au double",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſter",
+          "target_gloss": "He that lends to his friend a double loſs incurs.",
+          "cross_references": [],
+          "y_span": [
+            568,
+            590
+          ]
+        },
+        {
+          "raw_entry": "† Preſtere. A tempeſt, or whirlwind.",
+          "headword_as_printed": "Preſtere",
+          "headword_normalised": "Prestere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tempeſt, or whirlwind.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Preſteſſe : f. Redneſs, promptneſs, diligence, quickneſs, nimbleneſs.",
+          "headword_as_printed": "Preſteſſe",
+          "headword_normalised": "Prestesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Redneſs, promptneſs, diligence, quickneſs, nimbleneſs.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            616
+          ]
+        },
+        {
+          "raw_entry": "Preſteur : m. A lender, alſo, one that ſells upon truſt.",
+          "headword_as_printed": "Preſteur",
+          "headword_normalised": "Presteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lender, alſo, one that ſells upon truſt.",
+          "cross_references": [],
+          "y_span": [
+            614,
+            634
+          ]
+        },
+        {
+          "raw_entry": "Preſteux : m. euſe : f. Lending , putting out unto loan.",
+          "headword_as_printed": "Preſteux",
+          "headword_normalised": "Presteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lending , putting out unto loan.",
+          "cross_references": [],
+          "y_span": [
+            631,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Preſtiges : f. Deceits, impoſtures, deluſions, jugling, or couſening tricks.",
+          "headword_as_printed": "Preſtiges",
+          "headword_normalised": "Prestiges",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deceits, impoſtures, deluſions, jugling, or couſening tricks.",
+          "cross_references": [],
+          "y_span": [
+            649,
+            670
+          ]
+        },
+        {
+          "raw_entry": "Preſtigiateur : m. A Jugler , a couſening Inchanter, a cheating Conjurer.",
+          "headword_as_printed": "Preſtigiateur",
+          "headword_normalised": "Prestigiateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Jugler , a couſening Inchanter, a cheating Conjurer.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Preſtitué : m. ée : f. Preſcribed, limited, appointed unto.",
+          "headword_as_printed": "Preſtitué",
+          "headword_normalised": "Prestitué",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſcribed, limited, appointed unto.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            706
+          ]
+        },
+        {
+          "raw_entry": "† Preſtolant : m. A Steward, or Overſeer, a Baily of the husbandry, or over husbandmen ; a Surveyor over a Farm.",
+          "headword_as_printed": "Preſtolant",
+          "headword_normalised": "Prestolant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Steward, or Overſeer, a Baily of the husbandry, or over husbandmen ; a Surveyor over a Farm.",
+          "cross_references": [],
+          "y_span": [
+            703,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Preſt-oreille. Attentive, liſtening, or harkning, lending an ear unto.",
+          "headword_as_printed": "Preſt-oreille",
+          "headword_normalised": "Prest-oreille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attentive, liſtening, or harkning, lending an ear unto.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Preſtraille : f. Bald ſhavelings , paultry Prieſts ; or, as",
+          "headword_as_printed": "Preſtraille",
+          "headword_normalised": "Prestraille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bald ſhavelings , paultry Prieſts ; or, as",
+          "cross_references": [
+            "Preſtraillerie"
+          ],
+          "y_span": [
+            750,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Preſtraillerie. la p. Prieſts , or the Order of Prieſthood ; or the whole pack of ſcurvy Prieſts.",
+          "headword_as_printed": "Preſtraillerie",
+          "headword_normalised": "Prestraillerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "la p.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prieſts , or the Order of Prieſthood ; or the whole pack of ſcurvy Prieſts.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            796
+          ]
+        },
+        {
+          "raw_entry": "Preſtal : m. ale : f. Prieſtly, Prieſt-like ; of, or belonging unto Prieſts.",
+          "headword_as_printed": "Preſtal",
+          "headword_normalised": "Prestal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prieſtly, Prieſt-like ; of, or belonging unto Prieſts.",
+          "cross_references": [],
+          "y_span": [
+            793,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Preſtre : m. A Prieſt.",
+          "headword_as_printed": "Preſtre",
+          "headword_normalised": "Prestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Prieſt.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Bonnet de preſtre. Spindle-tree, Prick-wood, Prick-timber.",
+          "headword_as_printed": "Bonnet de preſtre",
+          "headword_normalised": "Bonnet de prestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſtre",
+          "target_gloss": "Spindle-tree, Prick-wood, Prick-timber.",
+          "cross_references": [],
+          "y_span": [
+            818,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Coquille de preſtre. Chickweed.",
+          "headword_as_printed": "Coquille de preſtre",
+          "headword_normalised": "Coquille de prestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſtre",
+          "target_gloss": "Chickweed.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Couillon de preſtre. See Couillon.",
+          "headword_as_printed": "Couillon de preſtre",
+          "headword_normalised": "Couillon de prestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſtre",
+          "target_gloss": "See Couillon.",
+          "cross_references": [
+            "Couillon"
+          ],
+          "y_span": [
+            846,
+            859
+          ]
+        },
+        {
+          "raw_entry": "Couronne de preſtre. His ſhaven crown ; alſo, the herb Dandelion, Prieſts-Crown, Piſs-abed.",
+          "headword_as_printed": "Couronne de preſtre",
+          "headword_normalised": "Couronne de prestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſtre",
+          "target_gloss": "His ſhaven crown ; alſo, the herb Dandelion, Prieſts-Crown, Piſs-abed.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            869
+          ]
+        },
+        {
+          "raw_entry": "Apres Paſques, & Rogation, fi de preſtre,",
+          "headword_as_printed": "Apres Paſques, & Rogation, fi de preſtre",
+          "headword_normalised": "Apres Pasques, & Rogation, fi de prestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Preſtre",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            863,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": false,
+    "catchword_ok": false,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n477/mode/1up",
+    "width": 6162,
+    "height": 10336,
+    "deskew_deg": -0.01,
+    "frame": {
+      "x_left": 852,
+      "x_div1": 2532,
+      "x_div2": 4212,
+      "x_right": 5872,
+      "y_frame_top": 964,
+      "y_header_bot": 1216,
+      "y_frame_bot": 9324
+    },
+    "vision_col_lines": [
+      84,
+      86,
+      85
+    ]
+  }
+}

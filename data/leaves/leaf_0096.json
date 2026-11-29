@@ -1,0 +1,1724 @@
+{
+  "leaf_num": 96,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BOU",
+    "BOU",
+    "BOU"
+  ],
+  "signature": "L",
+  "catchword": "bouteille.",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BOU",
+      "printed_line_count": 83,
+      "leading_continuation_text": "pouch; alſo, a caſe; any thing made of leather to put, or keep tools, or other inſtruments in; alſo, a ballock, or, the outward skin wherein the cod is contained; alſo, a caſe for a net; alſo, the place of a Penſioner in a Colledge (we call it a Scholarſhip, or Fellowſhip;) or in the Chancery, or Exchequer; aiſo, the Penſion it ſelf; ſo tearmed, becauſe it is commonly delivered in a Purſe unto the party that hath it.",
+      "entries": [
+        {
+          "raw_entry": "Bourſe de berger. Shepheards-purſe, poor-mans Spermacety, Toy-wort, Pick-purſe, Cooſe-weed.",
+          "headword_as_printed": "Bourſe de berger",
+          "headword_normalised": "Bourse de berger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "Shepheards-purſe, poor-mans Spermacety, Toy-wort, Pick-purſe, Cooſe-weed.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            259
+          ]
+        },
+        {
+          "raw_entry": "Bourſe couſtumiere. A yeoman, or cuſtomary tenant; or, a purchaſe made by a yeoman, or cuſtomary tenant.",
+          "headword_as_printed": "Bourſe couſtumiere",
+          "headword_normalised": "Bourse coustumiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "A yeoman, or cuſtomary tenant; or, a purchaſe made by a yeoman, or cuſtomary tenant.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Bourſe de Curé : as Bourſe de berger.",
+          "headword_as_printed": "Bourſe de Curé",
+          "headword_normalised": "Bourse de Curé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "as Bourſe de berger.",
+          "cross_references": [
+            "Bourſe de berger"
+          ],
+          "y_span": [
+            271,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Bourſe deſliée. Ready money; or money disburſed, or, payed down for a thing.",
+          "headword_as_printed": "Bourſe deſliée",
+          "headword_normalised": "Bourse desliée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "Ready money; or money disburſed, or, payed down for a thing.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Bourſe de Paſteur : as Bourſe de berger.",
+          "headword_as_printed": "Bourſe de Paſteur",
+          "headword_normalised": "Bourse de Pasteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "as Bourſe de berger.",
+          "cross_references": [
+            "Bourſe de berger"
+          ],
+          "y_span": [
+            298,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Clameur de bourſe. An action brought for the recovery of an aliened inheritance. ¶ Norm.",
+          "headword_as_printed": "Clameur de bourſe",
+          "headword_normalised": "Clameur de bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "An action brought for the recovery of an aliened inheritance. ¶ Norm.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Demarche de bourſe. The ſame.",
+          "headword_as_printed": "Demarche de bourſe",
+          "headword_normalised": "Demarche de bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Rouge bourſe. A Robin red breaſt; (called ſo in Savoy.)",
+          "headword_as_printed": "Rouge bourſe",
+          "headword_normalised": "Rouge bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "A Robin red breaſt; (called ſo in Savoy.)",
+          "cross_references": [],
+          "y_span": [
+            342,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Elle a la langue en la bouche, non en la bourſe. (Said of a tatling houſwife, whoſe Clicket is ever wagging, ſhe is not tongue-tyed, I warrant you.",
+          "headword_as_printed": "Elle a la langue en la bouche, non en la bourſe",
+          "headword_normalised": "Elle a la langue en la bouche, non en la bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "(Said of a tatling houſwife, whoſe Clicket is ever wagging, ſhe is not tongue-tyed, I warrant you.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            396
+          ]
+        },
+        {
+          "raw_entry": "Faire bourſe à part. To keep houſe, or make a houſhold, apart, and without any community of goods, or of eſtate with others.",
+          "headword_as_printed": "Faire bourſe à part",
+          "headword_normalised": "Faire bourse à part",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "To keep houſe, or make a houſhold, apart, and without any community of goods, or of eſtate with others.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Tous les priſonniers s'en ſont fuys de ſa bourſe. Look Priſonnier.",
+          "headword_as_printed": "Tous les priſonniers s'en ſont fuys de ſa bourſe",
+          "headword_normalised": "Tous les prisonniers s'en sont fuys de sa bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "Look Priſonnier.",
+          "cross_references": [
+            "Priſonnier"
+          ],
+          "y_span": [
+            419,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Venir entre la bourſe & les deniers. To prevent, fore-ſtall, come between one and home. Seek Venir.",
+          "headword_as_printed": "Venir entre la bourſe & les deniers",
+          "headword_normalised": "Venir entre la bourse & les deniers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "To prevent, fore-ſtall, come between one and home. Seek Venir.",
+          "cross_references": [
+            "Venir"
+          ],
+          "y_span": [
+            436,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Abbé & convent ce n'eſt qu'un; mais la bourſe eſt en divers lieux; Prov. Seek Abbé.",
+          "headword_as_printed": "Abbé & convent ce n'eſt qu'un; mais la bourſe eſt en divers lieux",
+          "headword_normalised": "Abbé & convent ce n'est qu'un; mais la bourse est en divers lieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "Seek Abbé.",
+          "cross_references": [
+            "Abbé"
+          ],
+          "y_span": [
+            462,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Belle hoſteſſe c'eſt un mal pour la bourſe; Prov. A fair hoſteſs brings in a foul reckoning.",
+          "headword_as_printed": "Belle hoſteſſe c'eſt un mal pour la bourſe",
+          "headword_normalised": "Belle hostesse c'est un mal pour la bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "A fair hoſteſs brings in a foul reckoning.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            519
+          ]
+        },
+        {
+          "raw_entry": "Le petit gain remplit la bourſe; Prov. We ſay, light gains make heavy purſes.",
+          "headword_as_printed": "Le petit gain remplit la bourſe",
+          "headword_normalised": "Le petit gain remplit la bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "We ſay, light gains make heavy purſes.",
+          "cross_references": [],
+          "y_span": [
+            515,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Qui bien gaigne, & bien deſpend, ne luy faut bourſe à mettre argent; Prov. He needs no purſe, that ſpends, as well as gets, much; or, that ſpends as much as he gets.",
+          "headword_as_printed": "Qui bien gaigne, & bien deſpend, ne luy faut bourſe à mettre argent",
+          "headword_normalised": "Qui bien gaigne, & bien despend, ne luy faut bourse à mettre argent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "He needs no purſe, that ſpends, as well as gets, much; or, that ſpends as much as he gets.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            568
+          ]
+        },
+        {
+          "raw_entry": "Qui n'a argent en bourſe ait du moins du miel en bouche; Prov. Look Argent.",
+          "headword_as_printed": "Qui n'a argent en bourſe ait du moins du miel en bouche",
+          "headword_normalised": "Qui n'a argent en bourse ait du moins du miel en bouche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "Look Argent.",
+          "cross_references": [
+            "Argent"
+          ],
+          "y_span": [
+            567,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Laiſons ta bourſe gouverne ta bouche; Prov. Meaſure thy appetite by thy ability.",
+          "headword_as_printed": "Laiſons ta bourſe gouverne ta bouche",
+          "headword_normalised": "Laisons ta bourse gouverne ta bouche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſe",
+          "target_gloss": "Meaſure thy appetite by thy ability.",
+          "cross_references": [],
+          "y_span": [
+            586,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Bourſé : m. ée : f. Purſed, impurſed; incloſed, or ſhut up, as in a purſe; bulching, or bearing out, as a full purſe; bunted.",
+          "headword_as_printed": "Bourſé",
+          "headword_normalised": "Boursé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purſed, impurſed; incloſed, or ſhut up, as in a purſe; bulching, or bearing out, as a full purſe; bunted.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Bourſeau. A little bliſter, bump, or ſwelling, ſuch as riſes of a knock, or after netling.",
+          "headword_as_printed": "Bourſeau",
+          "headword_normalised": "Bourseau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little bliſter, bump, or ſwelling, ſuch as riſes of a knock, or after netling.",
+          "cross_references": [],
+          "y_span": [
+            644,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Bourſelle : f. A Mariners Compaß, or Dyal.",
+          "headword_as_printed": "Bourſelle",
+          "headword_normalised": "Bourselle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Mariners Compaß, or Dyal.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Bourſer. To purſe, impurſe; incloſe, or ſhut up, as in a purſe; alſo, to gather, make bulch, or bear out, as a full purſe; to bunt, or leave a bunt in a ſail.",
+          "headword_as_printed": "Bourſer",
+          "headword_normalised": "Bourser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To purſe, impurſe; incloſe, or ſhut up, as in a purſe; alſo, to gather, make bulch, or bear out, as a full purſe; to bunt, or leave a bunt in a ſail.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            723
+          ]
+        },
+        {
+          "raw_entry": "Bourſeron. A little purſe; bagge, pouch.",
+          "headword_as_printed": "Bourſeron",
+          "headword_normalised": "Bourseron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little purſe; bagge, pouch.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Bourſet de devant. The fore-ſail.",
+          "headword_as_printed": "Bourſet de devant",
+          "headword_normalised": "Bourset de devant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The fore-ſail.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            741
+          ]
+        },
+        {
+          "raw_entry": "Bourſet d'hune. The top-ſail of a ſhip.",
+          "headword_as_printed": "Bourſet d'hune",
+          "headword_normalised": "Bourset d'hune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The top-ſail of a ſhip.",
+          "cross_references": [],
+          "y_span": [
+            739,
+            751
+          ]
+        },
+        {
+          "raw_entry": "Bourſeteux : m. euſe : f. Purſe-like; belonging to a purſe; full of purſes.",
+          "headword_as_printed": "Bourſeteux",
+          "headword_normalised": "Bourseteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purſe-like; belonging to a purſe; full of purſes.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Bourſette : f. A little purſe.",
+          "headword_as_printed": "Bourſette",
+          "headword_normalised": "Boursette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little purſe.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Bourſettes de la ſemence. The ſeed-veſſels; as Paraſtates.",
+          "headword_as_printed": "Bourſettes de la ſemence",
+          "headword_normalised": "Boursettes de la semence",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſette",
+          "target_gloss": "The ſeed-veſſels; as Paraſtates.",
+          "cross_references": [
+            "Paraſtates"
+          ],
+          "y_span": [
+            774,
+            793
+          ]
+        },
+        {
+          "raw_entry": "Jetter la bourſette. A hawk, taken out of the Mue, to be fully cleanſed, and purged before ſhe be flown.",
+          "headword_as_printed": "Jetter la bourſette",
+          "headword_normalised": "Jetter la boursette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bourſette",
+          "target_gloss": "A hawk, taken out of the Mue, to be fully cleanſed, and purged before ſhe be flown.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            820
+          ]
+        },
+        {
+          "raw_entry": "Bourſeux : as Bourſeteux.",
+          "headword_as_printed": "Bourſeux",
+          "headword_normalised": "Bourseux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bourſeteux.",
+          "cross_references": [
+            "Bourſeteux"
+          ],
+          "y_span": [
+            818,
+            827
+          ]
+        },
+        {
+          "raw_entry": "Bourſicouter. To make a purſe, gathering, or collection.",
+          "headword_as_printed": "Bourſicouter",
+          "headword_normalised": "Boursicouter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To make a purſe, gathering, or collection.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Bourſier : m. A Penſioner : or, one that hath an yearly penſion in a Colledge; or out of the fees coming in by a Court of Juſtice;",
+          "headword_as_printed": "Bourſier",
+          "headword_normalised": "Boursier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Penſioner : or, one that hath an yearly penſion in a Colledge; or out of the fees coming in by a Court of Juſtice;",
+          "cross_references": [],
+          "y_span": [
+            844,
+            872
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "BOU",
+      "printed_line_count": 83,
+      "leading_continuation_text": "(and ſuch are the Kings Secretaries, and Clerks of the Chancery, whoſe entertainment is paid them out of the profit made by the Great Seal.)",
+      "entries": [
+        {
+          "raw_entry": "Bourſiller. To contribute every one his penny; to make a purſe, or lay their moneys together, as Mummers, &c. uſe to do; alſo, to put his hand into his purſe, or take ſomewhat out of his purſe.",
+          "headword_as_printed": "Bourſiller",
+          "headword_normalised": "Boursiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To contribute every one his penny; to make a purſe, or lay their moneys together, as Mummers, &c. uſe to do; alſo, to put his hand into his purſe, or take ſomewhat out of his purſe.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Bourſillon : m. A little purſe.",
+          "headword_as_printed": "Bourſillon",
+          "headword_normalised": "Boursillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little purſe.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Bourſin. A certain little rope that ſerves to fetch in the ſpritſail.",
+          "headword_as_printed": "Bourſin",
+          "headword_normalised": "Boursin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain little rope that ſerves to fetch in the ſpritſail.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Bourſon : m. A little purſe; caſe; bag.",
+          "headword_as_printed": "Bourſon",
+          "headword_normalised": "Bourson",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little purſe; caſe; bag.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            249
+          ]
+        },
+        {
+          "raw_entry": "Bourſoufflade : f. Windy pride, idle vanity.",
+          "headword_as_printed": "Bourſoufflade",
+          "headword_normalised": "Boursoufflade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Windy pride, idle vanity.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Bourſoufflé : m. ée : f. Swoln, puffed, or blown up, as with wind.",
+          "headword_as_printed": "Bourſoufflé",
+          "headword_normalised": "Boursoufflé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Swoln, puffed, or blown up, as with wind.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Bourſouffler. To ſwell with wind, to puff, or blow up.",
+          "headword_as_printed": "Bourſouffler",
+          "headword_normalised": "Boursouffler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſwell with wind, to puff, or blow up.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Bourſouffleure : f. A ſwelling of the guts, or of any other part by windineſs; any ſwelling, puffing, or blowing up.",
+          "headword_as_printed": "Bourſouffleure",
+          "headword_normalised": "Boursouffleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſwelling of the guts, or of any other part by windineſs; any ſwelling, puffing, or blowing up.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Bouſant : m. A buzzard, or bauld-kite. ¶ Savoyard.",
+          "headword_as_printed": "Bouſant",
+          "headword_normalised": "Bousant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A buzzard, or bauld-kite. ¶ Savoyard.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Bouſat : as Bouſant.",
+          "headword_as_printed": "Bouſat",
+          "headword_normalised": "Bousat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bouſant.",
+          "cross_references": [
+            "Bouſant"
+          ],
+          "y_span": [
+            348,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Bouſchement : m. A ſtopping, eſtoppel, obſtruction.",
+          "headword_as_printed": "Bouſchement",
+          "headword_normalised": "Bouschement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtopping, eſtoppel, obſtruction.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Bouſcher. To ſtop; obſtruct, ſhut up; alſo, to hoodwink.",
+          "headword_as_printed": "Bouſcher",
+          "headword_normalised": "Bouscher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſtop; obſtruct, ſhut up; alſo, to hoodwink.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Les fruicts ſe bouſchent. Said when the bloſſomes of a tree are cloſed (or nipped) by cold, ſo that no fruit comes of them.",
+          "headword_as_printed": "Les fruicts ſe bouſchent",
+          "headword_normalised": "Les fruicts se bouschent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bouſcher",
+          "target_gloss": "Said when the bloſſomes of a tree are cloſed (or nipped) by cold, ſo that no fruit comes of them.",
+          "cross_references": [],
+          "y_span": [
+            392,
+            430
+          ]
+        },
+        {
+          "raw_entry": "Bouſcheron. A bill-man; alſo, a faggot-maker.",
+          "headword_as_printed": "Bouſcheron",
+          "headword_normalised": "Bouscheron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bill-man; alſo, a faggot-maker.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Bouſchon : m. A ſtopple; See Bouchon.",
+          "headword_as_printed": "Bouſchon",
+          "headword_normalised": "Bouschon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtopple; See Bouchon.",
+          "cross_references": [
+            "Bouchon"
+          ],
+          "y_span": [
+            443,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Bouſe de vache : f. The dung of a Cow; a Cow-turd, or Cow-ſhard.",
+          "headword_as_printed": "Bouſe de vache",
+          "headword_normalised": "Bouse de vache",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The dung of a Cow; a Cow-turd, or Cow-ſhard.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            482
+          ]
+        },
+        {
+          "raw_entry": "Bouſée : f. The ſame.",
+          "headword_as_printed": "Bouſée",
+          "headword_normalised": "Bousée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Bouſet. petit bouſet. A little odious fellow; a paltry crop of a Cow-turd.",
+          "headword_as_printed": "Bouſet",
+          "headword_normalised": "Bouset",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "petit bouſet. A little odious fellow; a paltry crop of a Cow-turd.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            508
+          ]
+        },
+        {
+          "raw_entry": "Bousfler. To puffe up, or blow wind into.",
+          "headword_as_printed": "Bousfler",
+          "headword_normalised": "Bousfler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To puffe up, or blow wind into.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Bouſilles : f. (Perhaps as Bouſin) daubing, or ſtuff to daub with.",
+          "headword_as_printed": "Bouſilles",
+          "headword_normalised": "Bousilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Perhaps as Bouſin) daubing, or ſtuff to daub with.",
+          "cross_references": [
+            "Bouſin"
+          ],
+          "y_span": [
+            523,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Bouſiller : m. A dauber.",
+          "headword_as_printed": "Bouſiller",
+          "headword_normalised": "Bousiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dauber.",
+          "cross_references": [],
+          "y_span": [
+            540,
+            551
+          ]
+        },
+        {
+          "raw_entry": "Bouſiller. To daub; alſo, to bungle, or ſlubber a thing over.",
+          "headword_as_printed": "Bouſiller",
+          "headword_normalised": "Bousiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To daub; alſo, to bungle, or ſlubber a thing over.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            561
+          ]
+        },
+        {
+          "raw_entry": "Bouſin : m. A ſoft, and mouldring ſubſtance, that cleaves to the outſide of free-ſtone, in Quarries; and is uſually taken, or pilled from the ſtone before it be wrought.",
+          "headword_as_printed": "Bouſin",
+          "headword_normalised": "Bousin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſoft, and mouldring ſubſtance, that cleaves to the outſide of free-ſtone, in Quarries; and is uſually taken, or pilled from the ſtone before it be wrought.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Bouſinier. pierres bouſinieres. Soft, and mouldring, or melting away in water, or by weather; (for thoſe be properties of the Bouſin.)",
+          "headword_as_printed": "Bouſinier",
+          "headword_normalised": "Bousinier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "pierres bouſinieres. Soft, and mouldring, or melting away in water, or by weather; (for thoſe be properties of the Bouſin.)",
+          "cross_references": [
+            "Bouſin"
+          ],
+          "y_span": [
+            608,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Bouſſade : f. The rot, or plague among ſheep. ¶ Langued.",
+          "headword_as_printed": "Bouſſade",
+          "headword_normalised": "Boussade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The rot, or plague among ſheep. ¶ Langued.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            663
+          ]
+        },
+        {
+          "raw_entry": "Bouſſe : f. The bunch of a Cammels back; or (generally) as Boſſe.",
+          "headword_as_printed": "Bouſſe",
+          "headword_normalised": "Bousse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bunch of a Cammels back; or (generally) as Boſſe.",
+          "cross_references": [
+            "Boſſe"
+          ],
+          "y_span": [
+            660,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Bouſſin : m. A bit, cantil, mammock, morſel. ¶ Gaſc.",
+          "headword_as_printed": "Bouſſin",
+          "headword_normalised": "Boussin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bit, cantil, mammock, morſel. ¶ Gaſc.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Bouſſole : f. A Pilots Dyal, Compaß, or Quadrant.",
+          "headword_as_printed": "Bouſſole",
+          "headword_normalised": "Boussole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pilots Dyal, Compaß, or Quadrant.",
+          "cross_references": [],
+          "y_span": [
+            695,
+            715
+          ]
+        },
+        {
+          "raw_entry": "Bouſſu : as Boſſu.",
+          "headword_as_printed": "Bouſſu",
+          "headword_normalised": "Boussu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Boſſu.",
+          "cross_references": [
+            "Boſſu"
+          ],
+          "y_span": [
+            713,
+            723
+          ]
+        },
+        {
+          "raw_entry": "† Bouſt : m. A tomb, ſepulchre, grave; a place wherein a dead body hath been buried, or burned.",
+          "headword_as_printed": "Bouſt",
+          "headword_normalised": "Boust",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tomb, ſepulchre, grave; a place wherein a dead body hath been buried, or burned.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Bouſtargues : as Botargues.",
+          "headword_as_printed": "Bouſtargues",
+          "headword_normalised": "Boustargues",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Botargues.",
+          "cross_references": [
+            "Botargues"
+          ],
+          "y_span": [
+            749,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Bout : m. The end, head, point, top, or tip, the extream, or utmoſt part (in the length) of a thing; hence, the chape of a ſcabberd; the head of an arrow, &c.",
+          "headword_as_printed": "Bout",
+          "headword_normalised": "Bout",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The end, head, point, top, or tip, the extream, or utmoſt part (in the length) of a thing; hence, the chape of a ſcabberd; the head of an arrow, &c.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            796
+          ]
+        },
+        {
+          "raw_entry": "Les bouts des coſtez. Stitches in the ſides.",
+          "headword_as_printed": "Les bouts des coſtez",
+          "headword_normalised": "Les bouts des costez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "Stitches in the ſides.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Baſton à deux bouts. A quarter-ſtaffe; or, a lope-ſtaffe, wherewith Low-country men leap ditches.",
+          "headword_as_printed": "Baſton à deux bouts",
+          "headword_normalised": "Baston à deux bouts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "A quarter-ſtaffe; or, a lope-ſtaffe, wherewith Low-country men leap ditches.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            827
+          ]
+        },
+        {
+          "raw_entry": "Une corde à trois bouts. A threefold rope.",
+          "headword_as_printed": "Une corde à trois bouts",
+          "headword_normalised": "Une corde à trois bouts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "A threefold rope.",
+          "cross_references": [],
+          "y_span": [
+            826,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Bout cy bout là. Bungarly, diſorderedly, ſlovenly; here a piece, and there a patch.",
+          "headword_as_printed": "Bout cy bout là",
+          "headword_normalised": "Bout cy bout là",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "Bungarly, diſorderedly, ſlovenly; here a piece, and there a patch.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            863
+          ]
+        },
+        {
+          "raw_entry": "A chaque bout de champ. Still, ever-",
+          "headword_as_printed": "A chaque bout de champ",
+          "headword_normalised": "A chaque bout de champ",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "Still, ever-",
+          "cross_references": [],
+          "y_span": [
+            861,
+            873
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "BOU",
+      "printed_line_count": 79,
+      "leading_continuation_text": "more, every where, in each place, at all times.",
+      "entries": [
+        {
+          "raw_entry": "Du bout des levres ſeulement. Sleightly; nicely, daintily; from the teeth outward, only with the tip, edge, or out-ſide, of the lips.",
+          "headword_as_printed": "Du bout des levres ſeulement",
+          "headword_normalised": "Du bout des levres seulement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "Sleightly; nicely, daintily; from the teeth outward, only with the tip, edge, or out-ſide, of the lips.",
+          "cross_references": [],
+          "y_span": [
+            146,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Tout à bout. On every ſide, at every turning, every where.",
+          "headword_as_printed": "Tout à bout",
+          "headword_normalised": "Tout à bout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "On every ſide, at every turning, every where.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Il eſt au bout de ſa corde. He can do no more, he can go no further; he may put up his pipes, go ſhake his ears.",
+          "headword_as_printed": "Il eſt au bout de ſa corde",
+          "headword_normalised": "Il est au bout de sa corde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "He can do no more, he can go no further; he may put up his pipes, go ſhake his ears.",
+          "cross_references": [],
+          "y_span": [
+            199,
+            230
+          ]
+        },
+        {
+          "raw_entry": "Ils ſont au bout de la couroye. They are at their wits end, at their laſt helps; they have ſpent their powder; they have no more to ſay.",
+          "headword_as_printed": "Ils ſont au bout de la couroye",
+          "headword_normalised": "Ils sont au bout de la couroye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "They are at their wits end, at their laſt helps; they have ſpent their powder; they have no more to ſay.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            259
+          ]
+        },
+        {
+          "raw_entry": "Gaigner le haut bout. To take, or ſet himſelf in, the higheſt place of a table; alſo, (in contentions, or trials) to get the upper hand, carry away the beſt prize, win the ſpurs.",
+          "headword_as_printed": "Gaigner le haut bout",
+          "headword_normalised": "Gaigner le haut bout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "To take, or ſet himſelf in, the higheſt place of a table; alſo, (in contentions, or trials) to get the upper hand, carry away the beſt prize, win the ſpurs.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Il ne peut au bout de l'an nouër les deux bouts de ſa ſerviette enſemble. He lives very barely; hath nought but from hand to mouth; cannot ſpare a dog a bone, at the years end.",
+          "headword_as_printed": "Il ne peut au bout de l'an nouër les deux bouts de ſa ſerviette enſemble",
+          "headword_normalised": "Il ne peut au bout de l'an nouër les deux bouts de sa serviette ensemble",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "He lives very barely; hath nought but from hand to mouth; cannot ſpare a dog a bone, at the years end.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Recerchons le bout de noſtre fuſée. Let us return to our matter.",
+          "headword_as_printed": "Recerchons le bout de noſtre fuſée",
+          "headword_normalised": "Recerchons le bout de nostre fusée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "Let us return to our matter.",
+          "cross_references": [],
+          "y_span": [
+            348,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Il ne regarde plus loing que le bout de ſon nez. He is a careleſs, idle, lazie, dull, improvident fellow.",
+          "headword_as_printed": "Il ne regarde plus loing que le bout de ſon nez",
+          "headword_normalised": "Il ne regarde plus loing que le bout de son nez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "He is a careleſs, idle, lazie, dull, improvident fellow.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Se tenir ſur le bon bout. To ſtand upon his good parts, behaviour, or birth.",
+          "headword_as_printed": "Se tenir ſur le bon bout",
+          "headword_normalised": "Se tenir sur le bon bout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "To ſtand upon his good parts, behaviour, or birth.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Se tenir ſur le haut bout. To ſtand upon his pantofles, or on high tearms.",
+          "headword_as_printed": "Se tenir ſur le haut bout",
+          "headword_normalised": "Se tenir sur le haut bout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "To ſtand upon his pantofles, or on high tearms.",
+          "cross_references": [],
+          "y_span": [
+            410,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Au bout la borne; Prov. At length we ſhall reſolve, or ſettle, upon ſomewhat.",
+          "headword_as_printed": "Au bout la borne",
+          "headword_normalised": "Au bout la borne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "At length we ſhall reſolve, or ſettle, upon ſomewhat.",
+          "cross_references": [],
+          "y_span": [
+            428,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Au bout de l'aulne faut le drap; Prov. Seek Aulne.",
+          "headword_as_printed": "Au bout de l'aulne faut le drap",
+          "headword_normalised": "Au bout de l'aulne faut le drap",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bout",
+          "target_gloss": "Seek Aulne.",
+          "cross_references": [
+            "Aulne"
+          ],
+          "y_span": [
+            444,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Boutade: f. A ſtarting; a ſudden, violent, and unexpected paſſion, or ſtirring; alſo, as Boutée.",
+          "headword_as_printed": "Boutade",
+          "headword_normalised": "Boutade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtarting; a ſudden, violent, and unexpected paſſion, or ſtirring; alſo, as Boutée.",
+          "cross_references": [
+            "Boutée"
+          ],
+          "y_span": [
+            460,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Boutage. droict de boutage. A certain Duty, or Fee, exacted by the Lord of Breci (a member of Bourges) for the wine retailed within his juriſdiction.",
+          "headword_as_printed": "Boutage",
+          "headword_normalised": "Boutage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "droict de boutage. A certain Duty, or Fee, exacted by the Lord of Breci (a member of Bourges) for the wine retailed within his juriſdiction.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Boutant: m. A Buttreſs, or ſhore-poſt.",
+          "headword_as_printed": "Boutant",
+          "headword_normalised": "Boutant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Buttreſs, or ſhore-poſt.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Boutant: m. ante: f. Thruſting, putting, forcing, puſhing forward; alſo, budding, or putting forth.",
+          "headword_as_printed": "Boutant",
+          "headword_normalised": "Boutant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thruſting, putting, forcing, puſhing forward; alſo, budding, or putting forth.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Arc boutant. Look Arc.",
+          "headword_as_printed": "Arc boutant",
+          "headword_normalised": "Arc boutant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Boutant",
+          "target_gloss": "Look Arc.",
+          "cross_references": [
+            "Arc"
+          ],
+          "y_span": [
+            557,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Boutargues: as Botargues.",
+          "headword_as_printed": "Boutargues",
+          "headword_normalised": "Boutargues",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Botargues.",
+          "cross_references": [
+            "Botargues"
+          ],
+          "y_span": [
+            567,
+            578
+          ]
+        },
+        {
+          "raw_entry": "Bouté: m. ée: f. Thruſt, forced, puſhed forward; alſo, budded, or put forth.",
+          "headword_as_printed": "Bouté",
+          "headword_normalised": "Bouté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thruſt, forced, puſhed forward; alſo, budded, or put forth.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Boute-cul: m. A Monk, or Frier, that's but a novice, or newly entred into Orders; called ſo by the common people.",
+          "headword_as_printed": "Boute-cul",
+          "headword_normalised": "Boute-cul",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Monk, or Frier, that's but a novice, or newly entred into Orders; called ſo by the common people.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            620
+          ]
+        },
+        {
+          "raw_entry": "Travailler en boute-cul: as Travailler en bourdican, Look Bourdican.",
+          "headword_as_printed": "Travailler en boute-cul",
+          "headword_normalised": "Travailler en boute-cul",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Boute-cul",
+          "target_gloss": "as Travailler en bourdican, Look Bourdican.",
+          "cross_references": [
+            "Bourdican"
+          ],
+          "y_span": [
+            618,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Boutée: f. A put, puſh, thruſt; a jert, brunt; ſhock; violent attempt, vehement eſſay; alſo, a putting, ſpurting, ſprouting, or budding forth.",
+          "headword_as_printed": "Boutée",
+          "headword_normalised": "Boutée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A put, puſh, thruſt; a jert, brunt; ſhock; violent attempt, vehement eſſay; alſo, a putting, ſpurting, ſprouting, or budding forth.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            664
+          ]
+        },
+        {
+          "raw_entry": "A boutées: as par boutées; Alſo, by heaps, or troops.",
+          "headword_as_printed": "A boutées",
+          "headword_normalised": "A boutées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Boutée",
+          "target_gloss": "as par boutées; Alſo, by heaps, or troops.",
+          "cross_references": [
+            "par boutées"
+          ],
+          "y_span": [
+            669,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Par boutées. By fits, or puſhes; not all at once; eftſoons, now and then.",
+          "headword_as_printed": "Par boutées",
+          "headword_normalised": "Par boutées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Boutée",
+          "target_gloss": "By fits, or puſhes; not all at once; eftſoons, now and then.",
+          "cross_references": [],
+          "y_span": [
+            687,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Par pluſieurs boutées. Many and ſundry times one after another; by divers efforts made one in the neck of the other.",
+          "headword_as_printed": "Par pluſieurs boutées",
+          "headword_normalised": "Par plusieurs boutées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Boutée",
+          "target_gloss": "Many and ſundry times one after another; by divers efforts made one in the neck of the other.",
+          "cross_references": [],
+          "y_span": [
+            705,
+            733
+          ]
+        },
+        {
+          "raw_entry": "Boute-feu: m. A boutefeu; a wilful, or voluntary firer of houſes; alſo, a firebrand of ſedition, a kindler of ſtrife and contention; one that loves, to ſet, and ſee men together by the ears.",
+          "headword_as_printed": "Boute-feu",
+          "headword_normalised": "Boute-feu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A boutefeu; a wilful, or voluntary firer of houſes; alſo, a firebrand of ſedition, a kindler of ſtrife and contention; one that loves, to ſet, and ſee men together by the ears.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Boutefoire: f. A certain ſhitten yew game.",
+          "headword_as_printed": "Boutefoire",
+          "headword_normalised": "Boutefoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain ſhitten yew game.",
+          "cross_references": [],
+          "y_span": [
+            773,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Boute-hors: m. The play called, Thruſt out the harlot; (wherein the weakeſt ever come to the worſt.)",
+          "headword_as_printed": "Boute-hors",
+          "headword_normalised": "Boute-hors",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The play called, Thruſt out the harlot; (wherein the weakeſt ever come to the worſt.)",
+          "cross_references": [],
+          "y_span": [
+            792,
+            819
+          ]
+        },
+        {
+          "raw_entry": "Bon boute-hors. A good wit, conceit, underſtanding; or, a good utterance, a ready tongue; a quick delivery.",
+          "headword_as_printed": "Bon boute-hors",
+          "headword_normalised": "Bon boute-hors",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Boute-hors",
+          "target_gloss": "A good wit, conceit, underſtanding; or, a good utterance, a ready tongue; a quick delivery.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Bouteille: f. A bottle; alſo, a bubble raiſed on the water, by a drop of rain, &c.",
+          "headword_as_printed": "Bouteille",
+          "headword_normalised": "Bouteille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bottle; alſo, a bubble raiſed on the water, by a drop of rain, &c.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            864
+          ]
+        },
+        {
+          "raw_entry": "Il en eſt plus aſſorté qu'un coquin de ſa",
+          "headword_as_printed": "Il en eſt plus aſſorté qu'un coquin de ſa",
+          "headword_normalised": "Il en est plus assorté qu'un coquin de sa",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bouteille",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            861,
+            871
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Bourſier",
+      "headword_normalised": "Boursier",
+      "merged_raw_entry": "Bourſier : m. A Penſioner : or, one that hath an yearly penſion in a Colledge; or out of the fees coming in by a Court of Juſtice; (and ſuch are the Kings Secretaries, and Clerks of the Chancery, whoſe entertainment is paid them out of the profit made by the Great Seal.)",
+      "merged_target_gloss": "A Penſioner : or, one that hath an yearly penſion in a Colledge; or out of the fees coming in by a Court of Juſtice; (and ſuch are the Kings Secretaries, and Clerks of the Chancery, whoſe entertainment is paid them out of the profit made by the Great Seal.)"
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "A chaque bout de champ",
+      "headword_normalised": "A chaque bout de champ",
+      "merged_raw_entry": "A chaque bout de champ. Still, evermore, every where, in each place, at all times.",
+      "merged_target_gloss": "Still, evermore, every where, in each place, at all times."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n96/mode/1up",
+    "width": 6193,
+    "height": 10352,
+    "deskew_deg": -0.36,
+    "frame": {
+      "x_left": 492,
+      "x_div1": 2168,
+      "x_div2": 3844,
+      "x_right": 5520,
+      "y_frame_top": 1064,
+      "y_header_bot": 1320,
+      "y_frame_bot": 9188
+    },
+    "vision_col_lines": [
+      83,
+      83,
+      79
+    ]
+  }
+}

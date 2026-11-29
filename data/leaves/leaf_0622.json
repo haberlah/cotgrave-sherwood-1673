@@ -1,0 +1,3113 @@
+{
+  "leaf_num": 622,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BAS",
+    "BAT",
+    "BEA"
+  ],
+  "signature": null,
+  "catchword": "The",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BAS",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A barrow. Brouëtte, civiere à bras.",
+          "headword_as_printed": "barrow",
+          "headword_normalised": "barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brouëtte, civiere à bras.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            128
+          ]
+        },
+        {
+          "raw_entry": "A wheel-barrow. Brouëtte.",
+          "headword_as_printed": "wheel-barrow",
+          "headword_normalised": "wheel-barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "barrow",
+          "target_gloss": "Brouëtte.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            135
+          ]
+        },
+        {
+          "raw_entry": "To ſet a wheel-barrow agate, or to work with a wheel-barrow.. Brouëtter.",
+          "headword_as_printed": "To ſet a wheel-barrow agate, or to work with a wheel-barrow",
+          "headword_normalised": "To set a wheel-barrow agate, or to work with a wheel-barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "barrow",
+          "target_gloss": "Brouëtter.",
+          "cross_references": [],
+          "y_span": [
+            142,
+            152
+          ]
+        },
+        {
+          "raw_entry": "One that works with a wheel-barrow. Brou-êtteur.",
+          "headword_as_printed": "One that works with a wheel-barrow",
+          "headword_normalised": "One that works with a wheel-barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "barrow",
+          "target_gloss": "Brou-êtteur.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            170
+          ]
+        },
+        {
+          "raw_entry": "A hand-barrow. Civiere, civiere à bras, por-touoire.",
+          "headword_as_printed": "hand-barrow",
+          "headword_normalised": "hand-barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "barrow",
+          "target_gloss": "Civiere, civiere à bras, por-touoire.",
+          "cross_references": [],
+          "y_span": [
+            166,
+            188
+          ]
+        },
+        {
+          "raw_entry": "A neck barrow. Civiere à col.",
+          "headword_as_printed": "neck barrow",
+          "headword_normalised": "neck barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "barrow",
+          "target_gloss": "Civiere à col.",
+          "cross_references": [],
+          "y_span": [
+            186,
+            198
+          ]
+        },
+        {
+          "raw_entry": "A Barrow-hog. Porc chaſtré.",
+          "headword_as_printed": "Barrow-hog",
+          "headword_normalised": "Barrow-hog",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Porc chaſtré.",
+          "cross_references": [],
+          "y_span": [
+            193,
+            207
+          ]
+        },
+        {
+          "raw_entry": "A barrow (or hillock.) Monceau de terre, montjoye.",
+          "headword_as_printed": "barrow",
+          "headword_normalised": "barrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Monceau de terre, montjoye.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Barter, or bartering. Troq, barat.",
+          "headword_as_printed": "Barter, or bartering",
+          "headword_normalised": "Barter, or bartering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Troq, barat.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            233
+          ]
+        },
+        {
+          "raw_entry": "To barter. Troquer, barater, changer, har-der.",
+          "headword_as_printed": "barter",
+          "headword_normalised": "barter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Troquer, barater, changer, har-der.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            252
+          ]
+        },
+        {
+          "raw_entry": "A barterer. Barateur.",
+          "headword_as_printed": "barterer",
+          "headword_normalised": "barterer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Barateur.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            259
+          ]
+        },
+        {
+          "raw_entry": "Bartered. Changé, hardé.",
+          "headword_as_printed": "Bartered",
+          "headword_normalised": "Bartered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Changé, hardé.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            269
+          ]
+        },
+        {
+          "raw_entry": "A bartering. Changement. Ou comme Bar-ter.",
+          "headword_as_printed": "bartering",
+          "headword_normalised": "bartering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Changement. Ou comme Bar-ter.",
+          "cross_references": [
+            "Barter"
+          ],
+          "y_span": [
+            265,
+            286
+          ]
+        },
+        {
+          "raw_entry": "A barton for poultry. Poulailler, Gelini-er.",
+          "headword_as_printed": "barton",
+          "headword_normalised": "barton",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulailler, Gelini-er.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Herb Bartram. Pied d' Alexandre, pyre-thre.",
+          "headword_as_printed": "Bartram",
+          "headword_normalised": "Bartram",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pied d' Alexandre, pyre-thre.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            323
+          ]
+        },
+        {
+          "raw_entry": "A baſe, or or ſea-wolf. Bar, var, lubin, lou-bine.",
+          "headword_as_printed": "baſe",
+          "headword_normalised": "base",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bar, var, lubin, lou-bine.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            340
+          ]
+        },
+        {
+          "raw_entry": "A baſe, or baſis. Soubaſſement, fondement, baſe.",
+          "headword_as_printed": "baſe, or baſis",
+          "headword_normalised": "base, or basis",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Soubaſſement, fondement, baſe.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            360
+          ]
+        },
+        {
+          "raw_entry": "The baſe in Muſick. Baſſe, baſſe-contre.",
+          "headword_as_printed": "baſe",
+          "headword_normalised": "base",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "baſe",
+          "target_gloss": "Baſſe, baſſe-contre.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            369
+          ]
+        },
+        {
+          "raw_entry": "A piece of Ordnance called a baſe. Ber-che.",
+          "headword_as_printed": "baſe",
+          "headword_normalised": "base",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "baſe",
+          "target_gloss": "Ber-che.",
+          "cross_references": [],
+          "y_span": [
+            363,
+            385
+          ]
+        },
+        {
+          "raw_entry": "Baſe. Vil, abject, bas, ignoble, galochier, vilein, vilain, gallochier; inglorieux, ſordide, tre-pelu.",
+          "headword_as_printed": "Baſe",
+          "headword_normalised": "Base",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vil, abject, bas, ignoble, galochier, vilein, vilain, gallochier; inglorieux, ſordide, tre-pelu.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            412
+          ]
+        },
+        {
+          "raw_entry": "A baſe court, or back court. Baſſe cour.",
+          "headword_as_printed": "baſe court",
+          "headword_normalised": "base court",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Baſſe cour.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            422
+          ]
+        },
+        {
+          "raw_entry": "Baſe born. Baſtard.",
+          "headword_as_printed": "Baſe born",
+          "headword_normalised": "Base born",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Baſtard.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            430
+          ]
+        },
+        {
+          "raw_entry": "To make baſe. Abbaiſſer. Voyez to Abaſe.",
+          "headword_as_printed": "To make baſe",
+          "headword_normalised": "To make base",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Abbaiſſer. Voyez to Abaſe.",
+          "cross_references": [
+            "to Abaſe"
+          ],
+          "y_span": [
+            424,
+            440
+          ]
+        },
+        {
+          "raw_entry": "A baſe, ſhifting trick. Friponnerie.",
+          "headword_as_printed": "A baſe, ſhifting trick",
+          "headword_normalised": "A base, shifting trick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Friponnerie.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            448
+          ]
+        },
+        {
+          "raw_entry": "A baſe wretch. Un trepelu.",
+          "headword_as_printed": "A baſe wretch",
+          "headword_normalised": "A base wretch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Un trepelu.",
+          "cross_references": [],
+          "y_span": [
+            446,
+            455
+          ]
+        },
+        {
+          "raw_entry": "A uſer of baſe tricks. Fripon.",
+          "headword_as_printed": "A uſer of baſe tricks",
+          "headword_normalised": "A user of base tricks",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Fripon.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            464
+          ]
+        },
+        {
+          "raw_entry": "A baſe fellow. Meſquin.",
+          "headword_as_printed": "A baſe fellow",
+          "headword_normalised": "A base fellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Meſquin.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            474
+          ]
+        },
+        {
+          "raw_entry": "A pack of baſe ſcoundrels. Vilenaille, ca-naille.",
+          "headword_as_printed": "A pack of baſe ſcoundrels",
+          "headword_normalised": "A pack of base scoundrels",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "Vilenaille, ca-naille.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Baſely. Vilement, baſſement, vilainement, ſordidement.",
+          "headword_as_printed": "Baſely",
+          "headword_normalised": "Basely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vilement, baſſement, vilainement, ſordidement.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            509
+          ]
+        },
+        {
+          "raw_entry": "Baſeneſs. Baſſeté, baſſeſſe, vileté, abjection, vilenie, neantiſe.",
+          "headword_as_printed": "Baſeneſs",
+          "headword_normalised": "Baseness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſſeté, baſſeſſe, vileté, abjection, vilenie, neantiſe.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            527
+          ]
+        },
+        {
+          "raw_entry": "Baſhful. Honteux, verecond, vergongneux, craintif, modeſte.",
+          "headword_as_printed": "Baſhful",
+          "headword_normalised": "Bashful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Honteux, verecond, vergongneux, craintif, modeſte.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            544
+          ]
+        },
+        {
+          "raw_entry": "To be baſhful. Se hontoyer, ſe hontir, ſe ver-gongner.",
+          "headword_as_printed": "To be baſhful",
+          "headword_normalised": "To be bashful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſhful",
+          "target_gloss": "Se hontoyer, ſe hontir, ſe ver-gongner.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            562
+          ]
+        },
+        {
+          "raw_entry": "A very baſhful man. Né tout coiffé.",
+          "headword_as_printed": "A very baſhful man",
+          "headword_normalised": "A very bashful man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſhful",
+          "target_gloss": "Né tout coiffé.",
+          "cross_references": [],
+          "y_span": [
+            559,
+            570
+          ]
+        },
+        {
+          "raw_entry": "Baſhfully. Honteuſement, à l' esbahi.",
+          "headword_as_printed": "Baſhfully",
+          "headword_normalised": "Bashfully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Honteuſement, à l' esbahi.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Baſhfulneſs. Honte, vergongne, modeſtie.",
+          "headword_as_printed": "Baſhfulneſs",
+          "headword_normalised": "Bashfulness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Honte, vergongne, modeſtie.",
+          "cross_references": [],
+          "y_span": [
+            576,
+            590
+          ]
+        },
+        {
+          "raw_entry": "A Baſilisk.. Baſilic, Coquatrice, Baſiliſc, Ca-toblepe.",
+          "headword_as_printed": "Baſilisk",
+          "headword_normalised": "Basilisk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſilic, Coquatrice, Baſiliſc, Ca-toblepe.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            608
+          ]
+        },
+        {
+          "raw_entry": "A baſilisk, or baſiliſco. Piece d'artilerie qu'on appelle Baſilic.",
+          "headword_as_printed": "baſilisk, or baſiliſco",
+          "headword_normalised": "basilisk, or basilisco",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piece d'artilerie qu'on appelle Baſilic.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Baſill (herbe.) Baſilic.",
+          "headword_as_printed": "Baſill",
+          "headword_normalised": "Basill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſilic.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            632
+          ]
+        },
+        {
+          "raw_entry": "Middle baſill, or citron baſill. Baſilic citron-nier.",
+          "headword_as_printed": "Middle baſill, or citron baſill",
+          "headword_normalised": "Middle basill, or citron basill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſill",
+          "target_gloss": "Baſilic citron-nier.",
+          "cross_references": [],
+          "y_span": [
+            630,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Water baſil. Baſilic d'eau.",
+          "headword_as_printed": "Water baſil",
+          "headword_normalised": "Water basil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſill",
+          "target_gloss": "Baſilic d'eau.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Baſil gentle, Buſh baſil. Baſilic gentil, petit baſilic.",
+          "headword_as_printed": "Baſil gentle, Buſh baſil",
+          "headword_normalised": "Basil gentle, Bush basil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſill",
+          "target_gloss": "Baſilic gentil, petit baſilic.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Great garden baſil. Grand baſilic.",
+          "headword_as_printed": "Great garden baſil",
+          "headword_normalised": "Great garden basil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſill",
+          "target_gloss": "Grand baſilic.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            687
+          ]
+        },
+        {
+          "raw_entry": "A Basket. Panoüere, corbeille, Bachoüe, hotte, manne.",
+          "headword_as_printed": "Basket",
+          "headword_normalised": "Basket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Panoüere, corbeille, Bachoüe, hotte, manne.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            732
+          ]
+        },
+        {
+          "raw_entry": "A little basket. Corbeillon, panouëre, corbil-lon.",
+          "headword_as_printed": "A little basket",
+          "headword_normalised": "A little basket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Corbeillon, panouëre, corbil-lon.",
+          "cross_references": [],
+          "y_span": [
+            729,
+            740
+          ]
+        },
+        {
+          "raw_entry": "A wicker basket. Corbeille, bachoüe, cala-the.",
+          "headword_as_printed": "A wicker basket",
+          "headword_normalised": "A wicker basket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Corbeille, bachoüe, cala-the.",
+          "cross_references": [],
+          "y_span": [
+            729,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Belonging to a basket, full of Baskets. Corbeilleux.",
+          "headword_as_printed": "Belonging to a basket, full of Baskets",
+          "headword_normalised": "Belonging to a basket, full of Baskets",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Corbeilleux.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            757
+          ]
+        },
+        {
+          "raw_entry": "A basket full of. Corbeillée, hottée.",
+          "headword_as_printed": "A basket full of",
+          "headword_normalised": "A basket full of",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Corbeillée, hottée.",
+          "cross_references": [],
+          "y_span": [
+            753,
+            768
+          ]
+        },
+        {
+          "raw_entry": "A hand basket. Sporte.",
+          "headword_as_printed": "A hand basket",
+          "headword_normalised": "A hand basket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Sporte.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            776
+          ]
+        },
+        {
+          "raw_entry": "A basket (to carry on the back.) Hotte, hot-tereau",
+          "headword_as_printed": "A basket (to carry on the back.)",
+          "headword_normalised": "A basket (to carry on the back.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Hotte, hot-tereau",
+          "cross_references": [],
+          "y_span": [
+            791,
+            804
+          ]
+        },
+        {
+          "raw_entry": "A basket-bearer. Hotteur, hottier.",
+          "headword_as_printed": "basket-bearer",
+          "headword_normalised": "basket-bearer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Hotteur, hottier.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            811
+          ]
+        },
+        {
+          "raw_entry": "A little hand basket. Sportule.",
+          "headword_as_printed": "A little hand basket",
+          "headword_normalised": "A little hand basket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Sportule.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            811
+          ]
+        },
+        {
+          "raw_entry": "A basket-maker. Faiſeur de corbeilles, faiſeur des hottailles.",
+          "headword_as_printed": "basket-maker",
+          "headword_normalised": "basket-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Faiſeur de corbeilles, faiſeur des hottailles.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            821
+          ]
+        },
+        {
+          "raw_entry": "A basket of reeds. Canniſade.",
+          "headword_as_printed": "A basket of reeds",
+          "headword_normalised": "A basket of reeds",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Canniſade.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Baskets. Hottailles.",
+          "headword_as_printed": "Baskets",
+          "headword_normalised": "Baskets",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Basket",
+          "target_gloss": "Hottailles.",
+          "cross_references": [],
+          "y_span": [
+            818,
+            828
+          ]
+        },
+        {
+          "raw_entry": "A baſon. Baſſin.",
+          "headword_as_printed": "baſon",
+          "headword_normalised": "bason",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſſin.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            847
+          ]
+        },
+        {
+          "raw_entry": "A ſmall baſon. Baſſinet.",
+          "headword_as_printed": "A ſmall baſon",
+          "headword_normalised": "A small bason",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "baſon",
+          "target_gloss": "Baſſinet.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            856
+          ]
+        },
+        {
+          "raw_entry": "A Baſſa. Baſchat, Bachat.",
+          "headword_as_printed": "Baſſa",
+          "headword_normalised": "Bassa",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſchat, Bachat.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            875
+          ]
+        },
+        {
+          "raw_entry": "A baſtard. Baſtard, fils de putain, mulet; Nothe.",
+          "headword_as_printed": "baſtard",
+          "headword_normalised": "bastard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtard, fils de putain, mulet; Nothe.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "BAT",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A baſtard-maker. Abaſtardiſſeur.",
+          "headword_as_printed": "baſtard-maker",
+          "headword_normalised": "bastard-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abaſtardiſſeur.",
+          "cross_references": [],
+          "y_span": [
+            114,
+            126
+          ]
+        },
+        {
+          "raw_entry": "A crue of baſtards. Baſtardaille.",
+          "headword_as_printed": "baſtards",
+          "headword_normalised": "bastards",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "baſtard",
+          "target_gloss": "Baſtardaille.",
+          "cross_references": [],
+          "y_span": [
+            122,
+            133
+          ]
+        },
+        {
+          "raw_entry": "Baſtard (wine.) Vin baſtard.",
+          "headword_as_printed": "Baſtard",
+          "headword_normalised": "Bastard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vin baſtard.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Baſtardiſe, baſtardy. Baſtardiſe, baſtardage, baſtardaille; baſtardie. ¶ Norm.",
+          "headword_as_printed": "Baſtardiſe, baſtardy",
+          "headword_normalised": "Bastardise, bastardy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtardiſe, baſtardage, baſtardaille; baſtardie. ¶ Norm.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            160
+          ]
+        },
+        {
+          "raw_entry": "To baſtardiſe. Abaſtardir.",
+          "headword_as_printed": "baſtardiſe",
+          "headword_normalised": "bastardise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abaſtardir.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Baſtardiſed. Abaſtardie.",
+          "headword_as_printed": "Baſtardiſed",
+          "headword_normalised": "Bastardised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abaſtardie.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            179
+          ]
+        },
+        {
+          "raw_entry": "To baſte, or beat. Batre, frotter.",
+          "headword_as_printed": "baſte",
+          "headword_normalised": "baste",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batre, frotter.",
+          "cross_references": [],
+          "y_span": [
+            178,
+            187
+          ]
+        },
+        {
+          "raw_entry": "To baſte meat. Arrouſer la viande, Arrouſer le roſti.",
+          "headword_as_printed": "baſte",
+          "headword_normalised": "baste",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Arrouſer la viande, Arrouſer le roſti.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            203
+          ]
+        },
+        {
+          "raw_entry": "To baſte, or beat. Batre, eſtriller. Voyez To Bang.",
+          "headword_as_printed": "baſte",
+          "headword_normalised": "baste",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batre, eſtriller. Voyez To Bang.",
+          "cross_references": [
+            "To Bang"
+          ],
+          "y_span": [
+            202,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Baſted (as meat.) Arrouſé.",
+          "headword_as_printed": "Baſted",
+          "headword_normalised": "Basted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Arrouſé.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            230
+          ]
+        },
+        {
+          "raw_entry": "Baſted. Batu, eſtrillé, baſtonné.",
+          "headword_as_printed": "Baſted",
+          "headword_normalised": "Basted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batu, eſtrillé, baſtonné.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            241
+          ]
+        },
+        {
+          "raw_entry": "A baſting. Batement, baſtonnement.",
+          "headword_as_printed": "baſting",
+          "headword_normalised": "basting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batement, baſtonnement.",
+          "cross_references": [],
+          "y_span": [
+            239,
+            251
+          ]
+        },
+        {
+          "raw_entry": "A baſtile, or baſtion. Baſtille, baſtilde, baſtion.",
+          "headword_as_printed": "baſtile, or baſtion",
+          "headword_normalised": "bastile, or bastion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtille, baſtilde, baſtion.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            266
+          ]
+        },
+        {
+          "raw_entry": "To fortifie with baſtions. Baſtionner.",
+          "headword_as_printed": "baſtions",
+          "headword_normalised": "bastions",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "baſtion",
+          "target_gloss": "Baſtionner.",
+          "cross_references": [],
+          "y_span": [
+            266,
+            278
+          ]
+        },
+        {
+          "raw_entry": "A baſtillon. Baſtillon.",
+          "headword_as_printed": "baſtillon",
+          "headword_normalised": "bastillon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtillon.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            286
+          ]
+        },
+        {
+          "raw_entry": "A baſtonado. Baſtonnade.",
+          "headword_as_printed": "baſtonado",
+          "headword_normalised": "bastonado",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtonnade.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            294
+          ]
+        },
+        {
+          "raw_entry": "To baſtonado, or give the baſtenado unto. Baſtonner.",
+          "headword_as_printed": "baſtonado",
+          "headword_normalised": "bastonado",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtonner.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            312
+          ]
+        },
+        {
+          "raw_entry": "A Bat. Voyez a Batte.",
+          "headword_as_printed": "Bat",
+          "headword_normalised": "Bat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Batte.",
+          "cross_references": [
+            "a Batte"
+          ],
+          "y_span": [
+            310,
+            322
+          ]
+        },
+        {
+          "raw_entry": "A batch of bread. Vne fournée de pain.",
+          "headword_as_printed": "batch",
+          "headword_normalised": "batch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vne fournée de pain.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            330
+          ]
+        },
+        {
+          "raw_entry": "A batcheler. Voyez Bacheler.",
+          "headword_as_printed": "batcheler",
+          "headword_normalised": "batcheler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Bacheler.",
+          "cross_references": [
+            "Bacheler"
+          ],
+          "y_span": [
+            328,
+            339
+          ]
+        },
+        {
+          "raw_entry": "To bate. Rabatre, ravaller, diminuër, rabaiſſer.",
+          "headword_as_printed": "bate",
+          "headword_normalised": "bate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rabatre, ravaller, diminuër, rabaiſſer.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            356
+          ]
+        },
+        {
+          "raw_entry": "Bated. Rabatu, rabaiſſé, ravallé.",
+          "headword_as_printed": "Bated",
+          "headword_normalised": "Bated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rabatu, rabaiſſé, ravallé.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            367
+          ]
+        },
+        {
+          "raw_entry": "A bating. Rabais, rabaiſſement, ravallement.",
+          "headword_as_printed": "bating",
+          "headword_normalised": "bating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rabais, rabaiſſement, ravallement.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            383
+          ]
+        },
+        {
+          "raw_entry": "The bating (or unquiet fluttering of a Hawk.) Debatis.",
+          "headword_as_printed": "bating",
+          "headword_normalised": "bating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debatis.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            402
+          ]
+        },
+        {
+          "raw_entry": "A Bath. Bain, eſtuve, baignerie.",
+          "headword_as_printed": "Bath",
+          "headword_normalised": "Bath",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bain, eſtuve, baignerie.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            437
+          ]
+        },
+        {
+          "raw_entry": "A little bath. Bagnolet.",
+          "headword_as_printed": "bath",
+          "headword_normalised": "bath",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bath",
+          "target_gloss": "Bagnolet.",
+          "cross_references": [],
+          "y_span": [
+            452,
+            466
+          ]
+        },
+        {
+          "raw_entry": "A warm, or hot bath. Eſtuve.",
+          "headword_as_printed": "bath",
+          "headword_normalised": "bath",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bath",
+          "target_gloss": "Eſtuve.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            472
+          ]
+        },
+        {
+          "raw_entry": "A cold bath. Bain froid.",
+          "headword_as_printed": "bath",
+          "headword_normalised": "bath",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bath",
+          "target_gloss": "Bain froid.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Maries bath. Bain de Marie.",
+          "headword_as_printed": "bath",
+          "headword_normalised": "bath",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bath",
+          "target_gloss": "Bain de Marie.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            482
+          ]
+        },
+        {
+          "raw_entry": "Knights of the bath. Chevaliers des bains.",
+          "headword_as_printed": "bath",
+          "headword_normalised": "bath",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bath",
+          "target_gloss": "Chevaliers des bains.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            491
+          ]
+        },
+        {
+          "raw_entry": "A bath-keeper, or maſter of the bath. Maiſtre des bains.",
+          "headword_as_printed": "bath-keeper",
+          "headword_normalised": "bath-keeper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maiſtre des bains.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            491
+          ]
+        },
+        {
+          "raw_entry": "To bathe. Baigner.",
+          "headword_as_printed": "bathe",
+          "headword_normalised": "bathe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baigner.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Bathed. Baigné.",
+          "headword_as_printed": "Bathed",
+          "headword_normalised": "Bathed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baigné.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            508
+          ]
+        },
+        {
+          "raw_entry": "A bather. Baigneur.",
+          "headword_as_printed": "bather",
+          "headword_normalised": "bather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baigneur.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            517
+          ]
+        },
+        {
+          "raw_entry": "A bathing. Baignerie.",
+          "headword_as_printed": "bathing",
+          "headword_normalised": "bathing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baignerie.",
+          "cross_references": [],
+          "y_span": [
+            514,
+            525
+          ]
+        },
+        {
+          "raw_entry": "A bathing-tub. Baignoire.",
+          "headword_as_printed": "bathing-tub",
+          "headword_normalised": "bathing-tub",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baignoire.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            536
+          ]
+        },
+        {
+          "raw_entry": "That uſeth much bathing. Baigneux.",
+          "headword_as_printed": "bathing",
+          "headword_normalised": "bathing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "bathing",
+          "target_gloss": "Baigneux.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            545
+          ]
+        },
+        {
+          "raw_entry": "A battaile, or battel. Bataille, combat, journée, meſlée, vacarme.",
+          "headword_as_printed": "battaile, or battel",
+          "headword_normalised": "battaile, or battel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bataille, combat, journée, meſlée, vacarme.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            562
+          ]
+        },
+        {
+          "raw_entry": "To battaile, or wage batttaile. Batailler.",
+          "headword_as_printed": "battaile",
+          "headword_normalised": "battaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batailler.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            614
+          ]
+        },
+        {
+          "raw_entry": "A day of battaile. Iournée.",
+          "headword_as_printed": "battaile",
+          "headword_normalised": "battaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "battaile",
+          "target_gloss": "Iournée.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            625
+          ]
+        },
+        {
+          "raw_entry": "Battaile array. Ordre de bataille.",
+          "headword_as_printed": "Battaile",
+          "headword_normalised": "Battaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "battaile",
+          "target_gloss": "Ordre de bataille.",
+          "cross_references": [],
+          "y_span": [
+            621,
+            633
+          ]
+        },
+        {
+          "raw_entry": "The battaile, or main battaile. Bataille, le gros d'un armée.",
+          "headword_as_printed": "battaile",
+          "headword_normalised": "battaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "battaile",
+          "target_gloss": "Bataille, le gros d'un armée.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Battailed. Bataillé.",
+          "headword_as_printed": "Battailed",
+          "headword_normalised": "Battailed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bataillé.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Battailing, for battailes; of, or belonging to battailes. Bataillier.",
+          "headword_as_printed": "Battailing",
+          "headword_normalised": "Battailing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bataillier.",
+          "cross_references": [],
+          "y_span": [
+            665,
+            679
+          ]
+        },
+        {
+          "raw_entry": "A Battallion. Bataillon; le gros d'une armée, hoſt.",
+          "headword_as_printed": "Battallion",
+          "headword_normalised": "Battallion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bataillon; le gros d'une armée, hoſt.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            688
+          ]
+        },
+        {
+          "raw_entry": "The middle battaillon. Comme the Battaile.",
+          "headword_as_printed": "battaillon",
+          "headword_normalised": "battaillon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Battallion",
+          "target_gloss": "Comme the Battaile.",
+          "cross_references": [
+            "the Battaile"
+          ],
+          "y_span": [
+            675,
+            688
+          ]
+        },
+        {
+          "raw_entry": "A bat, or club. Baſton, maſſüe.",
+          "headword_as_printed": "bat",
+          "headword_normalised": "bat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſton, maſſüe.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            695
+          ]
+        },
+        {
+          "raw_entry": "A bat, or Reremouſe. Chauveſouris.",
+          "headword_as_printed": "bat",
+          "headword_normalised": "bat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chauveſouris.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Battel. Voyez Battaile.",
+          "headword_as_printed": "Battel",
+          "headword_normalised": "Battel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Battaile.",
+          "cross_references": [
+            "Battaile"
+          ],
+          "y_span": [
+            692,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Batter (for pancakes, or fritters.) De la badrée, de laquelle on fait des bignets, tourteaux, friteaux, &c.",
+          "headword_as_printed": "Batter",
+          "headword_normalised": "Batter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "De la badrée, de laquelle on fait des bignets, tourteaux, friteaux, &c.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            734
+          ]
+        },
+        {
+          "raw_entry": "To batter with ordnance. Canonner.",
+          "headword_as_printed": "batter",
+          "headword_normalised": "batter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canonner.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            739
+          ]
+        },
+        {
+          "raw_entry": "To batter, or bruiſe. Batre, fracaſſer, eſcacher.",
+          "headword_as_printed": "batter",
+          "headword_normalised": "batter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batre, fracaſſer, eſcacher.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Battered. Batu, fracaſſé, eſcaché.",
+          "headword_as_printed": "Battered",
+          "headword_normalised": "Battered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batu, fracaſſé, eſcaché.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Battered with ordnance. Canonné.",
+          "headword_as_printed": "Battered",
+          "headword_normalised": "Battered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Battered",
+          "target_gloss": "Canonné.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            757
+          ]
+        },
+        {
+          "raw_entry": "A batterer. Fracaſſeur, eſcacheur.",
+          "headword_as_printed": "batterer",
+          "headword_normalised": "batterer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fracaſſeur, eſcacheur.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            757
+          ]
+        },
+        {
+          "raw_entry": "A batterie. Baterie.",
+          "headword_as_printed": "batterie",
+          "headword_normalised": "batterie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baterie.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            767
+          ]
+        },
+        {
+          "raw_entry": "A baittering. Batement, eſcachement, eſcachure, caſſeure.",
+          "headword_as_printed": "baittering",
+          "headword_normalised": "baittering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Batement, eſcachement, eſcachure, caſſeure.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            776
+          ]
+        },
+        {
+          "raw_entry": "To battle, or get fleſh. Prendre chair.",
+          "headword_as_printed": "battle",
+          "headword_normalised": "battle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prendre chair.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Battle. Fertile.",
+          "headword_as_printed": "Battle",
+          "headword_normalised": "Battle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fertile.",
+          "cross_references": [],
+          "y_span": [
+            784,
+            793
+          ]
+        },
+        {
+          "raw_entry": "To battle, or grow fatter. Se faire tous les jours en meilleur poinct.",
+          "headword_as_printed": "battle",
+          "headword_normalised": "battle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se faire tous les jours en meilleur poinct.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            811
+          ]
+        },
+        {
+          "raw_entry": "To battle (as Scholars do in Oxford.) Eſtre debteur au College pour ſes vivres. (Mot uſé ſeulement des jeunes eſcoliers de l'Univerſité d'Oxford.)",
+          "headword_as_printed": "battle",
+          "headword_normalised": "battle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſtre debteur au College pour ſes vivres. (Mot uſé ſeulement des jeunes eſcoliers de l'Univerſité d'Oxford.)",
+          "cross_references": [],
+          "y_span": [
+            808,
+            848
+          ]
+        },
+        {
+          "raw_entry": "A Battle-axe. Hache d'armes; Maſſe d'armes, maillet.",
+          "headword_as_printed": "Battle-axe",
+          "headword_normalised": "Battle-axe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hache d'armes; Maſſe d'armes, maillet.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            866
+          ]
+        },
+        {
+          "raw_entry": "A battle-dore. Palette, ou pallette (pour jouër au volant.)",
+          "headword_as_printed": "battle-dore",
+          "headword_normalised": "battle-dore",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Palette, ou pallette (pour jouër au volant.)",
+          "cross_references": [],
+          "y_span": [
+            864,
+            882
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "BEA",
+      "printed_line_count": 77,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Well batted. Hubi, carnaſſier.",
+          "headword_as_printed": "batted",
+          "headword_normalised": "batted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hubi, carnaſſier.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            125
+          ]
+        },
+        {
+          "raw_entry": "Battlements. Creneaux, breteſſes, merlets, carneaux.",
+          "headword_as_printed": "Battlements",
+          "headword_normalised": "Battlements",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Creneaux, breteſſes, merlets, carneaux.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Battling. Vivres, manger ; morche.",
+          "headword_as_printed": "Battling",
+          "headword_normalised": "Battling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vivres, manger ; morche.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            152
+          ]
+        },
+        {
+          "raw_entry": "A he Baud. Maquereau, ruffian, gandalin, bagos, macquereau, macreau.",
+          "headword_as_printed": "Baud",
+          "headword_normalised": "Baud",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maquereau, ruffian, gandalin, bagos, macquereau, macreau.",
+          "cross_references": [],
+          "y_span": [
+            166,
+            187
+          ]
+        },
+        {
+          "raw_entry": "A ſhe baud. Maquerelle.",
+          "headword_as_printed": "baud",
+          "headword_normalised": "baud",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maquerelle.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            198
+          ]
+        },
+        {
+          "raw_entry": "A young baud. Poiſſon d'Avril.",
+          "headword_as_printed": "baud",
+          "headword_normalised": "baud",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poiſſon d'Avril.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            214
+          ]
+        },
+        {
+          "raw_entry": "To play the baud. Maquignonner, mener la geniſſe au taureau.",
+          "headword_as_printed": "baud",
+          "headword_normalised": "baud",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maquignonner, mener la geniſſe au taureau.",
+          "cross_references": [],
+          "y_span": [
+            212,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Bauderie, or the practice or trade of bauderie. Maquerelage ; mariolement.",
+          "headword_as_printed": "Bauderie",
+          "headword_normalised": "Bauderie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maquerelage ; mariolement.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Bauderie in ſpeech, baudy talk. Paroles graſſes.",
+          "headword_as_printed": "Bauderie",
+          "headword_normalised": "Bauderie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paroles graſſes.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Full of baudery. Maquerelleux.",
+          "headword_as_printed": "baudery",
+          "headword_normalised": "baudery",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maquerelleux.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Baudie. Impudique.",
+          "headword_as_printed": "Baudie",
+          "headword_normalised": "Baudie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Impudique.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Baudie ſpeeches. Paroles graſſes.",
+          "headword_as_printed": "Baudie",
+          "headword_normalised": "Baudie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paroles graſſes.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            268
+          ]
+        },
+        {
+          "raw_entry": "Baudie ſuits, or actions. Cauſes graſſes.",
+          "headword_as_printed": "Baudie",
+          "headword_normalised": "Baudie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cauſes graſſes.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            279
+          ]
+        },
+        {
+          "raw_entry": "A baudy-houſe. Bourdeau.",
+          "headword_as_printed": "baudy-houſe",
+          "headword_normalised": "baudy-house",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bourdeau.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            286
+          ]
+        },
+        {
+          "raw_entry": "To haunt baudie-houſes. Bordeler.",
+          "headword_as_printed": "baudie-houſes",
+          "headword_normalised": "baudie-houses",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bordeler.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            295
+          ]
+        },
+        {
+          "raw_entry": "A haunter of baudy-houſes. Bordelier",
+          "headword_as_printed": "baudy-houſes",
+          "headword_normalised": "baudy-houses",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bordelier",
+          "cross_references": [],
+          "y_span": [
+            290,
+            305
+          ]
+        },
+        {
+          "raw_entry": "A baudie tale. Conte gras, un graſs.",
+          "headword_as_printed": "baudie",
+          "headword_normalised": "baudie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conte gras, un graſs.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            315
+          ]
+        },
+        {
+          "raw_entry": "A baven. Fouace.",
+          "headword_as_printed": "baven",
+          "headword_normalised": "baven",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fouace.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            320
+          ]
+        },
+        {
+          "raw_entry": "The ſmalleſt ſort of bavens. Foüées.",
+          "headword_as_printed": "bavens",
+          "headword_normalised": "bavens",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foüées.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Baulme, or Balme (herb.) Baulme, meliſſe.",
+          "headword_as_printed": "Baulme, or Balme",
+          "headword_normalised": "Baulme, or Balme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baulme, meliſſe.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            357
+          ]
+        },
+        {
+          "raw_entry": "The baulme tree. Bauſme.",
+          "headword_as_printed": "baulme",
+          "headword_normalised": "baulme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bauſme.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            369
+          ]
+        },
+        {
+          "raw_entry": "To bawle. Criailler, glatir, clabauder.",
+          "headword_as_printed": "bawle",
+          "headword_normalised": "bawle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Criailler, glatir, clabauder.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            369
+          ]
+        },
+        {
+          "raw_entry": "Bawled. Criaillé.",
+          "headword_as_printed": "Bawled",
+          "headword_normalised": "Bawled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Criaillé.",
+          "cross_references": [],
+          "y_span": [
+            363,
+            374
+          ]
+        },
+        {
+          "raw_entry": "A bawler. Criailleur, criard, glatiſſeur, clabaudeur.",
+          "headword_as_printed": "bawler",
+          "headword_normalised": "bawler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Criailleur, criard, glatiſſeur, clabaudeur.",
+          "cross_references": [],
+          "y_span": [
+            371,
+            391
+          ]
+        },
+        {
+          "raw_entry": "A bawling. Criaillerie, glatiſſement, glavoir, glas.",
+          "headword_as_printed": "bawling",
+          "headword_normalised": "bawling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Criaillerie, glatiſſement, glavoir, glas.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            410
+          ]
+        },
+        {
+          "raw_entry": "To baulk. Pretermettre, omettre.",
+          "headword_as_printed": "baulk",
+          "headword_normalised": "baulk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pretermettre, omettre.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            422
+          ]
+        },
+        {
+          "raw_entry": "Baulked. Pretermis, omis.",
+          "headword_as_printed": "Baulked",
+          "headword_normalised": "Baulked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pretermis, omis.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            440
+          ]
+        },
+        {
+          "raw_entry": "A baulking. Pretermiſſion, omiſſion.",
+          "headword_as_printed": "baulking",
+          "headword_normalised": "baulking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pretermiſſion, omiſſion.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            457
+          ]
+        },
+        {
+          "raw_entry": "A Bay, or rode for ſhips. Baye, Calle.",
+          "headword_as_printed": "Bay",
+          "headword_normalised": "Bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baye, Calle.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            479
+          ]
+        },
+        {
+          "raw_entry": "A bay, or creek. Cale, calle.",
+          "headword_as_printed": "bay",
+          "headword_normalised": "bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cale, calle.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            495
+          ]
+        },
+        {
+          "raw_entry": "To hold at a bay. Tenir en abbay.",
+          "headword_as_printed": "bay",
+          "headword_normalised": "bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tenir en abbay.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Bay of colour. Bay, baye, bayart, bail, baille.",
+          "headword_as_printed": "Bay",
+          "headword_normalised": "Bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bay, baye, bayart, bail, baille.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            495
+          ]
+        },
+        {
+          "raw_entry": "A bright dappled bay. Le baye à miroir.",
+          "headword_as_printed": "bay",
+          "headword_normalised": "bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le baye à miroir.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            495
+          ]
+        },
+        {
+          "raw_entry": "A bay of planks, to break the force of water. Moile.",
+          "headword_as_printed": "bay",
+          "headword_normalised": "bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moile.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            505
+          ]
+        },
+        {
+          "raw_entry": "A Bay tree. Laurier.",
+          "headword_as_printed": "Bay",
+          "headword_normalised": "Bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laurier.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Dwarfe bay. Bois gentil.",
+          "headword_as_printed": "bay",
+          "headword_normalised": "bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bois gentil.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            526
+          ]
+        },
+        {
+          "raw_entry": "A bright bay. Hyſgin.",
+          "headword_as_printed": "bay",
+          "headword_normalised": "bay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hyſgin.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Bay-berries. Bacces de laurier, baies de laurier.",
+          "headword_as_printed": "Bay-berries",
+          "headword_normalised": "Bay-berries",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bacces de laurier, baies de laurier.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Bay-ſalt Sel marin.",
+          "headword_as_printed": "Bay-ſalt",
+          "headword_normalised": "Bay-salt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sel marin.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            561
+          ]
+        },
+        {
+          "raw_entry": "Bayes (cloth.) Baye.",
+          "headword_as_printed": "Bayes",
+          "headword_normalised": "Bayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baye.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Courſe bayes. Reveſche.",
+          "headword_as_printed": "bayes",
+          "headword_normalised": "bayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reveſche.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            580
+          ]
+        },
+        {
+          "raw_entry": "A bay-window. Voyez ſous Window.",
+          "headword_as_printed": "bay-window",
+          "headword_normalised": "bay-window",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez ſous Window.",
+          "cross_references": [
+            "Window"
+          ],
+          "y_span": [
+            575,
+            590
+          ]
+        },
+        {
+          "raw_entry": "A Bayte. Amorce, Voyez a Baite.",
+          "headword_as_printed": "Bayte",
+          "headword_normalised": "Bayte",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Amorce, Voyez a Baite.",
+          "cross_references": [
+            "a Baite"
+          ],
+          "y_span": [
+            585,
+            599
+          ]
+        },
+        {
+          "raw_entry": "A Bayliff. Voyez a Bailiff.",
+          "headword_as_printed": "Bayliff",
+          "headword_normalised": "Bayliff",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Bailiff.",
+          "cross_references": [
+            "a Bailiff"
+          ],
+          "y_span": [
+            593,
+            607
+          ]
+        },
+        {
+          "raw_entry": "To be, or bee. Eſtre.",
+          "headword_as_printed": "be, or bee",
+          "headword_normalised": "be, or bee",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſtre.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            615
+          ]
+        },
+        {
+          "raw_entry": "A Beacon. Eſchauguette, Baliſſe, beffroy.",
+          "headword_as_printed": "Beacon",
+          "headword_normalised": "Beacon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſchauguette, Baliſſe, beffroy.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            634
+          ]
+        },
+        {
+          "raw_entry": "To watch at a Beacon. Eſchauguetter.",
+          "headword_as_printed": "Beacon",
+          "headword_normalised": "Beacon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſchauguetter.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            644
+          ]
+        },
+        {
+          "raw_entry": "A watcher at a Beacon. Eſchauguetteur.",
+          "headword_as_printed": "Beacon",
+          "headword_normalised": "Beacon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſchauguetteur.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Beads made of the ſeeds of a plant. Lormes.",
+          "headword_as_printed": "Beads",
+          "headword_normalised": "Beads",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lormes.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            659
+          ]
+        },
+        {
+          "raw_entry": "Beads, or a pair of Beads. Patenoſtres, Chapelet.",
+          "headword_as_printed": "Beads",
+          "headword_normalised": "Beads",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patenoſtres, Chapelet.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            678
+          ]
+        },
+        {
+          "raw_entry": "A round Bead. Caille, dont on jouë au trou madame.",
+          "headword_as_printed": "Bead",
+          "headword_normalised": "Bead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caille, dont on jouë au trou madame.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            695
+          ]
+        },
+        {
+          "raw_entry": "A Beadle. Bedeau.",
+          "headword_as_printed": "Beadle",
+          "headword_normalised": "Beadle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bedeau.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Beadle, of, or belonging to a Beadle. Bedacier.",
+          "headword_as_printed": "Beadle",
+          "headword_normalised": "Beadle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bedacier.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            720
+          ]
+        },
+        {
+          "raw_entry": "A Beagle. Petite chienne.",
+          "headword_as_printed": "Beagle",
+          "headword_normalised": "Beagle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petite chienne.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            732
+          ]
+        },
+        {
+          "raw_entry": "To bealch. Voyez to Belch.",
+          "headword_as_printed": "bealch",
+          "headword_normalised": "bealch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez to Belch.",
+          "cross_references": [
+            "to Belch"
+          ],
+          "y_span": [
+            729,
+            740
+          ]
+        },
+        {
+          "raw_entry": "The Beake of a fowle. Bec d'un oiſeau.",
+          "headword_as_printed": "Beake",
+          "headword_normalised": "Beake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bec d'un oiſeau.",
+          "cross_references": [],
+          "y_span": [
+            736,
+            750
+          ]
+        },
+        {
+          "raw_entry": "A little beake. Bequillon, becquillon.",
+          "headword_as_printed": "beake",
+          "headword_normalised": "beake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bequillon, becquillon.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            760
+          ]
+        },
+        {
+          "raw_entry": "A beake-full. Bechée, abbechement, becquée, beſquée, bequée.",
+          "headword_as_printed": "beake-full",
+          "headword_normalised": "beake-full",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bechée, abbechement, becquée, beſquée, bequée.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            776
+          ]
+        },
+        {
+          "raw_entry": "Beaked. Beccu, bechu, (& en blaſon) becqué ; becu.",
+          "headword_as_printed": "Beaked",
+          "headword_normalised": "Beaked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beccu, bechu, (& en blaſon) becqué ; becu.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            792
+          ]
+        },
+        {
+          "raw_entry": "A beale. Puſtule. Voyez a Wheale.",
+          "headword_as_printed": "beale",
+          "headword_normalised": "beale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puſtule. Voyez a Wheale.",
+          "cross_references": [
+            "a Wheale"
+          ],
+          "y_span": [
+            792,
+            812
+          ]
+        },
+        {
+          "raw_entry": "To beale or mattar. Bouër.",
+          "headword_as_printed": "beale",
+          "headword_normalised": "beale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouër.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            812
+          ]
+        },
+        {
+          "raw_entry": "A beam. Tref, poultre.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tref, poultre.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            822
+          ]
+        },
+        {
+          "raw_entry": "The croſs beam of a ballance. Le joug.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le joug.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            832
+          ]
+        },
+        {
+          "raw_entry": "A Weavers beam. Enſuble de tiſſeran.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enſuble de tiſſeran.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            841
+          ]
+        },
+        {
+          "raw_entry": "A Weavers cloth-beam. Lourche.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lourche.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            849
+          ]
+        },
+        {
+          "raw_entry": "A beam of the Sun. Ray, rayon.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ray, rayon.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            859
+          ]
+        },
+        {
+          "raw_entry": "The beam of a great balance. Fleau.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fleau.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            875
+          ]
+        },
+        {
+          "raw_entry": "The great beam of a Wine preſs. Le fuſt d'un preſſoire.",
+          "headword_as_printed": "beam",
+          "headword_normalised": "beam",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le fuſt d'un preſſoire.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n622/mode/1up",
+    "width": 6193,
+    "height": 10352,
+    "deskew_deg": -0.35,
+    "frame": {
+      "x_left": 332,
+      "x_div1": 2004,
+      "x_div2": 3684,
+      "x_right": 5384,
+      "y_frame_top": 896,
+      "y_header_bot": 1136,
+      "y_frame_bot": 9228
+    },
+    "vision_col_lines": [
+      85,
+      86,
+      77
+    ]
+  }
+}

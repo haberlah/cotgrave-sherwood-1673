@@ -1,0 +1,45 @@
+name: Corpus and build verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install build dependencies
+        run: python3 -m pip install --upgrade pip Pillow openpyxl
+
+      - name: Rebuild corpus, SQLite FTS5 DB, and offline HTML app
+        run: make build-fast
+
+      - name: Run integrity tests
+        run: make verify
+
+      - name: Validate generated JavaScript syntax
+        run: |
+          node --check dist/assets/js/app.js
+          node --check dist/assets/js/scan.js
+          node --check dist/assets/js/data-index.js
+          for f in dist/assets/js/chunks/*.js; do
+            node --check "$f"
+          done

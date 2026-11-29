@@ -1,0 +1,1790 @@
+{
+  "leaf_num": 543,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "SIL",
+    "SIM",
+    "SIN"
+  ],
+  "signature": null,
+  "catchword": "Con-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "SIL",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "† Sieurie. Look Seigneurie.",
+          "headword_as_printed": "Sieurie",
+          "headword_normalised": "Sieurie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Seigneurie.",
+          "cross_references": [
+            "Seigneurie"
+          ],
+          "y_span": [
+            111,
+            123
+          ]
+        },
+        {
+          "raw_entry": "Sieuté. Poiſſons d'une ſ. Of one ſize, or goodneſs. (v. m.)",
+          "headword_as_printed": "Sieuté",
+          "headword_normalised": "Sieuté",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poiſſons d'une ſ. Of one ſize, or goodneſs. (v. m.)",
+          "cross_references": [],
+          "y_span": [
+            118,
+            141
+          ]
+        },
+        {
+          "raw_entry": "Sifflant : m. ante : f. Whiſtling ; whizzing ; hiſſing.",
+          "headword_as_printed": "Sifflant",
+          "headword_normalised": "Sifflant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Whiſtling ; whizzing ; hiſſing.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Sifflant en paume ie me rendray à vous. Put but up the finger, I am for you.",
+          "headword_as_printed": "Sifflant en paume ie me rendray à vous",
+          "headword_normalised": "Sifflant en paume ie me rendray à vous",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sifflant",
+          "target_gloss": "Put but up the finger, I am for you.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            187
+          ]
+        },
+        {
+          "raw_entry": "† Sifflantement. Hiſſingly, with a whiſtling ſound.",
+          "headword_as_printed": "Sifflantement",
+          "headword_normalised": "Sifflantement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hiſſingly, with a whiſtling ſound.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            222
+          ]
+        },
+        {
+          "raw_entry": "Sifflé. Whiſtled ; whizzed ; hiſſed.",
+          "headword_as_printed": "Sifflé",
+          "headword_normalised": "Sifflé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Whiſtled ; whizzed ; hiſſed.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Sifflement : m. A whiſtling ; whizzing ; hiſſing.",
+          "headword_as_printed": "Sifflement",
+          "headword_normalised": "Sifflement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A whiſtling ; whizzing ; hiſſing.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Siffler. To whiſtle ; whizze ; hiſs at.",
+          "headword_as_printed": "Siffler",
+          "headword_normalised": "Siffler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To whiſtle ; whizze ; hiſs at.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Sifflerie : f. A whiſtle, or whiſtling.",
+          "headword_as_printed": "Sifflerie",
+          "headword_normalised": "Sifflerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A whiſtle, or whiſtling.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Sifflet : m. A whiſtle ; alſo, the weaſon, or wind-pipe.",
+          "headword_as_printed": "Sifflet",
+          "headword_normalised": "Sifflet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A whiſtle ; alſo, the weaſon, or wind-pipe.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Siffleur : m. A whiſtler ; alſo, the whiſtling bird called a Nowpe, or Bull-finch.",
+          "headword_as_printed": "Siffleur",
+          "headword_normalised": "Siffleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A whiſtler ; alſo, the whiſtling bird called a Nowpe, or Bull-finch.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Sifre. Look Chifre.",
+          "headword_as_printed": "Sifre",
+          "headword_normalised": "Sifre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Chifre.",
+          "cross_references": [
+            "Chifre"
+          ],
+          "y_span": [
+            274,
+            284
+          ]
+        },
+        {
+          "raw_entry": "Sigillatif : m. iue : f. Sigillative, ſealable, apt to ſeal ; made of wax.",
+          "headword_as_printed": "Sigillatif",
+          "headword_normalised": "Sigillatif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sigillative, ſealable, apt to ſeal ; made of wax.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Sigillé : m. ée : f. Sealed.",
+          "headword_as_printed": "Sigillé",
+          "headword_normalised": "Sigillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sealed.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Signacle : m. A ſign, ſeal, mark, or character.",
+          "headword_as_printed": "Signacle",
+          "headword_normalised": "Signacle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſign, ſeal, mark, or character.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Signal : m. A ſignal, ſign ; token, mark.",
+          "headword_as_printed": "Signal",
+          "headword_normalised": "Signal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſignal, ſign ; token, mark.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Signale : com. as Segnale.",
+          "headword_as_printed": "Signale",
+          "headword_normalised": "Signale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Segnale.",
+          "cross_references": [
+            "Segnale"
+          ],
+          "y_span": [
+            337,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Signalé : m. ée : f. Notable, famous, renowned ; of note, of mark ; (An Italianiſm ; and derived from the cuſtom of marking ſouldiers in antient Garriſons.)",
+          "headword_as_printed": "Signalé",
+          "headword_normalised": "Signalé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Notable, famous, renowned ; of note, of mark ; (An Italianiſm ; and derived from the cuſtom of marking ſouldiers in antient Garriſons.)",
+          "cross_references": [],
+          "y_span": [
+            345,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Signaler. Se ſign. To make himſelf to be noted, or ſpoken of ; to get himſelf a name.",
+          "headword_as_printed": "Signaler",
+          "headword_normalised": "Signaler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se ſign. To make himſelf to be noted, or ſpoken of ; to get himſelf a name.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Signamment. Namely, expreſly, eſpecially, particularly.",
+          "headword_as_printed": "Signamment",
+          "headword_normalised": "Signamment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Namely, expreſly, eſpecially, particularly.",
+          "cross_references": [],
+          "y_span": [
+            397,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Signature : f. A ſignature, ſigning, ſubſcribing ; a ſign manual, ones hand or mark ſet unto a writing : In old books (written when but a few could write) it ſignifies a ſeal, or ſealing.",
+          "headword_as_printed": "Signature",
+          "headword_normalised": "Signature",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſignature, ſigning, ſubſcribing ; a ſign manual, ones hand or mark ſet unto a writing : In old books (written when but a few could write) it ſignifies a ſeal, or ſealing.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            466
+          ]
+        },
+        {
+          "raw_entry": "Signe : m. A ſign, mark, token, or note ; an argument ; a preſage ; a wink with the eye, beck with the hand, nod with the head ; alſo, a pledge, or pawn.",
+          "headword_as_printed": "Signe",
+          "headword_normalised": "Signe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſign, mark, token, or note ; an argument ; a preſage ; a wink with the eye, beck with the hand, nod with the head ; alſo, a pledge, or pawn.",
+          "cross_references": [],
+          "y_span": [
+            461,
+            508
+          ]
+        },
+        {
+          "raw_entry": "Un ſigne au ciel. A ſign in the Zodiack, a celeſtial ſign.",
+          "headword_as_printed": "Un ſigne au ciel",
+          "headword_normalised": "Un signe au ciel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signe",
+          "target_gloss": "A ſign in the Zodiack, a celeſtial ſign.",
+          "cross_references": [],
+          "y_span": [
+            514,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Signe patibulaire. A Gibbet, or pair of Gallows.",
+          "headword_as_printed": "Signe patibulaire",
+          "headword_normalised": "Signe patibulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signe",
+          "target_gloss": "A Gibbet, or pair of Gallows.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Les vertus ſurmontent les ſignes ; Prov. Worth exceedeth wonders ; example prevails more then a ſign to the converſion of a ſinner.",
+          "headword_as_printed": "Les vertus ſurmontent les ſignes",
+          "headword_normalised": "Les vertus surmontent les signes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signe",
+          "target_gloss": "Worth exceedeth wonders ; example prevails more then a ſign to the converſion of a ſinner.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Signé : m. ée : f. Signed, ſubſcribed ; marked, branded, noted, ſtamped on.",
+          "headword_as_printed": "Signé",
+          "headword_normalised": "Signé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Signed, ſubſcribed ; marked, branded, noted, ſtamped on.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            606
+          ]
+        },
+        {
+          "raw_entry": "Signer. To ſign, ſubſcribe, mark, brand, ſet his ſtamp on, or hand unto ; alſo, to note ; alſo, to skar ; alſo, to beckon unto, or by ſigns to bid one approach.",
+          "headword_as_printed": "Signer",
+          "headword_normalised": "Signer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſign, ſubſcribe, mark, brand, ſet his ſtamp on, or hand unto ; alſo, to note ; alſo, to skar ; alſo, to beckon unto, or by ſigns to bid one approach.",
+          "cross_references": [],
+          "y_span": [
+            639,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Se ſigner. To bleſs, or croſs himſelf ; to make the ſign of the Croſs on ſome part of himſelf.",
+          "headword_as_printed": "Se ſigner",
+          "headword_normalised": "Se signer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signer",
+          "target_gloss": "To bleſs, or croſs himſelf ; to make the ſign of the Croſs on ſome part of himſelf.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Signer de ſon ſang. To ſign with his blood ; to aſſure the truth of his promiſes, or words, by moſt vehement, faithful, or effectual demonſtrations.",
+          "headword_as_printed": "Signer de ſon ſang",
+          "headword_normalised": "Signer de son sang",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signer",
+          "target_gloss": "To ſign with his blood ; to aſſure the truth of his promiſes, or words, by moſt vehement, faithful, or effectual demonſtrations.",
+          "cross_references": [],
+          "y_span": [
+            684,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Signet : m. A ſignet, ſeal, ſtamp, mark.",
+          "headword_as_printed": "Signet",
+          "headword_normalised": "Signet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſignet, ſeal, ſtamp, mark.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Signet de Salomon. Solomons ſeal, Scala cæli, White-root, or White-wort.",
+          "headword_as_printed": "Signet de Salomon",
+          "headword_normalised": "Signet de Salomon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signet",
+          "target_gloss": "Solomons ſeal, Scala cæli, White-root, or White-wort.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            724
+          ]
+        },
+        {
+          "raw_entry": "Signeur : m. A ſigner, ſubſcriber ; marker, brander ; ſtamper ; alſo, a croſſer, or bleſſer.",
+          "headword_as_printed": "Signeur",
+          "headword_normalised": "Signeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſigner, ſubſcriber ; marker, brander ; ſtamper ; alſo, a croſſer, or bleſſer.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            724
+          ]
+        },
+        {
+          "raw_entry": "Signifiance : f. A ſignification, or ſignifying ; a declaring, a betokening ; alſo, an argument, ſign, or token of.",
+          "headword_as_printed": "Signifiance",
+          "headword_normalised": "Signifiance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſignification, or ſignifying ; a declaring, a betokening ; alſo, an argument, ſign, or token of.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            767
+          ]
+        },
+        {
+          "raw_entry": "† Significance, as Signifiance.",
+          "headword_as_printed": "Significance",
+          "headword_normalised": "Significance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Signifiance.",
+          "cross_references": [
+            "Signifiance"
+          ],
+          "y_span": [
+            764,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Signification : f. A ſignification, ſence, meaning ; a declaration, advertiſement, information.",
+          "headword_as_printed": "Signification",
+          "headword_normalised": "Signification",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſignification, ſence, meaning ; a declaration, advertiſement, information.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            805
+          ]
+        },
+        {
+          "raw_entry": "Signifier. To ſignifie, betoken, ſhew, note, mean ; to declare, denounce, warn, advertiſe, inform.",
+          "headword_as_printed": "Signifier",
+          "headword_normalised": "Signifier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſignifie, betoken, ſhew, note, mean ; to declare, denounce, warn, advertiſe, inform.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            819
+          ]
+        },
+        {
+          "raw_entry": "Haine de prince ſignifie mort d'homme ; Prov. A Princes hate portends the bane of man,",
+          "headword_as_printed": "Haine de prince ſignifie mort d'homme",
+          "headword_normalised": "Haine de prince signifie mort d'homme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Signifier",
+          "target_gloss": "A Princes hate portends the bane of man,",
+          "cross_references": [],
+          "y_span": [
+            817,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Silence : m. Silence, peace-holding ; ſtillneſs, quietneſs ; alſo, a deavelineſs or ſolitarineſs.",
+          "headword_as_printed": "Silence",
+          "headword_normalised": "Silence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Silence, peace-holding ; ſtillneſs, quietneſs ; alſo, a deavelineſs or ſolitarineſs.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Silenes. Boxes in Apothecaries ſhops, pain-",
+          "headword_as_printed": "Silenes",
+          "headword_normalised": "Silenes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boxes in Apothecaries ſhops, pain-",
+          "cross_references": [],
+          "y_span": [
+            871,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "SIM",
+      "printed_line_count": 86,
+      "leading_continuation_text": "ted on the outſide with divers odd figures.",
+      "entries": [
+        {
+          "raw_entry": "Silentiaire : m. A ſilenciary, a patron or pattern of ſilence.",
+          "headword_as_printed": "Silentiaire",
+          "headword_normalised": "Silentiaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſilenciary, a patron or pattern of ſilence.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Silentieux : m. euſe : f. Very ſilent, full of ſilence, moſt quiet, huſht, or ſtill; that uſeth to ſpeak but little; where no noiſe at all is uſed.",
+          "headword_as_printed": "Silentieux",
+          "headword_normalised": "Silentieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Very ſilent, full of ſilence, moſt quiet, huſht, or ſtill; that uſeth to ſpeak but little; where no noiſe at all is uſed.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            196
+          ]
+        },
+        {
+          "raw_entry": "Siler. The herb Seſeli, Seſeleos, Hartwort; ſome alſo, call Spert, or the Oſier Withy ſo.",
+          "headword_as_printed": "Siler",
+          "headword_normalised": "Siler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Seſeli, Seſeleos, Hartwort; ſome alſo, call Spert, or the Oſier Withy ſo.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Siler de Candie. Hartwort of Candia.",
+          "headword_as_printed": "Siler de Candie",
+          "headword_normalised": "Siler de Candie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Siler",
+          "target_gloss": "Hartwort of Candia.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Siler de Montagne. Siler Mountain, baſtard Love-age.",
+          "headword_as_printed": "Siler de Montagne",
+          "headword_normalised": "Siler de Montagne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Siler",
+          "target_gloss": "Siler Mountain, baſtard Love-age.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Sili. A yellow earth (found in gold and ſilver mines) whereof, being burnt, Painters make a kind of Vermillion.",
+          "headword_as_printed": "Sili",
+          "headword_normalised": "Sili",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A yellow earth (found in gold and ſilver mines) whereof, being burnt, Painters make a kind of Vermillion.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            239
+          ]
+        },
+        {
+          "raw_entry": "Siliquaſtre : m. Guinny Pepper, Calecut, or Indian Pepper; alſo, as Guainier.",
+          "headword_as_printed": "Siliquaſtre",
+          "headword_normalised": "Siliquastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Guinny Pepper, Calecut, or Indian Pepper; alſo, as Guainier.",
+          "cross_references": [
+            "Guainier"
+          ],
+          "y_span": [
+            237,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Silique : f. The husk, or cod of Beans, Peaſe, &c. and particularly, the Carob, or Carob Bean cod, the fruit of the Carob tree; alſo, a poiſe, among Phyſicians, &c. coming to four grains.",
+          "headword_as_printed": "Silique",
+          "headword_normalised": "Silique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The husk, or cod of Beans, Peaſe, &c. and particularly, the Carob, or Carob Bean cod, the fruit of the Carob tree; alſo, a poiſe, among Phyſicians, &c. coming to four grains.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            294
+          ]
+        },
+        {
+          "raw_entry": "Siller les yeux. To ſeel, or ſow up, the eye-lids; (and thence alſo) to hoodwink, blind, keep in darkneſs, deprive of ſight; alſo, to wink, as when one looks upon the Sun.",
+          "headword_as_printed": "Siller les yeux",
+          "headword_normalised": "Siller les yeux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſeel, or ſow up, the eye-lids; (and thence alſo) to hoodwink, blind, keep in darkneſs, deprive of ſight; alſo, to wink, as when one looks upon the Sun.",
+          "cross_references": [],
+          "y_span": [
+            292,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Sillon : m. as Seillon; alſo, a glimpſe, or ſmall light.",
+          "headword_as_printed": "Sillon",
+          "headword_normalised": "Sillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Seillon; alſo, a glimpſe, or ſmall light.",
+          "cross_references": [
+            "Seillon"
+          ],
+          "y_span": [
+            327,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Silure : m. The ravening ſheat-fiſh, or Whale of the river.",
+          "headword_as_printed": "Silure",
+          "headword_normalised": "Silure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ravening ſheat-fiſh, or Whale of the river.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Simagrée : f. A wry mouth, or filthy face, the countenance of a Jeaſter, or Clown in a Play, made to provoke laughter; alſo, a ſowre countenance, crabbed viſage, vinegar face put on; ſorrow diſſembled, affliction counterfeited; any hypocritical ſhew, look, or behaviour.",
+          "headword_as_printed": "Simagrée",
+          "headword_normalised": "Simagrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wry mouth, or filthy face, the countenance of a Jeaſter, or Clown in a Play, made to provoke laughter; alſo, a ſowre countenance, crabbed viſage, vinegar face put on; ſorrow diſſembled, affliction counterfeited; any hypocritical ſhew, look, or behaviour.",
+          "cross_references": [],
+          "y_span": [
+            361,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Simbolizer. Look Symbolizer.",
+          "headword_as_printed": "Simbolizer",
+          "headword_normalised": "Simbolizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Symbolizer.",
+          "cross_references": [
+            "Symbolizer"
+          ],
+          "y_span": [
+            416,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Sime. Look Cime, or Simme.",
+          "headword_as_printed": "Sime",
+          "headword_normalised": "Sime",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Cime, or Simme.",
+          "cross_references": [
+            "Cime",
+            "Simme"
+          ],
+          "y_span": [
+            424,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Sime. La partié ſime du foye. The maſſie part of the liver, that which hath no manner of hollowneſs in it.",
+          "headword_as_printed": "Sime",
+          "headword_normalised": "Sime",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La partié ſime du foye. The maſſie part of the liver, that which hath no manner of hollowneſs in it.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Simier le boeuf. Look Cimier.",
+          "headword_as_printed": "Simier le boeuf",
+          "headword_normalised": "Simier le boeuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Cimier.",
+          "cross_references": [
+            "Cimier"
+          ],
+          "y_span": [
+            459,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Similaire : com. Similar, like, reſembling.",
+          "headword_as_printed": "Similaire",
+          "headword_normalised": "Similaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Similar, like, reſembling.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            482
+          ]
+        },
+        {
+          "raw_entry": "Parties ſimilaires. Parts (of the body) of one ſubſtance, and which, although divided, retain the name of the whole.",
+          "headword_as_printed": "Parties ſimilaires",
+          "headword_normalised": "Parties similaires",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Similaire",
+          "target_gloss": "Parts (of the body) of one ſubſtance, and which, although divided, retain the name of the whole.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            507
+          ]
+        },
+        {
+          "raw_entry": "Similitude : f. A ſimilitude, compariſon; likeneſs, reſemblance,",
+          "headword_as_printed": "Similitude",
+          "headword_normalised": "Similitude",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſimilitude, compariſon; likeneſs, reſemblance,",
+          "cross_references": [],
+          "y_span": [
+            502,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Simiotique. Medecine ſim. That part of Phyſick which intreats of the ſignificant marks of what is paſt, and what is to come, as well in regard of health, as of ſickneſs.",
+          "headword_as_printed": "Simiotique",
+          "headword_normalised": "Simiotique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Medecine ſim. That part of Phyſick which intreats of the ſignificant marks of what is paſt, and what is to come, as well in regard of health, as of ſickneſs.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            561
+          ]
+        },
+        {
+          "raw_entry": "Simme : f. The top, or tuft on the top, of a tree; the cop, ridge, or height of a mountain, &c.",
+          "headword_as_printed": "Simme",
+          "headword_normalised": "Simme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The top, or tuft on the top, of a tree; the cop, ridge, or height of a mountain, &c.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Simmetrie : f. Symmetry, the juſt, and mutual proportion of every part in reſpect of the whole.",
+          "headword_as_printed": "Simmetrie",
+          "headword_normalised": "Simmetrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Symmetry, the juſt, and mutual proportion of every part in reſpect of the whole.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            614
+          ]
+        },
+        {
+          "raw_entry": "Simmiſte : m. A Secretary, or Privy Counſellor.",
+          "headword_as_printed": "Simmiſte",
+          "headword_normalised": "Simmiste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Secretary, or Privy Counſellor.",
+          "cross_references": [],
+          "y_span": [
+            612,
+            632
+          ]
+        },
+        {
+          "raw_entry": "Simoniaque : com. A Simoniſt; one that ſelleth, or buyeth Church preferments, &c.",
+          "headword_as_printed": "Simoniaque",
+          "headword_normalised": "Simoniaque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Simoniſt; one that ſelleth, or buyeth Church preferments, &c.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Simonie : f. Simony; the buying or ſelling of ſpiritual functions, or preferments.",
+          "headword_as_printed": "Simonie",
+          "headword_normalised": "Simonie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simony; the buying or ſelling of ſpiritual functions, or preferments.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Simple. A ſimple in Phyſick, a Phyſical drug; alſo, a ſingle in dancing.",
+          "headword_as_printed": "Simple",
+          "headword_normalised": "Simple",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſimple in Phyſick, a Phyſical drug; alſo, a ſingle in dancing.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Simple : com. Simple; ſingle, pure, meer, unmixt, uncompounded, of one ſort, of it ſelf; alſo, plain, round, blunt, ſincere, unfeigned; harmleſs, innocent, without welt, or gard; ſhallow, unskilful, ignorant, fooliſh; alſo, rude, homely, mean, baſe.",
+          "headword_as_printed": "Simple",
+          "headword_normalised": "Simple",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simple; ſingle, pure, meer, unmixt, uncompounded, of one ſort, of it ſelf; alſo, plain, round, blunt, ſincere, unfeigned; harmleſs, innocent, without welt, or gard; ſhallow, unskilful, ignorant, fooliſh; alſo, rude, homely, mean, baſe.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            741
+          ]
+        },
+        {
+          "raw_entry": "Simple donation. An abſolute gift; a thing that's given without any reſpect, other then of the donees good.",
+          "headword_as_printed": "Simple donation",
+          "headword_normalised": "Simple donation",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "An abſolute gift; a thing that's given without any reſpect, other then of the donees good.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            767
+          ]
+        },
+        {
+          "raw_entry": "Simple gagerie. A bare diſtraining, without carrying away of the diſtreſs.",
+          "headword_as_printed": "Simple gagerie",
+          "headword_normalised": "Simple gagerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "A bare diſtraining, without carrying away of the diſtreſs.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            785
+          ]
+        },
+        {
+          "raw_entry": "Simple heritier. An heir by deſcent, not by legacy or teſtament.",
+          "headword_as_printed": "Simple heritier",
+          "headword_normalised": "Simple heritier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "An heir by deſcent, not by legacy or teſtament.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            805
+          ]
+        },
+        {
+          "raw_entry": "Simples plaids, ou querelles. Slight ſutes or controverſie. 'A la difference des demandes, & procez d'importance & criminels.",
+          "headword_as_printed": "Simples plaids, ou querelles",
+          "headword_normalised": "Simples plaids, ou querelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "Slight ſutes or controverſie. 'A la difference des demandes, & procez d'importance & criminels.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            838
+          ]
+        },
+        {
+          "raw_entry": "Simple vendition. 'A la difference de celle qui eſt faicte ſous faculté de rachapt; ou de celle qui eſt faicte ſans eſchange.",
+          "headword_as_printed": "Simple vendition",
+          "headword_normalised": "Simple vendition",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "'A la difference de celle qui eſt faicte ſous faculté de rachapt; ou de celle qui eſt faicte ſans eſchange.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            857
+          ]
+        },
+        {
+          "raw_entry": "Benefice à ſimple tonſure. The place of a Prebend, or Canon; a Benefice without the charge of ſouls.",
+          "headword_as_printed": "Benefice à ſimple tonſure",
+          "headword_normalised": "Benefice à simple tonsure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "The place of a Prebend, or Canon; a Benefice without the charge of ſouls.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "SIN",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Default ſimple, ou pur. An abſolute, or meer default; S'obtient par le demandeur contre le defendeur, & par l'appellant contre l'intimé.",
+          "headword_as_printed": "Default ſimple, ou pur",
+          "headword_normalised": "Default simple, ou pur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "An abſolute, or meer default; S'obtient par le demandeur contre le defendeur, & par l'appellant contre l'intimé.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            149
+          ]
+        },
+        {
+          "raw_entry": "Amende ſimple. The ordinary, or accuſtomed amerciament of 5 ſolz, or 7 ſolz 6 deniers.",
+          "headword_as_printed": "Amende ſimple",
+          "headword_normalised": "Amende simple",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "The ordinary, or accuſtomed amerciament of 5 ſolz, or 7 ſolz 6 deniers.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Hommage ſimple. Look Hommage.",
+          "headword_as_printed": "Hommage ſimple",
+          "headword_normalised": "Hommage simple",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Simple",
+          "target_gloss": "Look Hommage.",
+          "cross_references": [
+            "Hommage"
+          ],
+          "y_span": [
+            165,
+            179
+          ]
+        },
+        {
+          "raw_entry": "Simplement. Simply, ſingly, purely, meerly, without mixture; plainly, roundly, bluntly, unfeignedly; harmleſly, innocently; ſhallowly, unskilfully; rudely, meanly, baſely.",
+          "headword_as_printed": "Simplement",
+          "headword_normalised": "Simplement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simply, ſingly, purely, meerly, without mixture; plainly, roundly, bluntly, unfeignedly; harmleſly, innocently; ſhallowly, unskilfully; rudely, meanly, baſely.",
+          "cross_references": [],
+          "y_span": [
+            173,
+            216
+          ]
+        },
+        {
+          "raw_entry": "† Simpler. To couſen, cunny, gull, deceive, beguile.",
+          "headword_as_printed": "Simpler",
+          "headword_normalised": "Simpler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To couſen, cunny, gull, deceive, beguile.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Simpleſſe : f. Look Simplicité.",
+          "headword_as_printed": "Simpleſſe",
+          "headword_normalised": "Simplesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Simplicité.",
+          "cross_references": [
+            "Simplicité"
+          ],
+          "y_span": [
+            229,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Simplette : f. A little, ſimple, or homely wench; one that is apt to believe, and thereby ſoon deceived.",
+          "headword_as_printed": "Simplette",
+          "headword_normalised": "Simplette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little, ſimple, or homely wench; one that is apt to believe, and thereby ſoon deceived.",
+          "cross_references": [],
+          "y_span": [
+            238,
+            266
+          ]
+        },
+        {
+          "raw_entry": "† Simpliciſte, as Simpliſte.",
+          "headword_as_printed": "Simpliciſte",
+          "headword_normalised": "Simpliciste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Simpliſte.",
+          "cross_references": [
+            "Simpliſte"
+          ],
+          "y_span": [
+            266,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Simplicité : f. Simplicity, ſingleneſs, ſlightneſs; plainneſs, bluntneſs, rudeneſs, homelineſs, harmleſſneſs, folly, ſhallowneſs, unskilfulneſs, ignorance.",
+          "headword_as_printed": "Simplicité",
+          "headword_normalised": "Simplicité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simplicity, ſingleneſs, ſlightneſs; plainneſs, bluntneſs, rudeneſs, homelineſs, harmleſſneſs, folly, ſhallowneſs, unskilfulneſs, ignorance.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Simpliſte : m. A Simpliſt, or Herbaliſt; one that underſtands, or profeſſes to underſtand, the nature of ſimples, of plants, of drugs.",
+          "headword_as_printed": "Simpliſte",
+          "headword_normalised": "Simpliste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Simpliſt, or Herbaliſt; one that underſtands, or profeſſes to underſtand, the nature of ſimples, of plants, of drugs.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            342
+          ]
+        },
+        {
+          "raw_entry": "† Simploce : f. The ending, and beginning of two (next adjoyning) verſes with one word.",
+          "headword_as_printed": "Simploce",
+          "headword_normalised": "Simploce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ending, and beginning of two (next adjoyning) verſes with one word.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            359
+          ]
+        },
+        {
+          "raw_entry": "Simulacre : m. The image, picture, or counterfeit of a man or woman; the figure, ſemblance, reſemblance, likeneſs, form, or proportion of any thing repreſented.",
+          "headword_as_printed": "Simulacre",
+          "headword_normalised": "Simulacre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The image, picture, or counterfeit of a man or woman; the figure, ſemblance, reſemblance, likeneſs, form, or proportion of any thing repreſented.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Simulateur : m. A diſſembler, cogger, glozer, flatterer, hypocrite, feigner, or counterfeitor, of that which he is not, or means not.",
+          "headword_as_printed": "Simulateur",
+          "headword_normalised": "Simulateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A diſſembler, cogger, glozer, flatterer, hypocrite, feigner, or counterfeitor, of that which he is not, or means not.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Simulation : f. Simulation, diſſembling, cogging, gloſing, flattery, hypocriſie; a colour, or pretence; a feigning, or counterfeiting, of what one is, or means, not.",
+          "headword_as_printed": "Simulation",
+          "headword_normalised": "Simulation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simulation, diſſembling, cogging, gloſing, flattery, hypocriſie; a colour, or pretence; a feigning, or counterfeiting, of what one is, or means, not.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            475
+          ]
+        },
+        {
+          "raw_entry": "Simulté : f. A grudge, inward conceit againſt, privy hatred or diſpleaſure, gilt over with a countenance or ſhew to the contrary.",
+          "headword_as_printed": "Simulté",
+          "headword_normalised": "Simulté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A grudge, inward conceit againſt, privy hatred or diſpleaſure, gilt over with a countenance or ſhew to the contrary.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Sinalles. Look Senelles.",
+          "headword_as_printed": "Sinalles",
+          "headword_normalised": "Sinalles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Senelles.",
+          "cross_references": [
+            "Senelles"
+          ],
+          "y_span": [
+            480,
+            492
+          ]
+        },
+        {
+          "raw_entry": "† Sinapiſer. To revive a mortified place, and draw freſh humours and colour unto it, by a plaiſter of muſtard ſeed, &c. Hence alſo, to raiſe bliſters, or bring ſmart by ſuch plaiſters; and to beſprinkle, dredge, or ſtrew over with ſharp and ſmarting powder.",
+          "headword_as_printed": "Sinapiſer",
+          "headword_normalised": "Sinapiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To revive a mortified place, and draw freſh humours and colour unto it, by a plaiſter of muſtard ſeed, &c. Hence alſo, to raiſe bliſters, or bring ſmart by ſuch plaiſters; and to beſprinkle, dredge, or ſtrew over with ſharp and ſmarting powder.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            545
+          ]
+        },
+        {
+          "raw_entry": "Since : f. A diſh-clout, ſhooe-clout, clout to wipe down tables, or to rub the houſe.",
+          "headword_as_printed": "Since",
+          "headword_normalised": "Since",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A diſh-clout, ſhooe-clout, clout to wipe down tables, or to rub the houſe.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            563
+          ]
+        },
+        {
+          "raw_entry": "† Sincer. To wipe, to rub, to make clean with a clout.",
+          "headword_as_printed": "Sincer",
+          "headword_normalised": "Sincer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wipe, to rub, to make clean with a clout.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Sincere, & Sincerité. Look Syncere, & Syncerité.",
+          "headword_as_printed": "Sincere, & Sincerité",
+          "headword_normalised": "Sincere, & Sincerité",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Syncere, & Syncerité.",
+          "cross_references": [
+            "Syncere",
+            "Syncerité"
+          ],
+          "y_span": [
+            578,
+            597
+          ]
+        },
+        {
+          "raw_entry": "† Sincopé : m. ée : f. Cut off.",
+          "headword_as_printed": "Sincopé",
+          "headword_normalised": "Sincopé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cut off.",
+          "cross_references": [],
+          "y_span": [
+            605,
+            618
+          ]
+        },
+        {
+          "raw_entry": "† Sincoper. To cut off.",
+          "headword_as_printed": "Sincoper",
+          "headword_normalised": "Sincoper",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cut off.",
+          "cross_references": [],
+          "y_span": [
+            614,
+            626
+          ]
+        },
+        {
+          "raw_entry": "Sinelles. Look Senelles.",
+          "headword_as_printed": "Sinelles",
+          "headword_normalised": "Sinelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Senelles.",
+          "cross_references": [
+            "Senelles"
+          ],
+          "y_span": [
+            614,
+            626
+          ]
+        },
+        {
+          "raw_entry": "Sineulle : f. The handle whereby ſome kind of wheels, or wheel-like Engines, are turned.",
+          "headword_as_printed": "Sineulle",
+          "headword_normalised": "Sineulle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The handle whereby ſome kind of wheels, or wheel-like Engines, are turned.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Sing : m. A ſign, mark, note, character; a ſuperſcription, ſtamp, or ſign manual; alſo, a ſpot (of what colour ſoever) on the face, or other part of a new-born infant; alſo, a bell, or the found of a bell; whence, Tocſing; an Alarm bell; and,",
+          "headword_as_printed": "Sing",
+          "headword_normalised": "Sing",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſign, mark, note, character; a ſuperſcription, ſtamp, or ſign manual; alſo, a ſpot (of what colour ſoever) on the face, or other part of a new-born infant; alſo, a bell, or the found of a bell; whence, Tocſing; an Alarm bell; and,",
+          "cross_references": [
+            "Tocſing"
+          ],
+          "y_span": [
+            650,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Tu n'en as pas fait les ſings ſonner. Thou haſt not cried it at the Croſs, nor made all the world ring of it; thou didſt not greatly publiſh, or brag of it.",
+          "headword_as_printed": "Tu n'en as pas fait les ſings ſonner",
+          "headword_normalised": "Tu n'en as pas fait les sings sonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sing",
+          "target_gloss": "Thou haſt not cried it at the Croſs, nor made all the world ring of it; thou didſt not greatly publiſh, or brag of it.",
+          "cross_references": [],
+          "y_span": [
+            695,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Singe : m. An Ape; alſo, an imitator, emulator, counterfeiter; alſo, a windleſs, or draw-beam.",
+          "headword_as_printed": "Singe",
+          "headword_normalised": "Singe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Ape; alſo, an imitator, emulator, counterfeiter; alſo, a windleſs, or draw-beam.",
+          "cross_references": [],
+          "y_span": [
+            739,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Singe de mer. A kind of rough-skinn'd Ray, whoſe long, and flat tail ſomewhat reſembles a ſword.",
+          "headword_as_printed": "Singe de mer",
+          "headword_normalised": "Singe de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Singe",
+          "target_gloss": "A kind of rough-skinn'd Ray, whoſe long, and flat tail ſomewhat reſembles a ſword.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            795
+          ]
+        },
+        {
+          "raw_entry": "Monnoye de ſinge. Mopping, mumping, mowing; alſo, frisks, gambols, tumbling tricks.",
+          "headword_as_printed": "Monnoye de ſinge",
+          "headword_normalised": "Monnoye de singe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Singe",
+          "target_gloss": "Mopping, mumping, mowing; alſo, frisks, gambols, tumbling tricks.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Oeuvre de ſinge. An idle, fooliſh, lewd, or impure act.",
+          "headword_as_printed": "Oeuvre de ſinge",
+          "headword_normalised": "Oeuvre de singe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Singe",
+          "target_gloss": "An idle, fooliſh, lewd, or impure act.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Patenoſtre de ſinge. A diddering, or chattering of the teeth.",
+          "headword_as_printed": "Patenoſtre de ſinge",
+          "headword_normalised": "Patenostre de singe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Singe",
+          "target_gloss": "A diddering, or chattering of the teeth.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            849
+          ]
+        },
+        {
+          "raw_entry": "Vin de ſinge. Look Vin.",
+          "headword_as_printed": "Vin de ſinge",
+          "headword_normalised": "Vin de singe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Singe",
+          "target_gloss": "Look Vin.",
+          "cross_references": [
+            "Vin"
+          ],
+          "y_span": [
+            848,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Branſlant les levres comme font les ſinges de ſeiour. Wagging their lips like Apes that have little to do.",
+          "headword_as_printed": "Branſlant les levres comme font les ſinges de ſeiour",
+          "headword_normalised": "Branslant les levres comme font les singes de seiour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Singe",
+          "target_gloss": "Wagging their lips like Apes that have little to do.",
+          "cross_references": [],
+          "y_span": [
+            865,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Silenes",
+      "headword_normalised": "Silenes",
+      "merged_raw_entry": "Silenes. Boxes in Apothecaries ſhops, painted on the outſide with divers odd figures.",
+      "merged_target_gloss": "Boxes in Apothecaries ſhops, painted on the outſide with divers odd figures."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n543/mode/1up",
+    "width": 6169,
+    "height": 10288,
+    "deskew_deg": -0.32,
+    "frame": {
+      "x_left": 764,
+      "x_div1": 2436,
+      "x_div2": 4092,
+      "x_right": 5752,
+      "y_frame_top": 864,
+      "y_header_bot": 1112,
+      "y_frame_bot": 9180
+    },
+    "vision_col_lines": [
+      83,
+      83,
+      85
+    ]
+  }
+}

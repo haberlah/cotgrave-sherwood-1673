@@ -1,0 +1,1918 @@
+{
+  "leaf_num": 807,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "YEL",
+    "YOA",
+    "ZON"
+  ],
+  "signature": null,
+  "catchword": null,
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "YEL",
+      "printed_line_count": 47,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Yarrow. Mille-fueille.",
+          "headword_as_printed": "Yarrow",
+          "headword_normalised": "Yarrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mille-fueille.",
+          "cross_references": [],
+          "y_span": [
+            124,
+            135
+          ]
+        },
+        {
+          "raw_entry": "Great yarrow. Mille-fueille grande.",
+          "headword_as_printed": "Great yarrow",
+          "headword_normalised": "Great yarrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yarrow",
+          "target_gloss": "Mille-fueille grande.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Souldiers, yellow, or little yarrow. Mille-fueille jaune, Mille-fueille petite.",
+          "headword_as_printed": "Souldiers, yellow, or little yarrow",
+          "headword_normalised": "Souldiers, yellow, or little yarrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yarrow",
+          "target_gloss": "Mille-fueille jaune, Mille-fueille petite.",
+          "cross_references": [],
+          "y_span": [
+            142,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Water yarrow. Mille-fueille aquatique.",
+          "headword_as_printed": "Water yarrow",
+          "headword_normalised": "Water yarrow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yarrow",
+          "target_gloss": "Mille-fueille aquatique.",
+          "cross_references": [],
+          "y_span": [
+            160,
+            170
+          ]
+        },
+        {
+          "raw_entry": "To yawl (as a little child.) Houäiller, mouäner.",
+          "headword_as_printed": "yawl",
+          "headword_normalised": "yawl",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Houäiller, mouäner.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            187
+          ]
+        },
+        {
+          "raw_entry": "To yawn. Baailler.",
+          "headword_as_printed": "yawn",
+          "headword_normalised": "yawn",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baailler.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            196
+          ]
+        },
+        {
+          "raw_entry": "A yawning. Baaillement, oſcitation.",
+          "headword_as_printed": "yawning",
+          "headword_normalised": "yawning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baaillement, oſcitation.",
+          "cross_references": [],
+          "y_span": [
+            194,
+            207
+          ]
+        },
+        {
+          "raw_entry": "Yawning. Baaillant.",
+          "headword_as_printed": "Yawning",
+          "headword_normalised": "Yawning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baaillant.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Yce. Glace.",
+          "headword_as_printed": "Yce",
+          "headword_normalised": "Yce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glace.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            222
+          ]
+        },
+        {
+          "raw_entry": "Ycie. Glacial Voyez Ice.",
+          "headword_as_printed": "Ycie",
+          "headword_normalised": "Ycie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glacial Voyez Ice.",
+          "cross_references": [
+            "Ice"
+          ],
+          "y_span": [
+            220,
+            232
+          ]
+        },
+        {
+          "raw_entry": "Yea. Voire, oui, ouy.",
+          "headword_as_printed": "Yea",
+          "headword_normalised": "Yea",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voire, oui, ouy.",
+          "cross_references": [],
+          "y_span": [
+            231,
+            240
+          ]
+        },
+        {
+          "raw_entry": "Yea truly. Oui vrayement.",
+          "headword_as_printed": "Yea truly",
+          "headword_normalised": "Yea truly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yea",
+          "target_gloss": "Oui vrayement.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            249
+          ]
+        },
+        {
+          "raw_entry": "Yea but, yea rather. Ains, ains plutoſt, voire mais.",
+          "headword_as_printed": "Yea but, yea rather",
+          "headword_normalised": "Yea but, yea rather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yea",
+          "target_gloss": "Ains, ains plutoſt, voire mais.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            267
+          ]
+        },
+        {
+          "raw_entry": "A year. An.",
+          "headword_as_printed": "year",
+          "headword_normalised": "year",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An.",
+          "cross_references": [],
+          "y_span": [
+            266,
+            276
+          ]
+        },
+        {
+          "raw_entry": "The term; or time of a year. Année.",
+          "headword_as_printed": "The term; or time of a year",
+          "headword_normalised": "The term; or time of a year",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "year",
+          "target_gloss": "Année.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Leap year. An biſſextil.",
+          "headword_as_printed": "Leap year",
+          "headword_normalised": "Leap year",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "year",
+          "target_gloss": "An biſſextil.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            294
+          ]
+        },
+        {
+          "raw_entry": "Well in years. Sur le haut de ſon age.",
+          "headword_as_printed": "Well in years",
+          "headword_normalised": "Well in years",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "year",
+          "target_gloss": "Sur le haut de ſon age.",
+          "cross_references": [],
+          "y_span": [
+            292,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Yearly (Annual, or every year.) Annuel.",
+          "headword_as_printed": "Yearly",
+          "headword_normalised": "Yearly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Annuel.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            312
+          ]
+        },
+        {
+          "raw_entry": "Yearly, or year by year. Annuellement.",
+          "headword_as_printed": "Yearly, or year by year",
+          "headword_normalised": "Yearly, or year by year",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Annuellement.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            322
+          ]
+        },
+        {
+          "raw_entry": "To yearn. S'heriſſer, s'heriſſonner, friſſonner.",
+          "headword_as_printed": "yearn",
+          "headword_normalised": "yearn",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S'heriſſer, s'heriſſonner, friſſonner.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            337
+          ]
+        },
+        {
+          "raw_entry": "A yearning (through ſudden fear.) Heriſſonnement, heriſſement, horripilation, horripiration.",
+          "headword_as_printed": "yearning",
+          "headword_normalised": "yearning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Heriſſonnement, heriſſement, horripilation, horripiration.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Yeeſt. Leveton, gé, leveure de biere.",
+          "headword_as_printed": "Yeeſt",
+          "headword_normalised": "Yeest",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Leveton, gé, leveure de biere.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Yee. Vous.",
+          "headword_as_printed": "Yee",
+          "headword_normalised": "Yee",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vous.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            382
+          ]
+        },
+        {
+          "raw_entry": "To yeeld. Rendre, reſtituer; Octroyer, accorder, reſigner, ſuccomber.",
+          "headword_as_printed": "yeeld",
+          "headword_normalised": "yeeld",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rendre, reſtituer; Octroyer, accorder, reſigner, ſuccomber.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            401
+          ]
+        },
+        {
+          "raw_entry": "To yeeld himſelf. Se rendre.",
+          "headword_as_printed": "To yeeld himſelf",
+          "headword_normalised": "To yeeld himself",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yeeld",
+          "target_gloss": "Se rendre.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            409
+          ]
+        },
+        {
+          "raw_entry": "To yeeld unto ſubmiſſively. Obeïr.",
+          "headword_as_printed": "To yeeld unto ſubmiſſively",
+          "headword_normalised": "To yeeld unto submissively",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yeeld",
+          "target_gloss": "Obeïr.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Yeeldable. Rendable.",
+          "headword_as_printed": "Yeeldable",
+          "headword_normalised": "Yeeldable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rendable.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            427
+          ]
+        },
+        {
+          "raw_entry": "To yeeld (as ſtones againſt moiſt weather.) Sainter.",
+          "headword_as_printed": "yeeld",
+          "headword_normalised": "yeeld",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sainter.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Yeelded. Rendu, accordé, reſigné.",
+          "headword_as_printed": "Yeelded",
+          "headword_normalised": "Yeelded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rendu, accordé, reſigné.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Yeelded unto with ſubmiſſion. Obeï.",
+          "headword_as_printed": "Yeelded unto with ſubmiſſion",
+          "headword_normalised": "Yeelded unto with submission",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yeelded",
+          "target_gloss": "Obeï.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Yeelded back. Reſtitué.",
+          "headword_as_printed": "Yeelded back",
+          "headword_normalised": "Yeelded back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yeelded",
+          "target_gloss": "Reſtitué.",
+          "cross_references": [],
+          "y_span": [
+            461,
+            472
+          ]
+        },
+        {
+          "raw_entry": "A yeelder back. Reſtituteur.",
+          "headword_as_printed": "yeelder",
+          "headword_normalised": "yeelder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſtituteur.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            481
+          ]
+        },
+        {
+          "raw_entry": "A yeelding. Rendage, accordement.",
+          "headword_as_printed": "yeelding",
+          "headword_normalised": "yeelding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rendage, accordement.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            490
+          ]
+        },
+        {
+          "raw_entry": "A yeelding back. Reſtitution.",
+          "headword_as_printed": "A yeelding back",
+          "headword_normalised": "A yeelding back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yeelding",
+          "target_gloss": "Reſtitution.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Yeelding. Mol.",
+          "headword_as_printed": "Yeelding",
+          "headword_normalised": "Yeelding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mol.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            506
+          ]
+        },
+        {
+          "raw_entry": "A yeelding up. Reddition.",
+          "headword_as_printed": "A yeelding up",
+          "headword_normalised": "A yeelding up",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yeelding",
+          "target_gloss": "Reddition.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Yeeldingly. Mollement.",
+          "headword_as_printed": "Yeeldingly",
+          "headword_normalised": "Yeeldingly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mollement.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            525
+          ]
+        },
+        {
+          "raw_entry": "The yelk of an egg. Voyez Yolk.",
+          "headword_as_printed": "yelk",
+          "headword_normalised": "yelk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Yolk.",
+          "cross_references": [
+            "Yolk"
+          ],
+          "y_span": [
+            522,
+            533
+          ]
+        },
+        {
+          "raw_entry": "To yell. Hurler, heurler, huller.",
+          "headword_as_printed": "yell",
+          "headword_normalised": "yell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hurler, heurler, huller.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            544
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "YOA",
+      "printed_line_count": 48,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Yelled. Hurlé.",
+          "headword_as_printed": "Yelled",
+          "headword_normalised": "Yelled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hurlé.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            134
+          ]
+        },
+        {
+          "raw_entry": "A yelling. Hurlement, heurlement, glavoir, heurlerie, hulement.",
+          "headword_as_printed": "yelling",
+          "headword_normalised": "yelling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hurlement, heurlement, glavoir, heurlerie, hulement.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Yelling. Heurlant.",
+          "headword_as_printed": "Yelling",
+          "headword_normalised": "Yelling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Heurlant.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Yellow. Jaulne.",
+          "headword_as_printed": "Yellow",
+          "headword_normalised": "Yellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jaulne.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            169
+          ]
+        },
+        {
+          "raw_entry": "To make yellow. Jaulnir.",
+          "headword_as_printed": "To make yellow",
+          "headword_normalised": "To make yellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yellow",
+          "target_gloss": "Jaulnir.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Grown yellow. Jaulni.",
+          "headword_as_printed": "Grown yellow",
+          "headword_normalised": "Grown yellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yellow",
+          "target_gloss": "Jaulni.",
+          "cross_references": [],
+          "y_span": [
+            176,
+            187
+          ]
+        },
+        {
+          "raw_entry": "The yellows. La jaulniſſe.",
+          "headword_as_printed": "yellows",
+          "headword_normalised": "yellows",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La jaulniſſe.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            196
+          ]
+        },
+        {
+          "raw_entry": "The yellow-hammer (bird.) Verdere, verdereule, verdrier.",
+          "headword_as_printed": "yellow-hammer",
+          "headword_normalised": "yellow-hammer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verdere, verdereule, verdrier.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Yellowiſh, a little yellow. Jaulnet.",
+          "headword_as_printed": "Yellowiſh",
+          "headword_normalised": "Yellowish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jaulnet.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            222
+          ]
+        },
+        {
+          "raw_entry": "Yellowly, of yellow hew. Jaulnement.",
+          "headword_as_printed": "Yellowly",
+          "headword_normalised": "Yellowly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jaulnement.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            231
+          ]
+        },
+        {
+          "raw_entry": "A yellowneſſe , or yellowing. Jaulniſſure.",
+          "headword_as_printed": "yellowneſſe",
+          "headword_normalised": "yellownesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jaulniſſure.",
+          "cross_references": [],
+          "y_span": [
+            238,
+            248
+          ]
+        },
+        {
+          "raw_entry": "To yelp. Glappir, japper.",
+          "headword_as_printed": "yelp",
+          "headword_normalised": "yelp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glappir, japper.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            257
+          ]
+        },
+        {
+          "raw_entry": "A yelper. Glappiſſeur.",
+          "headword_as_printed": "yelper",
+          "headword_normalised": "yelper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glappiſſeur.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            267
+          ]
+        },
+        {
+          "raw_entry": "A yelping. Glappiſſement.",
+          "headword_as_printed": "yelping",
+          "headword_normalised": "yelping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glappiſſement.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            275
+          ]
+        },
+        {
+          "raw_entry": "A Yeoman. Roturier, franc-gontier, magnon.",
+          "headword_as_printed": "Yeoman",
+          "headword_normalised": "Yeoman",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roturier, franc-gontier, magnon.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            292
+          ]
+        },
+        {
+          "raw_entry": "Yeomanly. Roturier ; auſſi, en roturier.",
+          "headword_as_printed": "Yeomanly",
+          "headword_normalised": "Yeomanly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roturier ; auſſi, en roturier.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Yeomanry. Roture.",
+          "headword_as_printed": "Yeomanry",
+          "headword_normalised": "Yeomanry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roture.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            310
+          ]
+        },
+        {
+          "raw_entry": "To yerk. Tirer.",
+          "headword_as_printed": "yerk",
+          "headword_normalised": "yerk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirer.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            319
+          ]
+        },
+        {
+          "raw_entry": "To yerk out behind. Ruer des pieds, calcitrer, recalcitrer, regimber.",
+          "headword_as_printed": "To yerk out behind",
+          "headword_normalised": "To yerk out behind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yerk",
+          "target_gloss": "Ruer des pieds, calcitrer, recalcitrer, regimber.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            338
+          ]
+        },
+        {
+          "raw_entry": "A yerk. Tire.",
+          "headword_as_printed": "yerk",
+          "headword_normalised": "yerk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tire.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            347
+          ]
+        },
+        {
+          "raw_entry": "A yerker out. Rueur.",
+          "headword_as_printed": "yerker out",
+          "headword_normalised": "yerker out",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rueur.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            356
+          ]
+        },
+        {
+          "raw_entry": "A yerking out with the heels. Ruade.",
+          "headword_as_printed": "yerking out with the heels",
+          "headword_normalised": "yerking out with the heels",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ruade.",
+          "cross_references": [],
+          "y_span": [
+            351,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Yes. Oui, ouy.",
+          "headword_as_printed": "Yes",
+          "headword_normalised": "Yes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oui, ouy.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            374
+          ]
+        },
+        {
+          "raw_entry": "Yeſterday. Hier, hyer.",
+          "headword_as_printed": "Yeſterday",
+          "headword_normalised": "Yesterday",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hier, hyer.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Yeſternight. Herſoir.",
+          "headword_as_printed": "Yeſternight",
+          "headword_normalised": "Yesternight",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herſoir.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            392
+          ]
+        },
+        {
+          "raw_entry": "Yet. Encor.",
+          "headword_as_printed": "Yet",
+          "headword_normalised": "Yet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encor.",
+          "cross_references": [],
+          "y_span": [
+            389,
+            400
+          ]
+        },
+        {
+          "raw_entry": "And yet , yet notwithſtanding. Neantmoins.",
+          "headword_as_printed": "And yet , yet notwithſtanding",
+          "headword_normalised": "And yet , yet notwithstanding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yet",
+          "target_gloss": "Neantmoins.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            416
+          ]
+        },
+        {
+          "raw_entry": "The yew tree. If, yf.",
+          "headword_as_printed": "yew tree",
+          "headword_normalised": "yew tree",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "If, yf.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            426
+          ]
+        },
+        {
+          "raw_entry": "A yew (or female ſheep.) Brebits.",
+          "headword_as_printed": "yew",
+          "headword_normalised": "yew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brebits.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            435
+          ]
+        },
+        {
+          "raw_entry": "A yew-game, or yeul-game. Gambade.",
+          "headword_as_printed": "yew-game",
+          "headword_normalised": "yew-game",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gambade.",
+          "cross_references": [],
+          "y_span": [
+            431,
+            446
+          ]
+        },
+        {
+          "raw_entry": "A yewle-ring. Comme a Yellow-hammer.",
+          "headword_as_printed": "yewle-ring",
+          "headword_normalised": "yewle-ring",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme a Yellow-hammer.",
+          "cross_references": [
+            "a Yellow-hammer"
+          ],
+          "y_span": [
+            439,
+            453
+          ]
+        },
+        {
+          "raw_entry": "To yex. Hoqueter, ſenglouter, hocqueter, ſenglotter, ſanglotter.",
+          "headword_as_printed": "yex",
+          "headword_normalised": "yex",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hoqueter, ſenglouter, hocqueter, ſenglotter, ſanglotter.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            472
+          ]
+        },
+        {
+          "raw_entry": "A yex. Hoquet, hocquet.",
+          "headword_as_printed": "yex",
+          "headword_normalised": "yex",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hoquet, hocquet.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            482
+          ]
+        },
+        {
+          "raw_entry": "A yexer. Senglouteur.",
+          "headword_as_printed": "yexer",
+          "headword_normalised": "yexer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senglouteur.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            488
+          ]
+        },
+        {
+          "raw_entry": "A yexing. Hoquet, ſenglot, ſanglout, ſanglout, ſanglot.",
+          "headword_as_printed": "yexing",
+          "headword_normalised": "yexing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hoquet, ſenglot, ſanglout, ſanglout, ſanglot.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            507
+          ]
+        },
+        {
+          "raw_entry": "An ynch. Voyez Inch.",
+          "headword_as_printed": "ynch",
+          "headword_normalised": "ynch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Inch.",
+          "cross_references": [
+            "Inch"
+          ],
+          "y_span": [
+            502,
+            515
+          ]
+        },
+        {
+          "raw_entry": "A yoak, or yoke. Joug, jouëlle.",
+          "headword_as_printed": "yoak",
+          "headword_normalised": "yoak",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Joug, jouëlle.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            525
+          ]
+        },
+        {
+          "raw_entry": "To yoak. Accoupler, coupler.",
+          "headword_as_printed": "yoak",
+          "headword_normalised": "yoak",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accoupler, coupler.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            534
+          ]
+        },
+        {
+          "raw_entry": "To bring under the yoak. Subjuguer.",
+          "headword_as_printed": "To bring under the yoak",
+          "headword_normalised": "To bring under the yoak",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yoak",
+          "target_gloss": "Subjuguer.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            541
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "ZON",
+      "printed_line_count": 43,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Yoakable. Accouplable.",
+          "headword_as_printed": "Yoakable",
+          "headword_normalised": "Yoakable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accouplable.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Yoaked. Couplé, accouplé.",
+          "headword_as_printed": "Yoaked",
+          "headword_normalised": "Yoaked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Couplé, accouplé.",
+          "cross_references": [],
+          "y_span": [
+            129,
+            142
+          ]
+        },
+        {
+          "raw_entry": "Brought under the yoke. Subjugué.",
+          "headword_as_printed": "yoke",
+          "headword_normalised": "yoke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yoke",
+          "target_gloss": "Subjugué.",
+          "cross_references": [],
+          "y_span": [
+            139,
+            150
+          ]
+        },
+        {
+          "raw_entry": "A yoaking. Accouplage, accouplement, ſubjugation.",
+          "headword_as_printed": "yoaking",
+          "headword_normalised": "yoaking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accouplage, accouplement, ſubjugation.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            167
+          ]
+        },
+        {
+          "raw_entry": "The yolk of an egge. Le moyeu, ou, mouïeu d'un œuf, le jaulne d'un œuf.",
+          "headword_as_printed": "yolk",
+          "headword_normalised": "yolk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le moyeu, ou, mouïeu d'un œuf, le jaulne d'un œuf.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            187
+          ]
+        },
+        {
+          "raw_entry": "Belonging to the yolk of an egg, Vitellin.",
+          "headword_as_printed": "yolk",
+          "headword_normalised": "yolk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yolk",
+          "target_gloss": "Vitellin.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Yong, or young. Jeune, tendre.",
+          "headword_as_printed": "Yong, or young",
+          "headword_normalised": "Yong, or young",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jeune, tendre.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            221
+          ]
+        },
+        {
+          "raw_entry": "A young-man. Jeune-homme, adoleſcent.",
+          "headword_as_printed": "young-man",
+          "headword_normalised": "young-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jeune-homme, adoleſcent.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Younger. Plus jeune, puis né.",
+          "headword_as_printed": "Younger",
+          "headword_normalised": "Younger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plus jeune, puis né.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            245
+          ]
+        },
+        {
+          "raw_entry": "A younger brother. Cadet.",
+          "headword_as_printed": "younger brother",
+          "headword_normalised": "younger brother",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Younger",
+          "target_gloss": "Cadet.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Youngerſhip , or younger-brotherhood. Maiſneté.",
+          "headword_as_printed": "Youngerſhip , or younger-brotherhood",
+          "headword_normalised": "Youngership , or younger-brotherhood",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maiſneté.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            256
+          ]
+        },
+        {
+          "raw_entry": "A yonker, or yongſter. Gars, garſon.",
+          "headword_as_printed": "yonker, or yongſter",
+          "headword_normalised": "yonker, or yongster",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gars, garſon.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            256
+          ]
+        },
+        {
+          "raw_entry": "A luſty yonker. Un vergaland.",
+          "headword_as_printed": "yonker",
+          "headword_normalised": "yonker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "yonker",
+          "target_gloss": "Un vergaland.",
+          "cross_references": [],
+          "y_span": [
+            253,
+            267
+          ]
+        },
+        {
+          "raw_entry": "A youngling. Niais.",
+          "headword_as_printed": "youngling",
+          "headword_normalised": "youngling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Niais.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Somewhat young. Jeunet, Jeunaſtre.",
+          "headword_as_printed": "young",
+          "headword_normalised": "young",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Yong, or young",
+          "target_gloss": "Jeunet, Jeunaſtre.",
+          "cross_references": [],
+          "y_span": [
+            272,
+            285
+          ]
+        },
+        {
+          "raw_entry": "You. Vous.",
+          "headword_as_printed": "You",
+          "headword_normalised": "You",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vous.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Your. Voſtre, & (plurier) vos.",
+          "headword_as_printed": "Your",
+          "headword_normalised": "Your",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voſtre, & (plurier) vos.",
+          "cross_references": [],
+          "y_span": [
+            290,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Young, younger, &c. Comme Yong, yonger, &c.",
+          "headword_as_printed": "Young, younger, &c.",
+          "headword_normalised": "Young, younger, &c.",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme Yong, yonger, &c.",
+          "cross_references": [
+            "Yong",
+            "yonger"
+          ],
+          "y_span": [
+            297,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Youth. Jeuneſſe, adoleſcence.",
+          "headword_as_printed": "Youth",
+          "headword_normalised": "Youth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jeuneſſe, adoleſcence.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            319
+          ]
+        },
+        {
+          "raw_entry": "A youth. Adoleſcent.",
+          "headword_as_printed": "youth",
+          "headword_normalised": "youth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adoleſcent.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            328
+          ]
+        },
+        {
+          "raw_entry": "To youth it, or play a youthful part. Jeunaſtrer.",
+          "headword_as_printed": "youth",
+          "headword_normalised": "youth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Youth",
+          "target_gloss": "Jeunaſtrer.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Youthful, or youthly. Jeune, jeunaſtre.",
+          "headword_as_printed": "Youthful, or youthly",
+          "headword_normalised": "Youthful, or youthly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jeune, jeunaſtre.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Youthfully. Jeunement.",
+          "headword_as_printed": "Youthfully",
+          "headword_normalised": "Youthfully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jeunement.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            373
+          ]
+        },
+        {
+          "raw_entry": "It yrketh me. Il me faſche, il m'ennuyt.",
+          "headword_as_printed": "yrketh",
+          "headword_normalised": "yrketh",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Il me faſche, il m'ennuyt.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Yrkſomneſſe. Ennuy, chagrin.",
+          "headword_as_printed": "Yrkſomneſſe",
+          "headword_normalised": "Yrksomnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ennuy, chagrin.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            391
+          ]
+        },
+        {
+          "raw_entry": "Yrkſom. Faſcheux, moleſte.",
+          "headword_as_printed": "Yrkſom",
+          "headword_normalised": "Yrksom",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Faſcheux, moleſte.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            400
+          ]
+        },
+        {
+          "raw_entry": "Yron. Fer. Voyez Iron.",
+          "headword_as_printed": "Yron",
+          "headword_normalised": "Yron",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fer. Voyez Iron.",
+          "cross_references": [
+            "Iron"
+          ],
+          "y_span": [
+            397,
+            408
+          ]
+        },
+        {
+          "raw_entry": "ZEal. Zele.",
+          "headword_as_printed": "ZEal",
+          "headword_normalised": "Zeal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Zele.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            464
+          ]
+        },
+        {
+          "raw_entry": "Zealous. Zelé, zelatif.",
+          "headword_as_printed": "Zealous",
+          "headword_normalised": "Zealous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Zelé, zelatif.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            495
+          ]
+        },
+        {
+          "raw_entry": "To be zealous. Zeler.",
+          "headword_as_printed": "zealous",
+          "headword_normalised": "zealous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Zealous",
+          "target_gloss": "Zeler.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            506
+          ]
+        },
+        {
+          "raw_entry": "A zealous perſon. Zelateur, zelote, zelotype.",
+          "headword_as_printed": "zealous",
+          "headword_normalised": "zealous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Zealous",
+          "target_gloss": "Zelateur, zelote, zelotype.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Zealouſly. Jalouſement.",
+          "headword_as_printed": "Zealouſly",
+          "headword_normalised": "Zealously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jalouſement.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Zedourie. Zedoäire, zoaire.",
+          "headword_as_printed": "Zedourie",
+          "headword_normalised": "Zedourie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Zedoäire, zoaire.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            506
+          ]
+        },
+        {
+          "raw_entry": "The zenith. Le point vertical, zenith.",
+          "headword_as_printed": "zenith",
+          "headword_normalised": "zenith",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le point vertical, zenith.",
+          "cross_references": [],
+          "y_span": [
+            500,
+            515
+          ]
+        },
+        {
+          "raw_entry": "The Zodiack. Zodiaque.",
+          "headword_as_printed": "Zodiack",
+          "headword_normalised": "Zodiack",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Zodiaque.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Zoilus (an envious and wicked fellow.) Zoyle.",
+          "headword_as_printed": "Zoilus",
+          "headword_normalised": "Zoilus",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(an envious and wicked fellow.) Zoyle.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            532
+          ]
+        },
+        {
+          "raw_entry": "A Zone. Zone.",
+          "headword_as_printed": "Zone",
+          "headword_normalised": "Zone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Zone.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            539
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": null,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n807/mode/1up",
+    "width": 6417,
+    "height": 10368,
+    "deskew_deg": 0.3,
+    "frame": {
+      "x_left": 728,
+      "x_div1": 2384,
+      "x_div2": 4040,
+      "x_right": 5720,
+      "y_frame_top": 960,
+      "y_header_bot": 1220,
+      "y_frame_bot": 9256
+    },
+    "vision_col_lines": [
+      47,
+      48,
+      43
+    ]
+  }
+}

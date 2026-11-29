@@ -1,0 +1,3225 @@
+{
+  "leaf_num": 750,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "RAS",
+    "RAV",
+    "REA"
+  ],
+  "signature": null,
+  "catchword": "Reaped.",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "RAS",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A rand of a cork-ſhooe. Viſure de ſoulier.",
+          "headword_as_printed": "rand",
+          "headword_normalised": "rand",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Viſure de ſoulier.",
+          "cross_references": [],
+          "y_span": [
+            134,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Random. Randon, rendon.",
+          "headword_as_printed": "Random",
+          "headword_normalised": "Random",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Randon, rendon.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            152
+          ]
+        },
+        {
+          "raw_entry": "At random. A la volée, à randon, temerairement.",
+          "headword_as_printed": "random",
+          "headword_normalised": "random",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Random",
+          "target_gloss": "A la volée, à randon, temerairement.",
+          "cross_references": [],
+          "y_span": [
+            149,
+            171
+          ]
+        },
+        {
+          "raw_entry": "To range. Vaguer, vaucrer, vicarier, renger. Voyez to Ranke.",
+          "headword_as_printed": "range",
+          "headword_normalised": "range",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaguer, vaucrer, vicarier, renger. Voyez to Ranke.",
+          "cross_references": [
+            "to Ranke"
+          ],
+          "y_span": [
+            166,
+            188
+          ]
+        },
+        {
+          "raw_entry": "To range meal. Cribler la farine, ſaſſer.",
+          "headword_as_printed": "range",
+          "headword_normalised": "range",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "range",
+          "target_gloss": "Cribler la farine, ſaſſer.",
+          "cross_references": [],
+          "y_span": [
+            184,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Ranged in order. Ordonné ; rangé.",
+          "headword_as_printed": "Ranged",
+          "headword_normalised": "Ranged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ordonné ; rangé.",
+          "cross_references": [],
+          "y_span": [
+            194,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Ranged. Saſſé, criblé.",
+          "headword_as_printed": "Ranged",
+          "headword_normalised": "Ranged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saſſé, criblé.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            233
+          ]
+        },
+        {
+          "raw_entry": "A ranger. Foreſtier.",
+          "headword_as_printed": "ranger",
+          "headword_normalised": "ranger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foreſtier.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            268
+          ]
+        },
+        {
+          "raw_entry": "A ranger (or ſearcer.) Saſſeur, cribleur.",
+          "headword_as_printed": "ranger",
+          "headword_normalised": "ranger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saſſeur, cribleur.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            296
+          ]
+        },
+        {
+          "raw_entry": "Ranging. Vicariant.",
+          "headword_as_printed": "Ranging",
+          "headword_normalised": "Ranging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vicariant.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            304
+          ]
+        },
+        {
+          "raw_entry": "A ranging. Saſſement, ſaſſure, cribleure, criblage.",
+          "headword_as_printed": "ranging",
+          "headword_normalised": "ranging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saſſement, ſaſſure, cribleure, criblage.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            304
+          ]
+        },
+        {
+          "raw_entry": "Ranke (ſmelling.) Bouquin ; ou comme Rammiſh.",
+          "headword_as_printed": "Ranke",
+          "headword_normalised": "Ranke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouquin ; ou comme Rammiſh.",
+          "cross_references": [
+            "Rammiſh"
+          ],
+          "y_span": [
+            291,
+            304
+          ]
+        },
+        {
+          "raw_entry": "A ranke (row, or order.) Rang, ordre, reng, rangée, renge.",
+          "headword_as_printed": "ranke",
+          "headword_normalised": "ranke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rang, ordre, reng, rangée, renge.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            304
+          ]
+        },
+        {
+          "raw_entry": "To ranke. Renger, ranger, mettre en rang, ordonner, mettre en ordre.",
+          "headword_as_printed": "ranke",
+          "headword_normalised": "ranke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Renger, ranger, mettre en rang, ordonner, mettre en ordre.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            311
+          ]
+        },
+        {
+          "raw_entry": "To keep his ranke. Tenir ſon ranc.",
+          "headword_as_printed": "ranke",
+          "headword_normalised": "ranke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ranke",
+          "target_gloss": "Tenir ſon ranc.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Ranked. Rengé, rangé, ordonné, mis en rang.",
+          "headword_as_printed": "Ranked",
+          "headword_normalised": "Ranked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rengé, rangé, ordonné, mis en rang.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            338
+          ]
+        },
+        {
+          "raw_entry": "A fit ranker of things. Ordonneur.",
+          "headword_as_printed": "ranker",
+          "headword_normalised": "ranker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ordonneur.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            348
+          ]
+        },
+        {
+          "raw_entry": "Rankneſs. Salacité.",
+          "headword_as_printed": "Rankneſs",
+          "headword_normalised": "Rankness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Salacité.",
+          "cross_references": [],
+          "y_span": [
+            345,
+            356
+          ]
+        },
+        {
+          "raw_entry": "Rankneſs of ſmell. Freſchin, relant, relanteur, ſauvagine.",
+          "headword_as_printed": "Rankneſs",
+          "headword_normalised": "Rankness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rankneſs",
+          "target_gloss": "Freſchin, relant, relanteur, ſauvagine.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            375
+          ]
+        },
+        {
+          "raw_entry": "To rankle. Comme to Feſter, Lequel Voyez.",
+          "headword_as_printed": "rankle",
+          "headword_normalised": "rankle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme to Feſter, Lequel Voyez.",
+          "cross_references": [
+            "to Feſter"
+          ],
+          "y_span": [
+            370,
+            392
+          ]
+        },
+        {
+          "raw_entry": "To ranſack. Saccager, ſacmenter, ſaccamenter; fuſter, mettre à blanc, ribler, rifler, ſpolier.",
+          "headword_as_printed": "ranſack",
+          "headword_normalised": "ransack",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saccager, ſacmenter, ſaccamenter; fuſter, mettre à blanc, ribler, rifler, ſpolier.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Ranſacked. Saccagé ſacmenté, ſacquementé, fuſté.",
+          "headword_as_printed": "Ranſacked",
+          "headword_normalised": "Ransacked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saccagé ſacmenté, ſacquementé, fuſté.",
+          "cross_references": [],
+          "y_span": [
+            397,
+            413
+          ]
+        },
+        {
+          "raw_entry": "A ranſacking, or ranſack. Sac, ſaccagement, riblerie, ſacquement.",
+          "headword_as_printed": "ranſacking",
+          "headword_normalised": "ransacking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sac, ſaccagement, riblerie, ſacquement.",
+          "cross_references": [],
+          "y_span": [
+            397,
+            413
+          ]
+        },
+        {
+          "raw_entry": "Ranſacking. Saccageux.",
+          "headword_as_printed": "Ranſacking",
+          "headword_normalised": "Ransacking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saccageux.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            419
+          ]
+        },
+        {
+          "raw_entry": "A ranſacker. Ribleur.",
+          "headword_as_printed": "ranſacker",
+          "headword_normalised": "ransacker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ribleur.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            446
+          ]
+        },
+        {
+          "raw_entry": "A A ranſom. Rançon, rençon, rachapt.",
+          "headword_as_printed": "ranſom",
+          "headword_normalised": "ransom",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rançon, rençon, rachapt.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To ranſom. Rançonner, rençonner, rachapter, redimer.",
+          "headword_as_printed": "ranſom",
+          "headword_normalised": "ransom",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rançonner, rençonner, rachapter, redimer.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            499
+          ]
+        },
+        {
+          "raw_entry": "Ranſommed. Rançonné, rachapté.",
+          "headword_as_printed": "Ranſommed",
+          "headword_normalised": "Ransommed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rançonné, rachapté.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            509
+          ]
+        },
+        {
+          "raw_entry": "A ranſommer. Rançonneur, rachapteur.",
+          "headword_as_printed": "ranſommer",
+          "headword_normalised": "ransommer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rançonneur, rachapteur.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            509
+          ]
+        },
+        {
+          "raw_entry": "A ranſomming. Rançonnement, rençonnement.",
+          "headword_as_printed": "ranſomming",
+          "headword_normalised": "ransomming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rançonnement, rençonnement.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Rapacity. Rapacité.",
+          "headword_as_printed": "Rapacity",
+          "headword_normalised": "Rapacity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapacité.",
+          "cross_references": [],
+          "y_span": [
+            523,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A rape (root.) Rave, rabe, rabbe, naveau, blanc de jardin.",
+          "headword_as_printed": "rape",
+          "headword_normalised": "rape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rave, rabe, rabbe, naveau, blanc de jardin.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            552
+          ]
+        },
+        {
+          "raw_entry": "The long rape. Rave longue.",
+          "headword_as_printed": "rape",
+          "headword_normalised": "rape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rape",
+          "target_gloss": "Rave longue.",
+          "cross_references": [],
+          "y_span": [
+            550,
+            561
+          ]
+        },
+        {
+          "raw_entry": "The wild rape. Rave ſauvage.",
+          "headword_as_printed": "rape",
+          "headword_normalised": "rape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rape",
+          "target_gloss": "Rave ſauvage.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            570
+          ]
+        },
+        {
+          "raw_entry": "A little rape (root.) Ravette.",
+          "headword_as_printed": "rape",
+          "headword_normalised": "rape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rape",
+          "target_gloss": "Ravette.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Rape-ſeed. Navette.",
+          "headword_as_printed": "Rape-ſeed",
+          "headword_normalised": "Rape-seed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Navette.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            625
+          ]
+        },
+        {
+          "raw_entry": "A plot, or bed of rapes. Rabiere.",
+          "headword_as_printed": "rapes",
+          "headword_normalised": "rapes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rape",
+          "target_gloss": "Rabiere.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            632
+          ]
+        },
+        {
+          "raw_entry": "To commit a rape. Ravir, forcer une fille, ou, femme.",
+          "headword_as_printed": "rape",
+          "headword_normalised": "rape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rape",
+          "target_gloss": "Ravir, forcer une fille, ou, femme.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            632
+          ]
+        },
+        {
+          "raw_entry": "A rape. Rapt, raviſſement, forcement de fille, ou, femme.",
+          "headword_as_printed": "rape",
+          "headword_normalised": "rape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapt, raviſſement, forcement de fille, ou, femme.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            632
+          ]
+        },
+        {
+          "raw_entry": "A rapier. Rapier, eſpée.",
+          "headword_as_printed": "rapier",
+          "headword_normalised": "rapier",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapier, eſpée.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            642
+          ]
+        },
+        {
+          "raw_entry": "An old ruſty rapier. Rapier.",
+          "headword_as_printed": "rapier",
+          "headword_normalised": "rapier",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rapier",
+          "target_gloss": "Rapier.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Rapine. Rapine.",
+          "headword_as_printed": "Rapine",
+          "headword_normalised": "Rapine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapine.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            659
+          ]
+        },
+        {
+          "raw_entry": "To rappe. Tapper, tabourder, tabourer, taper.",
+          "headword_as_printed": "rappe",
+          "headword_normalised": "rappe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tapper, tabourder, tabourer, taper.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            668
+          ]
+        },
+        {
+          "raw_entry": "A rappe over the fingers ends. Taloche.",
+          "headword_as_printed": "rappe",
+          "headword_normalised": "rappe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rappe",
+          "target_gloss": "Taloche.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Rapped over the fingers ends. Taloché.",
+          "headword_as_printed": "Rapped",
+          "headword_normalised": "Rapped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Taloché.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            695
+          ]
+        },
+        {
+          "raw_entry": "A great rappe. Horion, orion.",
+          "headword_as_printed": "rappe",
+          "headword_normalised": "rappe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rappe",
+          "target_gloss": "Horion, orion.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            703
+          ]
+        },
+        {
+          "raw_entry": "A down-right rappe. Eſtrameçon.",
+          "headword_as_printed": "rappe",
+          "headword_normalised": "rappe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rappe",
+          "target_gloss": "Eſtrameçon.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            713
+          ]
+        },
+        {
+          "raw_entry": "A rapping. Tabourement.",
+          "headword_as_printed": "rapping",
+          "headword_normalised": "rapping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tabourement.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            721
+          ]
+        },
+        {
+          "raw_entry": "A rapſody. Rapſodie.",
+          "headword_as_printed": "rapſody",
+          "headword_normalised": "rapsody",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapſodie.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Rare. Rare ; gueres ; deſlié, clerſemé.",
+          "headword_as_printed": "Rare",
+          "headword_normalised": "Rare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rare ; gueres ; deſlié, clerſemé.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Rarely. Rarement, peu ſouvent, guere ſouvent.",
+          "headword_as_printed": "Rarely",
+          "headword_normalised": "Rarely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rarement, peu ſouvent, guere ſouvent.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Rareneſs, rarity. Rareté.",
+          "headword_as_printed": "Rareneſs, rarity",
+          "headword_normalised": "Rareness, rarity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rareté.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            765
+          ]
+        },
+        {
+          "raw_entry": "To rarifie (make thin, or ſcant.) Rarifier.",
+          "headword_as_printed": "rarifie",
+          "headword_normalised": "rarifie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rarifier.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            782
+          ]
+        },
+        {
+          "raw_entry": "A raſcall. Maraud, forfan, ſenaud, nebulon, homme de ſac & de corde, ribauld, ribaud, ribault, rien-ne-vaut.",
+          "headword_as_printed": "raſcall",
+          "headword_normalised": "rascall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maraud, forfan, ſenaud, nebulon, homme de ſac & de corde, ribauld, ribaud, ribault, rien-ne-vaut.",
+          "cross_references": [],
+          "y_span": [
+            780,
+            809
+          ]
+        },
+        {
+          "raw_entry": "Young raſcals. Marmaille.",
+          "headword_as_printed": "raſcals",
+          "headword_normalised": "rascals",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raſcall",
+          "target_gloss": "Marmaille.",
+          "cross_references": [],
+          "y_span": [
+            808,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Baſe raſcals. Gabgregeux, trinquenailles.",
+          "headword_as_printed": "raſcals",
+          "headword_normalised": "rascals",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raſcall",
+          "target_gloss": "Gabgregeux, trinquenailles.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            828
+          ]
+        },
+        {
+          "raw_entry": "A crue of baſe raſcals. Vilenaille.",
+          "headword_as_printed": "raſcals",
+          "headword_normalised": "rascals",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raſcall",
+          "target_gloss": "Vilenaille.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Raſcality. Maraudaille, racaille, ribauldaille.",
+          "headword_as_printed": "Raſcality",
+          "headword_normalised": "Rascality",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maraudaille, racaille, ribauldaille.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            855
+          ]
+        },
+        {
+          "raw_entry": "To raſe. Voyez to Raze.",
+          "headword_as_printed": "raſe",
+          "headword_normalised": "rase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez to Raze.",
+          "cross_references": [
+            "to Raze"
+          ],
+          "y_span": [
+            852,
+            863
+          ]
+        },
+        {
+          "raw_entry": "A raſe. Voyez a Race.",
+          "headword_as_printed": "raſe",
+          "headword_normalised": "rase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Race.",
+          "cross_references": [
+            "a Race"
+          ],
+          "y_span": [
+            878,
+            890
+          ]
+        },
+        {
+          "raw_entry": "To raſe out. Canceler, canceller.",
+          "headword_as_printed": "raſe",
+          "headword_normalised": "rase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raſe",
+          "target_gloss": "Canceler, canceller.",
+          "cross_references": [],
+          "y_span": [
+            878,
+            890
+          ]
+        },
+        {
+          "raw_entry": "Raſed out. Cancelé. Voyez Race.",
+          "headword_as_printed": "Raſed",
+          "headword_normalised": "Rased",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancelé. Voyez Race.",
+          "cross_references": [
+            "Race"
+          ],
+          "y_span": [
+            878,
+            890
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "RAV",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Raſh. Temeraire, inconſideré, acariaſtre, precipité, precipiteux, haſtif.",
+          "headword_as_printed": "Raſh",
+          "headword_normalised": "Rash",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Temeraire, inconſideré, acariaſtre, precipité, precipiteux, haſtif.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            141
+          ]
+        },
+        {
+          "raw_entry": "A raſh fool. Haſtiveau.",
+          "headword_as_printed": "raſh",
+          "headword_normalised": "rash",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raſh",
+          "target_gloss": "Haſtiveau.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            150
+          ]
+        },
+        {
+          "raw_entry": "A raſher on the coales. Carbonnade.",
+          "headword_as_printed": "raſher",
+          "headword_normalised": "rasher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Carbonnade.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Raſhly. Temerairement, precipitamment, haſtivement, à la volée, temeréement.",
+          "headword_as_printed": "Raſhly",
+          "headword_normalised": "Rashly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Temerairement, precipitamment, haſtivement, à la volée, temeréement.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            177
+          ]
+        },
+        {
+          "raw_entry": "Raſhneſs. Temerité, maladvis, precipitation, haſtiveté.",
+          "headword_as_printed": "Raſhneſs",
+          "headword_normalised": "Rashness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Temerité, maladvis, precipitation, haſtiveté.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            194
+          ]
+        },
+        {
+          "raw_entry": "A raſour. Raſoir.",
+          "headword_as_printed": "raſour",
+          "headword_normalised": "rasour",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſoir.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            203
+          ]
+        },
+        {
+          "raw_entry": "A raſpe. Raſpe, rape, raſpatoire, ratiſſoire, ratiſſouër.",
+          "headword_as_printed": "raſpe",
+          "headword_normalised": "raspe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſpe, rape, raſpatoire, ratiſſoire, ratiſſouër.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Rough as a raſpe. Raſpeux.",
+          "headword_as_printed": "raſpe",
+          "headword_normalised": "raspe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raſpe",
+          "target_gloss": "Raſpeux.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            220
+          ]
+        },
+        {
+          "raw_entry": "To raſpe. Raper, ratiſſer, racler.",
+          "headword_as_printed": "raſpe",
+          "headword_normalised": "raspe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raper, ratiſſer, racler.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            240
+          ]
+        },
+        {
+          "raw_entry": "Raſped. Raſpé, rapé, ratiſſé.",
+          "headword_as_printed": "Raſped",
+          "headword_normalised": "Rasped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſpé, rapé, ratiſſé.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            249
+          ]
+        },
+        {
+          "raw_entry": "A raſper. Rapeur.",
+          "headword_as_printed": "raſper",
+          "headword_normalised": "rasper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapeur.",
+          "cross_references": [],
+          "y_span": [
+            246,
+            256
+          ]
+        },
+        {
+          "raw_entry": "A raſping. Rapement, ratiſſure.",
+          "headword_as_printed": "raſping",
+          "headword_normalised": "rasping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rapement, ratiſſure.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            266
+          ]
+        },
+        {
+          "raw_entry": "A raſpis (berry.) Frambois.",
+          "headword_as_printed": "raſpis",
+          "headword_normalised": "raspis",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Frambois.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            275
+          ]
+        },
+        {
+          "raw_entry": "Raſpiſes. Ampes.",
+          "headword_as_printed": "Raſpiſes",
+          "headword_normalised": "Raspises",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ampes.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            284
+          ]
+        },
+        {
+          "raw_entry": "A raſpis buſh (or ſhrub.) Framboiſier.",
+          "headword_as_printed": "raſpis",
+          "headword_normalised": "raspis",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raſpis",
+          "target_gloss": "Framboiſier.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            293
+          ]
+        },
+        {
+          "raw_entry": "A Rat. Rat.",
+          "headword_as_printed": "Rat",
+          "headword_normalised": "Rat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rat.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Pharaoh's rat. Rat de Pharaon, Rat d'Inde.",
+          "headword_as_printed": "rat",
+          "headword_normalised": "rat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rat",
+          "target_gloss": "Rat de Pharaon, Rat d'Inde.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            312
+          ]
+        },
+        {
+          "raw_entry": "The mountain (or Alpine) rat. Rat de montagne, marmotaine, marmontaine, marmotan.",
+          "headword_as_printed": "rat",
+          "headword_normalised": "rat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rat",
+          "target_gloss": "Rat de montagne, marmotaine, marmontaine, marmotan.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            335
+          ]
+        },
+        {
+          "raw_entry": "A little rat. Raton.",
+          "headword_as_printed": "rat",
+          "headword_normalised": "rat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rat",
+          "target_gloss": "Raton.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Rats-bane. Sublimé, mort aux rats.",
+          "headword_as_printed": "Rats-bane",
+          "headword_normalised": "Rats-bane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sublimé, mort aux rats.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            356
+          ]
+        },
+        {
+          "raw_entry": "A rat-catcher. Souretier.",
+          "headword_as_printed": "rat-catcher",
+          "headword_normalised": "rat-catcher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Souretier.",
+          "cross_references": [],
+          "y_span": [
+            351,
+            363
+          ]
+        },
+        {
+          "raw_entry": "A rat-trap. Ratiere, ratoir.",
+          "headword_as_printed": "rat-trap",
+          "headword_normalised": "rat-trap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ratiere, ratoir.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            372
+          ]
+        },
+        {
+          "raw_entry": "To hunt rats. Rateler.",
+          "headword_as_printed": "rats",
+          "headword_normalised": "rats",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rat",
+          "target_gloss": "Rateler.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            391
+          ]
+        },
+        {
+          "raw_entry": "Hunting after rats. Ratelent.",
+          "headword_as_printed": "rats",
+          "headword_normalised": "rats",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rat",
+          "target_gloss": "Ratelent.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            401
+          ]
+        },
+        {
+          "raw_entry": "To rate Priſer, apprecier, affeurer, avalluer.",
+          "headword_as_printed": "rate",
+          "headword_normalised": "rate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Priſer, apprecier, affeurer, avalluer.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            406
+          ]
+        },
+        {
+          "raw_entry": "A rate. Prix, valoir, valeur, valeure, avalluation, appreci, priſée.",
+          "headword_as_printed": "rate",
+          "headword_normalised": "rate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prix, valoir, valeur, valeure, avalluation, appreci, priſée.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            426
+          ]
+        },
+        {
+          "raw_entry": "A very low rate. Neant prix, vil prix.",
+          "headword_as_printed": "rate",
+          "headword_normalised": "rate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rate",
+          "target_gloss": "Neant prix, vil prix.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            437
+          ]
+        },
+        {
+          "raw_entry": "To be at a rate with. Sabonner, abonner.",
+          "headword_as_printed": "rate",
+          "headword_normalised": "rate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rate",
+          "target_gloss": "Sabonner, abonner.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            445
+          ]
+        },
+        {
+          "raw_entry": "To rate at (or chide.) Tancer, reprendre, ruer, tauxer, taxer.",
+          "headword_as_printed": "rate",
+          "headword_normalised": "rate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tancer, reprendre, ruer, tauxer, taxer.",
+          "cross_references": [],
+          "y_span": [
+            440,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Rated. Priſé, affeuré.",
+          "headword_as_printed": "Rated",
+          "headword_normalised": "Rated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Priſé, affeuré.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            471
+          ]
+        },
+        {
+          "raw_entry": "A rater. Priſeur, appreciateur, tauxeur.",
+          "headword_as_printed": "rater",
+          "headword_normalised": "rater",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Priſeur, appreciateur, tauxeur.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            481
+          ]
+        },
+        {
+          "raw_entry": "A rating Priſage, priſerie, avalluation, avaluement, appreciation, affeurage, taux, tauxation, tauxe.",
+          "headword_as_printed": "rating",
+          "headword_normalised": "rating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Priſage, priſerie, avalluation, avaluement, appreciation, affeurage, taux, tauxation, tauxe.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Rather. Pluſtoſt, ainçois, aint.",
+          "headword_as_printed": "Rather",
+          "headword_normalised": "Rather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pluſtoſt, ainçois, aint.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            516
+          ]
+        },
+        {
+          "raw_entry": "I had rather. I'aime mieulx.",
+          "headword_as_printed": "rather",
+          "headword_normalised": "rather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rather",
+          "target_gloss": "I'aime mieulx.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            524
+          ]
+        },
+        {
+          "raw_entry": "A ratification. Confirmation.",
+          "headword_as_printed": "ratification",
+          "headword_normalised": "ratification",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Confirmation.",
+          "cross_references": [],
+          "y_span": [
+            540,
+            553
+          ]
+        },
+        {
+          "raw_entry": "To ratifie. Ratifier, confermer, confirmer.",
+          "headword_as_printed": "ratifie",
+          "headword_normalised": "ratifie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ratifier, confermer, confirmer.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Ratified. Ratifié, confermé, confirmé, ſanxi.",
+          "headword_as_printed": "Ratified",
+          "headword_normalised": "Ratified",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ratifié, confermé, confirmé, ſanxi.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            559
+          ]
+        },
+        {
+          "raw_entry": "A rating. Voyez le devant ſoubs Rate.",
+          "headword_as_printed": "rating",
+          "headword_normalised": "rating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez le devant ſoubs Rate.",
+          "cross_references": [
+            "Rate"
+          ],
+          "y_span": [
+            558,
+            569
+          ]
+        },
+        {
+          "raw_entry": "A rattle. Cercerelle, hochet, de petis enfans.",
+          "headword_as_printed": "rattle",
+          "headword_normalised": "rattle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cercerelle, hochet, de petis enfans.",
+          "cross_references": [],
+          "y_span": [
+            567,
+            580
+          ]
+        },
+        {
+          "raw_entry": "To rattle. Grilloter.",
+          "headword_as_printed": "rattle",
+          "headword_normalised": "rattle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grilloter.",
+          "cross_references": [],
+          "y_span": [
+            575,
+            586
+          ]
+        },
+        {
+          "raw_entry": "To rattle in the throat. Gargouiller, groſſer, raller.",
+          "headword_as_printed": "rattle",
+          "headword_normalised": "rattle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rattle",
+          "target_gloss": "Gargouiller, groſſer, raller.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            604
+          ]
+        },
+        {
+          "raw_entry": "Yellow rattle. Creſte de coq.",
+          "headword_as_printed": "rattle",
+          "headword_normalised": "rattle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "rattle",
+          "target_gloss": "Creſte de coq.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            614
+          ]
+        },
+        {
+          "raw_entry": "Rattled in the throat. Gargouillé.",
+          "headword_as_printed": "Rattled",
+          "headword_normalised": "Rattled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gargouillé.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            623
+          ]
+        },
+        {
+          "raw_entry": "A ratling. Grillotement.",
+          "headword_as_printed": "ratling",
+          "headword_normalised": "ratling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grillotement.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            631
+          ]
+        },
+        {
+          "raw_entry": "A ratling in the throat. Gargouillement, raſle, rallement, ralle.",
+          "headword_as_printed": "ratling",
+          "headword_normalised": "ratling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ratling",
+          "target_gloss": "Gargouillement, raſle, rallement, ralle.",
+          "cross_references": [],
+          "y_span": [
+            629,
+            649
+          ]
+        },
+        {
+          "raw_entry": "Ravage (havock, ſpoil.) Ravage, ravoire.",
+          "headword_as_printed": "Ravage",
+          "headword_normalised": "Ravage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravage, ravoire.",
+          "cross_references": [],
+          "y_span": [
+            681,
+            702
+          ]
+        },
+        {
+          "raw_entry": "A ravage of waters. Ravage d'eaux, ragats d'eau, maſceret d'eaux, ravine d'eau.",
+          "headword_as_printed": "ravage",
+          "headword_normalised": "ravage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ravage",
+          "target_gloss": "Ravage d'eaux, ragats d'eau, maſceret d'eaux, ravine d'eau.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            712
+          ]
+        },
+        {
+          "raw_entry": "To ravage. Ravager, ſaccager, raffler, faire un raffle.",
+          "headword_as_printed": "ravage",
+          "headword_normalised": "ravage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravager, ſaccager, raffler, faire un raffle.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Ravaged. Ravagé, ſaccagé.",
+          "headword_as_printed": "Ravaged",
+          "headword_normalised": "Ravaged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravagé, ſaccagé.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            730
+          ]
+        },
+        {
+          "raw_entry": "A ravager. Ravageur.",
+          "headword_as_printed": "ravager",
+          "headword_normalised": "ravager",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravageur.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            740
+          ]
+        },
+        {
+          "raw_entry": "A ravaging. Sac, ſaccagement.",
+          "headword_as_printed": "ravaging",
+          "headword_normalised": "ravaging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sac, ſaccagement.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            740
+          ]
+        },
+        {
+          "raw_entry": "To rave. Ravaſſer, reſver, radoter.",
+          "headword_as_printed": "rave",
+          "headword_normalised": "rave",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravaſſer, reſver, radoter.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            748
+          ]
+        },
+        {
+          "raw_entry": "A raver. Reſveur.",
+          "headword_as_printed": "raver",
+          "headword_normalised": "raver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſveur.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            755
+          ]
+        },
+        {
+          "raw_entry": "A raving. Reſverie, marmouſerie.",
+          "headword_as_printed": "raving",
+          "headword_normalised": "raving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſverie, marmouſerie.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            755
+          ]
+        },
+        {
+          "raw_entry": "A ravelin (in fortification.) Moineau.",
+          "headword_as_printed": "ravelin",
+          "headword_normalised": "ravelin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moineau.",
+          "cross_references": [],
+          "y_span": [
+            753,
+            765
+          ]
+        },
+        {
+          "raw_entry": "To ravel. Desfiler, effiler.",
+          "headword_as_printed": "ravel",
+          "headword_normalised": "ravel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desfiler, effiler.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Ravelled. Desfilé, effilé.",
+          "headword_as_printed": "Ravelled",
+          "headword_normalised": "Ravelled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desfilé, effilé.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "A Raven. Corbeau.",
+          "headword_as_printed": "Raven",
+          "headword_normalised": "Raven",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corbeau.",
+          "cross_references": [],
+          "y_span": [
+            780,
+            792
+          ]
+        },
+        {
+          "raw_entry": "A young Raven. Corbillat.",
+          "headword_as_printed": "Raven",
+          "headword_normalised": "Raven",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raven",
+          "target_gloss": "Corbillat.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            800
+          ]
+        },
+        {
+          "raw_entry": "A ſea-raven. Corbigeau, Corbeau de mer.",
+          "headword_as_printed": "ſea-raven",
+          "headword_normalised": "sea-raven",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raven",
+          "target_gloss": "Corbigeau, Corbeau de mer.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            811
+          ]
+        },
+        {
+          "raw_entry": "A night-raven. Corbeau de nuict.",
+          "headword_as_printed": "night-raven",
+          "headword_normalised": "night-raven",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raven",
+          "target_gloss": "Corbeau de nuict.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            818
+          ]
+        },
+        {
+          "raw_entry": "The croaking of ravens. Corbinet. Voyez Croake.",
+          "headword_as_printed": "ravens",
+          "headword_normalised": "ravens",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raven",
+          "target_gloss": "Corbinet. Voyez Croake.",
+          "cross_references": [
+            "Croake"
+          ],
+          "y_span": [
+            815,
+            833
+          ]
+        },
+        {
+          "raw_entry": "A great flight of ravens clouding the skie. Nuäge de corbeaux.",
+          "headword_as_printed": "ravens",
+          "headword_normalised": "ravens",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raven",
+          "target_gloss": "Nuäge de corbeaux.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Raught unto. Attaint, attainct, tendu, rateint. Participe du verbe to Reach.",
+          "headword_as_printed": "Raught",
+          "headword_normalised": "Raught",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attaint, attainct, tendu, rateint. Participe du verbe to Reach.",
+          "cross_references": [
+            "Reach"
+          ],
+          "y_span": [
+            851,
+            871
+          ]
+        },
+        {
+          "raw_entry": "To ravine, or raven. Goularder, gouillarder, gourmander, bauffrer, riffler.",
+          "headword_as_printed": "ravine, or raven",
+          "headword_normalised": "ravine, or raven",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goularder, gouillarder, gourmander, bauffrer, riffler.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            891
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "REA",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A ravine of water. Ravine d'eau.",
+          "headword_as_printed": "ravine",
+          "headword_normalised": "ravine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravine d'eau.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            133
+          ]
+        },
+        {
+          "raw_entry": "Ravened. Goulardé, gourmandé.",
+          "headword_as_printed": "Ravened",
+          "headword_normalised": "Ravened",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goulardé, gourmandé.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            142
+          ]
+        },
+        {
+          "raw_entry": "A ravener, or ravenous feeder. Freſche-dent, galaffre, galiffre, bauffreur, goulard, glouton, mangeur, gourmand.",
+          "headword_as_printed": "ravener",
+          "headword_normalised": "ravener",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Freſche-dent, galaffre, galiffre, bauffreur, goulard, glouton, mangeur, gourmand.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            168
+          ]
+        },
+        {
+          "raw_entry": "A ravening. Gloutonnie, gourmandiſe, goulardiſe, bauffreure, gouillardiſe, rapacité, ſaffreté, ſafreté.",
+          "headword_as_printed": "ravening",
+          "headword_normalised": "ravening",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gloutonnie, gourmandiſe, goulardiſe, bauffreure, gouillardiſe, rapacité, ſaffreté, ſafreté.",
+          "cross_references": [],
+          "y_span": [
+            166,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Ravenous. Safre, glout, glouton, goulard, goulu; ravineux, gourmand.",
+          "headword_as_printed": "Ravenous",
+          "headword_normalised": "Ravenous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Safre, glout, glouton, goulard, goulu; ravineux, gourmand.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Ravenouſly. Gloutement, gouluëment, havement.",
+          "headword_as_printed": "Ravenouſly",
+          "headword_normalised": "Ravenously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gloutement, gouluëment, havement.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            228
+          ]
+        },
+        {
+          "raw_entry": "To raviſh. Ravir, forcer une fille, ou, femme.",
+          "headword_as_printed": "raviſh",
+          "headword_normalised": "ravish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravir, forcer une fille, ou, femme.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Raviſhed. Ravi, forcé.",
+          "headword_as_printed": "Raviſhed",
+          "headword_normalised": "Ravished",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ravi, forcé.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            257
+          ]
+        },
+        {
+          "raw_entry": "A raviſher. Raviſſeur, forceur.",
+          "headword_as_printed": "raviſher",
+          "headword_normalised": "ravisher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raviſſeur, forceur.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            267
+          ]
+        },
+        {
+          "raw_entry": "A raviſhing, or raviſhment. Raviſſement, rapt.",
+          "headword_as_printed": "raviſhing",
+          "headword_normalised": "ravishing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raviſſement, rapt.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            282
+          ]
+        },
+        {
+          "raw_entry": "To make (or wax) raw. Recrudir.",
+          "headword_as_printed": "raw",
+          "headword_normalised": "raw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raw",
+          "target_gloss": "Recrudir.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Made, or grown raw. Recrudi.",
+          "headword_as_printed": "raw",
+          "headword_normalised": "raw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raw",
+          "target_gloss": "Recrudi.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Raw. Crud, cru; inuſite.",
+          "headword_as_printed": "Raw",
+          "headword_normalised": "Raw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crud, cru; inuſite.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            311
+          ]
+        },
+        {
+          "raw_entry": "He is very raw. Il eſt bien neuf.",
+          "headword_as_printed": "raw",
+          "headword_normalised": "raw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Raw",
+          "target_gloss": "Il eſt bien neuf.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Rawly Cruëment.",
+          "headword_as_printed": "Rawly",
+          "headword_normalised": "Rawly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cruëment.",
+          "cross_references": [],
+          "y_span": [
+            315,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Rawneſs. Crudité.",
+          "headword_as_printed": "Rawneſs",
+          "headword_normalised": "Rawness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crudité.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            336
+          ]
+        },
+        {
+          "raw_entry": "A Ray. Raye, roye. Voyez a Raie.",
+          "headword_as_printed": "Ray",
+          "headword_normalised": "Ray",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raye, roye. Voyez a Raie.",
+          "cross_references": [
+            "a Raie"
+          ],
+          "y_span": [
+            333,
+            348
+          ]
+        },
+        {
+          "raw_entry": "To raze. Raſer, razer, abolir, mettre à neant.",
+          "headword_as_printed": "raze",
+          "headword_normalised": "raze",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſer, razer, abolir, mettre à neant.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            372
+          ]
+        },
+        {
+          "raw_entry": "A raze. Rature.",
+          "headword_as_printed": "raze",
+          "headword_normalised": "raze",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rature.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            413
+          ]
+        },
+        {
+          "raw_entry": "To raze out. Rayer.",
+          "headword_as_printed": "raze",
+          "headword_normalised": "raze",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "raze",
+          "target_gloss": "Rayer.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Razed out. Rayé.",
+          "headword_as_printed": "Razed",
+          "headword_normalised": "Razed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Razed",
+          "target_gloss": "Rayé.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            417
+          ]
+        },
+        {
+          "raw_entry": "A razing out. Rayement.",
+          "headword_as_printed": "razing",
+          "headword_normalised": "razing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "razing",
+          "target_gloss": "Rayement.",
+          "cross_references": [],
+          "y_span": [
+            415,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Razed. Raſé, razé, raturé.",
+          "headword_as_printed": "Razed",
+          "headword_normalised": "Razed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſé, razé, raturé.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Razed out. Rayé, cancelé.",
+          "headword_as_printed": "Razed",
+          "headword_normalised": "Razed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Razed",
+          "target_gloss": "Rayé, cancelé.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "A razing Raſement, rature.",
+          "headword_as_printed": "razing",
+          "headword_normalised": "razing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſement, rature.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Razing. Raſant. Voyez Race.",
+          "headword_as_printed": "Razing",
+          "headword_normalised": "Razing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raſant. Voyez Race.",
+          "cross_references": [
+            "Race"
+          ],
+          "y_span": [
+            432,
+            444
+          ]
+        },
+        {
+          "raw_entry": "To reabuſe. Rabuſir.",
+          "headword_as_printed": "reabuſe",
+          "headword_normalised": "reabuse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rabuſir.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            455
+          ]
+        },
+        {
+          "raw_entry": "Re En compoſition, ſignifie derechef.",
+          "headword_as_printed": "Re",
+          "headword_normalised": "Re",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "En compoſition, ſignifie derechef.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            455
+          ]
+        },
+        {
+          "raw_entry": "To reach. Tendre.",
+          "headword_as_printed": "reach",
+          "headword_normalised": "reach",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tendre.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            461
+          ]
+        },
+        {
+          "raw_entry": "To reach unto. Attaindre, ratteindre.",
+          "headword_as_printed": "reach",
+          "headword_normalised": "reach",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "reach",
+          "target_gloss": "Attaindre, ratteindre.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Reached. Tendu; attaint, attainct; ou, comme Raught.",
+          "headword_as_printed": "Reached",
+          "headword_normalised": "Reached",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tendu; attaint, attainct; ou, comme Raught.",
+          "cross_references": [
+            "Raught"
+          ],
+          "y_span": [
+            468,
+            488
+          ]
+        },
+        {
+          "raw_entry": "A reaching again. Rateinte.",
+          "headword_as_printed": "reaching",
+          "headword_normalised": "reaching",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "reaching",
+          "target_gloss": "Rateinte.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            501
+          ]
+        },
+        {
+          "raw_entry": "A reaching. Tenture.",
+          "headword_as_printed": "reaching",
+          "headword_normalised": "reaching",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tenture.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            507
+          ]
+        },
+        {
+          "raw_entry": "To read. Lire.",
+          "headword_as_printed": "read",
+          "headword_normalised": "read",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lire.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Readable. Liſible, liſable, legible.",
+          "headword_as_printed": "Readable",
+          "headword_normalised": "Readable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Liſible, liſable, legible.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            526
+          ]
+        },
+        {
+          "raw_entry": "To read over again. Relire, reſlire.",
+          "headword_as_printed": "read",
+          "headword_normalised": "read",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "read",
+          "target_gloss": "Relire, reſlire.",
+          "cross_references": [],
+          "y_span": [
+            521,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Reade, or read. Leu.",
+          "headword_as_printed": "Reade",
+          "headword_normalised": "Reade",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Leu.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            543
+          ]
+        },
+        {
+          "raw_entry": "Read over again. Relu.",
+          "headword_as_printed": "Read",
+          "headword_normalised": "Read",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Read",
+          "target_gloss": "Relu.",
+          "cross_references": [],
+          "y_span": [
+            540,
+            552
+          ]
+        },
+        {
+          "raw_entry": "A reader Lecteur.",
+          "headword_as_printed": "reader",
+          "headword_normalised": "reader",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lecteur.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            560
+          ]
+        },
+        {
+          "raw_entry": "A reading. Lecture.",
+          "headword_as_printed": "reading",
+          "headword_normalised": "reading",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lecture.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Ready. Preſt, à main; Prompt, habile.",
+          "headword_as_printed": "Ready",
+          "headword_normalised": "Ready",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Preſt, à main; Prompt, habile.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            581
+          ]
+        },
+        {
+          "raw_entry": "To make ready. Appareiller, abiller, mettre en ordre, mettre à point.",
+          "headword_as_printed": "ready",
+          "headword_normalised": "ready",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ready",
+          "target_gloss": "Appareiller, abiller, mettre en ordre, mettre à point.",
+          "cross_references": [],
+          "y_span": [
+            575,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Made ready. Appareillé.",
+          "headword_as_printed": "ready",
+          "headword_normalised": "ready",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ready",
+          "target_gloss": "Appareillé.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            606
+          ]
+        },
+        {
+          "raw_entry": "A maker ready. Appareilleur.",
+          "headword_as_printed": "ready",
+          "headword_normalised": "ready",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ready",
+          "target_gloss": "Appareilleur.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            615
+          ]
+        },
+        {
+          "raw_entry": "A making ready. Appareillement.",
+          "headword_as_printed": "ready",
+          "headword_normalised": "ready",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ready",
+          "target_gloss": "Appareillement.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Readily. Promptement, habilement, à la main, ſans marchander.",
+          "headword_as_printed": "Readily",
+          "headword_normalised": "Readily",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Promptement, habilement, à la main, ſans marchander.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Readineſs. Promptitude, aiſance, habileté, habilité, hait, haict.",
+          "headword_as_printed": "Readineſs",
+          "headword_normalised": "Readiness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Promptitude, aiſance, habileté, habilité, hait, haict.",
+          "cross_references": [],
+          "y_span": [
+            637,
+            659
+          ]
+        },
+        {
+          "raw_entry": "To readjourn. Readjourner.",
+          "headword_as_printed": "readjourn",
+          "headword_normalised": "readjourn",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Readjourner.",
+          "cross_references": [],
+          "y_span": [
+            658,
+            667
+          ]
+        },
+        {
+          "raw_entry": "Readjourned. Readjourné.",
+          "headword_as_printed": "Readjourned",
+          "headword_normalised": "Readjourned",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Readjourné.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Readmitted. Readmis.",
+          "headword_as_printed": "Readmitted",
+          "headword_normalised": "Readmitted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Readmis.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            686
+          ]
+        },
+        {
+          "raw_entry": "To readopt. Readopter.",
+          "headword_as_printed": "readopt",
+          "headword_normalised": "readopt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Readopter.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            694
+          ]
+        },
+        {
+          "raw_entry": "Readopted. Readopté.",
+          "headword_as_printed": "Readopted",
+          "headword_normalised": "Readopted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Readopté.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            704
+          ]
+        },
+        {
+          "raw_entry": "To readvance. Remonter.",
+          "headword_as_printed": "readvance",
+          "headword_normalised": "readvance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Remonter.",
+          "cross_references": [],
+          "y_span": [
+            701,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Readvanced. Remonté.",
+          "headword_as_printed": "Readvanced",
+          "headword_normalised": "Readvanced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Remonté.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Reaffranchiſed (or delivered.) Reaffranchi.",
+          "headword_as_printed": "Reaffranchiſed",
+          "headword_normalised": "Reaffranchised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reaffranchi.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            739
+          ]
+        },
+        {
+          "raw_entry": "A reaggravation. Reaggravation.",
+          "headword_as_printed": "reaggravation",
+          "headword_normalised": "reaggravation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reaggravation.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Real. Real, reel.",
+          "headword_as_printed": "Real",
+          "headword_normalised": "Real",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Real, reel.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            757
+          ]
+        },
+        {
+          "raw_entry": "A Spaniſh real. Real d'Eſpagne.",
+          "headword_as_printed": "real",
+          "headword_normalised": "real",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Real",
+          "target_gloss": "Real d'Eſpagne.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            768
+          ]
+        },
+        {
+          "raw_entry": "To reallize. Realiſer.",
+          "headword_as_printed": "reallize",
+          "headword_normalised": "reallize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Realiſer.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Reallized, or made real. Realizé.",
+          "headword_as_printed": "Reallized",
+          "headword_normalised": "Reallized",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Realizé.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            783
+          ]
+        },
+        {
+          "raw_entry": "A reallizing, or realization. Realization.",
+          "headword_as_printed": "reallizing",
+          "headword_normalised": "reallizing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Realization.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            793
+          ]
+        },
+        {
+          "raw_entry": "To realledge. Realleguer.",
+          "headword_as_printed": "realledge",
+          "headword_normalised": "realledge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Realleguer.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Realledged. Reallegué.",
+          "headword_as_printed": "Realledged",
+          "headword_normalised": "Realledged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reallegué.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Really Reaument, réellement realement.",
+          "headword_as_printed": "Really",
+          "headword_normalised": "Really",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reaument, réellement realement.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            829
+          ]
+        },
+        {
+          "raw_entry": "A Realme (or kingdom.) Royaulme, royaume, regne.",
+          "headword_as_printed": "Realme",
+          "headword_normalised": "Realme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Royaulme, royaume, regne.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            845
+          ]
+        },
+        {
+          "raw_entry": "A reame of paper. Rame de papier.",
+          "headword_as_printed": "reame",
+          "headword_normalised": "reame",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rame de papier.",
+          "cross_references": [],
+          "y_span": [
+            841,
+            855
+          ]
+        },
+        {
+          "raw_entry": "To reanimate. Reanimer.",
+          "headword_as_printed": "reanimate",
+          "headword_normalised": "reanimate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reanimer.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Reanimated Reanimé.",
+          "headword_as_printed": "Reanimated",
+          "headword_normalised": "Reanimated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reanimé.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            871
+          ]
+        },
+        {
+          "raw_entry": "To reape. Moiſſonner, aouſter, meſtiver, cueillir, ſoier, ſier, ſcier, ſeier, ſeyer le bled.",
+          "headword_as_printed": "reape",
+          "headword_normalised": "reape",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moiſſonner, aouſter, meſtiver, cueillir, ſoier, ſier, ſcier, ſeier, ſeyer le bled.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            899
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n750/mode/1up",
+    "width": 6305,
+    "height": 10368,
+    "deskew_deg": -0.4,
+    "frame": {
+      "x_left": 444,
+      "x_div1": 2140,
+      "x_div2": 3824,
+      "x_right": 5512,
+      "y_frame_top": 972,
+      "y_header_bot": 1216,
+      "y_frame_bot": 9304
+    },
+    "vision_col_lines": [
+      85,
+      85,
+      85
+    ]
+  }
+}

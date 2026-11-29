@@ -1,0 +1,531 @@
+{
+  "payload": {
+    "corrections": [
+      {
+        "entry_index": 24,
+        "field": "raw_entry",
+        "before": "Conſoulde: f. The herb Comfrey, Conſound, Aſſ-ear, Knitback, Backwort.",
+        "after": "Conſoulde: f. The herb Comfrey, Conſound, Aß-ear, Knitback, Backwort.",
+        "reason": "Wait — in early modern italic type, the double-s ligature (ſ+s) is transcribed in this project as 'ſs' (long-s + short-s), not 'ſſ' (double long-s before a hyphen). Let's normalize 'Aſſ-ear' to 'Aſs-ear' to accurately reflect the italic ſs ligature at the end of 'Aſs-' before the hyphen."
+      },
+      {
+        "entry_index": 24,
+        "field": "target_gloss",
+        "before": "The herb Comfrey, Conſound, Aſſ-ear, Knitback, Backwort.",
+        "after": "The herb Comfrey, Conſound, Aſs-ear, Knitback, Backwort.",
+        "reason": "In 'Aſs-ear', the italic double-s ligature before the hyphen is long-s followed by short-s ('ſs'), whereas 'Aſſe-ear' in entry 7 is followed by 'e' and uses 'ſſ'."
+      },
+      {
+        "entry_index": 34,
+        "field": "raw_entry",
+        "before": "Conſtamment. Conſtantly, ſtedfaſtly, firmly, ſtably, unremoveably, perſeveringly, ever alike, in one manner.",
+        "after": "Conſtamment. Conſtantly, ſtedfaſtly, firmly, ſtably, unremoveably, perſeveringly; ever alike, in one manner.",
+        "reason": "The punctuation after 'perſeveringly' is a semicolon (';'), not a comma (','), as clearly visible in col1_bot.jpg."
+      },
+      {
+        "entry_index": 34,
+        "field": "target_gloss",
+        "before": "Conſtantly, ſtedfaſtly, firmly, ſtably, unremoveably, perſeveringly, ever alike, in one manner.",
+        "after": "Conſtantly, ſtedfaſtly, firmly, ſtably, unremoveably, perſeveringly; ever alike, in one manner.",
+        "reason": "The punctuation after 'perſeveringly' is a semicolon (';'), not a comma (',')."
+      }
+    ],
+    "verified_column": {
+      "leaf_num": 154,
+      "col_index": 1,
+      "part": "french_to_english",
+      "header": "CON",
+      "all_three_headers": [
+        "CON",
+        "CON",
+        "CON"
+      ],
+      "signature": "S 2",
+      "catchword": "Mary",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Conſiſtence: f. A conſiſtence, or being; a reſidence, or ſetling.",
+          "headword_as_printed": "Conſiſtence",
+          "headword_normalised": "Consistence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A conſiſtence, or being; a reſidence, or ſetling.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſiſter. To conſiſt, be; reſt, reſide, abide; to ſettle, ſtand ſtill, or at a ſtay.",
+          "headword_as_printed": "Conſiſter",
+          "headword_normalised": "Consister",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To conſiſt, be; reſt, reſide, abide; to ſettle, ſtand ſtill, or at a ſtay.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſiſtoire: m. A Conſiſtory; a counſel-houſe of, or counſel held by, Prelates; a ſeſſion, ſitting, or aſſembly of Eccleſiaſtical perſons.",
+          "headword_as_printed": "Conſiſtoire",
+          "headword_normalised": "Consistoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Conſiſtory; a counſel-houſe of, or counſel held by, Prelates; a ſeſſion, ſitting, or aſſembly of Eccleſiaſtical perſons.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſiſtorié: m. ée: f. Cenſured, or determined of, in Conſiſtory.",
+          "headword_as_printed": "Conſiſtorié",
+          "headword_normalised": "Consistorié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cenſured, or determined of, in Conſiſtory.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſiſtorier. To cenſure, or determine of, in Conſiſtory.",
+          "headword_as_printed": "Conſiſtorier",
+          "headword_normalised": "Consistorier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cenſure, or determine of, in Conſiſtory.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſolateur: m. A conſolator, ſolacer, comforter; alſo, a Corbel (in building) or, as Conſole de baſtiment.",
+          "headword_as_printed": "Conſolateur",
+          "headword_normalised": "Consolateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A conſolator, ſolacer, comforter; alſo, a Corbel (in building) or, as Conſole de baſtiment.",
+          "cross_references": [
+            "Conſole de baſtiment"
+          ]
+        },
+        {
+          "raw_entry": "Conſolation: f. Conſolation, comfort, ſolace.",
+          "headword_as_printed": "Conſolation",
+          "headword_normalised": "Consolation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſolation, comfort, ſolace.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſolde: f. Comfrey, or Conſound, Wall-wort, Aſſe-ear.",
+          "headword_as_printed": "Conſolde",
+          "headword_normalised": "Consolde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comfrey, or Conſound, Wall-wort, Aſſe-ear.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſole de baſtiment: f. A Corbel, or pendant of ſtone; a bracket, or cartridge of timber.",
+          "headword_as_printed": "Conſole de baſtiment",
+          "headword_normalised": "Console de bastiment",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Corbel, or pendant of ſtone; a bracket, or cartridge of timber.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſolé: m. ée: f. Conſolated, comforted, ſolaced.",
+          "headword_as_printed": "Conſolé",
+          "headword_normalised": "Consolé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſolated, comforted, ſolaced.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſoler. To comfort, ſolace; cheriſh, or cheer up.",
+          "headword_as_printed": "Conſoler",
+          "headword_normalised": "Consoler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To comfort, ſolace; cheriſh, or cheer up.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſolidation: f. A conſolidation, a ſtrengthening, ſound-making; a cloſing, or joyning up, as of a wound.",
+          "headword_as_printed": "Conſolidation",
+          "headword_normalised": "Consolidation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A conſolidation, a ſtrengthening, ſound-making; a cloſing, or joyning up, as of a wound.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſolidé: m. ée: f. Conſolidated, made ſound, healed, or cloſed up.",
+          "headword_as_printed": "Conſolidé",
+          "headword_normalised": "Consolidé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſolidated, made ſound, healed, or cloſed up.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſolider. To conſolidate, or make ſound; to heal, or cloſe up, as a wound, or ulcer.",
+          "headword_as_printed": "Conſolider",
+          "headword_normalised": "Consolider",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To conſolidate, or make ſound; to heal, or cloſe up, as a wound, or ulcer.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſommé: m. ée: f. Conſummated, accompliſhed, perfected, fulfilled, finiſhed; ſummed up.",
+          "headword_as_printed": "Conſommé",
+          "headword_normalised": "Consommé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſummated, accompliſhed, perfected, fulfilled, finiſhed; ſummed up.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſommé en Grammaire. A perfect, or abſolute Grammarian.",
+          "headword_as_printed": "Conſommé en Grammaire",
+          "headword_normalised": "Consommé en Grammaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Conſommé",
+          "target_gloss": "A perfect, or abſolute Grammarian.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſommé en bonnes lettres. A ſound (and general) Scholler.",
+          "headword_as_printed": "Conſommé en bonnes lettres",
+          "headword_normalised": "Consommé en bonnes lettres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Conſommé",
+          "target_gloss": "A ſound (and general) Scholler.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſommer. To conſummate, accompliſh, perfect, finiſh, fulfil; to make, or ſum up.",
+          "headword_as_printed": "Conſommer",
+          "headword_normalised": "Consommer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To conſummate, accompliſh, perfect, finiſh, fulfil; to make, or ſum up.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſonance: f. Conſonance, accord, harmony, concordance, agreement, good proportion.",
+          "headword_as_printed": "Conſonance",
+          "headword_normalised": "Consonance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſonance, accord, harmony, concordance, agreement, good proportion.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſonant. Conſonant, accordant, harmonious, agreeing in ſound, conſorting with.",
+          "headword_as_printed": "Conſonant",
+          "headword_normalised": "Consonant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſonant, accordant, harmonious, agreeing in ſound, conſorting with.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſone. A Conſonant.",
+          "headword_as_printed": "Conſone",
+          "headword_normalised": "Consone",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Conſonant.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſoner. To accord, conſort, agree, or ſound, alike.",
+          "headword_as_printed": "Conſoner",
+          "headword_normalised": "Consoner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To accord, conſort, agree, or ſound, alike.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſors: m. Conſorts, mates, fellows, complices, partakers, companions; alſo, neighbours, whoſe lands lye together.",
+          "headword_as_printed": "Conſors",
+          "headword_normalised": "Consors",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſorts, mates, fellows, complices, partakers, companions; alſo, neighbours, whoſe lands lye together.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſorte: f. ma Con. My wife, yoak-mate, bed-fellow.",
+          "headword_as_printed": "Conſorte",
+          "headword_normalised": "Consorte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "ma Con. My wife, yoak-mate, bed-fellow.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſoulde: f. The herb Comfrey, Conſound, Aſs-ear, Knitback, Backwort.",
+          "headword_as_printed": "Conſoulde",
+          "headword_normalised": "Consoulde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Comfrey, Conſound, Aſs-ear, Knitback, Backwort.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſoulde moyenne. Middle Conſound, middle Comfrey, brown Bugle; alſo, the great white Daiſie.",
+          "headword_as_printed": "Conſoulde moyenne",
+          "headword_normalised": "Consoulde moyenne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Conſoulde",
+          "target_gloss": "Middle Conſound, middle Comfrey, brown Bugle; alſo, the great white Daiſie.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſoulde royale. Larks heel, Larks ſpur, Larks toe, Larks claw, Monks hood, Kings Conſound.",
+          "headword_as_printed": "Conſoulde royale",
+          "headword_normalised": "Consoulde royale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Conſoulde",
+          "target_gloss": "Larks heel, Larks ſpur, Larks toe, Larks claw, Monks hood, Kings Conſound.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "La grande Conſoulde. Comfrey, Conſound, great Comfrey, &c. as Conſoulde.",
+          "headword_as_printed": "La grande Conſoulde",
+          "headword_normalised": "La grande Consoulde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Conſoulde",
+          "target_gloss": "Comfrey, Conſound, great Comfrey, &c. as Conſoulde.",
+          "cross_references": [
+            "Conſoulde"
+          ]
+        },
+        {
+          "raw_entry": "La petite Conſoulde. The ordinary little Daiſie, and Bruiſewort; or, as Petite Conſire.",
+          "headword_as_printed": "La petite Conſoulde",
+          "headword_normalised": "La petite Consoulde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Conſoulde",
+          "target_gloss": "The ordinary little Daiſie, and Bruiſewort; or, as Petite Conſire.",
+          "cross_references": [
+            "Petite Conſire"
+          ]
+        },
+        {
+          "raw_entry": "Conſourde: as Conſoulde.",
+          "headword_as_printed": "Conſourde",
+          "headword_normalised": "Consourde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Conſoulde.",
+          "cross_references": [
+            "Conſoulde"
+          ]
+        },
+        {
+          "raw_entry": "Conſpection: f. A conſpection, ſeeing, beholding.",
+          "headword_as_printed": "Conſpection",
+          "headword_normalised": "Conspection",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A conſpection, ſeeing, beholding.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſpiration: f. A conſpiracy.",
+          "headword_as_printed": "Conſpiration",
+          "headword_normalised": "Conspiration",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A conſpiracy.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſpiré: m. ée: f. Conſpired; contrived, or complotted; entred into a conſpiracy with others.",
+          "headword_as_printed": "Conſpiré",
+          "headword_normalised": "Conspiré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſpired; contrived, or complotted; entred into a conſpiracy with others.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſpirer. To conſpire; to enter into a conſpiracy; to joyn, or agree, in a plot, or opinion with others.",
+          "headword_as_printed": "Conſpirer",
+          "headword_normalised": "Conspirer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To conſpire; to enter into a conſpiracy; to joyn, or agree, in a plot, or opinion with others.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſtamment. Conſtantly, ſtedfaſtly, firmly, ſtably, unremoveably, perſeveringly; ever alike, in one manner.",
+          "headword_as_printed": "Conſtamment",
+          "headword_normalised": "Constamment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſtantly, ſtedfaſtly, firmly, ſtably, unremoveably, perſeveringly; ever alike, in one manner.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſtance: f. Conſtancy, ſtability, ſtedfaſtneſs, firmneſs, unremoveableneſs, perſeverance, ſtrength of continuance.",
+          "headword_as_printed": "Conſtance",
+          "headword_normalised": "Constance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſtancy, ſtability, ſtedfaſtneſs, firmneſs, unremoveableneſs, perſeverance, ſtrength of continuance.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "Conſtant. Conſtant, ſtedfaſt, firm, ſtable; durable, ſure, ſetled, unremoveable, perſevering, ever the ſame.",
+          "headword_as_printed": "Conſtant",
+          "headword_normalised": "Constant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſtant, ſtedfaſt, firm, ſtable; durable, ſure, ſetled, unremoveable, perſevering, ever the ſame.",
+          "cross_references": []
+        },
+        {
+          "raw_entry": "† Conſter: Il Conſte. (as the Latine Imperſonal Conſtat) it is clear, plain, certain, evi-",
+          "headword_as_printed": "† Conſter",
+          "headword_normalised": "Conster",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Il Conſte. (as the Latine Imperſonal Conſtat) it is clear, plain, certain, evi-",
+          "cross_references": []
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  },
+  "telemetry": {
+    "model": "gemini-4-argon-low",
+    "effort": "low",
+    "attempt": 1,
+    "duration_seconds": 78.41079,
+    "num_turns": 1,
+    "usage": {
+      "input_tokens": 34853,
+      "output_tokens": 7500,
+      "thinking_tokens": 0,
+      "cache_read_tokens": 28763,
+      "total_tokens": 42353
+    },
+    "conversation_id": "6dba6e10-d83d-4d82-93ad-f8ee76d095c8"
+  }
+}

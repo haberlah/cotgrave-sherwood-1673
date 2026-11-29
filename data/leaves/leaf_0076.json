@@ -1,0 +1,1949 @@
+{
+  "leaf_num": 76,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BAS",
+    "BAS",
+    "BAS"
+  ],
+  "signature": null,
+  "catchword": "idly ;",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BAS",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Bas. (Adverb.) Vnder, low, below.",
+          "headword_as_printed": "Bas",
+          "headword_normalised": "Bas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "(Adverb.)",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vnder, low, below.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            129
+          ]
+        },
+        {
+          "raw_entry": "Haut & bas la cheminée. The ordinary cry of chimeny-ſweepers in France.",
+          "headword_as_printed": "Haut & bas la cheminée",
+          "headword_normalised": "Haut & bas la cheminée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bas",
+          "target_gloss": "The ordinary cry of chimeny-ſweepers in France.",
+          "cross_references": [],
+          "y_span": [
+            125,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Tillables haut & bas. Taxable, at the will and pleaſure of their Lord.",
+          "headword_as_printed": "Tillables haut & bas",
+          "headword_normalised": "Tillables haut & bas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bas",
+          "target_gloss": "Taxable, at the will and pleaſure of their Lord.",
+          "cross_references": [],
+          "y_span": [
+            143,
+            164
+          ]
+        },
+        {
+          "raw_entry": "Vole bas de peur des branches. Look Branche.",
+          "headword_as_printed": "Vole bas de peur des branches",
+          "headword_normalised": "Vole bas de peur des branches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bas",
+          "target_gloss": "Look Branche.",
+          "cross_references": [
+            "Branche"
+          ],
+          "y_span": [
+            160,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Baſane. Look Bazane.",
+          "headword_as_printed": "Baſane",
+          "headword_normalised": "Basane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Bazane.",
+          "cross_references": [
+            "Bazane"
+          ],
+          "y_span": [
+            170,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Baſané : m. ée : f. Duskie, ſwart, blackiſh; of a tawny hue; alſo, ſmutched, bedusked.",
+          "headword_as_printed": "Baſané",
+          "headword_normalised": "Basané",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Duskie, ſwart, blackiſh; of a tawny hue; alſo, ſmutched, bedusked.",
+          "cross_references": [],
+          "y_span": [
+            176,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Baſaner. To black, ſmutch, bedusk, make ſwart, brown, or blackiſh.",
+          "headword_as_printed": "Baſaner",
+          "headword_normalised": "Basaner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To black, ſmutch, bedusk, make ſwart, brown, or blackiſh.",
+          "cross_references": [],
+          "y_span": [
+            195,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Baſanne: f. A ſheeps-skin tawed; See Bazane.",
+          "headword_as_printed": "Baſanne",
+          "headword_normalised": "Basanne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſheeps-skin tawed; See Bazane.",
+          "cross_references": [
+            "Bazane"
+          ],
+          "y_span": [
+            211,
+            232
+          ]
+        },
+        {
+          "raw_entry": "† Baſard : m. A market-place, wherein things are ſold.",
+          "headword_as_printed": "Baſard",
+          "headword_normalised": "Basard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A market-place, wherein things are ſold.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            250
+          ]
+        },
+        {
+          "raw_entry": "† Baſauchieux. Lawyers Clarks; or, as Baſochiens.",
+          "headword_as_printed": "Baſauchieux",
+          "headword_normalised": "Basauchieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lawyers Clarks; or, as Baſochiens.",
+          "cross_references": [
+            "Baſochiens"
+          ],
+          "y_span": [
+            247,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Baſchat : m. A Baſſa; a chief Commander under the Turk; alſo, a kind of vaulted ſink.",
+          "headword_as_printed": "Baſchat",
+          "headword_normalised": "Baschat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Baſſa; a chief Commander under the Turk; alſo, a kind of vaulted ſink.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            286
+          ]
+        },
+        {
+          "raw_entry": "† Baſchelier : as Bachelier. ¶ Rab.",
+          "headword_as_printed": "Baſchelier",
+          "headword_normalised": "Baschelier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bachelier. ¶ Rab.",
+          "cross_references": [
+            "Bachelier"
+          ],
+          "y_span": [
+            282,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Baſclé. Barred; ſtopped, ſhut up; ſee Baclé.",
+          "headword_as_printed": "Baſclé",
+          "headword_normalised": "Basclé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Barred; ſtopped, ſhut up; ſee Baclé.",
+          "cross_references": [
+            "Baclé"
+          ],
+          "y_span": [
+            290,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Baſcule : f. A ſwipe, ſcoop, or put-galley, to draw up water withal; alſo, as Bacule.",
+          "headword_as_printed": "Baſcule",
+          "headword_normalised": "Bascule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſwipe, ſcoop, or put-galley, to draw up water withal; alſo, as Bacule.",
+          "cross_references": [
+            "Bacule"
+          ],
+          "y_span": [
+            300,
+            320
+          ]
+        },
+        {
+          "raw_entry": "Baſculer. To ſet upon his tail; to bump, or beat on the tail; to give an arſepoſs unto; alſo, as Baccoler.",
+          "headword_as_printed": "Baſculer",
+          "headword_normalised": "Basculer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſet upon his tail; to bump, or beat on the tail; to give an arſepoſs unto; alſo, as Baccoler.",
+          "cross_references": [
+            "Baccoler"
+          ],
+          "y_span": [
+            316,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Baſculle: as Baſcule.",
+          "headword_as_printed": "Baſculle",
+          "headword_normalised": "Basculle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Baſcule.",
+          "cross_references": [
+            "Baſcule"
+          ],
+          "y_span": [
+            343,
+            353
+          ]
+        },
+        {
+          "raw_entry": "Bas-de-feſes. Low-buttock, arſe-fallen.",
+          "headword_as_printed": "Bas-de-feſes",
+          "headword_normalised": "Bas-de-feses",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Low-buttock, arſe-fallen.",
+          "cross_references": [],
+          "y_span": [
+            351,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Baſe : f. A baſe, or baſis; a foot, ground, foundation unto.",
+          "headword_as_printed": "Baſe",
+          "headword_normalised": "Base",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A baſe, or baſis; a foot, ground, foundation unto.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Baſe de cœur. The flat, or broad part of the heart, which in the body ſtands upward.",
+          "headword_as_printed": "Baſe de cœur",
+          "headword_normalised": "Base de cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "The flat, or broad part of the heart, which in the body ſtands upward.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            399
+          ]
+        },
+        {
+          "raw_entry": "La baſe de la teſte. The root or bottom of the head; or, as Os baſilaire.",
+          "headword_as_printed": "La baſe de la teſte",
+          "headword_normalised": "La base de la teste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "The root or bottom of the head; or, as Os baſilaire.",
+          "cross_references": [
+            "Os baſilaire"
+          ],
+          "y_span": [
+            395,
+            416
+          ]
+        },
+        {
+          "raw_entry": "La baſſe des yeux. The root of the eyes.",
+          "headword_as_printed": "La baſſe des yeux",
+          "headword_normalised": "La basse des yeux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſe",
+          "target_gloss": "The root of the eyes.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Baſelic : m. A Baſilisk, or Cockatrice; alſo, the (long) piece of ordnance, called a Baſilisk; alſo, the herb Baſil; (for which look Baſilic.)",
+          "headword_as_printed": "Baſelic",
+          "headword_normalised": "Baselic",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Baſilisk, or Cockatrice; alſo, the (long) piece of ordnance, called a Baſilisk; alſo, the herb Baſil; (for which look Baſilic.)",
+          "cross_references": [
+            "Baſilic"
+          ],
+          "y_span": [
+            421,
+            457
+          ]
+        },
+        {
+          "raw_entry": "† Baſenne : as Bazane; alſo, as Baſſenne.",
+          "headword_as_printed": "Baſenne",
+          "headword_normalised": "Basenne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bazane; alſo, as Baſſenne.",
+          "cross_references": [
+            "Bazane",
+            "Baſſenne"
+          ],
+          "y_span": [
+            455,
+            467
+          ]
+        },
+        {
+          "raw_entry": "Baſenné : m. ée : f. Duskie, ſwart, brown, ſmall, blackiſh, dark-tawny; alſo, ſmutched, bedusked, made ſwart, &c.",
+          "headword_as_printed": "Baſenné",
+          "headword_normalised": "Basenné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Duskie, ſwart, brown, ſmall, blackiſh, dark-tawny; alſo, ſmutched, bedusked, made ſwart, &c.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Baſennier : m. A merchant; ſeller, or dreſſer, of coloured ships-skins; as in Bazane.",
+          "headword_as_printed": "Baſennier",
+          "headword_normalised": "Basennier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A merchant; ſeller, or dreſſer, of coloured ships-skins; as in Bazane.",
+          "cross_references": [
+            "Bazane"
+          ],
+          "y_span": [
+            491,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Baſennier : m. ere : f. as Baſenné. (In the firſt ſence.)",
+          "headword_as_printed": "Baſennier",
+          "headword_normalised": "Basennier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Baſenné. (In the firſt ſence.)",
+          "cross_references": [
+            "Baſenné"
+          ],
+          "y_span": [
+            507,
+            529
+          ]
+        },
+        {
+          "raw_entry": "Baſilaire. Os baſilaire. The nape, or nuke (bone) the cuneal, or fundamental bone of the head; Look Os.",
+          "headword_as_printed": "Baſilaire",
+          "headword_normalised": "Basilaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Os baſilaire. The nape, or nuke (bone) the cuneal, or fundamental bone of the head; Look Os.",
+          "cross_references": [
+            "Os"
+          ],
+          "y_span": [
+            525,
+            553
+          ]
+        },
+        {
+          "raw_entry": "Baſilic : m. The herb Baſil; alſo, as Baſiliſc.",
+          "headword_as_printed": "Baſilic",
+          "headword_normalised": "Basilic",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Baſil; alſo, as Baſiliſc.",
+          "cross_references": [
+            "Baſiliſc"
+          ],
+          "y_span": [
+            551,
+            562
+          ]
+        },
+        {
+          "raw_entry": "Baſilic citronnier. Middle Baſil, or Citron Baſil.",
+          "headword_as_printed": "Baſilic citronnier",
+          "headword_normalised": "Basilic citronnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "Middle Baſil, or Citron Baſil.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Baſilic d'eau. Water-Baſil, fiſh-Baſil, bears a white bloſſom, and a ſmall black ſeed of a ſharp taſte; the whole plant yields a milkie and ſweet juyce.",
+          "headword_as_printed": "Baſilic d'eau",
+          "headword_normalised": "Basilic d'eau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "Water-Baſil, fiſh-Baſil, bears a white bloſſom, and a ſmall black ſeed of a ſharp taſte; the whole plant yields a milkie and ſweet juyce.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Baſilic gentil. Baſil gentle, buſh Baſil, ſome alſo call ſtone Baſil ſo.",
+          "headword_as_printed": "Baſilic gentil",
+          "headword_normalised": "Basilic gentil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "Baſil gentle, buſh Baſil, ſome alſo call ſtone Baſil ſo.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            630
+          ]
+        },
+        {
+          "raw_entry": "Baſilic gyrofflé. Buſh Baſil, fine Baſil.",
+          "headword_as_printed": "Baſilic gyrofflé",
+          "headword_normalised": "Basilic gyrofflé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "Buſh Baſil, fine Baſil.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Baſilic menu. The ſmall wild Baſil, called by Herbaliſts, Acynos.",
+          "headword_as_printed": "Baſilic menu",
+          "headword_normalised": "Basilic menu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "The ſmall wild Baſil, called by Herbaliſts, Acynos.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Baſilic ſauvage. Baſil mint, wild baſil, unprofitable baſil.",
+          "headword_as_printed": "Baſilic ſauvage",
+          "headword_normalised": "Basilic sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "Baſil mint, wild baſil, unprofitable baſil.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Grand baſilic. Great garden baſil, baſil royal.",
+          "headword_as_printed": "Grand baſilic",
+          "headword_normalised": "Grand basilic",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "Great garden baſil, baſil royal.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Petit baſilic : as Baſilic gentil.",
+          "headword_as_printed": "Petit baſilic",
+          "headword_normalised": "Petit basilic",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſilic",
+          "target_gloss": "as Baſilic gentil.",
+          "cross_references": [
+            "Baſilic gentil"
+          ],
+          "y_span": [
+            688,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Baſilique. A royal Pallace; a Princes Court, Honour, Houſe; alſo, a Shire-Hall, Guild-Hall, or ſpacious place in a City, wherein Councels be held, and juſtice adminiſtred, by the publick Magiſtrates.",
+          "headword_as_printed": "Baſilique",
+          "headword_normalised": "Basilique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A royal Pallace; a Princes Court, Honour, Houſe; alſo, a Shire-Hall, Guild-Hall, or ſpacious place in a City, wherein Councels be held, and juſtice adminiſtred, by the publick Magiſtrates.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Baſilique, veine bas. The liver vein.",
+          "headword_as_printed": "Baſilique, veine bas",
+          "headword_normalised": "Basilique, veine bas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The liver vein.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Baſiliſc:m. A Baſilisk, or Cockatrice.",
+          "headword_as_printed": "Baſiliſc",
+          "headword_normalised": "Basilisc",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Baſilisk, or Cockatrice.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Baſique; com. Low, fundamental, belonging to the baſis, or bottom of.",
+          "headword_as_printed": "Baſique",
+          "headword_normalised": "Basique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Low, fundamental, belonging to the baſis, or bottom of.",
+          "cross_references": [],
+          "y_span": [
+            758,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Baſme : m. Balm, Balſamum; or more properly, the Balſamum tree, from which diſtils our Balm (or Opobalſamum) for little or no true Balm is now adaies brought into theſe parts of the world.",
+          "headword_as_printed": "Baſme",
+          "headword_normalised": "Basme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Balm, Balſamum; or more properly, the Balſamum tree, from which diſtils our Balm (or Opobalſamum) for little or no true Balm is now adaies brought into theſe parts of the world.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            820
+          ]
+        },
+        {
+          "raw_entry": "Baſoche : f. The whole troop, or company of Lawyer Clarks in the Pallace of Paris, having among them a King, and their peculiar Laws; hence alſo, revel, miſrule (for theſe fellows are none of the ſobereſt) alſo, a certain baudy Court,",
+          "headword_as_printed": "Baſoche",
+          "headword_normalised": "Basoche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The whole troop, or company of Lawyer Clarks in the Pallace of Paris, having among them a King, and their peculiar Laws; hence alſo, revel, miſrule (for theſe fellows are none of the ſobereſt) alſo, a certain baudy Court,",
+          "cross_references": [],
+          "y_span": [
+            816,
+            864
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "BAS",
+      "printed_line_count": 83,
+      "leading_continuation_text": "wherein wives that beat their husbands are cenſured.",
+      "entries": [
+        {
+          "raw_entry": "Fief de la Baſoche. Il tient du fief de la B. He is a pratling, or jangling Lawyer; or (as a Lawyers Clark) an unruly copeſmate; or, his wife is his Maſter.",
+          "headword_as_printed": "Fief de la Baſoche. Il tient du fief de la B.",
+          "headword_normalised": "Fief de la Basoche. Il tient du fief de la B.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſoche",
+          "target_gloss": "He is a pratling, or jangling Lawyer; or (as a Lawyers Clark) an unruly copeſmate; or, his wife is his Maſter.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            170
+          ]
+        },
+        {
+          "raw_entry": "Roye de la Baſoche. The Maſter of miſrule, or chief man among the Clarks, when they make their ſhews.",
+          "headword_as_printed": "Roye de la Baſoche.",
+          "headword_normalised": "Roye de la Basoche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſoche",
+          "target_gloss": "The Maſter of miſrule, or chief man among the Clarks, when they make their ſhews.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Baſochiens : m. Revellers, or aſſociates unto Maſters of miſrule; and Lawyers Clarks, (who for the moſt part are very unruly) or, ſuch as belong unto the baudy Court aforeſaid, (in Baſoche.)",
+          "headword_as_printed": "Baſochiens",
+          "headword_normalised": "Basochiens",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Revellers, or aſſociates unto Maſters of miſrule; and Lawyers Clarks, (who for the moſt part are very unruly) or, ſuch as belong unto the baudy Court aforeſaid, (in Baſoche.)",
+          "cross_references": [
+            "Baſoche"
+          ],
+          "y_span": [
+            193,
+            239
+          ]
+        },
+        {
+          "raw_entry": "Baſquain : m. as Baſque (in the firſt ſence only.)",
+          "headword_as_printed": "Baſquain",
+          "headword_normalised": "Basquain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Baſque (in the firſt ſence only.)",
+          "cross_references": [
+            "Baſque"
+          ],
+          "y_span": [
+            237,
+            248
+          ]
+        },
+        {
+          "raw_entry": "Baſque : m. A Biſcayan; one that dwells, or was born in Biſcay, or about Bayonne, near Biſcay; alſo, a Lackey, or foot-boy; ſo called, becauſe many that are of that profeſſion in France come from that Country; alſo, a baſtard.",
+          "headword_as_printed": "Baſque",
+          "headword_normalised": "Basque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Biſcayan; one that dwells, or was born in Biſcay, or about Bayonne, near Biſcay; alſo, a Lackey, or foot-boy; ſo called, becauſe many that are of that profeſſion in France come from that Country; alſo, a baſtard.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Tour de baſque. Cleanly conveyance, leger-de-main, a nimble trick, deceitful part, cheating prank.",
+          "headword_as_printed": "Tour de baſque.",
+          "headword_normalised": "Tour de basque.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſque",
+          "target_gloss": "Cleanly conveyance, leger-de-main, a nimble trick, deceitful part, cheating prank.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Baſque : f. as tour de baſque; Alſo, a ſudden affright, or ſcaring.",
+          "headword_as_printed": "Baſque",
+          "headword_normalised": "Basque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as tour de baſque; Alſo, a ſudden affright, or ſcaring.",
+          "cross_references": [
+            "tour de baſque"
+          ],
+          "y_span": [
+            316,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Baſque de pour point. The skirt of a doublet.",
+          "headword_as_printed": "Baſque de pour point.",
+          "headword_normalised": "Basque de pour point.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſque",
+          "target_gloss": "The skirt of a doublet.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Baſquine. A Vardingale of the old faſhion; or a Spaniſh Vardingale; See Vaſquine.",
+          "headword_as_printed": "Baſquine",
+          "headword_normalised": "Basquine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Vardingale of the old faſhion; or a Spaniſh Vardingale; See Vaſquine.",
+          "cross_references": [
+            "Vaſquine"
+          ],
+          "y_span": [
+            359,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Baſquinier. See Vaſquinier.",
+          "headword_as_printed": "Baſquinier",
+          "headword_normalised": "Basquinier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Vaſquinier.",
+          "cross_references": [
+            "Vaſquinier"
+          ],
+          "y_span": [
+            376,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Baſſe : f. A baſis; the baſe or foot of a pillar; alſo, a bottom or low ground; alſo, a great Salt-bag.",
+          "headword_as_printed": "Baſſe",
+          "headword_normalised": "Basse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A baſis; the baſe or foot of a pillar; alſo, a bottom or low ground; alſo, a great Salt-bag.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Les baſſes de la mer. The ſhallows, flats, and fallings of tydes in the Sea.",
+          "headword_as_printed": "Les baſſes de la mer.",
+          "headword_normalised": "Les basses de la mer.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſe",
+          "target_gloss": "The ſhallows, flats, and fallings of tydes in the Sea.",
+          "cross_references": [],
+          "y_span": [
+            411,
+            430
+          ]
+        },
+        {
+          "raw_entry": "Baſſe, contre. The baſe part in Muſick; alſo, he that ſings, or bears it.",
+          "headword_as_printed": "Baſſe, contre",
+          "headword_normalised": "Basse, contre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The baſe part in Muſick; alſo, he that ſings, or bears it.",
+          "cross_references": [],
+          "y_span": [
+            428,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Baſſe-cour : f. A baſe Court, a back Court for the houſhold, or for houſhold; uſes an inner yard, or barton, wherin poultry is (or may be) kept.",
+          "headword_as_printed": "Baſſe-cour",
+          "headword_normalised": "Basse-cour",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A baſe Court, a back Court for the houſhold, or for houſhold; uſes an inner yard, or barton, wherin poultry is (or may be) kept.",
+          "cross_references": [],
+          "y_span": [
+            446,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Baſſecule : as Baſcule.",
+          "headword_as_printed": "Baſſecule",
+          "headword_normalised": "Bassecule",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Baſcule.",
+          "cross_references": [
+            "Baſcule"
+          ],
+          "y_span": [
+            471,
+            481
+          ]
+        },
+        {
+          "raw_entry": "Baſſe-dunſe : f. A meaſure.",
+          "headword_as_printed": "Baſſe-dunſe",
+          "headword_normalised": "Basse-dunse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A meaſure.",
+          "cross_references": [],
+          "y_span": [
+            481,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Baſſement. Baſely, lowly, dejectedly, humbly, poorly; alſo, under, low, below.",
+          "headword_as_printed": "Baſſement",
+          "headword_normalised": "Bassement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſely, lowly, dejectedly, humbly, poorly; alſo, under, low, below.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Baſſenne. The mizzen ſail of a Ship.",
+          "headword_as_printed": "Baſſenne",
+          "headword_normalised": "Bassenne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The mizzen ſail of a Ship.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Baſſeſſe : f. Baſeneſs, lowlineſs, abject humbleneſs; alſo, lowneſs.",
+          "headword_as_printed": "Baſſeſſe",
+          "headword_normalised": "Bassesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſeneſs, lowlineſs, abject humbleneſs; alſo, lowneſs.",
+          "cross_references": [],
+          "y_span": [
+            515,
+            534
+          ]
+        },
+        {
+          "raw_entry": "Baſſet : m. A terrier, or earthing beagle; alſo, a low ſtool; alſo, a dwarf, or very low man.",
+          "headword_as_printed": "Baſſet",
+          "headword_normalised": "Basset",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A terrier, or earthing beagle; alſo, a low ſtool; alſo, a dwarf, or very low man.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Baſſe-taille : f. Raiſed, or imboſſed imagery, wherein the repreſentation is made, not of, but upon, the whole piece.",
+          "headword_as_printed": "Baſſe-taille",
+          "headword_normalised": "Basse-taille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raiſed, or imboſſed imagery, wherein the repreſentation is made, not of, but upon, the whole piece.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            586
+          ]
+        },
+        {
+          "raw_entry": "Baſſeté : f. Baſeneſs, abjection; too much humility.",
+          "headword_as_printed": "Baſſeté",
+          "headword_normalised": "Basseté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſeneſs, abjection; too much humility.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Baſſeur : f. Humbleneſs, lowlineſs.",
+          "headword_as_printed": "Baſſeur",
+          "headword_normalised": "Basseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Humbleneſs, lowlineſs.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Baſſier : m. The tub that receives tap-droppings; or, a tub to put lees, or the dregs, or bottoms of wine, &c. in.",
+          "headword_as_printed": "Baſſier",
+          "headword_normalised": "Bassier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The tub that receives tap-droppings; or, a tub to put lees, or the dregs, or bottoms of wine, &c. in.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Baſſiere : f. The ſame.",
+          "headword_as_printed": "Baſſiere",
+          "headword_normalised": "Bassiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Baſſieres. The bottoms, grounds, or lees of wine; dregs that be ſetled in the bottom of wine, &c.",
+          "headword_as_printed": "Baſſieres",
+          "headword_normalised": "Bassieres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bottoms, grounds, or lees of wine; dregs that be ſetled in the bottom of wine, &c.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Baſſille : f. Rock, Sampire, Creſtmarine.",
+          "headword_as_printed": "Baſſille",
+          "headword_normalised": "Bassille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rock, Sampire, Creſtmarine.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Baſſin : m. A baſon to waſh in; alſo, a ſcull; or ſleight, and baſon-like head-piece, uſed at barriers.",
+          "headword_as_printed": "Baſſin",
+          "headword_normalised": "Bassin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A baſon to waſh in; alſo, a ſcull; or ſleight, and baſon-like head-piece, uſed at barriers.",
+          "cross_references": [],
+          "y_span": [
+            677,
+            706
+          ]
+        },
+        {
+          "raw_entry": "Des baſſins : as Baſſinets; Crowfoot.",
+          "headword_as_printed": "Des baſſins",
+          "headword_normalised": "Des bassins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſin",
+          "target_gloss": "as Baſſinets; Crowfoot.",
+          "cross_references": [
+            "Baſſinets"
+          ],
+          "y_span": [
+            703,
+            716
+          ]
+        },
+        {
+          "raw_entry": "Baſſin à ſelle percée. The pan of a cloſe-ſtool.",
+          "headword_as_printed": "Baſſin à ſelle percée.",
+          "headword_normalised": "Bassin à selle percée.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſin",
+          "target_gloss": "The pan of a cloſe-ſtool.",
+          "cross_references": [],
+          "y_span": [
+            713,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Baſſin d'une balance. The ſcowle of a balance.",
+          "headword_as_printed": "Baſſin d'une balance.",
+          "headword_normalised": "Bassin d'une balance.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſin",
+          "target_gloss": "The ſcowle of a balance.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Cracher au baſſin. To lay out, or pay down ready coin; alſo, to give fees; or beſtow a reward in hand; alſo, as in Cracher.",
+          "headword_as_printed": "Cracher au baſſin.",
+          "headword_normalised": "Cracher au bassin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſin",
+          "target_gloss": "To lay out, or pay down ready coin; alſo, to give fees; or beſtow a reward in hand; alſo, as in Cracher.",
+          "cross_references": [
+            "Cracher"
+          ],
+          "y_span": [
+            748,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Baſſine : f. A deep, or baſon-like, and footleſs poſnet, uſed moſt by conſervers, or Comfet-makers.",
+          "headword_as_printed": "Baſſine",
+          "headword_normalised": "Bassine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A deep, or baſon-like, and footleſs poſnet, uſed moſt by conſervers, or Comfet-makers.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Baſſiné : m. ée: f. Warmed, fomented, rubbed, or chafed until it grow warm; alſo, bathed, or waſhed with warm liquor.",
+          "headword_as_printed": "Baſſiné",
+          "headword_normalised": "Bassiné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Warmed, fomented, rubbed, or chafed until it grow warm; alſo, bathed, or waſhed with warm liquor.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            830
+          ]
+        },
+        {
+          "raw_entry": "Baſſinement : m. Warming, a fomentation, or fomenting; a rubbing, chafing, or heating; a bathing, or waſhing in warm liquor.",
+          "headword_as_printed": "Baſſinement",
+          "headword_normalised": "Bassinement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Warming, a fomentation, or fomenting; a rubbing, chafing, or heating; a bathing, or waſhing in warm liquor.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            855
+          ]
+        },
+        {
+          "raw_entry": "Baſſiner. To warm, foment; rub, chafe, hug,",
+          "headword_as_printed": "Baſſiner",
+          "headword_normalised": "Bassiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To warm, foment; rub, chafe, hug,",
+          "cross_references": [],
+          "y_span": [
+            853,
+            866
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "BAS",
+      "printed_line_count": 79,
+      "leading_continuation_text": "heat a thing until it be full warm; alſo, to bath, waſh, or heat in warm liquor.",
+      "entries": [
+        {
+          "raw_entry": "Baſſinet. (The herb) Look Baſſinets.",
+          "headword_as_printed": "Baſſinet",
+          "headword_normalised": "Bassinet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(The herb) Look Baſſinets.",
+          "cross_references": [
+            "Baſſinets"
+          ],
+          "y_span": [
+            132,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Baſſinet. A little bowl, a ſmall baſon ; alſo, the ſcull, ſleight-helmet, or head-piece, worn in old time by the French men of arms; and hence, a man of Armes (in which ſence it is ever uſed in the Plural number.)",
+          "headword_as_printed": "Baſſinet",
+          "headword_normalised": "Bassinet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little bowl, a ſmall baſon ; alſo, the ſcull, ſleight-helmet, or head-piece, worn in old time by the French men of arms; and hence, a man of Armes (in which ſence it is ever uſed in the Plural number.)",
+          "cross_references": [],
+          "y_span": [
+            139,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Le baſſinet d'une arquebuſe. The Fire-pan, or touch-pan.",
+          "headword_as_printed": "Le baſſinet d'une arquebuſe",
+          "headword_normalised": "Le bassinet d'une arquebuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſinet",
+          "target_gloss": "The Fire-pan, or touch-pan.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Le baſſinet d'une reſchaut. The pan of a chafing-diſh.",
+          "headword_as_printed": "Le baſſinet d'une reſchaut",
+          "headword_normalised": "Le bassinet d'une reschaut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſinet",
+          "target_gloss": "The pan of a chafing-diſh.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Baſſinets : m. The flower Crowfoot, King-cob, gold crap, yellow craw, butter flower ; there be many kinds of it, and that which we call, Batchelors buttons, is one (the double one) of them.",
+          "headword_as_printed": "Baſſinets",
+          "headword_normalised": "Bassinets",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The flower Crowfoot, King-cob, gold crap, yellow craw, butter flower ; there be many kinds of it, and that which we call, Batchelors buttons, is one (the double one) of them.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Baſſinets blancs. White Crowfoot, Urchin Crowfoot.",
+          "headword_as_printed": "Baſſinets blancs",
+          "headword_normalised": "Bassinets blancs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſinets",
+          "target_gloss": "White Crowfoot, Urchin Crowfoot.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            282
+          ]
+        },
+        {
+          "raw_entry": "Baſſinets d'eau. Water Crowfoot, marſh Crowfoot.",
+          "headword_as_printed": "Baſſinets d'eau",
+          "headword_normalised": "Bassinets d'eau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſinets",
+          "target_gloss": "Water Crowfoot, marſh Crowfoot.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            299
+          ]
+        },
+        {
+          "raw_entry": "Baſſinets de marais, ou, des prez. The marſh Marigold.",
+          "headword_as_printed": "Baſſinets de marais, ou, des prez",
+          "headword_normalised": "Bassinets de marais, ou, des prez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſinets",
+          "target_gloss": "The marſh Marigold.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            317
+          ]
+        },
+        {
+          "raw_entry": "Petis baſſinets. Little Celandine, Pilewort, Figwort ; ſo called, becauſe the flower of it ſomewhat reſembles the Crowfoot ; otherwiſe, no kind thereof.",
+          "headword_as_printed": "Petis baſſinets",
+          "headword_normalised": "Petis bassinets",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſſinets",
+          "target_gloss": "Little Celandine, Pilewort, Figwort ; ſo called, becauſe the flower of it ſomewhat reſembles the Crowfoot ; otherwiſe, no kind thereof.",
+          "cross_references": [],
+          "y_span": [
+            315,
+            352
+          ]
+        },
+        {
+          "raw_entry": "Baſſinoire : f. A warming Pan.",
+          "headword_as_printed": "Baſſinoire",
+          "headword_normalised": "Bassinoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A warming Pan.",
+          "cross_references": [],
+          "y_span": [
+            348,
+            363
+          ]
+        },
+        {
+          "raw_entry": "Baſt : m. A pannel, or pack-ſaddle.",
+          "headword_as_printed": "Baſt",
+          "headword_normalised": "Bast",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pannel, or pack-ſaddle.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            373
+          ]
+        },
+        {
+          "raw_entry": "A baſt vuide, renvoyé à b. Empty handed ; with a flea in his ear ; as wiſe as he came; without effecting, or getting what he went for.",
+          "headword_as_printed": "A baſt vuide, renvoyé à b.",
+          "headword_normalised": "A bast vuide, renvoyé à b.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſt",
+          "target_gloss": "Empty handed ; with a flea in his ear ; as wiſe as he came; without effecting, or getting what he went for.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            399
+          ]
+        },
+        {
+          "raw_entry": "De quelque coſté que le baſt vire. Howſoever matters be carried, in what ſort ſoever they be handled.",
+          "headword_as_printed": "De quelque coſté que le baſt vire",
+          "headword_normalised": "De quelque costé que le bast vire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſt",
+          "target_gloss": "Howſoever matters be carried, in what ſort ſoever they be handled.",
+          "cross_references": [],
+          "y_span": [
+            392,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Ventru a plin baſt. Swag-bellied, gor-bellied, full-panched.",
+          "headword_as_printed": "Ventru a plin baſt",
+          "headword_normalised": "Ventru a plin bast",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſt",
+          "target_gloss": "Swag-bellied, gor-bellied, full-panched.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Baſtage : m. A certain toll exacted by ſome Country Lords, for every horſe that paſſes by them ſaddled with a pack-ſaddle, though he carry nothing elſe ; for if he do, they take toll both for his ſaddle and his burden.",
+          "headword_as_printed": "Baſtage",
+          "headword_normalised": "Bastage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain toll exacted by ſome Country Lords, for every horſe that paſſes by them ſaddled with a pack-ſaddle, though he carry nothing elſe ; for if he do, they take toll both for his ſaddle and his burden.",
+          "cross_references": [],
+          "y_span": [
+            436,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Baſtance. Sufficiency ; what is enough.",
+          "headword_as_printed": "Baſtance",
+          "headword_normalised": "Bastance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sufficiency ; what is enough.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Baſtard : m. A baſtard ; the brood of a whore; the ſon of the people; one that came in at the window ; alſo, a courſe bowlter for cheat bread; alſo, as Baſtardeau.",
+          "headword_as_printed": "Baſtard",
+          "headword_normalised": "Bastard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A baſtard ; the brood of a whore; the ſon of the people; one that came in at the window ; alſo, a courſe bowlter for cheat bread; alſo, as Baſtardeau.",
+          "cross_references": [
+            "Baſtardeau"
+          ],
+          "y_span": [
+            488,
+            527
+          ]
+        },
+        {
+          "raw_entry": "Bon baſtard c'eſt avanture, mais meſchant c'eſt de nature ; Prov. A baſtard may be good, but nature makes him bad.",
+          "headword_as_printed": "Bon baſtard c'eſt avanture, mais meſchant c'eſt de nature",
+          "headword_normalised": "Bon bastard c'est avanture, mais meschant c'est de nature",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſtard",
+          "target_gloss": "A baſtard may be good, but nature makes him bad.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Baſtard : m. de : f. Baſtardly, baſe-born , miſbegotten ; falſe, adulterate, counterfeit ; not rightly bred ; unlawfully begotten.",
+          "headword_as_printed": "Baſtard",
+          "headword_normalised": "Bastard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. de : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtardly, baſe-born , miſbegotten ; falſe, adulterate, counterfeit ; not rightly bred ; unlawfully begotten.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Couleur baſtarde. A weak, faint, pale, wan, decayed colour.",
+          "headword_as_printed": "Couleur baſtarde",
+          "headword_normalised": "Couleur bastarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſtard",
+          "target_gloss": "A weak, faint, pale, wan, decayed colour.",
+          "cross_references": [],
+          "y_span": [
+            575,
+            595
+          ]
+        },
+        {
+          "raw_entry": "Eſpée baſtarde. A ſhort ſword ; or a ſword that is not long enough.",
+          "headword_as_printed": "Eſpée baſtarde",
+          "headword_normalised": "Espée bastarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſtard",
+          "target_gloss": "A ſhort ſword ; or a ſword that is not long enough.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Feneſtre baſtarde. A falſe window.",
+          "headword_as_printed": "Feneſtre baſtarde",
+          "headword_normalised": "Fenestre bastarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Baſtard",
+          "target_gloss": "A falſe window.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            623
+          ]
+        },
+        {
+          "raw_entry": "Baſtardage : m. Baſtardy, baſtardiſm.",
+          "headword_as_printed": "Baſtardage",
+          "headword_normalised": "Bastardage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtardy, baſtardiſm.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            637
+          ]
+        },
+        {
+          "raw_entry": "Baſtardaille : f. Baſtardy; alſo, baſtards; or a crue, or knot of baſtards.",
+          "headword_as_printed": "Baſtardaille",
+          "headword_normalised": "Bastardaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtardy; alſo, baſtards; or a crue, or knot of baſtards.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Baſtarde : f. A demy Cannon, or demy Culverin; a ſmaller piece of any kind.",
+          "headword_as_printed": "Baſtarde",
+          "headword_normalised": "Bastarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A demy Cannon, or demy Culverin; a ſmaller piece of any kind.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Baſtardeau : m. A dam, or water-ſtop, made of piles, &c.",
+          "headword_as_printed": "Baſtardeau",
+          "headword_normalised": "Bastardeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dam, or water-ſtop, made of piles, &c.",
+          "cross_references": [],
+          "y_span": [
+            662,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Baſtardie : as Baſtardiſe. ¶ Norm.",
+          "headword_as_printed": "Baſtardie",
+          "headword_normalised": "Bastardie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Baſtardiſe. ¶ Norm.",
+          "cross_references": [
+            "Baſtardiſe"
+          ],
+          "y_span": [
+            679,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Baſtardiere : f. A ſeed-plot , nurſe-garden, or nurſery, wherein young trees are ſet to be afterwards removed.",
+          "headword_as_printed": "Baſtardiere",
+          "headword_normalised": "Bastardiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſeed-plot , nurſe-garden, or nurſery, wherein young trees are ſet to be afterwards removed.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            717
+          ]
+        },
+        {
+          "raw_entry": "Baſtardiſe : m. Baſtardy , baſtardiſm ; the breeding, ſtate, condition, quality, of a baſtard ; alſo, the ſucceſſion of baſtards, or that which falls to the King by the death of a baſtard.",
+          "headword_as_printed": "Baſtardiſe",
+          "headword_normalised": "Bastardise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baſtardy , baſtardiſm ; the breeding, ſtate, condition, quality, of a baſtard ; alſo, the ſucceſſion of baſtards, or that which falls to the King by the death of a baſtard.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Baſte : f. A wily ſleight of ſubtilty ; a crafty prank ; an odd trick, or ſhrewd turn ; alſo, the skirt of a doublet, &c.",
+          "headword_as_printed": "Baſte",
+          "headword_normalised": "Baste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wily ſleight of ſubtilty ; a crafty prank ; an odd trick, or ſhrewd turn ; alſo, the skirt of a doublet, &c.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Baſté : m. ée : f. Sadled with a pack-ſaddle.",
+          "headword_as_printed": "Baſté",
+          "headword_normalised": "Basté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sadled with a pack-ſaddle.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            795
+          ]
+        },
+        {
+          "raw_entry": "Baſte. (A verb imperſonal ;) No more , 'tis enough, it ſufficeth, be how it will be.",
+          "headword_as_printed": "Baſte",
+          "headword_normalised": "Baste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A verb imperſonal ;) No more , 'tis enough, it ſufficeth, be how it will be.",
+          "cross_references": [],
+          "y_span": [
+            793,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Baſteau : as Bateau.",
+          "headword_as_printed": "Baſteau",
+          "headword_normalised": "Basteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bateau.",
+          "cross_references": [
+            "Bateau"
+          ],
+          "y_span": [
+            810,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Baſtelé : m. ée : f. Jugled ; buffoonized ; tumbled ; idly talked ; alſo, toſſed uncertainly up and down.",
+          "headword_as_printed": "Baſtelé",
+          "headword_normalised": "Bastelé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jugled ; buffoonized ; tumbled ; idly talked ; alſo, toſſed uncertainly up and down.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            845
+          ]
+        },
+        {
+          "raw_entry": "Baſteler. To juggle, or tumble ; alſo, to play the buffoon, or fool; to talk very much, and very",
+          "headword_as_printed": "Baſteler",
+          "headword_normalised": "Basteler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To juggle, or tumble ; alſo, to play the buffoon, or fool; to talk very much, and very",
+          "cross_references": [],
+          "y_span": [
+            846,
+            866
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Baſoche",
+      "headword_normalised": "Basoche",
+      "merged_raw_entry": "Baſoche : f. The whole troop, or company of Lawyer Clarks in the Pallace of Paris, having among them a King, and their peculiar Laws; hence alſo, revel, miſrule (for theſe fellows are none of the ſobereſt) alſo, a certain baudy Court, wherein wives that beat their husbands are cenſured.",
+      "merged_target_gloss": "The whole troop, or company of Lawyer Clarks in the Pallace of Paris, having among them a King, and their peculiar Laws; hence alſo, revel, miſrule (for theſe fellows are none of the ſobereſt) alſo, a certain baudy Court, wherein wives that beat their husbands are cenſured."
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Baſſiner",
+      "headword_normalised": "Bassiner",
+      "merged_raw_entry": "Baſſiner. To warm, foment; rub, chafe, hug, heat a thing until it be full warm; alſo, to bath, waſh, or heat in warm liquor.",
+      "merged_target_gloss": "To warm, foment; rub, chafe, hug, heat a thing until it be full warm; alſo, to bath, waſh, or heat in warm liquor."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n76/mode/1up",
+    "width": 6201,
+    "height": 10368,
+    "deskew_deg": -0.31,
+    "frame": {
+      "x_left": 432,
+      "x_div1": 2096,
+      "x_div2": 3756,
+      "x_right": 5408,
+      "y_frame_top": 884,
+      "y_header_bot": 1144,
+      "y_frame_bot": 9044
+    },
+    "vision_col_lines": [
+      86,
+      83,
+      79
+    ]
+  }
+}

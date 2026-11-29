@@ -1,0 +1,3295 @@
+{
+  "leaf_num": 634,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "CAL",
+    "CAN",
+    "CAP"
+  ],
+  "signature": "Kkkk 2",
+  "catchword": "Capable-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "CAL",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A Cadow, or Iriſh mantle. Coverture velue, bernie.",
+          "headword_as_printed": "Cadow",
+          "headword_normalised": "Cadow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coverture velue, bernie.",
+          "cross_references": [],
+          "y_span": [
+            124,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Caduke. Caduque.",
+          "headword_as_printed": "Caduke",
+          "headword_normalised": "Caduke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caduque.",
+          "cross_references": [],
+          "y_span": [
+            134,
+            143
+          ]
+        },
+        {
+          "raw_entry": "A Cag. Cacque, caque.",
+          "headword_as_printed": "Cag",
+          "headword_normalised": "Cag",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cacque, caque.",
+          "cross_references": [],
+          "y_span": [
+            143,
+            153
+          ]
+        },
+        {
+          "raw_entry": "A Cage. Cage, geve; gaiole, ou Gayole. ¶ Pic.",
+          "headword_as_printed": "Cage",
+          "headword_normalised": "Cage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cage, geve; gaiole, ou Gayole. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            171
+          ]
+        },
+        {
+          "raw_entry": "A cage, or coop to keep birds, or fowl in. Oiſeliere, voliere.",
+          "headword_as_printed": "cage",
+          "headword_normalised": "cage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cage",
+          "target_gloss": "Oiſeliere, voliere.",
+          "cross_references": [],
+          "y_span": [
+            166,
+            190
+          ]
+        },
+        {
+          "raw_entry": "A cage of reeds. Canniſade.",
+          "headword_as_printed": "cage",
+          "headword_normalised": "cage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cage",
+          "target_gloss": "Canniſade.",
+          "cross_references": [],
+          "y_span": [
+            187,
+            197
+          ]
+        },
+        {
+          "raw_entry": "A great cage wherein birds have room enough to flutter. Un volier.",
+          "headword_as_printed": "cage",
+          "headword_normalised": "cage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cage",
+          "target_gloss": "Un volier.",
+          "cross_references": [],
+          "y_span": [
+            193,
+            216
+          ]
+        },
+        {
+          "raw_entry": "A Caitife. Chetif, meſquin.",
+          "headword_as_printed": "Caitife",
+          "headword_normalised": "Caitife",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chetif, meſquin.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Caitive-like. Chetivement.",
+          "headword_as_printed": "Caitive-like",
+          "headword_normalised": "Caitive-like",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chetivement.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            243
+          ]
+        },
+        {
+          "raw_entry": "A Cake. Gaſteau, popelins, tourteau, torteau.",
+          "headword_as_printed": "Cake",
+          "headword_normalised": "Cake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaſteau, popelins, tourteau, torteau.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            243
+          ]
+        },
+        {
+          "raw_entry": "A little cake. Gaſtelet.",
+          "headword_as_printed": "cake",
+          "headword_normalised": "cake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cake",
+          "target_gloss": "Gaſtelet.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            250
+          ]
+        },
+        {
+          "raw_entry": "A broad thin cake. Galette.",
+          "headword_as_printed": "cake",
+          "headword_normalised": "cake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cake",
+          "target_gloss": "Galette.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            258
+          ]
+        },
+        {
+          "raw_entry": "A ſeller, or maker of cakes. Gaſtelier.",
+          "headword_as_printed": "cakes",
+          "headword_normalised": "cakes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cake",
+          "target_gloss": "Gaſtelier.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            270
+          ]
+        },
+        {
+          "raw_entry": "A thick cake baked haſtily on a hot hearth, with hot embers. Fouace, fougaſſe, fouaſſe.",
+          "headword_as_printed": "cake",
+          "headword_normalised": "cake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cake",
+          "target_gloss": "Fouace, fougaſſe, fouaſſe.",
+          "cross_references": [],
+          "y_span": [
+            266,
+            286
+          ]
+        },
+        {
+          "raw_entry": "A kind of wreathed cake. Gallette.",
+          "headword_as_printed": "cake",
+          "headword_normalised": "cake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cake",
+          "target_gloss": "Gallette.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            294
+          ]
+        },
+        {
+          "raw_entry": "The Calamary (fiſh) Calamar, calemar; totene, caſſeron.",
+          "headword_as_printed": "Calamary",
+          "headword_normalised": "Calamary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calamar, calemar; totene, caſſeron.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            314
+          ]
+        },
+        {
+          "raw_entry": "The calamine ſtone. Calamine, pierre calaminaire.",
+          "headword_as_printed": "calamine",
+          "headword_normalised": "calamine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calamine, pierre calaminaire.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            341
+          ]
+        },
+        {
+          "raw_entry": "The calamint (herb.) Calament, calamenthe, mentaſtre, menthaſtre.",
+          "headword_as_printed": "calamint",
+          "headword_normalised": "calamint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calament, calamenthe, mentaſtre, menthaſtre.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            411
+          ]
+        },
+        {
+          "raw_entry": "Water calamint. Calament aquatique, d'eau, ou de marais.",
+          "headword_as_printed": "calamint",
+          "headword_normalised": "calamint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "calamint",
+          "target_gloss": "Calament aquatique, d'eau, ou de marais.",
+          "cross_references": [],
+          "y_span": [
+            409,
+            419
+          ]
+        },
+        {
+          "raw_entry": "Mountain buſh, or hoary Calamint. Calament de montagne.",
+          "headword_as_printed": "Calamint",
+          "headword_normalised": "Calamint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "calamint",
+          "target_gloss": "Calament de montagne.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Wild or corn calamint. Calament ſauvage.",
+          "headword_as_printed": "calamint",
+          "headword_normalised": "calamint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "calamint",
+          "target_gloss": "Calament ſauvage.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Calamitie. Calamité, malencontre, malheur, meſaiſe.",
+          "headword_as_printed": "Calamitie",
+          "headword_normalised": "Calamitie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calamité, malencontre, malheur, meſaiſe.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Full of calamitie. Calamiteux.",
+          "headword_as_printed": "calamitie",
+          "headword_normalised": "calamitie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Calamitie",
+          "target_gloss": "Calamiteux.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            429
+          ]
+        },
+        {
+          "raw_entry": "To lay calamities on. Malheurer.",
+          "headword_as_printed": "calamities",
+          "headword_normalised": "calamities",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Calamitie",
+          "target_gloss": "Malheurer.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            429
+          ]
+        },
+        {
+          "raw_entry": "To calcinate. Calciner.",
+          "headword_as_printed": "calcinate",
+          "headword_normalised": "calcinate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calciner.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Calcinated. Calciné.",
+          "headword_as_printed": "Calcinated",
+          "headword_normalised": "Calcinated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calciné.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            447
+          ]
+        },
+        {
+          "raw_entry": "A calcinating. Calcinement.",
+          "headword_as_printed": "calcinating",
+          "headword_normalised": "calcinating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calcinement.",
+          "cross_references": [],
+          "y_span": [
+            445,
+            454
+          ]
+        },
+        {
+          "raw_entry": "A calcination. Calcination.",
+          "headword_as_printed": "calcination",
+          "headword_normalised": "calcination",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calcination.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            464
+          ]
+        },
+        {
+          "raw_entry": "A calcinatory. Calcinatoire.",
+          "headword_as_printed": "calcinatory",
+          "headword_normalised": "calcinatory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calcinatoire.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            473
+          ]
+        },
+        {
+          "raw_entry": "To calculate. Calculer.",
+          "headword_as_printed": "calculate",
+          "headword_normalised": "calculate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calculer.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            481
+          ]
+        },
+        {
+          "raw_entry": "A calculating. Calculement.",
+          "headword_as_printed": "calculating",
+          "headword_normalised": "calculating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calculement.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            489
+          ]
+        },
+        {
+          "raw_entry": "A calculation. Calcul.",
+          "headword_as_printed": "calculation",
+          "headword_normalised": "calculation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calcul.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            499
+          ]
+        },
+        {
+          "raw_entry": "A calculator. Calculateur.",
+          "headword_as_printed": "calculator",
+          "headword_normalised": "calculator",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calculateur.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            507
+          ]
+        },
+        {
+          "raw_entry": "Calculatory. Calculatoire.",
+          "headword_as_printed": "Calculatory",
+          "headword_normalised": "Calculatory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calculatoire.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            516
+          ]
+        },
+        {
+          "raw_entry": "A calender. Calendrier.",
+          "headword_as_printed": "calender",
+          "headword_normalised": "calender",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calendrier.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            526
+          ]
+        },
+        {
+          "raw_entry": "To calender, or ſleek linnen cloth. Calendrer.",
+          "headword_as_printed": "calender",
+          "headword_normalised": "calender",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calendrer.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            553
+          ]
+        },
+        {
+          "raw_entry": "Calendred. Calendré.",
+          "headword_as_printed": "Calendred",
+          "headword_normalised": "Calendred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calendré.",
+          "cross_references": [],
+          "y_span": [
+            551,
+            561
+          ]
+        },
+        {
+          "raw_entry": "A Calendring. Calendreure.",
+          "headword_as_printed": "Calendring",
+          "headword_normalised": "Calendring",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calendreure.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            570
+          ]
+        },
+        {
+          "raw_entry": "The calends of a month. Les Calends. Le premier jour de chaſque mois.",
+          "headword_as_printed": "calends",
+          "headword_normalised": "calends",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Les Calends. Le premier jour de chaſque mois.",
+          "cross_references": [],
+          "y_span": [
+            576,
+            588
+          ]
+        },
+        {
+          "raw_entry": "At the Greek calends. Aux calendes grecques, c'eſt à dire, jamais.",
+          "headword_as_printed": "calends",
+          "headword_normalised": "calends",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "calends",
+          "target_gloss": "Aux calendes grecques, c'eſt à dire, jamais.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            598
+          ]
+        },
+        {
+          "raw_entry": "A Caleever. Harquebouſe, harquebuſe.",
+          "headword_as_printed": "Caleever",
+          "headword_normalised": "Caleever",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Harquebouſe, harquebuſe.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            607
+          ]
+        },
+        {
+          "raw_entry": "To ſhoot in a Caleever. Harquebuſer.",
+          "headword_as_printed": "Caleever",
+          "headword_normalised": "Caleever",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caleever",
+          "target_gloss": "Harquebuſer.",
+          "cross_references": [],
+          "y_span": [
+            603,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Shot with a Caleveer. Harquebuſé.",
+          "headword_as_printed": "Caleveer",
+          "headword_normalised": "Caleveer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caleever",
+          "target_gloss": "Harquebuſé.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            626
+          ]
+        },
+        {
+          "raw_entry": "A Caleever ſhot. Harquebouſade, harquebuſade.",
+          "headword_as_printed": "Caleever",
+          "headword_normalised": "Caleever",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caleever",
+          "target_gloss": "Harquebouſade, harquebuſade.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            633
+          ]
+        },
+        {
+          "raw_entry": "He that ſhoots in a Caleever. Harquebuſier. See more in Harguebuſe. Voyez d'avantage en Harguebuſe.",
+          "headword_as_printed": "Caleever",
+          "headword_normalised": "Caleever",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caleever",
+          "target_gloss": "Harquebuſier. See more in Harguebuſe. Voyez d'avantage en Harguebuſe.",
+          "cross_references": [
+            "Harguebuſe"
+          ],
+          "y_span": [
+            638,
+            668
+          ]
+        },
+        {
+          "raw_entry": "A Calf. Veau.",
+          "headword_as_printed": "Calf",
+          "headword_normalised": "Calf",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veau.",
+          "cross_references": [],
+          "y_span": [
+            665,
+            676
+          ]
+        },
+        {
+          "raw_entry": "The calf of the leg. Le mol de la jambe, le gras de la jambe, le mollet de la jambe.",
+          "headword_as_printed": "calf",
+          "headword_normalised": "calf",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Calf",
+          "target_gloss": "Le mol de la jambe, le gras de la jambe, le mollet de la jambe.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            694
+          ]
+        },
+        {
+          "raw_entry": "Calves foot. Pied de veau.",
+          "headword_as_printed": "Calves",
+          "headword_normalised": "Calves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Calf",
+          "target_gloss": "Pied de veau.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            702
+          ]
+        },
+        {
+          "raw_entry": "Calves ſnout. Teſte de veau, mourron violet.",
+          "headword_as_printed": "Calves",
+          "headword_normalised": "Calves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Calf",
+          "target_gloss": "Teſte de veau, mourron violet.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            711
+          ]
+        },
+        {
+          "raw_entry": "The calix or cup of a roſe. Le calice d'une roſe.",
+          "headword_as_printed": "calix",
+          "headword_normalised": "calix",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le calice d'une roſe.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            731
+          ]
+        },
+        {
+          "raw_entry": "To calk a ſhip. Calfreter. Voyez to Caulk.",
+          "headword_as_printed": "calk",
+          "headword_normalised": "calk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calfreter. Voyez to Caulk.",
+          "cross_references": [
+            "to Caulk"
+          ],
+          "y_span": [
+            726,
+            738
+          ]
+        },
+        {
+          "raw_entry": "To call. Appeler, appeller, Nommer.",
+          "headword_as_printed": "call",
+          "headword_normalised": "call",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Appeler, appeller, Nommer.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            746
+          ]
+        },
+        {
+          "raw_entry": "To call unto. Hucher.",
+          "headword_as_printed": "call",
+          "headword_normalised": "call",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "call",
+          "target_gloss": "Hucher.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            755
+          ]
+        },
+        {
+          "raw_entry": "To call back. Rappeler, rappeller, revoquer.",
+          "headword_as_printed": "call",
+          "headword_normalised": "call",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "call",
+          "target_gloss": "Rappeler, rappeller, revoquer.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            775
+          ]
+        },
+        {
+          "raw_entry": "To call by command. Mander.",
+          "headword_as_printed": "call",
+          "headword_normalised": "call",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "call",
+          "target_gloss": "Mander.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            809
+          ]
+        },
+        {
+          "raw_entry": "To call upon. Invoquer, obteſter.",
+          "headword_as_printed": "call",
+          "headword_normalised": "call",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "call",
+          "target_gloss": "Invoquer, obteſter.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            819
+          ]
+        },
+        {
+          "raw_entry": "At a call. Faict au hola.",
+          "headword_as_printed": "call",
+          "headword_normalised": "call",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "call",
+          "target_gloss": "Faict au hola.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            827
+          ]
+        },
+        {
+          "raw_entry": "Called. Appelé, appellé, Nommé.",
+          "headword_as_printed": "Called",
+          "headword_normalised": "Called",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Appelé, appellé, Nommé.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Called for. Mandé.",
+          "headword_as_printed": "Called",
+          "headword_normalised": "Called",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Called",
+          "target_gloss": "Mandé.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Called back. Rappelé, revoqué.",
+          "headword_as_printed": "Called",
+          "headword_normalised": "Called",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Called",
+          "target_gloss": "Rappelé, revoqué.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Called unto. Huché.",
+          "headword_as_printed": "Called",
+          "headword_normalised": "Called",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Called",
+          "target_gloss": "Huché.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Called upon. Invoqué.",
+          "headword_as_printed": "Called",
+          "headword_normalised": "Called",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Called",
+          "target_gloss": "Invoqué.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            860
+          ]
+        },
+        {
+          "raw_entry": "A Caller. Appelant, appelleur.",
+          "headword_as_printed": "Caller",
+          "headword_normalised": "Caller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Appelant, appelleur.",
+          "cross_references": [],
+          "y_span": [
+            860,
+            878
+          ]
+        },
+        {
+          "raw_entry": "A Callet. Saffrette, goguenelle. Voyez a Punk.",
+          "headword_as_printed": "Callet",
+          "headword_normalised": "Callet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saffrette, goguenelle. Voyez a Punk.",
+          "cross_references": [
+            "a Punk"
+          ],
+          "y_span": [
+            860,
+            878
+          ]
+        },
+        {
+          "raw_entry": "A Calling. Appellation, appellement, nomination.",
+          "headword_as_printed": "Calling",
+          "headword_normalised": "Calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Appellation, appellement, nomination.",
+          "cross_references": [],
+          "y_span": [
+            860,
+            878
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "CAN",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A calling for. Mandement.",
+          "headword_as_printed": "calling",
+          "headword_normalised": "calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mandement.",
+          "cross_references": [],
+          "y_span": [
+            112,
+            124
+          ]
+        },
+        {
+          "raw_entry": "A calling back. Rappel, revocation.",
+          "headword_as_printed": "calling",
+          "headword_normalised": "calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rappel, revocation.",
+          "cross_references": [],
+          "y_span": [
+            122,
+            134
+          ]
+        },
+        {
+          "raw_entry": "A calling unto. Huchement.",
+          "headword_as_printed": "calling",
+          "headword_normalised": "calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Huchement.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            142
+          ]
+        },
+        {
+          "raw_entry": "A calling upon. Invocation.",
+          "headword_as_printed": "calling",
+          "headword_normalised": "calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invocation.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            177
+          ]
+        },
+        {
+          "raw_entry": "A calling or profeſſion. Vocation; ſorte.",
+          "headword_as_printed": "calling",
+          "headword_normalised": "calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vocation; ſorte.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Calling unto. Huchant.",
+          "headword_as_printed": "Calling",
+          "headword_normalised": "Calling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Huchant.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Callimanco (ſtuff.) Boccaſin.",
+          "headword_as_printed": "Callimanco",
+          "headword_normalised": "Callimanco",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boccaſin.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Calloſity. Calloſité.",
+          "headword_as_printed": "Calloſity",
+          "headword_normalised": "Callosity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calloſité.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Calm. Calme, tranquille, coy, paiſible, bonace, bonaſſe; pacifique, ſerein, ſerain.",
+          "headword_as_printed": "Calm",
+          "headword_normalised": "Calm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calme, tranquille, coy, paiſible, bonace, bonaſſe; pacifique, ſerein, ſerain.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            213
+          ]
+        },
+        {
+          "raw_entry": "A calm at ſea. Bonace, bonaſſe.",
+          "headword_as_printed": "calm",
+          "headword_normalised": "calm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bonace, bonaſſe.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            239
+          ]
+        },
+        {
+          "raw_entry": "To calm, or make calm. Calmer, accoiſer, aſſopir, pacifier, ſereiner.",
+          "headword_as_printed": "calm",
+          "headword_normalised": "calm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calmer, accoiſer, aſſopir, pacifier, ſereiner.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            268
+          ]
+        },
+        {
+          "raw_entry": "Calm weather. Serain.",
+          "headword_as_printed": "Calm",
+          "headword_normalised": "Calm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serain.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            274
+          ]
+        },
+        {
+          "raw_entry": "A calm wind. Aguyon.",
+          "headword_as_printed": "calm",
+          "headword_normalised": "calm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aguyon.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Calmed. Abonnaſſé, accoiſé, pacifié.",
+          "headword_as_printed": "Calmed",
+          "headword_normalised": "Calmed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abonnaſſé, accoiſé, pacifié.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Calmly. Calmement, coyement, pacifiquement.",
+          "headword_as_printed": "Calmly",
+          "headword_normalised": "Calmly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calmement, coyement, pacifiquement.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Calmneſs. Tranquilité, coyté, ſerenité.",
+          "headword_as_printed": "Calmneſs",
+          "headword_normalised": "Calmness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tranquilité, coyté, ſerenité.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            283
+          ]
+        },
+        {
+          "raw_entry": "A Caltrop. Chauſſe-trape, chauſſe-trappe, plantemalan.",
+          "headword_as_printed": "Caltrop",
+          "headword_normalised": "Caltrop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chauſſe-trape, chauſſe-trappe, plantemalan.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            302
+          ]
+        },
+        {
+          "raw_entry": "The calthrop herb, or ſtar-thiſtle. Chauſſetrape.",
+          "headword_as_printed": "calthrop",
+          "headword_normalised": "calthrop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chauſſetrape.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            319
+          ]
+        },
+        {
+          "raw_entry": "To calve. Veller, veſler.",
+          "headword_as_printed": "calve",
+          "headword_normalised": "calve",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veller, veſler.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Calved. Vellé.",
+          "headword_as_printed": "Calved",
+          "headword_normalised": "Calved",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vellé.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Full of, abounding in calves. Veleux.",
+          "headword_as_printed": "calves",
+          "headword_normalised": "calves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veleux.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Calves. Veaux. Plurier de Calfe; lequel voyez.",
+          "headword_as_printed": "Calves",
+          "headword_normalised": "Calves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veaux. Plurier de Calfe; lequel voyez.",
+          "cross_references": [
+            "Calfe"
+          ],
+          "y_span": [
+            344,
+            364
+          ]
+        },
+        {
+          "raw_entry": "To calumniate: Calomnier, calumnier, faulſement, & malicieuſement accuſer.",
+          "headword_as_printed": "calumniate",
+          "headword_normalised": "calumniate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calomnier, calumnier, faulſement, & malicieuſement accuſer.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            392
+          ]
+        },
+        {
+          "raw_entry": "Calumniated. Calomnié.",
+          "headword_as_printed": "Calumniated",
+          "headword_normalised": "Calumniated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calomnié.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            400
+          ]
+        },
+        {
+          "raw_entry": "A Calumniator. Calomniateur.",
+          "headword_as_printed": "Calumniator",
+          "headword_normalised": "Calumniator",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calomniateur.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Calumnie. Calomnie.",
+          "headword_as_printed": "Calumnie",
+          "headword_normalised": "Calumnie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calomnie.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Calumnious. Calomnieux.",
+          "headword_as_printed": "Calumnious",
+          "headword_normalised": "Calumnious",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calomnieux.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Calumniouſly. Calomnieuſement.",
+          "headword_as_printed": "Calumniouſly",
+          "headword_normalised": "Calumniously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calomnieuſement.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Camamel (herb.) Camomille. Voyez Camomil.",
+          "headword_as_printed": "Camamel",
+          "headword_normalised": "Camamel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camomille. Voyez Camomil.",
+          "cross_references": [
+            "Camomil"
+          ],
+          "y_span": [
+            424,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Cambrick. Toile de Cambray, toile baptiſte.",
+          "headword_as_printed": "Cambrick",
+          "headword_normalised": "Cambrick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Toile de Cambray, toile baptiſte.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Came. I came. Je venoy, je vins. L'Imperfect du verbe to come.",
+          "headword_as_printed": "Came",
+          "headword_normalised": "Came",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Je venoy, je vins. L'Imperfect du verbe to come.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Cameline (herbe.) Camamine, cameline, camemine.",
+          "headword_as_printed": "Cameline",
+          "headword_normalised": "Cameline",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camamine, cameline, camemine.",
+          "cross_references": [],
+          "y_span": [
+            477,
+            496
+          ]
+        },
+        {
+          "raw_entry": "A Camelion. Cameleon.",
+          "headword_as_printed": "Camelion",
+          "headword_normalised": "Camelion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cameleon.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            507
+          ]
+        },
+        {
+          "raw_entry": "A Camelopardal. Giraffe.",
+          "headword_as_printed": "Camelopardal",
+          "headword_normalised": "Camelopardal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Giraffe.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            516
+          ]
+        },
+        {
+          "raw_entry": "A Camerade. Camerade.",
+          "headword_as_printed": "Camerade",
+          "headword_normalised": "Camerade",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camerade.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            524
+          ]
+        },
+        {
+          "raw_entry": "A Camiſado. Camiſade.",
+          "headword_as_printed": "Camiſado",
+          "headword_normalised": "Camisado",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camiſade.",
+          "cross_references": [],
+          "y_span": [
+            521,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A Cammel. Chameau, cameau.",
+          "headword_as_printed": "Cammel",
+          "headword_normalised": "Cammel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chameau, cameau.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            544
+          ]
+        },
+        {
+          "raw_entry": "To pace like a Cammel. Aller le camelin.",
+          "headword_as_printed": "Cammel",
+          "headword_normalised": "Cammel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aller le camelin.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            551
+          ]
+        },
+        {
+          "raw_entry": "Cammels-hair. Poil de chameau.",
+          "headword_as_printed": "Cammels-hair",
+          "headword_normalised": "Cammels-hair",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poil de chameau.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Cammock, or Reſt harrow. Acutelle, boverande, arreſte-bœuf.",
+          "headword_as_printed": "Cammock",
+          "headword_normalised": "Cammock",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Acutelle, boverande, arreſte-bœuf.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Camomill (herbe.) Camomille.",
+          "headword_as_printed": "Camomill",
+          "headword_normalised": "Camomill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camomille.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Baſtard Camomil. Maroute.",
+          "headword_as_printed": "Camomil",
+          "headword_normalised": "Camomil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maroute.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            596
+          ]
+        },
+        {
+          "raw_entry": "A Campe. Camp.",
+          "headword_as_printed": "Campe",
+          "headword_normalised": "Campe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camp.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            605
+          ]
+        },
+        {
+          "raw_entry": "To camp, or pitch a camp. Camper, campeger.",
+          "headword_as_printed": "camp",
+          "headword_normalised": "camp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camper, campeger.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Of, or belonging to a camp. Campal.",
+          "headword_as_printed": "camp",
+          "headword_normalised": "camp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Campal.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            623
+          ]
+        },
+        {
+          "raw_entry": "A fortified, or ſtanding camp. Camp arreſté.",
+          "headword_as_printed": "camp",
+          "headword_normalised": "camp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camp arreſté.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            651
+          ]
+        },
+        {
+          "raw_entry": "A running camp. Camp volant.",
+          "headword_as_printed": "camp",
+          "headword_normalised": "camp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camp volant.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            658
+          ]
+        },
+        {
+          "raw_entry": "A campanel. Campanette, campanelle.",
+          "headword_as_printed": "campanel",
+          "headword_normalised": "campanel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Campanette, campanelle.",
+          "cross_references": [],
+          "y_span": [
+            655,
+            667
+          ]
+        },
+        {
+          "raw_entry": "Camphire. Camphre.",
+          "headword_as_printed": "Camphire",
+          "headword_normalised": "Camphire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camphre.",
+          "cross_references": [],
+          "y_span": [
+            673,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Camphire water. Eau camphrée.",
+          "headword_as_printed": "Camphire",
+          "headword_normalised": "Camphire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eau camphrée.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            702
+          ]
+        },
+        {
+          "raw_entry": "To camphire, to make or dreſs with camphire. Camphrer.",
+          "headword_as_printed": "camphire",
+          "headword_normalised": "camphire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camphrer.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Camphired, made of, or dreſt with, camphire. Camphré.",
+          "headword_as_printed": "Camphired",
+          "headword_normalised": "Camphired",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Camphré.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Roſe campion. Oillet Dieu.",
+          "headword_as_printed": "campion",
+          "headword_normalised": "campion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oillet Dieu.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            712
+          ]
+        },
+        {
+          "raw_entry": "I can. Je puis, je peux.",
+          "headword_as_printed": "can",
+          "headword_normalised": "can",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Je puis, je peux.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Can it be ſo? Se peut il faire.",
+          "headword_as_printed": "Can",
+          "headword_normalised": "Can",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se peut il faire.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            730
+          ]
+        },
+        {
+          "raw_entry": "A Can. Voyez a Canne.",
+          "headword_as_printed": "Can",
+          "headword_normalised": "Can",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Canne.",
+          "cross_references": [
+            "Canne"
+          ],
+          "y_span": [
+            725,
+            738
+          ]
+        },
+        {
+          "raw_entry": "A Canarie bird. Canarin.",
+          "headword_as_printed": "Canarie",
+          "headword_normalised": "Canarie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canarin.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Canary wine. Vin de Canarie.",
+          "headword_as_printed": "Canary",
+          "headword_normalised": "Canary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vin de Canarie.",
+          "cross_references": [],
+          "y_span": [
+            742,
+            757
+          ]
+        },
+        {
+          "raw_entry": "To cancel. Canceler, canceller, rayer, caſſer.",
+          "headword_as_printed": "cancel",
+          "headword_normalised": "cancel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canceler, canceller, rayer, caſſer.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            771
+          ]
+        },
+        {
+          "raw_entry": "A cancellation. Cancelation.",
+          "headword_as_printed": "cancellation",
+          "headword_normalised": "cancellation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancelation.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            783
+          ]
+        },
+        {
+          "raw_entry": "Cancelled. Cancelé, rayé, caſſé.",
+          "headword_as_printed": "Cancelled",
+          "headword_normalised": "Cancelled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancelé, rayé, caſſé.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            827
+          ]
+        },
+        {
+          "raw_entry": "A canceller. Caſſeur.",
+          "headword_as_printed": "canceller",
+          "headword_normalised": "canceller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſſeur.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            836
+          ]
+        },
+        {
+          "raw_entry": "A cancelling. Cancelation, caſſerie, caſſeure, caſſure.",
+          "headword_as_printed": "cancelling",
+          "headword_normalised": "cancelling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancelation, caſſerie, caſſeure, caſſure.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Cancer. Cancre, ou, l'eſcreviſſe: un des 12 ſignes celeſtes; ou, du Zodiaque.",
+          "headword_as_printed": "Cancer",
+          "headword_normalised": "Cancer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancre, ou, l'eſcreviſſe: un des 12 ſignes celeſtes; ou, du Zodiaque.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            836
+          ]
+        },
+        {
+          "raw_entry": "A Canker, (an ugly hard ſwelling of a blackiſh or blewiſh colour.) Cancre, carcinome.",
+          "headword_as_printed": "Canker",
+          "headword_normalised": "Canker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancre, carcinome.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            861
+          ]
+        },
+        {
+          "raw_entry": "To candy, or grow candide. Se candir.",
+          "headword_as_printed": "candy",
+          "headword_normalised": "candy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se candir.",
+          "cross_references": [],
+          "y_span": [
+            860,
+            872
+          ]
+        },
+        {
+          "raw_entry": "A Candle. Chandelle.",
+          "headword_as_printed": "Candle",
+          "headword_normalised": "Candle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chandelle.",
+          "cross_references": [],
+          "y_span": [
+            869,
+            879
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "CAP",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A wax candle. Cierge.",
+          "headword_as_printed": "candle",
+          "headword_normalised": "candle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Candle",
+          "target_gloss": "Cierge.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            124
+          ]
+        },
+        {
+          "raw_entry": "Of, or belonging to, a candle. Chandeleux, chandelier.",
+          "headword_as_printed": "candle",
+          "headword_normalised": "candle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Candle",
+          "target_gloss": "Chandeleux, chandelier.",
+          "cross_references": [],
+          "y_span": [
+            148,
+            160
+          ]
+        },
+        {
+          "raw_entry": "By candle-light. À la chandelle.",
+          "headword_as_printed": "candle-light",
+          "headword_normalised": "candle-light",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Candle",
+          "target_gloss": "À la chandelle.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            170
+          ]
+        },
+        {
+          "raw_entry": "A candle-maker, or candle-ſeller. Chandelier.",
+          "headword_as_printed": "candle-maker, or candle-ſeller",
+          "headword_normalised": "candle-maker, or candle-seller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Candle",
+          "target_gloss": "Chandelier.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            177
+          ]
+        },
+        {
+          "raw_entry": "Candle-mas day. La feſte de la chandeleur, ou chandelier.",
+          "headword_as_printed": "Candle-mas day",
+          "headword_normalised": "Candle-mas day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La feſte de la chandeleur, ou chandelier.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            187
+          ]
+        },
+        {
+          "raw_entry": "To ſtick a low burnt candle on the edge of a candleſticks noſe. Faire bivet.",
+          "headword_as_printed": "candle",
+          "headword_normalised": "candle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Candle",
+          "target_gloss": "Faire bivet.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Full of candles. Chandeleux.",
+          "headword_as_printed": "candles",
+          "headword_normalised": "candles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Candle",
+          "target_gloss": "Chandeleux.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            203
+          ]
+        },
+        {
+          "raw_entry": "A candleſtick. Chandelier, candelabre.",
+          "headword_as_printed": "candleſtick",
+          "headword_normalised": "candlestick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chandelier, candelabre.",
+          "cross_references": [],
+          "y_span": [
+            202,
+            214
+          ]
+        },
+        {
+          "raw_entry": "A plate candleſtick. Plaque.",
+          "headword_as_printed": "candleſtick",
+          "headword_normalised": "candlestick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "candleſtick",
+          "target_gloss": "Plaque.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            222
+          ]
+        },
+        {
+          "raw_entry": "A Cane. Canne, calame.",
+          "headword_as_printed": "Cane",
+          "headword_normalised": "Cane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canne, calame.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            230
+          ]
+        },
+        {
+          "raw_entry": "A little cane. Cannule.",
+          "headword_as_printed": "cane",
+          "headword_normalised": "cane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cane",
+          "target_gloss": "Cannule.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            239
+          ]
+        },
+        {
+          "raw_entry": "The ſweet, or ſugar cane. Canelle, acore, cannamelle.",
+          "headword_as_printed": "cane",
+          "headword_normalised": "cane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cane",
+          "target_gloss": "Canelle, acore, cannamelle.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            257
+          ]
+        },
+        {
+          "raw_entry": "Hollowed like a cane. Cannulé.",
+          "headword_as_printed": "cane",
+          "headword_normalised": "cane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cane",
+          "target_gloss": "Cannulé.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            265
+          ]
+        },
+        {
+          "raw_entry": "A Canker. Cancre, chancre ; mal de S. Gilles, carcinome, Phagedaine.",
+          "headword_as_printed": "Canker",
+          "headword_normalised": "Canker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cancre, chancre ; mal de S. Gilles, carcinome, Phagedaine.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            283
+          ]
+        },
+        {
+          "raw_entry": "To canker. Enchancrer.",
+          "headword_as_printed": "canker",
+          "headword_normalised": "canker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enchancrer.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            292
+          ]
+        },
+        {
+          "raw_entry": "A Canker-worm. Chenille, Eruce.",
+          "headword_as_printed": "Canker-worm",
+          "headword_normalised": "Canker-worm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chenille, Eruce.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Canker, or ruſt. Rouille.",
+          "headword_as_printed": "Canker",
+          "headword_normalised": "Canker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rouille.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Cankred. Erugineux.",
+          "headword_as_printed": "Cankred",
+          "headword_normalised": "Cankred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Erugineux.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            319
+          ]
+        },
+        {
+          "raw_entry": "A Canne. Cane.",
+          "headword_as_printed": "Canne",
+          "headword_normalised": "Canne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cane.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            330
+          ]
+        },
+        {
+          "raw_entry": "A little canne. Canette.",
+          "headword_as_printed": "canne",
+          "headword_normalised": "canne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Canne",
+          "target_gloss": "Canette.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Cannel, or Cinamon. Canelle.",
+          "headword_as_printed": "Cannel",
+          "headword_normalised": "Cannel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canelle.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            346
+          ]
+        },
+        {
+          "raw_entry": "The cannel bone (of the throat.) Clavette.",
+          "headword_as_printed": "cannel",
+          "headword_normalised": "cannel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cannel",
+          "target_gloss": "Clavette.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            355
+          ]
+        },
+        {
+          "raw_entry": "A cannel, or channel. Canal. Voyez a Channel.",
+          "headword_as_printed": "cannel, or channel",
+          "headword_normalised": "cannel, or channel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canal. Voyez a Channel.",
+          "cross_references": [
+            "a Channel"
+          ],
+          "y_span": [
+            352,
+            365
+          ]
+        },
+        {
+          "raw_entry": "A little cannel. Canelline.",
+          "headword_as_printed": "cannel",
+          "headword_normalised": "cannel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cannel",
+          "target_gloss": "Canelline.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            381
+          ]
+        },
+        {
+          "raw_entry": "Cannions (of breeches.) Canons de chauſſes.",
+          "headword_as_printed": "Cannions",
+          "headword_normalised": "Cannions",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canons de chauſſes.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            398
+          ]
+        },
+        {
+          "raw_entry": "A Canon, or rule. Canon, reigle, conſtitution ; Auſſi, un Canon, (piece d'artilerie.)",
+          "headword_as_printed": "Canon",
+          "headword_normalised": "Canon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canon, reigle, conſtitution ; Auſſi, un Canon, (piece d'artilerie.)",
+          "cross_references": [],
+          "y_span": [
+            397,
+            419
+          ]
+        },
+        {
+          "raw_entry": "A Canon pevier, or perrier. Canon pevier.",
+          "headword_as_printed": "Canon",
+          "headword_normalised": "Canon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Canon",
+          "target_gloss": "Canon pevier.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            436
+          ]
+        },
+        {
+          "raw_entry": "To ſhoot off, or with a Canon. Canonner.",
+          "headword_as_printed": "Canon",
+          "headword_normalised": "Canon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Canon",
+          "target_gloss": "Canonner.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            481
+          ]
+        },
+        {
+          "raw_entry": "A Canon (in a Cathedral Church.) Chanoine.",
+          "headword_as_printed": "Canon",
+          "headword_normalised": "Canon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chanoine.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            498
+          ]
+        },
+        {
+          "raw_entry": "A canon bit. Canon.",
+          "headword_as_printed": "canon",
+          "headword_normalised": "canon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Canon",
+          "target_gloss": "Canon.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            516
+          ]
+        },
+        {
+          "raw_entry": "A canoneer. Canonnier.",
+          "headword_as_printed": "canoneer",
+          "headword_normalised": "canoneer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canonnier.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Canonical. Canonique.",
+          "headword_as_printed": "Canonical",
+          "headword_normalised": "Canonical",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canonique.",
+          "cross_references": [],
+          "y_span": [
+            523,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Canonicaly. Canoniquement.",
+          "headword_as_printed": "Canonicaly",
+          "headword_normalised": "Canonicaly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canoniquement.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            542
+          ]
+        },
+        {
+          "raw_entry": "A canoniſt. Canoniſte.",
+          "headword_as_printed": "canoniſt",
+          "headword_normalised": "canonist",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canoniſte.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "To canonize. Canonizer.",
+          "headword_as_printed": "canonize",
+          "headword_normalised": "canonize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canonizer.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Canonized. Canonizé.",
+          "headword_as_printed": "Canonized",
+          "headword_normalised": "Canonized",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canonizé.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "A canonizing. Canonization.",
+          "headword_as_printed": "canonizing",
+          "headword_normalised": "canonizing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canonization.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "A canonſhip, or the place of a Canon. Chanoine, chanoinerie, canonicat, benefice de ſimple tonſure.",
+          "headword_as_printed": "canonſhip",
+          "headword_normalised": "canonship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chanoine, chanoinerie, canonicat, benefice de ſimple tonſure.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "A Canopy. Canopée ; dais, daiz.",
+          "headword_as_printed": "Canopy",
+          "headword_normalised": "Canopy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canopée ; dais, daiz.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            561
+          ]
+        },
+        {
+          "raw_entry": "A cant piece. Paneau de doile.",
+          "headword_as_printed": "cant",
+          "headword_normalised": "cant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paneau de doile.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            569
+          ]
+        },
+        {
+          "raw_entry": "To cant. Truander.",
+          "headword_as_printed": "cant",
+          "headword_normalised": "cant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Truander.",
+          "cross_references": [],
+          "y_span": [
+            575,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Canting. Truandiſe.",
+          "headword_as_printed": "Canting",
+          "headword_normalised": "Canting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Truandiſe.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            596
+          ]
+        },
+        {
+          "raw_entry": "The flie Cantharides. Cantharide.",
+          "headword_as_printed": "Cantharides",
+          "headword_normalised": "Cantharides",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cantharide.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            605
+          ]
+        },
+        {
+          "raw_entry": "A confection of Cantharides. Cantharidiſe.",
+          "headword_as_printed": "Cantharides",
+          "headword_normalised": "Cantharides",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cantharides",
+          "target_gloss": "Cantharidiſe.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            612
+          ]
+        },
+        {
+          "raw_entry": "A Cantle, or cantel. Canteau, quignon.",
+          "headword_as_printed": "Cantle, or cantel",
+          "headword_normalised": "Cantle, or cantel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canteau, quignon.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            623
+          ]
+        },
+        {
+          "raw_entry": "A ſmall cantel. Eſchantillon.",
+          "headword_as_printed": "cantel",
+          "headword_normalised": "cantel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cantle",
+          "target_gloss": "Eſchantillon.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            631
+          ]
+        },
+        {
+          "raw_entry": "To break or cut into cantles. Eſchanteler.",
+          "headword_as_printed": "cantles",
+          "headword_normalised": "cantles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cantle",
+          "target_gloss": "Eſchanteler.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Broken, or cut into cantles. Eſchantillé.",
+          "headword_as_printed": "cantles",
+          "headword_normalised": "cantles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cantle",
+          "target_gloss": "Eſchantillé.",
+          "cross_references": [],
+          "y_span": [
+            637,
+            658
+          ]
+        },
+        {
+          "raw_entry": "To break of a ſmall cantle. Eſchantillonner.",
+          "headword_as_printed": "cantle",
+          "headword_normalised": "cantle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cantle",
+          "target_gloss": "Eſchantillonner.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            666
+          ]
+        },
+        {
+          "raw_entry": "A canton. Canton.",
+          "headword_as_printed": "canton",
+          "headword_normalised": "canton",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canton.",
+          "cross_references": [],
+          "y_span": [
+            664,
+            674
+          ]
+        },
+        {
+          "raw_entry": "To canton, or cantonize it. Se cantonner.",
+          "headword_as_printed": "canton, or cantonize",
+          "headword_normalised": "canton, or cantonize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se cantonner.",
+          "cross_references": [],
+          "y_span": [
+            673,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Cantoned, or cantonized. Cantonné.",
+          "headword_as_printed": "Cantoned, or cantonized",
+          "headword_normalised": "Cantoned, or cantonized",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cantonné.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Canvaſſe. Canevas, canevers.",
+          "headword_as_printed": "Canvaſſe",
+          "headword_normalised": "Canvasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canevas, canevers.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Cuſhion canvas. Gaze.",
+          "headword_as_printed": "canvas",
+          "headword_normalised": "canvas",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Canvaſſe",
+          "target_gloss": "Gaze.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            711
+          ]
+        },
+        {
+          "raw_entry": "To canvaſſe. Canabaſſer, berner.",
+          "headword_as_printed": "canvaſſe",
+          "headword_normalised": "canvasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canabaſſer, berner.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Canvaſſed. Berné ; forbatu.",
+          "headword_as_printed": "Canvaſſed",
+          "headword_normalised": "Canvassed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Berné ; forbatu.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            729
+          ]
+        },
+        {
+          "raw_entry": "A canvaſſing. Cannabaſſement, cannabaſſerie.",
+          "headword_as_printed": "canvaſſing",
+          "headword_normalised": "canvassing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cannabaſſement, cannabaſſerie.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            746
+          ]
+        },
+        {
+          "raw_entry": "A cap. Bonnet ; Gorrette.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bonnet ; Gorrette.",
+          "cross_references": [],
+          "y_span": [
+            753,
+            764
+          ]
+        },
+        {
+          "raw_entry": "A flat cap. Bonnet à la Marabaiſe.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Bonnet à la Marabaiſe.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            772
+          ]
+        },
+        {
+          "raw_entry": "A cap-caſe. Eſtuy de bonnet.",
+          "headword_as_printed": "cap-caſe",
+          "headword_normalised": "cap-case",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Eſtuy de bonnet.",
+          "cross_references": [],
+          "y_span": [
+            807,
+            818
+          ]
+        },
+        {
+          "raw_entry": "A ſquare three corned cap. Bonnet à croppiere.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Bonnet à croppiere.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            854
+          ]
+        },
+        {
+          "raw_entry": "A ſquare four cornered cap. Bonnet à quatre braguettes ; ou, gouttieres.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Bonnet à quatre braguettes ; ou, gouttieres.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            872
+          ]
+        },
+        {
+          "raw_entry": "A little cap. Bonneton, berretin.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Bonneton, berretin.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        },
+        {
+          "raw_entry": "A little cap to wear under a hat. Calotte, calote.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Calotte, calote.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        },
+        {
+          "raw_entry": "A night cap. Bonnet de nuict.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Bonnet de nuict.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        },
+        {
+          "raw_entry": "To put off the cap. Bonneter.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Bonneter.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        },
+        {
+          "raw_entry": "The cap of a mans yard. Mitre, mithre.",
+          "headword_as_printed": "cap",
+          "headword_normalised": "cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "cap",
+          "target_gloss": "Mitre, mithre.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        },
+        {
+          "raw_entry": "A capper, or cap maker. Bonnnetier.",
+          "headword_as_printed": "capper, or cap",
+          "headword_normalised": "capper, or cap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bonnnetier.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        },
+        {
+          "raw_entry": "Capable. Capable.",
+          "headword_as_printed": "Capable",
+          "headword_normalised": "Capable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Capable.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            880
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n634/mode/1up",
+    "width": 6217,
+    "height": 10352,
+    "deskew_deg": -0.28,
+    "frame": {
+      "x_left": 336,
+      "x_div1": 2020,
+      "x_div2": 3700,
+      "x_right": 5388,
+      "y_frame_top": 884,
+      "y_header_bot": 1136,
+      "y_frame_bot": 9200
+    },
+    "vision_col_lines": [
+      83,
+      83,
+      86
+    ]
+  }
+}

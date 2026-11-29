@@ -1,0 +1,2879 @@
+{
+  "leaf_num": 721,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "MIN",
+    "MIN",
+    "MIS"
+  ],
+  "signature": null,
+  "catchword": "Miſe-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "MIN",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Milk. Laict.",
+          "headword_as_printed": "Milk",
+          "headword_normalised": "Milk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laict.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            132
+          ]
+        },
+        {
+          "raw_entry": "To milke. Traire le laict, tirer le laict.",
+          "headword_as_printed": "milke",
+          "headword_normalised": "milke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Traire le laict, tirer le laict.",
+          "cross_references": [],
+          "y_span": [
+            129,
+            142
+          ]
+        },
+        {
+          "raw_entry": "To milke a cowe. Houbiller une vache, traire une vache.",
+          "headword_as_printed": "milke",
+          "headword_normalised": "milke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "milke",
+          "target_gloss": "Houbiller une vache, traire une vache.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            147
+          ]
+        },
+        {
+          "raw_entry": "Butter-milke. Laict de beurre, babeurre, Laict esbeurré.",
+          "headword_as_printed": "Butter-milke",
+          "headword_normalised": "Butter-milke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Laict de beurre, babeurre, Laict esbeurré.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Soure milk. Laict aigre.",
+          "headword_as_printed": "Soure milk",
+          "headword_normalised": "Soure milk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Laict aigre.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Almond milk. Laict des amandes.",
+          "headword_as_printed": "Almond milk",
+          "headword_normalised": "Almond milk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Laict des amandes.",
+          "cross_references": [],
+          "y_span": [
+            173,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Crudded milk. Laict caillé.",
+          "headword_as_printed": "Crudded milk",
+          "headword_normalised": "Crudded milk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Laict caillé.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Beeſt milk. Beton. Voyez Beeſt.",
+          "headword_as_printed": "Beeſt milk",
+          "headword_normalised": "Beest milk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Beton. Voyez Beeſt.",
+          "cross_references": [
+            "Beeſt"
+          ],
+          "y_span": [
+            191,
+            203
+          ]
+        },
+        {
+          "raw_entry": "The milk a cow yields at a meal. Mouſſon.",
+          "headword_as_printed": "The milk a cow yields at a meal",
+          "headword_normalised": "The milk a cow yields at a meal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Mouſſon.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            220
+          ]
+        },
+        {
+          "raw_entry": "A milk-houſe. Laicterie.",
+          "headword_as_printed": "milk-houſe",
+          "headword_normalised": "milk-house",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laicterie.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            238
+          ]
+        },
+        {
+          "raw_entry": "A milk-maid. Laictiere.",
+          "headword_as_printed": "milk-maid",
+          "headword_normalised": "milk-maid",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laictiere.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            256
+          ]
+        },
+        {
+          "raw_entry": "A milk-pail, or milking-paile. Paële a laict, traiot, trayer.",
+          "headword_as_printed": "milk-pail, or milking-paile",
+          "headword_normalised": "milk-pail, or milking-paile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paële a laict, traiot, trayer.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Milk-meats. Laictages.",
+          "headword_as_printed": "Milk-meats",
+          "headword_normalised": "Milk-meats",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laictages.",
+          "cross_references": [],
+          "y_span": [
+            290,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Virginal milk (made of the froth of gold ſteeped in vinegar, &c.) Laict virginal.",
+          "headword_as_printed": "Virginal milk",
+          "headword_normalised": "Virginal milk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Laict virginal.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Milk-weed, or Woolfs milk. Herbe à laict.",
+          "headword_as_printed": "Milk-weed",
+          "headword_normalised": "Milk-weed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herbe à laict.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Sea milk-wort. Herbe au laict.",
+          "headword_as_printed": "milk-wort",
+          "headword_normalised": "milk-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milk",
+          "target_gloss": "Herbe au laict.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Milk-reed. L'herbe laictiere.",
+          "headword_as_printed": "Milk-reed",
+          "headword_normalised": "Milk-reed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "L'herbe laictiere.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Milky; full of Milk. Laictier, laicté.",
+          "headword_as_printed": "Milky",
+          "headword_normalised": "Milky",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laictier, laicté.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            319
+          ]
+        },
+        {
+          "raw_entry": "The milkie way. Le chemin S. Jaques galaxie.",
+          "headword_as_printed": "The milkie way",
+          "headword_normalised": "The milkie way",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Milky",
+          "target_gloss": "Le chemin S. Jaques galaxie.",
+          "cross_references": [],
+          "y_span": [
+            315,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Milk-making, milk-yielding. Laictique.",
+          "headword_as_printed": "Milk-making, milk-yielding",
+          "headword_normalised": "Milk-making, milk-yielding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laictique.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            343
+          ]
+        },
+        {
+          "raw_entry": "The milking of a cow. La moiſſon d'une vache, mouiſſon, mouſſon.",
+          "headword_as_printed": "milking",
+          "headword_normalised": "milking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La moiſſon d'une vache, mouiſſon, mouſſon.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            362
+          ]
+        },
+        {
+          "raw_entry": "A mill, or milne. Moulin, molin.",
+          "headword_as_printed": "mill, or milne",
+          "headword_normalised": "mill, or milne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moulin, molin.",
+          "cross_references": [],
+          "y_span": [
+            369,
+            382
+          ]
+        },
+        {
+          "raw_entry": "A little mill. Moulinet, molinet.",
+          "headword_as_printed": "A little mill",
+          "headword_normalised": "A little mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moulinet, molinet.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            388
+          ]
+        },
+        {
+          "raw_entry": "A wind-mill. Moulin à vent.",
+          "headword_as_printed": "wind-mill",
+          "headword_normalised": "wind-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moulin à vent.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            406
+          ]
+        },
+        {
+          "raw_entry": "A mill-damme. Eſcluſe.",
+          "headword_as_printed": "mill-damme",
+          "headword_normalised": "mill-damme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcluſe.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            416
+          ]
+        },
+        {
+          "raw_entry": "A water-mill. Moulin à eau.",
+          "headword_as_printed": "water-mill",
+          "headword_normalised": "water-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moulin à eau.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            425
+          ]
+        },
+        {
+          "raw_entry": "A mill-hoope, or mill-caſe. Archure.",
+          "headword_as_printed": "mill-hoope, or mill-caſe",
+          "headword_normalised": "mill-hoope, or mill-case",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Archure.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            425
+          ]
+        },
+        {
+          "raw_entry": "A hand-mill. Moulin à main, ou, a bras.",
+          "headword_as_printed": "hand-mill",
+          "headword_normalised": "hand-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moulin à main, ou, a bras.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            425
+          ]
+        },
+        {
+          "raw_entry": "The mill-rind of a mill-ſtone. Anille.",
+          "headword_as_printed": "mill-rind",
+          "headword_normalised": "mill-rind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Anille.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            434
+          ]
+        },
+        {
+          "raw_entry": "A horſe-mill. Moulin à chevaux.",
+          "headword_as_printed": "horſe-mill",
+          "headword_normalised": "horse-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moulin à chevaux.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            441
+          ]
+        },
+        {
+          "raw_entry": "An iron-mill. Martinet.",
+          "headword_as_printed": "iron-mill",
+          "headword_normalised": "iron-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Martinet.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            450
+          ]
+        },
+        {
+          "raw_entry": "An oile-mill. Tordoir à faire l'huile.",
+          "headword_as_printed": "oile-mill",
+          "headword_normalised": "oile-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Tordoir à faire l'huile.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            461
+          ]
+        },
+        {
+          "raw_entry": "To work, or thicken in a mill. Moliner.",
+          "headword_as_printed": "To work, or thicken in a mill",
+          "headword_normalised": "To work, or thicken in a mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moliner.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            469
+          ]
+        },
+        {
+          "raw_entry": "A fulling-mill. Moulin au foulan.",
+          "headword_as_printed": "fulling-mill",
+          "headword_normalised": "fulling-mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Moulin au foulan.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Of, or belonging to a mill, or miller. Meuſnier.",
+          "headword_as_printed": "Of, or belonging to a mill, or miller",
+          "headword_normalised": "Of, or belonging to a mill, or miller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill",
+          "target_gloss": "Meuſnier.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Mill-duſt. Farine folle; farine volante.",
+          "headword_as_printed": "Mill-duſt",
+          "headword_normalised": "Mill-dust",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Farine folle; farine volante.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            507
+          ]
+        },
+        {
+          "raw_entry": "The upper mill-ſtone. Surmeule.",
+          "headword_as_printed": "The upper mill-ſtone",
+          "headword_normalised": "The upper mill-stone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mill-ſtone",
+          "target_gloss": "Surmeule.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            516
+          ]
+        },
+        {
+          "raw_entry": "A Mill-hopper. Quaneuſe. Voyez Hopper.",
+          "headword_as_printed": "Mill-hopper",
+          "headword_normalised": "Mill-hopper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quaneuſe. Voyez Hopper.",
+          "cross_references": [
+            "Hopper"
+          ],
+          "y_span": [
+            511,
+            533
+          ]
+        },
+        {
+          "raw_entry": "A Miller. Meuſnier, muſnier, munier, molinier.",
+          "headword_as_printed": "Miller",
+          "headword_normalised": "Miller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meuſnier, muſnier, munier, molinier.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            566
+          ]
+        },
+        {
+          "raw_entry": "A Millers wife. Meuſniere.",
+          "headword_as_printed": "Millers wife",
+          "headword_normalised": "Millers wife",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Miller",
+          "target_gloss": "Meuſniere.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            594
+          ]
+        },
+        {
+          "raw_entry": "A millers thumb (fiſh.) Cabot, teſte d' aſne, muſnier.",
+          "headword_as_printed": "millers thumb",
+          "headword_normalised": "millers thumb",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Miller",
+          "target_gloss": "Cabot, teſte d' aſne, muſnier.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            621
+          ]
+        },
+        {
+          "raw_entry": "A Milleray. Milray; piece d'or valant environ 14 ſhelins.",
+          "headword_as_printed": "Milleray",
+          "headword_normalised": "Milleray",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Milray; piece d'or valant environ 14 ſhelins.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Millet, or mill Millet, mil.",
+          "headword_as_printed": "Millet, or mill",
+          "headword_normalised": "Millet, or mill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Millet, mil.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            637
+          ]
+        },
+        {
+          "raw_entry": "Black, or turky Millet. Millet noir, millet de Turquie, meillauque.",
+          "headword_as_printed": "Black, or turky Millet",
+          "headword_normalised": "Black, or turky Millet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Millet",
+          "target_gloss": "Millet noir, millet de Turquie, meillauque.",
+          "cross_references": [],
+          "y_span": [
+            634,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Milled fed, mill-earing. Milacié.",
+          "headword_as_printed": "Milled fed, mill-earing",
+          "headword_normalised": "Milled fed, mill-earing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Milacié.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            656
+          ]
+        },
+        {
+          "raw_entry": "A millet-ground, or ground ſowed with millet. Milleraie.",
+          "headword_as_printed": "millet-ground",
+          "headword_normalised": "millet-ground",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Milleraie.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            666
+          ]
+        },
+        {
+          "raw_entry": "The ſtraw, or ſtubble of millet. Millerine.",
+          "headword_as_printed": "The ſtraw, or ſtubble of millet",
+          "headword_normalised": "The straw, or stubble of millet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Millet",
+          "target_gloss": "Millerine.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            701
+          ]
+        },
+        {
+          "raw_entry": "A Million. Million, mille, fois mille.",
+          "headword_as_printed": "Million",
+          "headword_normalised": "Million",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Million, mille, fois mille.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "A mill-ſtone. Meule, meulette, moëlle.",
+          "headword_as_printed": "mill-ſtone",
+          "headword_normalised": "mill-stone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meule, meulette, moëlle.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "A Million (or melon.) Melon.",
+          "headword_as_printed": "Million",
+          "headword_normalised": "Million",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Melon.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "The Milt. La ratelle, la rate.",
+          "headword_as_printed": "Milt",
+          "headword_normalised": "Milt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La ratelle, la rate.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Milt-wort. Scolopendrie vraye.",
+          "headword_as_printed": "Milt-wort",
+          "headword_normalised": "Milt-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Scolopendrie vraye.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "The Milt, or ſoft row of fiſhes. Laicté.",
+          "headword_as_printed": "Milt",
+          "headword_normalised": "Milt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laicté.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Mimical. Mimique.",
+          "headword_as_printed": "Mimical",
+          "headword_normalised": "Mimical",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mimique.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "To mince. Hacher, mincer, couper menu, mynſſer.",
+          "headword_as_printed": "mince",
+          "headword_normalised": "mince",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hacher, mincer, couper menu, mynſſer.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            727
+          ]
+        },
+        {
+          "raw_entry": "To mince it. Faire la ſadinette, Faire de que don guedon, faire la ſucrée, aller à pas menu, aller l'un pied ſur l'autre, aller du pied comme un chat maigre.",
+          "headword_as_printed": "To mince it",
+          "headword_normalised": "To mince it",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mince",
+          "target_gloss": "Faire la ſadinette, Faire de que don guedon, faire la ſucrée, aller à pas menu, aller l'un pied ſur l'autre, aller du pied comme un chat maigre.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            762
+          ]
+        },
+        {
+          "raw_entry": "One that minceth it. Mineux.",
+          "headword_as_printed": "One that minceth it",
+          "headword_normalised": "One that minceth it",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mince",
+          "target_gloss": "Mineux.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Minced. Mincé.",
+          "headword_as_printed": "Minced",
+          "headword_normalised": "Minced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mincé.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Minced meat. Hachis.",
+          "headword_as_printed": "Minced meat",
+          "headword_normalised": "Minced meat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minced",
+          "target_gloss": "Hachis.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Minced meat of Veale, Capon, and Chicken, or Partridge, ſtewed with ſpice. Capirotade, cabirotade.",
+          "headword_as_printed": "Minced meat of Veale, Capon, and Chicken, or Partridge, ſtewed with ſpice",
+          "headword_normalised": "Minced meat of Veale, Capon, and Chicken, or Partridge, stewed with spice",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minced",
+          "target_gloss": "Capirotade, cabirotade.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            814
+          ]
+        },
+        {
+          "raw_entry": "A Mincing. Hachement.",
+          "headword_as_printed": "Mincing",
+          "headword_normalised": "Mincing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hachement.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            824
+          ]
+        },
+        {
+          "raw_entry": "The mind. L'eſprit.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "L'eſprit.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            832
+          ]
+        },
+        {
+          "raw_entry": "Belonging to the mind. Mental.",
+          "headword_as_printed": "Belonging to the mind",
+          "headword_normalised": "Belonging to the mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mind",
+          "target_gloss": "Mental.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            841
+          ]
+        },
+        {
+          "raw_entry": "To bear, or keep in mind. Tenir, ou retenir en memoire, ſe ſouvenir, garder en ſon eſprit.",
+          "headword_as_printed": "To bear, or keep in mind",
+          "headword_normalised": "To bear, or keep in mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mind",
+          "target_gloss": "Tenir, ou retenir en memoire, ſe ſouvenir, garder en ſon eſprit.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            859
+          ]
+        },
+        {
+          "raw_entry": "To call to mind. Se remembrer, rememorer.",
+          "headword_as_printed": "To call to mind",
+          "headword_normalised": "To call to mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mind",
+          "target_gloss": "Se remembrer, rememorer.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            876
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "MIN",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To put in mind. Souvenir, mettre en memoire, ſuggerer, ramentevoir.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mind",
+          "target_gloss": "Souvenir, mettre en memoire, ſuggerer, ramentevoir.",
+          "cross_references": [],
+          "y_span": [
+            112,
+            131
+          ]
+        },
+        {
+          "raw_entry": "A putting in mind of. Suggeſtion.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mind",
+          "target_gloss": "Suggeſtion.",
+          "cross_references": [],
+          "y_span": [
+            129,
+            140
+          ]
+        },
+        {
+          "raw_entry": "To mind a thing. Eſtre attentif & ententif à quelque choſe.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſtre attentif & ententif à quelque choſe.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            158
+          ]
+        },
+        {
+          "raw_entry": "To put out of mind. Oublier.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mind",
+          "target_gloss": "Oublier.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Out of mind. Oublié, hors de memoire.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mind",
+          "target_gloss": "Oublié, hors de memoire.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Of one mind. Unanime, D'un meſme vouloir.",
+          "headword_as_printed": "mind",
+          "headword_normalised": "mind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mind",
+          "target_gloss": "Unanime, D'un meſme vouloir.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            192
+          ]
+        },
+        {
+          "raw_entry": "High minded. Hautain, haulſaire, haultain, orgueilleux, ſuperbe.",
+          "headword_as_printed": "minded",
+          "headword_normalised": "minded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hautain, haulſaire, haultain, orgueilleux, ſuperbe.",
+          "cross_references": [],
+          "y_span": [
+            187,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Ill minded. Mal enthalenté, malevole.",
+          "headword_as_printed": "minded",
+          "headword_normalised": "minded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "minded",
+          "target_gloss": "Mal enthalenté, malevole.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Mindful. Memoratif, recors.",
+          "headword_as_printed": "Mindful",
+          "headword_normalised": "Mindful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Memoratif, recors.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            238
+          ]
+        },
+        {
+          "raw_entry": "To be mindful of. Eſtre memoratif, ſe ſouvenir bien, avoir tousjours en memoire, reſouvenir.",
+          "headword_as_printed": "mindful",
+          "headword_normalised": "mindful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mindful",
+          "target_gloss": "Eſtre memoratif, ſe ſouvenir bien, avoir tousjours en memoire, reſouvenir.",
+          "cross_references": [],
+          "y_span": [
+            235,
+            255
+          ]
+        },
+        {
+          "raw_entry": "Mindfulneſſe. Memoire, remembrance.",
+          "headword_as_printed": "Mindfulneſſe",
+          "headword_normalised": "Mindfulnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Memoire, remembrance.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Mine. Mon, ma, mes, mien, mienne, à moy. Poſſeſſif, mis devant les mots qui commencent par voyelle; Comme My devant ceux qui commencent par conſonance: Auſſi, abſolument; Comme whoſe book is this? à qui eſt ce livre? Mine. à moy, ou, le mien.",
+          "headword_as_printed": "Mine",
+          "headword_normalised": "Mine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mon, ma, mes, mien, mienne, à moy. Poſſeſſif, mis devant les mots qui commencent par voyelle; Comme My devant ceux qui commencent par conſonance: Auſſi, abſolument; Comme whoſe book is this? à qui eſt ce livre? Mine. à moy, ou, le mien.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            318
+          ]
+        },
+        {
+          "raw_entry": "A mine. Fodine, miniere, mineure.",
+          "headword_as_printed": "mine",
+          "headword_normalised": "mine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fodine, miniere, mineure.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Full of mines. Mineux.",
+          "headword_as_printed": "mines",
+          "headword_normalised": "mines",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mine",
+          "target_gloss": "Mineux.",
+          "cross_references": [],
+          "y_span": [
+            324,
+            334
+          ]
+        },
+        {
+          "raw_entry": "To mine (or under-mine.) Miner.",
+          "headword_as_printed": "mine (or under-mine.)",
+          "headword_normalised": "mine (or under-mine.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miner.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            343
+          ]
+        },
+        {
+          "raw_entry": "Mined. Miné.",
+          "headword_as_printed": "Mined",
+          "headword_normalised": "Mined",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miné.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            352
+          ]
+        },
+        {
+          "raw_entry": "A Miner, Mine-man, or Mine-digger. Minatere, mineur.",
+          "headword_as_printed": "Miner, Mine-man, or Mine-digger",
+          "headword_normalised": "Miner, Mine-man, or Mine-digger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Minatere, mineur.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            371
+          ]
+        },
+        {
+          "raw_entry": "A mineral. Mineral.",
+          "headword_as_printed": "mineral",
+          "headword_normalised": "mineral",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mineral.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Mining, or full of Mines. Mineux.",
+          "headword_as_printed": "Mining, or full of Mines",
+          "headword_normalised": "Mining, or full of Mines",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mineux.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Miniver. (Une ſorte de fourrure blanche) menu-ver, ou verck.",
+          "headword_as_printed": "Miniver",
+          "headword_normalised": "Miniver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Une ſorte de fourrure blanche) menu-ver, ou verck.",
+          "cross_references": [],
+          "y_span": [
+            386,
+            406
+          ]
+        },
+        {
+          "raw_entry": "To mingle. Meſler, mixtionner, meſlanger, melaginer, meſlinger, miſtionner, recouiller.",
+          "headword_as_printed": "mingle",
+          "headword_normalised": "mingle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſler, mixtionner, meſlanger, melaginer, meſlinger, miſtionner, recouiller.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Confuſedly to mingle many things together. Brouiller enſemble.",
+          "headword_as_printed": "mingle",
+          "headword_normalised": "mingle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "mingle",
+          "target_gloss": "Brouiller enſemble.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            442
+          ]
+        },
+        {
+          "raw_entry": "A confuſed mingle-mangle. Barbouillage, barbouillement, peſle meſle; hoche-pot.",
+          "headword_as_printed": "mingle-mangle",
+          "headword_normalised": "mingle-mangle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Barbouillage, barbouillement, peſle meſle; hoche-pot.",
+          "cross_references": [],
+          "y_span": [
+            440,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Mingled. Meſlé, meſlangé, mixtionné, meſlangé, miſtionné, peſlé, meſlé.",
+          "headword_as_printed": "Mingled",
+          "headword_normalised": "Mingled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſlé, meſlangé, mixtionné, meſlangé, miſtionné, peſlé, meſlé.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            496
+          ]
+        },
+        {
+          "raw_entry": "A mingler. Meſlangeur.",
+          "headword_as_printed": "mingler",
+          "headword_normalised": "mingler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſlangeur.",
+          "cross_references": [],
+          "y_span": [
+            493,
+            507
+          ]
+        },
+        {
+          "raw_entry": "A mingling. Meſlange, meſlée, meſleure, meſlange, miſtionnement.",
+          "headword_as_printed": "mingling",
+          "headword_normalised": "mingling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſlange, meſlée, meſleure, meſlange, miſtionnement.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            515
+          ]
+        },
+        {
+          "raw_entry": "A minion. Mignon, mignonne, bedaud, belaud, mignonnette.",
+          "headword_as_printed": "minion",
+          "headword_normalised": "minion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mignon, mignonne, bedaud, belaud, mignonnette.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            532
+          ]
+        },
+        {
+          "raw_entry": "A young minion. Mignonnet.",
+          "headword_as_printed": "minion",
+          "headword_normalised": "minion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "minion",
+          "target_gloss": "Mignonnet.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            540
+          ]
+        },
+        {
+          "raw_entry": "Minionly, minion-like. Mignonnement, meſtement.",
+          "headword_as_printed": "Minionly, minion-like",
+          "headword_normalised": "Minionly, minion-like",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mignonnement, meſtement.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            557
+          ]
+        },
+        {
+          "raw_entry": "To miniſh. Diminuer, minuer, menuiſer, Deſcheoir. Voyez to Diminiſh.",
+          "headword_as_printed": "miniſh",
+          "headword_normalised": "minish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diminuer, minuer, menuiſer, Deſcheoir. Voyez to Diminiſh.",
+          "cross_references": [
+            "to Diminiſh"
+          ],
+          "y_span": [
+            556,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Miniſhed. Minué, diminué, minuté, deſcheu.",
+          "headword_as_printed": "Miniſhed",
+          "headword_normalised": "Minished",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Minué, diminué, minuté, deſcheu.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            593
+          ]
+        },
+        {
+          "raw_entry": "A miniſhing. Diminution, menuiſement.",
+          "headword_as_printed": "miniſhing",
+          "headword_normalised": "minishing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diminution, menuiſement.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            603
+          ]
+        },
+        {
+          "raw_entry": "A Miniſter. Miniſtre; paſteur d'egliſe, predicateur de l'Evangile.",
+          "headword_as_printed": "Miniſter",
+          "headword_normalised": "Minister",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miniſtre; paſteur d'egliſe, predicateur de l'Evangile.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            620
+          ]
+        },
+        {
+          "raw_entry": "A little Miniſter. Miniſtreau.",
+          "headword_as_printed": "Miniſter",
+          "headword_normalised": "Minister",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Miniſter",
+          "target_gloss": "Miniſtreau.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            631
+          ]
+        },
+        {
+          "raw_entry": "To miniſter. Miniſtrer; ſuggerer.",
+          "headword_as_printed": "miniſter",
+          "headword_normalised": "minister",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miniſtrer; ſuggerer.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Miniſtred. Miniſtré.",
+          "headword_as_printed": "Miniſtred",
+          "headword_normalised": "Ministred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miniſtré.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            647
+          ]
+        },
+        {
+          "raw_entry": "A Miniſtreſſe. Miniſtreſſe.",
+          "headword_as_printed": "Miniſtreſſe",
+          "headword_normalised": "Ministresse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miniſtreſſe.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            665
+          ]
+        },
+        {
+          "raw_entry": "The miniſtry, or miniſtery. Miniſtere.",
+          "headword_as_printed": "miniſtry, or miniſtery",
+          "headword_normalised": "ministry, or ministery",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miniſtere.",
+          "cross_references": [],
+          "y_span": [
+            662,
+            673
+          ]
+        },
+        {
+          "raw_entry": "The Minor (propoſition of a ſyllogiſme.) La mineur.",
+          "headword_as_printed": "Minor",
+          "headword_normalised": "Minor",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La mineur.",
+          "cross_references": [],
+          "y_span": [
+            672,
+            681
+          ]
+        },
+        {
+          "raw_entry": "A minorite (Frier.) Frere mineur.",
+          "headword_as_printed": "minorite",
+          "headword_normalised": "minorite",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Frere mineur.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Minority. Minorité.",
+          "headword_as_printed": "Minority",
+          "headword_normalised": "Minority",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Minorité.",
+          "cross_references": [],
+          "y_span": [
+            687,
+            699
+          ]
+        },
+        {
+          "raw_entry": "A child in minority. Mineur.",
+          "headword_as_printed": "minority",
+          "headword_normalised": "minority",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minority",
+          "target_gloss": "Mineur.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            709
+          ]
+        },
+        {
+          "raw_entry": "A minſtrel. Mineſtrier, meneſtrandier; menon. ¶ Poictovin.",
+          "headword_as_printed": "minſtrel",
+          "headword_normalised": "minstrel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mineſtrier, meneſtrandier; menon. ¶ Poictovin.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            726
+          ]
+        },
+        {
+          "raw_entry": "A company of minſtrels. Meneſtranderie.",
+          "headword_as_printed": "minſtrels",
+          "headword_normalised": "minstrels",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "minſtrel",
+          "target_gloss": "Meneſtranderie.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Minte. Mente, (herbe) Menthe.",
+          "headword_as_printed": "Minte",
+          "headword_normalised": "Minte",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mente, (herbe) Menthe.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Coloured mint, red garden mint. Mente creſpuë.",
+          "headword_as_printed": "mint",
+          "headword_normalised": "mint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minte",
+          "target_gloss": "Mente creſpuë.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            762
+          ]
+        },
+        {
+          "raw_entry": "Fiſh mint, or water mint. Mente aquatique.",
+          "headword_as_printed": "mint",
+          "headword_normalised": "mint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minte",
+          "target_gloss": "Mente aquatique.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Horſe mint, wild mints. Mente chevaline, mente ſauvage.",
+          "headword_as_printed": "mint, wild mints",
+          "headword_normalised": "mint, wild mints",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minte",
+          "target_gloss": "Mente chevaline, mente ſauvage.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Speare mint, balme mint, Garden mint, Mackarel mint, &c. Mente aigue, mente Romaine, mente de noſtre Dame, mente Grecque.",
+          "headword_as_printed": "mint",
+          "headword_normalised": "mint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minte",
+          "target_gloss": "Mente aigue, mente Romaine, mente de noſtre Dame, mente Grecque.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Mountaine mint. Menthaſtre, mentaſtre.",
+          "headword_as_printed": "mint",
+          "headword_normalised": "mint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Minte",
+          "target_gloss": "Menthaſtre, mentaſtre.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            834
+          ]
+        },
+        {
+          "raw_entry": "The mint. Monnoyes.",
+          "headword_as_printed": "mint",
+          "headword_normalised": "mint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Monnoyes.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            840
+          ]
+        },
+        {
+          "raw_entry": "A minume in muſick. Minime blanche.",
+          "headword_as_printed": "minume",
+          "headword_normalised": "minume",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Minime blanche.",
+          "cross_references": [],
+          "y_span": [
+            839,
+            849
+          ]
+        },
+        {
+          "raw_entry": "A minute. Minute; moment.",
+          "headword_as_printed": "minute",
+          "headword_normalised": "minute",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Minute; moment.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            860
+          ]
+        },
+        {
+          "raw_entry": "A minxe. Gadrouillette, goguenelle; obereau.",
+          "headword_as_printed": "minxe",
+          "headword_normalised": "minxe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gadrouillette, goguenelle; obereau.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            876
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "MIS",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A Mirabolan plumme. Myrobolan, Myra-bolan, Mirabolan.",
+          "headword_as_printed": "Mirabolan",
+          "headword_normalised": "Mirabolan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Myrobolan, Myra-bolan, Mirabolan.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            130
+          ]
+        },
+        {
+          "raw_entry": "A miracle, Miracle; merveille.",
+          "headword_as_printed": "miracle",
+          "headword_normalised": "miracle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miracle; merveille.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            139
+          ]
+        },
+        {
+          "raw_entry": "A doer of miracles. Miracleur.",
+          "headword_as_printed": "miracles",
+          "headword_normalised": "miracles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "miracle",
+          "target_gloss": "Miracleur.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Miraculous. Miraculeux; merveilleux.",
+          "headword_as_printed": "Miraculous",
+          "headword_normalised": "Miraculous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miraculeux; merveilleux.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Miraculouſly. Miraculeuſement; merveil-leuſement, à merveilles.",
+          "headword_as_printed": "Miraculouſly",
+          "headword_normalised": "Miraculously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miraculeuſement; merveil-leuſement, à merveilles.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            174
+          ]
+        },
+        {
+          "raw_entry": "Mire. Bourbe, fange, limon.",
+          "headword_as_printed": "Mire",
+          "headword_normalised": "Mire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bourbe, fange, limon.",
+          "cross_references": [],
+          "y_span": [
+            171,
+            185
+          ]
+        },
+        {
+          "raw_entry": "A quag-mire. Bourbier, tarte bourbonnoiſe.",
+          "headword_as_printed": "mire",
+          "headword_normalised": "mire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mire",
+          "target_gloss": "Bourbier, tarte bourbonnoiſe.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Mirie. Fangeux, Limonneux.",
+          "headword_as_printed": "Mirie",
+          "headword_normalised": "Mirie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fangeux, Limonneux.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            203
+          ]
+        },
+        {
+          "raw_entry": "A Mirrour. Miroir, mirouer.",
+          "headword_as_printed": "Mirrour",
+          "headword_normalised": "Mirrour",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miroir, mirouer.",
+          "cross_references": [],
+          "y_span": [
+            196,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Mirrhe. Voyez Myrrhe.",
+          "headword_as_printed": "Mirrhe",
+          "headword_normalised": "Mirrhe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Myrrhe.",
+          "cross_references": [
+            "Myrrhe"
+          ],
+          "y_span": [
+            209,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Mirth. Joyeuſeté, lieſſe, alaigreſſe, alaigre-té, resjouiſſance, gallerie.",
+          "headword_as_printed": "Mirth",
+          "headword_normalised": "Mirth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Joyeuſeté, lieſſe, alaigreſſe, alaigre-té, resjouiſſance, gallerie.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Mirtle. Comme Myrtle.",
+          "headword_as_printed": "Mirtle",
+          "headword_normalised": "Mirtle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme Myrtle.",
+          "cross_references": [
+            "Myrtle"
+          ],
+          "y_span": [
+            233,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Miſadventure. Deſadventure, malaventure, malencontre, meſadventure, meſadvenue, infor-tune.",
+          "headword_as_printed": "Miſadventure",
+          "headword_normalised": "Misadventure",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſadventure, malaventure, malencontre, meſadventure, meſadvenue, infor-tune.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Miſadviſe. Meſadvis.",
+          "headword_as_printed": "Miſadviſe",
+          "headword_normalised": "Misadvise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſadvis.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            302
+          ]
+        },
+        {
+          "raw_entry": "To miſadviſe. Meſconſeiller.",
+          "headword_as_printed": "miſadviſe",
+          "headword_normalised": "misadvise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſconſeiller.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            316
+          ]
+        },
+        {
+          "raw_entry": "To miſarrive. Meſarriver.",
+          "headword_as_printed": "miſarrive",
+          "headword_normalised": "misarrive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſarriver.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            333
+          ]
+        },
+        {
+          "raw_entry": "It misbecometh. Il meſſied, il ſied mal, il eſt malſeant.",
+          "headword_as_printed": "misbecometh",
+          "headword_normalised": "misbecometh",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Il meſſied, il ſied mal, il eſt malſeant.",
+          "cross_references": [],
+          "y_span": [
+            340,
+            354
+          ]
+        },
+        {
+          "raw_entry": "A misbecomming. Meſſeance, meſave-nance.",
+          "headword_as_printed": "misbecomming",
+          "headword_normalised": "misbecomming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſſeance, meſave-nance.",
+          "cross_references": [],
+          "y_span": [
+            350,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Misbecomming. Meſſeant.",
+          "headword_as_printed": "Misbecomming",
+          "headword_normalised": "Misbecomming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſſeant.",
+          "cross_references": [],
+          "y_span": [
+            350,
+            361
+          ]
+        },
+        {
+          "raw_entry": "To misbehave himſelf in his office. Mal-verſer en ſon office.",
+          "headword_as_printed": "misbehave",
+          "headword_normalised": "misbehave",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mal-verſer en ſon office.",
+          "cross_references": [],
+          "y_span": [
+            350,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Misbehaviour. Malverſation.",
+          "headword_as_printed": "Misbehaviour",
+          "headword_normalised": "Misbehaviour",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malverſation.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Misbelief. Meſcreance.",
+          "headword_as_printed": "Misbelief",
+          "headword_normalised": "Misbelief",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſcreance.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            381
+          ]
+        },
+        {
+          "raw_entry": "Misbelieving. Meſcreant.",
+          "headword_as_printed": "Misbelieving",
+          "headword_normalised": "Misbelieving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſcreant.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            390
+          ]
+        },
+        {
+          "raw_entry": "To miſcal. Improperer.",
+          "headword_as_printed": "miſcal",
+          "headword_normalised": "miscal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Improperer.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            398
+          ]
+        },
+        {
+          "raw_entry": "To miſcarry. Faillir, perir.",
+          "headword_as_printed": "miſcarry",
+          "headword_normalised": "miscarry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Faillir, perir.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Miſcarried. Peri.",
+          "headword_as_printed": "Miſcarried",
+          "headword_normalised": "Miscarried",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peri.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            415
+          ]
+        },
+        {
+          "raw_entry": "A miſchance. Malaventure, meſadventure, malencontre, meſadvenuë, malheur, meſchance, accident.",
+          "headword_as_printed": "miſchance",
+          "headword_normalised": "mischance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malaventure, meſadventure, malencontre, meſadvenuë, malheur, meſchance, accident.",
+          "cross_references": [],
+          "y_span": [
+            411,
+            441
+          ]
+        },
+        {
+          "raw_entry": "A miſcheefe, or miſchiefe. Meſchef, mal, ma-lefice, mal, meſchance.",
+          "headword_as_printed": "miſcheefe, or miſchiefe",
+          "headword_normalised": "mischeefe, or mischiefe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſchef, mal, ma-lefice, mal, meſchance.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Delighting in miſchief. Maling.",
+          "headword_as_printed": "miſchief",
+          "headword_normalised": "mischief",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "miſcheefe, or miſchiefe",
+          "target_gloss": "Maling.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            470
+          ]
+        },
+        {
+          "raw_entry": "To miſchieve. Malheurer, offendre.",
+          "headword_as_printed": "miſchieve",
+          "headword_normalised": "mischieve",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malheurer, offendre.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Miſchieves. Maulx. (Plurier de [Miſ-chiefe.)",
+          "headword_as_printed": "Miſchieves",
+          "headword_normalised": "Mischieves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maulx. (Plurier de [Miſ-chiefe.)",
+          "cross_references": [
+            "Miſchiefe"
+          ],
+          "y_span": [
+            475,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Miſchievous. Malfaiſant, malicieux, mau-vais, meſchant, nuiſant, nuiſible, nuiſif, per-nicieux.",
+          "headword_as_printed": "Miſchievous",
+          "headword_normalised": "Mischievous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malfaiſant, malicieux, mau-vais, meſchant, nuiſant, nuiſible, nuiſif, per-nicieux.",
+          "cross_references": [],
+          "y_span": [
+            493,
+            520
+          ]
+        },
+        {
+          "raw_entry": "A miſchievous charme or witchery. Male-fice.",
+          "headword_as_printed": "miſchievous",
+          "headword_normalised": "mischievous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Miſchievous",
+          "target_gloss": "Male-fice.",
+          "cross_references": [],
+          "y_span": [
+            517,
+            538
+          ]
+        },
+        {
+          "raw_entry": "Miſchievouſly. Malement, malicieuſement, malignement, meſchamment, mauvaiſement, pernicieuſement.",
+          "headword_as_printed": "Miſchievouſly",
+          "headword_normalised": "Mischievously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malement, malicieuſement, malignement, meſchamment, mauvaiſement, pernicieuſement.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Miſchievouſneſſe. Malice, mauvaiſtié.",
+          "headword_as_printed": "Miſchievouſneſſe",
+          "headword_normalised": "Mischievousnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malice, mauvaiſtié.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            576
+          ]
+        },
+        {
+          "raw_entry": "To miſconſtrue. Meſconſtruire, deſtordre, malinterpreter.",
+          "headword_as_printed": "miſconſtrue",
+          "headword_normalised": "misconstrue",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſconſtruire, deſtordre, malinterpreter.",
+          "cross_references": [],
+          "y_span": [
+            571,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Miſconſtrued. Mal-interpreté.",
+          "headword_as_printed": "Miſconſtrued",
+          "headword_normalised": "Misconstrued",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mal-interpreté.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            602
+          ]
+        },
+        {
+          "raw_entry": "To miſcounſel. Meſconſeiller.",
+          "headword_as_printed": "miſcounſel",
+          "headword_normalised": "miscounsel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſconſeiller.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            610
+          ]
+        },
+        {
+          "raw_entry": "To miſcount. Meſconter.",
+          "headword_as_printed": "miſcount",
+          "headword_normalised": "miscount",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſconter.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            620
+          ]
+        },
+        {
+          "raw_entry": "Miſcounted. Meſconté.",
+          "headword_as_printed": "Miſcounted",
+          "headword_normalised": "Miscounted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſconté.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Miſcreancie. Meſcreance. Voyez Misbe-lief.",
+          "headword_as_printed": "Miſcreancie",
+          "headword_normalised": "Miscreancie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſcreance. Voyez Misbe-lief.",
+          "cross_references": [
+            "Misbelief"
+          ],
+          "y_span": [
+            635,
+            644
+          ]
+        },
+        {
+          "raw_entry": "A miſcreante. Meſcreant, meſcroyant, infi-dele, maran.",
+          "headword_as_printed": "miſcreante",
+          "headword_normalised": "miscreante",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſcreant, meſcroyant, infi-dele, maran.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            665
+          ]
+        },
+        {
+          "raw_entry": "To play the miſcreant. Meſcroire.",
+          "headword_as_printed": "miſcreant",
+          "headword_normalised": "miscreant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "miſcreante",
+          "target_gloss": "Meſcroire.",
+          "cross_references": [],
+          "y_span": [
+            661,
+            672
+          ]
+        },
+        {
+          "raw_entry": "A miſdeed. Mesfaict, malefice, malfaict, meffaict, forfaict, forfait, forfaicture.",
+          "headword_as_printed": "miſdeed",
+          "headword_normalised": "misdeed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mesfaict, malefice, malfaict, meffaict, forfaict, forfait, forfaicture.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Miſdemeanour. Malverſation.",
+          "headword_as_printed": "Miſdemeanour",
+          "headword_normalised": "Misdemeanour",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malverſation.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            699
+          ]
+        },
+        {
+          "raw_entry": "To miſ-doe. Meſfaire, meffaire, mal-faire, forfaire.",
+          "headword_as_printed": "miſ-doe",
+          "headword_normalised": "mis-doe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſfaire, meffaire, mal-faire, forfaire.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            717
+          ]
+        },
+        {
+          "raw_entry": "A miſdoer. Malfaiſeur, mesfaiſeur.",
+          "headword_as_printed": "miſdoer",
+          "headword_normalised": "misdoer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malfaiſeur, mesfaiſeur.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            727
+          ]
+        },
+        {
+          "raw_entry": "A miſdoing. Forfaict.",
+          "headword_as_printed": "miſdoing",
+          "headword_normalised": "misdoing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Forfaict.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Miſdone. Mesfaict, forfaict, meffaict.",
+          "headword_as_printed": "Miſdone",
+          "headword_normalised": "Misdone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mesfaict, forfaict, meffaict.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            744
+          ]
+        },
+        {
+          "raw_entry": "To miſdoubt. Douter, ſoupçonner.",
+          "headword_as_printed": "miſdoubt",
+          "headword_normalised": "misdoubt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Douter, ſoupçonner.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Miſdoubted. Douté, ſoupçonné.",
+          "headword_as_printed": "Miſdoubted",
+          "headword_normalised": "Misdoubted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Douté, ſoupçonné.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            763
+          ]
+        },
+        {
+          "raw_entry": "A (greedy) miſer. Avare, miſerable, ava-ritieux, malheureux, taquin, caguemaille, caqueduc.",
+          "headword_as_printed": "miſer",
+          "headword_normalised": "miser",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Avare, miſerable, ava-ritieux, malheureux, taquin, caguemaille, caqueduc.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            787
+          ]
+        },
+        {
+          "raw_entry": "Miſerable. Miſerable, calamiteux, mal-heureux, haireux, malotru, marmiteux, ſordide, recuict.",
+          "headword_as_printed": "Miſerable",
+          "headword_normalised": "Miserable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miſerable, calamiteux, mal-heureux, haireux, malotru, marmiteux, ſordide, recuict.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            814
+          ]
+        },
+        {
+          "raw_entry": "Miſerableneſſe. Avarice; malheureté.",
+          "headword_as_printed": "Miſerableneſſe",
+          "headword_normalised": "Miserablenesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Avarice; malheureté.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Miſerably. Miſerablement, calamiteuſe-ment, malheureuſement, ſordidement.",
+          "headword_as_printed": "Miſerably",
+          "headword_normalised": "Miserably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miſerablement, calamiteuſe-ment, malheureuſement, ſordidement.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            843
+          ]
+        },
+        {
+          "raw_entry": "The diſeaſe miſerere mei (avoiding of the excrements at the mouth.) Reply, Miſerere mei. Quand le patient rend ſes excremens par la bouche.",
+          "headword_as_printed": "miſerere mei",
+          "headword_normalised": "miserere mei",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reply, Miſerere mei. Quand le patient rend ſes excremens par la bouche.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            880
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n721/mode/1up",
+    "width": 6281,
+    "height": 10384,
+    "deskew_deg": -0.21,
+    "frame": {
+      "x_left": 724,
+      "x_div1": 2392,
+      "x_div2": 4048,
+      "x_right": 5732,
+      "y_frame_top": 860,
+      "y_header_bot": 1112,
+      "y_frame_bot": 9180
+    },
+    "vision_col_lines": [
+      86,
+      85,
+      87
+    ]
+  }
+}

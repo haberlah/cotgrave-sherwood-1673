@@ -1,0 +1,2050 @@
+{
+  "leaf_num": 312,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "GER",
+    "GIB",
+    "GIN"
+  ],
+  "signature": "P p",
+  "catchword": "Gin-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "GER",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Geraffe : as Giraffe.",
+          "headword_as_printed": "Geraffe",
+          "headword_normalised": "Geraffe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Giraffe.",
+          "cross_references": [
+            "Giraffe"
+          ],
+          "y_span": [
+            124,
+            135
+          ]
+        },
+        {
+          "raw_entry": "Geratien. A kind of blackiſh ſtone.",
+          "headword_as_printed": "Geratien",
+          "headword_normalised": "Geratien",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of blackiſh ſtone.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Gerbe de blé. A ſheaf of corn.",
+          "headword_as_printed": "Gerbe de blé",
+          "headword_normalised": "Gerbe de blé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſheaf of corn.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Faire gerbe de foarre à Dieu. To mock, ſcorn, abuſe, delude, defraud God of his right; or, (in matters of Religion, and conſcience, where bounty is required) to play the micher; In the Jews law it was held a great impiety in any man to give the Levites chaff, or ſtraw, inſtead of corn; thence came the Proverb, wherein many, abuſively, uſe Barbe, inſtead of Gerbe.",
+          "headword_as_printed": "Faire gerbe de foarre à Dieu",
+          "headword_normalised": "Faire gerbe de foarre à Dieu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gerbe de blé",
+          "target_gloss": "To mock, ſcorn, abuſe, delude, defraud God of his right; or, (in matters of Religion, and conſcience, where bounty is required) to play the micher; In the Jews law it was held a great impiety in any man to give the Levites chaff, or ſtraw, inſtead of corn; thence came the Proverb, wherein many, abuſively, uſe Barbe, inſtead of Gerbe.",
+          "cross_references": [
+            "Barbe",
+            "Gerbe"
+          ],
+          "y_span": [
+            147,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Gerbé : m. ée : f. Bound up (as corn) into ſheaves; alſo, ranged, ranked, or placed in order, one upon another.",
+          "headword_as_printed": "Gerbé",
+          "headword_normalised": "Gerbé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bound up (as corn) into ſheaves; alſo, ranged, ranked, or placed in order, one upon another.",
+          "cross_references": [],
+          "y_span": [
+            218,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Gerbée : f. A ſhock, half-thrave, or heap of ſheaves; alſo, a bundle of ſtraw.",
+          "headword_as_printed": "Gerbée",
+          "headword_normalised": "Gerbée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhock, half-thrave, or heap of ſheaves; alſo, a bundle of ſtraw.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Gerber des javelles. To bind corn of ſwath into ſheaves; to ſheave up corn.",
+          "headword_as_printed": "Gerber des javelles",
+          "headword_normalised": "Gerber des javelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gerbée",
+          "target_gloss": "To bind corn of ſwath into ſheaves; to ſheave up corn.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Gerber des tonneaux. To range, or ſet wine veſſels one upon another.",
+          "headword_as_printed": "Gerber des tonneaux",
+          "headword_normalised": "Gerber des tonneaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gerbée",
+          "target_gloss": "To range, or ſet wine veſſels one upon another.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Gerbier : m. A ſtack, or half-thrave, of corn; alſo, a great Garner to keep ſalt in.",
+          "headword_as_printed": "Gerbier",
+          "headword_normalised": "Gerbier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtack, or half-thrave, of corn; alſo, a great Garner to keep ſalt in.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Gerbiere : f. A rick, or ſtack, of corn.",
+          "headword_as_printed": "Gerbiere",
+          "headword_normalised": "Gerbiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rick, or ſtack, of corn.",
+          "cross_references": [],
+          "y_span": [
+            312,
+            325
+          ]
+        },
+        {
+          "raw_entry": "Gercé : m. ée : f. Chapped, riven, cleft, chawned, with cold.",
+          "headword_as_printed": "Gercé",
+          "headword_normalised": "Gercé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chapped, riven, cleft, chawned, with cold.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            343
+          ]
+        },
+        {
+          "raw_entry": "† Gercer. To cleave, rive, cut in many places, and by ſmall clefts; to chink, chap, chawn (as the North wind does) the face, hands, &c.",
+          "headword_as_printed": "Gercer",
+          "headword_normalised": "Gercer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cleave, rive, cut in many places, and by ſmall clefts; to chink, chap, chawn (as the North wind does) the face, hands, &c.",
+          "cross_references": [],
+          "y_span": [
+            339,
+            369
+          ]
+        },
+        {
+          "raw_entry": "† Gerceure: as Jarſure; Or Gerſure.",
+          "headword_as_printed": "Gerceure",
+          "headword_normalised": "Gerceure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Jarſure; Or Gerſure.",
+          "cross_references": [
+            "Jarſure",
+            "Gerſure"
+          ],
+          "y_span": [
+            373,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Gere : f. The Hebrew halfpenny, ſomewhat more than our penny, 40 of them going to the ounce.",
+          "headword_as_printed": "Gere",
+          "headword_normalised": "Gere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Hebrew halfpenny, ſomewhat more than our penny, 40 of them going to the ounce.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Geré : m. ée : f. Done, wrought, executed, managed, handled; alſo, carried, brought, or born.",
+          "headword_as_printed": "Geré",
+          "headword_normalised": "Geré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Done, wrought, executed, managed, handled; alſo, carried, brought, or born.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Gerer. To do, make, work, exerciſe, execute, manage, handle; alſo, to carry, or bear.",
+          "headword_as_printed": "Gerer",
+          "headword_normalised": "Gerer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To do, make, work, exerciſe, execute, manage, handle; alſo, to carry, or bear.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Gerfault : m. A Gerfaulcon; the greateſt of Hawks; called alſo, Faulcon gerfaut.",
+          "headword_as_printed": "Gerfault",
+          "headword_normalised": "Gerfault",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Gerfaulcon; the greateſt of Hawks; called alſo, Faulcon gerfaut.",
+          "cross_references": [
+            "Faulcon gerfaut"
+          ],
+          "y_span": [
+            451,
+            471
+          ]
+        },
+        {
+          "raw_entry": "Germain. (A proper name for a man) German.",
+          "headword_as_printed": "Germain",
+          "headword_normalised": "Germain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A proper name for a man) German.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            486
+          ]
+        },
+        {
+          "raw_entry": "Germain : m. ine : f. Germain; come of the ſame ſtock, bred of the ſame kind; neer of kin, of all-one race.",
+          "headword_as_printed": "Germain",
+          "headword_normalised": "Germain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Germain; come of the ſame ſtock, bred of the ſame kind; neer of kin, of all-one race.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Germaine. The name of an Apple; that yields very clear, and pleaſant Cyder.",
+          "headword_as_printed": "Germaine",
+          "headword_normalised": "Germaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of an Apple; that yields very clear, and pleaſant Cyder.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Germandrée : f. Germander, Engliſh treacle (an herb.)",
+          "headword_as_printed": "Germandrée",
+          "headword_normalised": "Germandrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Germander, Engliſh treacle (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            529,
+            549
+          ]
+        },
+        {
+          "raw_entry": "Germandrée aquatique, ou d'eau. Water Germander, Scordion, Garlick Germander.",
+          "headword_as_printed": "Germandrée aquatique, ou d'eau",
+          "headword_normalised": "Germandrée aquatique, ou d'eau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Germandrée",
+          "target_gloss": "Water Germander, Scordion, Garlick Germander.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            567
+          ]
+        },
+        {
+          "raw_entry": "Germandrée baſtarde. Baſtard, or wild Germander.",
+          "headword_as_printed": "Germandrée baſtarde",
+          "headword_normalised": "Germandrée bastarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Germandrée",
+          "target_gloss": "Baſtard, or wild Germander.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Gerde des arbres, herbes, &c. m. A young ſhute, ſprout, bud, ſprig, or twig of trees, &c.",
+          "headword_as_printed": "Gerde des arbres, herbes, &c.",
+          "headword_normalised": "Gerde des arbres, herbes, &c.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A young ſhute, ſprout, bud, ſprig, or twig of trees, &c.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Germe des aulx, oignons, &c. The middle ſtaulks, which are between the blades, and roots of Garlick, Onions, &c.",
+          "headword_as_printed": "Germe des aulx, oignons, &c.",
+          "headword_normalised": "Germe des aulx, oignons, &c.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The middle ſtaulks, which are between the blades, and roots of Garlick, Onions, &c.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Germe d'un œuf. The ſperm of an egg; the little ſtring which is on either ſide of the yolk of a raw, or a rear, egg.",
+          "headword_as_printed": "Germe d'un œuf",
+          "headword_normalised": "Germe d'un œuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Germe",
+          "target_gloss": "The ſperm of an egg; the little ſtring which is on either ſide of the yolk of a raw, or a rear, egg.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Fauls Germe. A Mooncalf; an hard ſwelling, or ſhapeleſs piece of fleſh in the womb, which makes women believe they are with child when they are not.",
+          "headword_as_printed": "Fauls Germe",
+          "headword_normalised": "Fauls Germe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Germe",
+          "target_gloss": "A Mooncalf; an hard ſwelling, or ſhapeleſs piece of fleſh in the womb, which makes women believe they are with child when they are not.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Germe. A faſhion of open boat, or bark, without hatches, uſed in the Levant Seas for the tranſportation of merchandiſe, and paſſengers.",
+          "headword_as_printed": "Germe",
+          "headword_normalised": "Germe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A faſhion of open boat, or bark, without hatches, uſed in the Levant Seas for the tranſportation of merchandiſe, and paſſengers.",
+          "cross_references": [],
+          "y_span": [
+            684,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Germé : m. ée : f. Budded, burgeonned, ſprouted, ſprung out, put forth.",
+          "headword_as_printed": "Germé",
+          "headword_normalised": "Germé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Budded, burgeonned, ſprouted, ſprung out, put forth.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Germement : m. A ſprouting, budding, burgeonning, putting forth, ſhutting out, of trees, &c.",
+          "headword_as_printed": "Germement",
+          "headword_normalised": "Germement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſprouting, budding, burgeonning, putting forth, ſhutting out, of trees, &c.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Germer. To ſprout, bud, burgeon, ſpring, put forth, ſhute out, young ſprigs, buds, tenderels, &c.",
+          "headword_as_printed": "Germer",
+          "headword_normalised": "Germer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſprout, bud, burgeon, ſpring, put forth, ſhute out, young ſprigs, buds, tenderels, &c.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Germeux : m. euſe : f. Sprouting, budding, burgeonning; alſo, full of young ſprigs, or buds; alſo, full of ſeed.",
+          "headword_as_printed": "Germeux",
+          "headword_normalised": "Germeux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sprouting, budding, burgeonning; alſo, full of young ſprigs, or buds; alſo, full of ſeed.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Germination : f. A ſprouting, &c. as Germinement.",
+          "headword_as_printed": "Germination",
+          "headword_normalised": "Germination",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſprouting, &c. as Germinement.",
+          "cross_references": [
+            "Germinement"
+          ],
+          "y_span": [
+            813,
+            832
+          ]
+        },
+        {
+          "raw_entry": "Geron. Look Giron.",
+          "headword_as_printed": "Geron",
+          "headword_normalised": "Geron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Giron.",
+          "cross_references": [
+            "Giron"
+          ],
+          "y_span": [
+            830,
+            840
+          ]
+        },
+        {
+          "raw_entry": "Gerre : f. The ſmall, or white Cackerel fiſh; or, as Picarel.",
+          "headword_as_printed": "Gerre",
+          "headword_normalised": "Gerre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſmall, or white Cackerel fiſh; or, as Picarel.",
+          "cross_references": [
+            "Picarel"
+          ],
+          "y_span": [
+            838,
+            857
+          ]
+        },
+        {
+          "raw_entry": "Gerſe : f. An wood-louſe; or Ladicow.",
+          "headword_as_printed": "Gerſe",
+          "headword_normalised": "Gerse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An wood-louſe; or Ladicow.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            868
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "GIB",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Gerſé : m. ée : f. Look Gercé.",
+          "headword_as_printed": "Gerſé",
+          "headword_normalised": "Gersé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Gercé.",
+          "cross_references": [
+            "Gercé"
+          ],
+          "y_span": [
+            121,
+            132
+          ]
+        },
+        {
+          "raw_entry": "† Gerſure : f. A cleft, rift, chink, chap, chawn; alſo, the neb of a pin.",
+          "headword_as_printed": "Gerſure",
+          "headword_normalised": "Gersure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cleft, rift, chink, chap, chawn; alſo, the neb of a pin.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Geſante. Une geſ. A woman that lieth in.",
+          "headword_as_printed": "Geſante",
+          "headword_normalised": "Gesante",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Une geſ. A woman that lieth in.",
+          "cross_references": [],
+          "y_span": [
+            146,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Geſier : as Jeſier. The guiſern of a bird.",
+          "headword_as_printed": "Geſier",
+          "headword_normalised": "Gesier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Jeſier. The guiſern of a bird.",
+          "cross_references": [
+            "Jeſier"
+          ],
+          "y_span": [
+            156,
+            166
+          ]
+        },
+        {
+          "raw_entry": "Geſine : f. A lying in child-bed; a lying in.",
+          "headword_as_printed": "Geſine",
+          "headword_normalised": "Gesine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lying in child-bed; a lying in.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Bras à la poictrine, jambe en geſine; Prov. Keep a ſore arm to thy boſome, a ſore leg in thy bed.",
+          "headword_as_printed": "Bras à la poictrine, jambe en geſine",
+          "headword_normalised": "Bras à la poictrine, jambe en gesine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Geſine",
+          "target_gloss": "Keep a ſore arm to thy boſome, a ſore leg in thy bed.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            208
+          ]
+        },
+        {
+          "raw_entry": "Geſir. To lie, to lie down, along, or long by it; to lie in child-bed, or in the ſtraw, as a woman; alſo, to conſiſt, or reſt in; alſo, to remain, or abide.",
+          "headword_as_printed": "Geſir",
+          "headword_normalised": "Gesir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To lie, to lie down, along, or long by it; to lie in child-bed, or in the ſtraw, as a woman; alſo, to conſiſt, or reſt in; alſo, to remain, or abide.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Geſir aupres. To lie near unto, to bound, abut, or border upon.",
+          "headword_as_printed": "Geſir aupres",
+          "headword_normalised": "Gesir aupres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Geſir",
+          "target_gloss": "To lie near unto, to bound, abut, or border upon.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Nous ſçavons ou giſt le lievre. Seek Lievre.",
+          "headword_as_printed": "Nous ſçavons ou giſt le lievre",
+          "headword_normalised": "Nous sçavons ou gist le lievre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Geſir",
+          "target_gloss": "Seek Lievre.",
+          "cross_references": [
+            "Lievre"
+          ],
+          "y_span": [
+            259,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Ma vie euſt giſt en cela. My life had lien therein, or depended thereon.",
+          "headword_as_printed": "Ma vie euſt giſt en cela",
+          "headword_normalised": "Ma vie eust gist en cela",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Geſir",
+          "target_gloss": "My life had lien therein, or depended thereon.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Tant gratte la cheure que mal giſt; Prov. One often ſpeeds the worſe for being too curious, or deſirous of ſpeeding well. Look Chevre.",
+          "headword_as_printed": "Tant gratte la cheure que mal giſt",
+          "headword_normalised": "Tant gratte la cheure que mal gist",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Geſir",
+          "target_gloss": "One often ſpeeds the worſe for being too curious, or deſirous of ſpeeding well. Look Chevre.",
+          "cross_references": [
+            "Chevre"
+          ],
+          "y_span": [
+            293,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Tout ce que giſt en peril n'eſt pas perdu; Prov. All is not loſt that is in danger.",
+          "headword_as_printed": "Tout ce que giſt en peril n'eſt pas perdu",
+          "headword_normalised": "Tout ce que gist en peril n'est pas perdu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Geſir",
+          "target_gloss": "All is not loſt that is in danger.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Geſne : as Gehenne. Racking, torture.",
+          "headword_as_printed": "Geſne",
+          "headword_normalised": "Gesne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Gehenne. Racking, torture.",
+          "cross_references": [
+            "Gehenne"
+          ],
+          "y_span": [
+            344,
+            356
+          ]
+        },
+        {
+          "raw_entry": "Geſſe : f. A common ſink, or ſewer; a gutter for the avoiding of ordure. ¶ Bretton.",
+          "headword_as_printed": "Geſſe",
+          "headword_normalised": "Gesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A common ſink, or ſewer; a gutter for the avoiding of ordure. ¶ Bretton.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            374
+          ]
+        },
+        {
+          "raw_entry": "Geſſes. A kind of peaſe; as Geiſſes.",
+          "headword_as_printed": "Geſſes",
+          "headword_normalised": "Gesses",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of peaſe; as Geiſſes.",
+          "cross_references": [
+            "Geiſſes"
+          ],
+          "y_span": [
+            371,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Geſtation : f. A bearing, or carrying.",
+          "headword_as_printed": "Geſtation",
+          "headword_normalised": "Gestation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bearing, or carrying.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Geſte : m. Geſture, faſhion, behaviour, carriage, demeanor; alſo, a making of ſigns, or countenances; a motion, or ſtirring of any part of the body.",
+          "headword_as_printed": "Geſte",
+          "headword_normalised": "Geste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geſture, faſhion, behaviour, carriage, demeanor; alſo, a making of ſigns, or countenances; a motion, or ſtirring of any part of the body.",
+          "cross_references": [],
+          "y_span": [
+            389,
+            425
+          ]
+        },
+        {
+          "raw_entry": "† Geſtion : f. An action; or, an acting, doing, exploiting.",
+          "headword_as_printed": "Geſtion",
+          "headword_normalised": "Gestion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An action; or, an acting, doing, exploiting.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            443
+          ]
+        },
+        {
+          "raw_entry": "† Geſver : as Gueſver.",
+          "headword_as_printed": "Geſver",
+          "headword_normalised": "Gesver",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Gueſver.",
+          "cross_references": [
+            "Gueſver"
+          ],
+          "y_span": [
+            441,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Get : m. A caſting, or throwing out; alſo, a ſet of counters; alſo, (the black hard earth, or mineral, called) Jet.",
+          "headword_as_printed": "Get",
+          "headword_normalised": "Get",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A caſting, or throwing out; alſo, a ſet of counters; alſo, (the black hard earth, or mineral, called) Jet.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Getiſſe. Terre getiſſe. Such as is thrown out of a houſe, &c.",
+          "headword_as_printed": "Getiſſe",
+          "headword_normalised": "Getisse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Terre getiſſe. Such as is thrown out of a houſe, &c.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            496
+          ]
+        },
+        {
+          "raw_entry": "Gets. Look Gects.",
+          "headword_as_printed": "Gets",
+          "headword_normalised": "Gets",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Gects.",
+          "cross_references": [
+            "Gects"
+          ],
+          "y_span": [
+            493,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Gettéen : m. enne : f. Of Jet; black as Jet.",
+          "headword_as_printed": "Gettéen",
+          "headword_normalised": "Gettéen",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. enne : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of Jet; black as Jet.",
+          "cross_references": [],
+          "y_span": [
+            502,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Getter : as Jecter. To caſt, &c.",
+          "headword_as_printed": "Getter",
+          "headword_normalised": "Getter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Jecter. To caſt, &c.",
+          "cross_references": [
+            "Jecter"
+          ],
+          "y_span": [
+            519,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Gettonner. To bud, ſprout, or ſhute out.",
+          "headword_as_printed": "Gettonner",
+          "headword_normalised": "Gettonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bud, ſprout, or ſhute out.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            540
+          ]
+        },
+        {
+          "raw_entry": "Gettons : m. Counters.",
+          "headword_as_printed": "Gettons",
+          "headword_normalised": "Gettons",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Counters.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            547
+          ]
+        },
+        {
+          "raw_entry": "Gettons des arbres. Buds. Look Jectons.",
+          "headword_as_printed": "Gettons des arbres",
+          "headword_normalised": "Gettons des arbres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gettons",
+          "target_gloss": "Buds. Look Jectons.",
+          "cross_references": [
+            "Jectons"
+          ],
+          "y_span": [
+            545,
+            555
+          ]
+        },
+        {
+          "raw_entry": "Geve : f. A cage, coop, or open basket, to keep chickins, &c. in.",
+          "headword_as_printed": "Geve",
+          "headword_normalised": "Geve",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cage, coop, or open basket, to keep chickins, &c. in.",
+          "cross_references": [],
+          "y_span": [
+            554,
+            574
+          ]
+        },
+        {
+          "raw_entry": "† Geural : m. A Certificate, Paſſeport, or ſafe conduct for a traveller.",
+          "headword_as_printed": "Geural",
+          "headword_normalised": "Geural",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Certificate, Paſſeport, or ſafe conduct for a traveller.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            591
+          ]
+        },
+        {
+          "raw_entry": "Geure : as Giure.",
+          "headword_as_printed": "Geure",
+          "headword_normalised": "Geure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Giure.",
+          "cross_references": [
+            "Giure"
+          ],
+          "y_span": [
+            588,
+            598
+          ]
+        },
+        {
+          "raw_entry": "Ghirlande. A Garland.",
+          "headword_as_printed": "Ghirlande",
+          "headword_normalised": "Ghirlande",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Garland.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Giaret : m. A ſmall bright-coloured ſea-fiſh, not much unlike to, but that it is ſomewhat leſs (and yet bigger ſcaled) than, the Cackarel. ¶ Marſeillois.",
+          "headword_as_printed": "Giaret",
+          "headword_normalised": "Giaret",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſmall bright-coloured ſea-fiſh, not much unlike to, but that it is ſomewhat leſs (and yet bigger ſcaled) than, the Cackarel. ¶ Marſeillois.",
+          "cross_references": [],
+          "y_span": [
+            605,
+            642
+          ]
+        },
+        {
+          "raw_entry": "Gibbar. A kind of ſlender, and long-noſed Whale, that hath a hulch-back, and a pipe on his forehead, out of which he ſpouts water with great violence.",
+          "headword_as_printed": "Gibbar",
+          "headword_normalised": "Gibbar",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of ſlender, and long-noſed Whale, that hath a hulch-back, and a pipe on his forehead, out of which he ſpouts water with great violence.",
+          "cross_references": [],
+          "y_span": [
+            639,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Gibbaſſe : f. A pouch, or budget; alſo, a great bunch; or hulch-like ſwelling.",
+          "headword_as_printed": "Gibbaſſe",
+          "headword_normalised": "Gibbasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pouch, or budget; alſo, a great bunch; or hulch-like ſwelling.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Gibbe : f. A bunch, or ſwelling; a hulch; any thing that ſtands poking out.",
+          "headword_as_printed": "Gibbe",
+          "headword_normalised": "Gibbe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bunch, or ſwelling; a hulch; any thing that ſtands poking out.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Gibbecir : m. A pouch-maker.",
+          "headword_as_printed": "Gibbecir",
+          "headword_normalised": "Gibbecir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pouch-maker.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            720
+          ]
+        },
+        {
+          "raw_entry": "Gibbeciere : f. A pouch, bag, poake, budget.",
+          "headword_as_printed": "Gibbeciere",
+          "headword_normalised": "Gibbeciere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pouch, bag, poake, budget.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            738
+          ]
+        },
+        {
+          "raw_entry": "Gibbet : m. A gibbet, gallow-tree, pair of gallows; (In France, all Gentlemen that have Haute Juſtice, have alſo (or may have) gibbets (for the executing of malefactors) within their territories, though (ordinarily) with ſome difference in making, or faſhion, according to their difference in eſtate, or dignity; for the gibbet of the (ſimple) high Juſticier hath but two pillers; the Lord Chattelains, three; the Barons, four; the Earls ſix; and the Dukes, eight; And yet theſe differences are more preciſe than general; for all cuſtoms agree not in them.)",
+          "headword_as_printed": "Gibbet",
+          "headword_normalised": "Gibbet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A gibbet, gallow-tree, pair of gallows; (In France, all Gentlemen that have Haute Juſtice, have alſo (or may have) gibbets (for the executing of malefactors) within their territories, though (ordinarily) with ſome difference in making, or faſhion, according to their difference in eſtate, or dignity; for the gibbet of the (ſimple) high Juſticier hath but two pillers; the Lord Chattelains, three; the Barons, four; the Earls ſix; and the Dukes, eight; And yet theſe differences are more preciſe than general; for all cuſtoms agree not in them.)",
+          "cross_references": [],
+          "y_span": [
+            736,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Que gibbet veut dire cecy ? What a miſchief mean you by this ?",
+          "headword_as_printed": "Que gibbet veut dire cecy ?",
+          "headword_normalised": "Que gibbet veut dire cecy ?",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbet",
+          "target_gloss": "What a miſchief mean you by this ?",
+          "cross_references": [],
+          "y_span": [
+            839,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Il eſt plus malheureux que le bois dont on",
+          "headword_as_printed": "Il eſt plus malheureux que le bois dont on",
+          "headword_normalised": "Il est plus malheureux que le bois dont on",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbet",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            856,
+            866
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "GIN",
+      "printed_line_count": 84,
+      "leading_continuation_text": "fait le gibbet. He is a moſt unfortunate man.",
+      "entries": [
+        {
+          "raw_entry": "Au gibbet le repentir vient trop tard; Prov. Too late he repents that repents at the gallows.",
+          "headword_as_printed": "Au gibbet le repentir vient trop tard",
+          "headword_normalised": "Au gibbet le repentir vient trop tard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbet",
+          "target_gloss": "Prov. Too late he repents that repents at the gallows.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Les beaux hommes au gibbet; Prov. Fair men come often to fowl ends; the properer the men, the worſe their luck.",
+          "headword_as_printed": "Les beaux hommes au gibbet",
+          "headword_normalised": "Les beaux hommes au gibbet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbet",
+          "target_gloss": "Prov. Fair men come often to fowl ends; the properer the men, the worſe their luck.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            191
+          ]
+        },
+        {
+          "raw_entry": "Gibbeux : m. euſe : f. Hulch, bunched, much ſwelling, imboſſed.",
+          "headword_as_printed": "Gibbeux",
+          "headword_normalised": "Gibbeux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hulch, bunched, much ſwelling, imboſſed.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Gibbeyer : as Gibboyer.",
+          "headword_as_printed": "Gibbeyer",
+          "headword_normalised": "Gibbeyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Gibboyer.",
+          "cross_references": [
+            "Gibboyer"
+          ],
+          "y_span": [
+            207,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Gibbier : m. Game (of any kind that's hunted, or hawked at ; but moſt properly, the later) fowl ; whence ;",
+          "headword_as_printed": "Gibbier",
+          "headword_normalised": "Gibbier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Game (of any kind that's hunted, or hawked at ; but moſt properly, the later) fowl ; whence ;",
+          "cross_references": [],
+          "y_span": [
+            216,
+            243
+          ]
+        },
+        {
+          "raw_entry": "Gaule de gibbier. An hawking-powl.",
+          "headword_as_printed": "Gaule de gibbier",
+          "headword_normalised": "Gaule de gibbier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbier",
+          "target_gloss": "An hawking-powl.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Cecy n'eſt pas de voſtre gibbier. This is not your trade, not your profeſſion ; this is no ſubject for you to ſpeak, no courſe for you to deal in ; you are here out of your proper element.",
+          "headword_as_printed": "Cecy n'eſt pas de voſtre gibbier",
+          "headword_normalised": "Cecy n'est pas de vostre gibbier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbier",
+          "target_gloss": "This is not your trade, not your profeſſion ; this is no ſubject for you to ſpeak, no courſe for you to deal in ; you are here out of your proper element.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Chacun à ſon gibbier. Every one to that he is fit for, to that he hath skill in.",
+          "headword_as_printed": "Chacun à ſon gibbier",
+          "headword_normalised": "Chacun à son gibbier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbier",
+          "target_gloss": "Every one to that he is fit for, to that he hath skill in.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            306
+          ]
+        },
+        {
+          "raw_entry": "Eſtre en beau gibbier. To be fair, and fat ; to like exceeding well.",
+          "headword_as_printed": "Eſtre en beau gibbier",
+          "headword_normalised": "Estre en beau gibbier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gibbier",
+          "target_gloss": "To be fair, and fat ; to like exceeding well.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Gibboſité : f. The being hulch-backt ; ſwelling, bunchineſſe.",
+          "headword_as_printed": "Gibboſité",
+          "headword_normalised": "Gibbosité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The being hulch-backt ; ſwelling, bunchineſſe.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Gibboyer. To hawk ; hunt, fowl, or ſhoot at fowl.",
+          "headword_as_printed": "Gibboyer",
+          "headword_normalised": "Gibboyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To hawk ; hunt, fowl, or ſhoot at fowl.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            355
+          ]
+        },
+        {
+          "raw_entry": "Gibboyeur : m. A Fowler, or Gunner ; one that ordinarily ſhoots at fowl.",
+          "headword_as_printed": "Gibboyeur",
+          "headword_normalised": "Gibboyeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Fowler, or Gunner ; one that ordinarily ſhoots at fowl.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Gibet : as Gibbet.",
+          "headword_as_printed": "Gibet",
+          "headword_normalised": "Gibet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Gibbet.",
+          "cross_references": [
+            "Gibbet"
+          ],
+          "y_span": [
+            371,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Gibets. Little packets of grapes wrapt up in fig-leaves, whereby they are preſerved freſh two years together.",
+          "headword_as_printed": "Gibets",
+          "headword_normalised": "Gibets",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Little packets of grapes wrapt up in fig-leaves, whereby they are preſerved freſh two years together.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Gibier. Look Gibbier.",
+          "headword_as_printed": "Gibier",
+          "headword_normalised": "Gibier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Gibbier.",
+          "cross_references": [
+            "Gibbier"
+          ],
+          "y_span": [
+            406,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Giblet : m. A gimlet, or piercer.",
+          "headword_as_printed": "Giblet",
+          "headword_normalised": "Giblet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A gimlet, or piercer.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            427
+          ]
+        },
+        {
+          "raw_entry": "† Gibolée : f. A ſwift, great, and ſudden ſhower, of rain.",
+          "headword_as_printed": "Gibolée",
+          "headword_normalised": "Gibolée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſwift, great, and ſudden ſhower, of rain.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Giboulée : as Gibolée.",
+          "headword_as_printed": "Giboulée",
+          "headword_normalised": "Giboulée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Gibolée.",
+          "cross_references": [
+            "Gibolée"
+          ],
+          "y_span": [
+            440,
+            452
+          ]
+        },
+        {
+          "raw_entry": "Gierogliphique : com. Gierogliphical ; of, or belonging to, Gierogliphicks.",
+          "headword_as_printed": "Gierogliphique",
+          "headword_normalised": "Gierogliphique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gierogliphical ; of, or belonging to, Gierogliphicks.",
+          "cross_references": [],
+          "y_span": [
+            450,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Giez : as Geicts. An hawks geſts.",
+          "headword_as_printed": "Giez",
+          "headword_normalised": "Giez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Geicts. An hawks geſts.",
+          "cross_references": [
+            "Geicts"
+          ],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "† Gifflard : m. arde : f. Chuffie, full-cheekt ; ſwollen, or puft up, in the face, and throat.",
+          "headword_as_printed": "Gifflard",
+          "headword_normalised": "Gifflard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. arde : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chuffie, full-cheekt ; ſwollen, or puft up, in the face, and throat.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            497
+          ]
+        },
+        {
+          "raw_entry": "† Giffle : f. A cheek, or chap ; or (moſt properly) the bag on either ſide of the chap, wherein meat is hidden, or held.",
+          "headword_as_printed": "Giffle",
+          "headword_normalised": "Giffle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cheek, or chap ; or (moſt properly) the bag on either ſide of the chap, wherein meat is hidden, or held.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Gigandal : m. ale : f. Huge, monſtrous, big, Giant-like.",
+          "headword_as_printed": "Gigandal",
+          "headword_normalised": "Gigandal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Huge, monſtrous, big, Giant-like.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Gigantal. The ſame.",
+          "headword_as_printed": "Gigantal",
+          "headword_normalised": "Gigantal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Gigantin : m. ine : f. Huge, big-bodied, of an extraordinary ſtature, Giant-like.",
+          "headword_as_printed": "Gigantin",
+          "headword_normalised": "Gigantin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Huge, big-bodied, of an extraordinary ſtature, Giant-like.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Gigantomachie : f. The wars of the Giants againſt the gods.",
+          "headword_as_printed": "Gigantomachie",
+          "headword_normalised": "Gigantomachie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The wars of the Giants againſt the gods.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Gigot (de mouton) A leg (of mutton) cut large with the whole bone at it, and ſo roaſted ; ſome alſo, call ſo a loin from which the chine is taken.",
+          "headword_as_printed": "Gigot (de mouton)",
+          "headword_normalised": "Gigot (de mouton)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A leg (of mutton) cut large with the whole bone at it, and ſo roaſted ; ſome alſo, call ſo a loin from which the chine is taken.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Gigoteau : m. An knuckle ; or, the bony end of the leg.",
+          "headword_as_printed": "Gigoteau",
+          "headword_normalised": "Gigoteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An knuckle ; or, the bony end of the leg.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            636
+          ]
+        },
+        {
+          "raw_entry": "Gaigner les gigoteaux. To betake him to his legs, or ſhew his heels, to ran away.",
+          "headword_as_printed": "Gaigner les gigoteaux",
+          "headword_normalised": "Gaigner les gigoteaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gigoteau",
+          "target_gloss": "To betake him to his legs, or ſhew his heels, to ran away.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Gigotte. Chauſſes à la gigotte. Look Chauſſes.",
+          "headword_as_printed": "Gigotte",
+          "headword_normalised": "Gigotte",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chauſſes à la gigotte. Look Chauſſes.",
+          "cross_references": [
+            "Chauſſes"
+          ],
+          "y_span": [
+            650,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Gile : as Gille.",
+          "headword_as_printed": "Gile",
+          "headword_normalised": "Gile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Gille.",
+          "cross_references": [
+            "Gille"
+          ],
+          "y_span": [
+            667,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Gille. Faire gille. To flie, give the flip ; run away ; and hence will ſome in choler ſay ; Avant gille ; Out, be packing, be gone.",
+          "headword_as_printed": "Gille",
+          "headword_normalised": "Gille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Faire gille. To flie, give the flip ; run away ; and hence will ſome in choler ſay ; Avant gille ; Out, be packing, be gone.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            706
+          ]
+        },
+        {
+          "raw_entry": "Gilles. (A proper name) Giles.",
+          "headword_as_printed": "Gilles",
+          "headword_normalised": "Gilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A proper name) Giles.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Mal de S. Gilles. A kind of Canger, or Fiſtula.",
+          "headword_as_printed": "Mal de S. Gilles",
+          "headword_normalised": "Mal de S. Gilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilles",
+          "target_gloss": "A kind of Canger, or Fiſtula.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Pomme de S. Gilles. A certain green ſweet apple.",
+          "headword_as_printed": "Pomme de S. Gilles",
+          "headword_normalised": "Pomme de S. Gilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilles",
+          "target_gloss": "A certain green ſweet apple.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Vis S. Gilles. A faſhion of winding ſtairs ; vaulted under the ſteps.",
+          "headword_as_printed": "Vis S. Gilles",
+          "headword_normalised": "Vis S. Gilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilles",
+          "target_gloss": "A faſhion of winding ſtairs ; vaulted under the ſteps.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Faire gilles : as Faire gille.",
+          "headword_as_printed": "Faire gilles",
+          "headword_normalised": "Faire gilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilles",
+          "target_gloss": "as Faire gille.",
+          "cross_references": [
+            "Faire gille"
+          ],
+          "y_span": [
+            762,
+            772
+          ]
+        },
+        {
+          "raw_entry": "Gimbelet : m. A gimlet, or piercer.",
+          "headword_as_printed": "Gimbelet",
+          "headword_normalised": "Gimbelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A gimlet, or piercer.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            783
+          ]
+        },
+        {
+          "raw_entry": "† Gimbreter. To play the wanton, to do laſciviouſly, to leacher it.",
+          "headword_as_printed": "Gimbreter",
+          "headword_normalised": "Gimbreter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the wanton, to do laſciviouſly, to leacher it.",
+          "cross_references": [],
+          "y_span": [
+            779,
+            800
+          ]
+        },
+        {
+          "raw_entry": "† Gimbreteux : m. euſe : f. Leacherous, wanton, laſcivious.",
+          "headword_as_printed": "Gimbreteux",
+          "headword_normalised": "Gimbreteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Leacherous, wanton, laſcivious.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Gimpier : m. A maker of Crepines for hoods.",
+          "headword_as_printed": "Gimpier",
+          "headword_normalised": "Gimpier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maker of Crepines for hoods.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            832
+          ]
+        },
+        {
+          "raw_entry": "† Gindre. See Geindre.",
+          "headword_as_printed": "Gindre",
+          "headword_normalised": "Gindre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Geindre.",
+          "cross_references": [
+            "Geindre"
+          ],
+          "y_span": [
+            830,
+            842
+          ]
+        },
+        {
+          "raw_entry": "Gingembre : m. Ginger.",
+          "headword_as_printed": "Gingembre",
+          "headword_normalised": "Gingembre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ginger.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Gingembre blanc. White Ginger.",
+          "headword_as_printed": "Gingembre blanc",
+          "headword_normalised": "Gingembre blanc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gingembre",
+          "target_gloss": "White Ginger.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            860
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Il eſt plus malheureux que le bois dont on",
+      "headword_normalised": "Il est plus malheureux que le bois dont on",
+      "merged_raw_entry": "Il eſt plus malheureux que le bois dont on fait le gibbet. He is a moſt unfortunate man.",
+      "merged_target_gloss": " fait le gibbet. He is a moſt unfortunate man."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n312/mode/1up",
+    "width": 6185,
+    "height": 10384,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 364,
+      "x_div1": 2016,
+      "x_div2": 3676,
+      "x_right": 5328,
+      "y_frame_top": 952,
+      "y_header_bot": 1208,
+      "y_frame_bot": 9096
+    },
+    "vision_col_lines": [
+      83,
+      86,
+      85
+    ]
+  }
+}

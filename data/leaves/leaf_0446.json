@@ -1,0 +1,2220 @@
+{
+  "leaf_num": 446,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PED",
+    "PEI",
+    "PEL"
+  ],
+  "signature": null,
+  "catchword": "Peli",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PED",
+      "printed_line_count": 80,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Peché : m. A ſin, crime, fault, offence, treſpaſs, tranſgreſſion; alſo, a part of earth, or ſtone, &c.",
+          "headword_as_printed": "Peché",
+          "headword_normalised": "Peché",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſin, crime, fault, offence, treſpaſs, tranſgreſſion; alſo, a part of earth, or ſtone, &c.",
+          "cross_references": [],
+          "y_span": [
+            105,
+            128
+          ]
+        },
+        {
+          "raw_entry": "Contre peché, eſt vertu medecine ; Prov. Vertue's a ſalve againſt ſin.",
+          "headword_as_printed": "Contre peché, eſt vertu medecine",
+          "headword_normalised": "Contre peché, est vertu medecine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "Vertue's a ſalve againſt ſin.",
+          "cross_references": [],
+          "y_span": [
+            126,
+            153
+          ]
+        },
+        {
+          "raw_entry": "De grand peché grand pardon ; &, De petit peché petit pardon ; Prov. As is the fault, ſo muſt the pardon be.",
+          "headword_as_printed": "De grand peché grand pardon ; &, De petit peché petit pardon",
+          "headword_normalised": "De grand peché grand pardon ; &, De petit peché petit pardon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "As is the fault, ſo muſt the pardon be.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Vieux peché fait nouvelle honte ; Prov. Look Honte.",
+          "headword_as_printed": "Vieux peché fait nouvelle honte",
+          "headword_normalised": "Vieux peché fait nouvelle honte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "Look Honte.",
+          "cross_references": [
+            "Honte"
+          ],
+          "y_span": [
+            176,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Charité oingt, & peché poind ; Prov. Love covers, hate increaſes, errors ; or, love is the ſouls balm, ſin her bane.",
+          "headword_as_printed": "Charité oingt, & peché poind",
+          "headword_normalised": "Charité oingt, & peché poind",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "Love covers, hate increaſes, errors ; or, love is the ſouls balm, ſin her bane.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            216
+          ]
+        },
+        {
+          "raw_entry": "En coffre ouvert le juſte peché ; Prov. An open coffer, the thief excuſes.",
+          "headword_as_printed": "En coffre ouvert le juſte peché",
+          "headword_normalised": "En coffre ouvert le juste peché",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "An open coffer, the thief excuſes.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Ou richeſſe eſt, peché eſt, Prov. Where wealth is offences are.",
+          "headword_as_printed": "Ou richeſſe eſt, peché eſt",
+          "headword_normalised": "Ou richesse est, peché est",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "Where wealth is offences are.",
+          "cross_references": [],
+          "y_span": [
+            238,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Quand tous pechéz ſont vieux, avarice eſt encore ieune ; Prov. When all ſins elſe be old, avarice is young.",
+          "headword_as_printed": "Quand tous pechéz ſont vieux, avarice eſt encore ieune",
+          "headword_normalised": "Quand tous pechéz sont vieux, avarice est encore ieune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peché",
+          "target_gloss": "When all ſins elſe be old, avarice is young.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Pecher. To ſin, offend, treſpaſs, tranſgreſs, commit a fault, fail in duty, do amiſs.",
+          "headword_as_printed": "Pecher",
+          "headword_normalised": "Pecher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſin, offend, treſpaſs, tranſgreſs, commit a fault, fail in duty, do amiſs.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Il peche ſagement qui fait folie par conſeil ; Prov. He erres diſcreetly, that errs by advice.",
+          "headword_as_printed": "Il peche ſagement qui fait folie par conſeil",
+          "headword_normalised": "Il peche sagement qui fait folie par conseil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pecher",
+          "target_gloss": "He erres diſcreetly, that errs by advice.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Pechereſſe : f. A female ſinner.",
+          "headword_as_printed": "Pechereſſe",
+          "headword_normalised": "Pecheresse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A female ſinner.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Pecheur : m. A ſinner, tranſgreſſor, offender, treſpaſſer.",
+          "headword_as_printed": "Pecheur",
+          "headword_normalised": "Pecheur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſinner, tranſgreſſor, offender, treſpaſſer.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            350
+          ]
+        },
+        {
+          "raw_entry": "`A grand pecheur eſclandre ; Prov. Shame is the lot of ſin.",
+          "headword_as_printed": "`A grand pecheur eſclandre",
+          "headword_normalised": "`A grand pecheur esclandre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pecheur",
+          "target_gloss": "Shame is the lot of ſin.",
+          "cross_references": [],
+          "y_span": [
+            345,
+            366
+          ]
+        },
+        {
+          "raw_entry": "Pecile. A pide, or skude colour of a horſe.",
+          "headword_as_printed": "Pecile",
+          "headword_normalised": "Pecile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pide, or skude colour of a horſe.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Pecore : f. A ſheep, and ſometimes (more generally) any ſimple, or ſottiſh beaſt, whence, Va va groſſe pecore. Away thou filthy dolt, &c.",
+          "headword_as_printed": "Pecore",
+          "headword_normalised": "Pecore",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſheep, and ſometimes (more generally) any ſimple, or ſottiſh beaſt, whence, Va va groſſe pecore. Away thou filthy dolt, &c.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Il luy faudroit fendre les pieds, & l'envoyer paiſtre comme une pecore. He is fitter to graze among cattel then to converſe among men.",
+          "headword_as_printed": "Il luy faudroit fendre les pieds, & l'envoyer paiſtre comme une pecore",
+          "headword_normalised": "Il luy faudroit fendre les pieds, & l'envoyer paistre comme une pecore",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pecore",
+          "target_gloss": "He is fitter to graze among cattel then to converſe among men.",
+          "cross_references": [],
+          "y_span": [
+            401,
+            438
+          ]
+        },
+        {
+          "raw_entry": "Pecoul : m. The tail, or arſe ; and (peculiarly) the ſtalk, ſteal, or tail of any fruit. ¶ Langued.",
+          "headword_as_printed": "Pecoul",
+          "headword_normalised": "Pecoul",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The tail, or arſe ; and (peculiarly) the ſtalk, ſteal, or tail of any fruit. ¶ Langued.",
+          "cross_references": [],
+          "y_span": [
+            436,
+            464
+          ]
+        },
+        {
+          "raw_entry": "Pect : m. (Sometimes uſed) inſtead of Pis ; the breaſt, or udder.",
+          "headword_as_printed": "Pect",
+          "headword_normalised": "Pect",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Sometimes uſed) inſtead of Pis ; the breaſt, or udder.",
+          "cross_references": [
+            "Pis"
+          ],
+          "y_span": [
+            488,
+            501
+          ]
+        },
+        {
+          "raw_entry": "Pectoncle : m. A Cockle, or ſmall Scallop.",
+          "headword_as_printed": "Pectoncle",
+          "headword_normalised": "Pectoncle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cockle, or ſmall Scallop.",
+          "cross_references": [],
+          "y_span": [
+            497,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Pectoral : m. A breaſt-plate ; petrel ; ſtomacher, or ſtomach-cloth.",
+          "headword_as_printed": "Pectoral",
+          "headword_normalised": "Pectoral",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A breaſt-plate ; petrel ; ſtomacher, or ſtomach-cloth.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            519
+          ]
+        },
+        {
+          "raw_entry": "Pectoral : m. ale : f. Pectoral ; of, or belonging to, the breaſt ; alſo, breaſt-curing, breaſt-comforting, breaſt-defending.",
+          "headword_as_printed": "Pectoral",
+          "headword_normalised": "Pectoral",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pectoral ; of, or belonging to, the breaſt ; alſo, breaſt-curing, breaſt-comforting, breaſt-defending.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Peculat : m. A robbing of the Princes, or publick treaſure ; a converting it unto his private uſe by thievery, uſury, &c.",
+          "headword_as_printed": "Peculat",
+          "headword_normalised": "Peculat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A robbing of the Princes, or publick treaſure ; a converting it unto his private uſe by thievery, uſury, &c.",
+          "cross_references": [],
+          "y_span": [
+            534,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Peculateur : m. One that robs the publick treaſure ; or converts it, by indirect means, unto his private uſe.",
+          "headword_as_printed": "Peculateur",
+          "headword_normalised": "Peculateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One that robs the publick treaſure ; or converts it, by indirect means, unto his private uſe.",
+          "cross_references": [],
+          "y_span": [
+            559,
+            589
+          ]
+        },
+        {
+          "raw_entry": "Peculativement. By robbing of the Princes, or publick treaſure.",
+          "headword_as_printed": "Peculativement",
+          "headword_normalised": "Peculativement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "By robbing of the Princes, or publick treaſure.",
+          "cross_references": [],
+          "y_span": [
+            588,
+            607
+          ]
+        },
+        {
+          "raw_entry": "Pecule : m. A ſtock, or ſubſtance gotten by private induſtry, or toil.",
+          "headword_as_printed": "Pecule",
+          "headword_normalised": "Pecule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtock, or ſubſtance gotten by private induſtry, or toil.",
+          "cross_references": [],
+          "y_span": [
+            605,
+            626
+          ]
+        },
+        {
+          "raw_entry": "Peculier : m. ere : f. Peculiar, private, proper, ones own.",
+          "headword_as_printed": "Peculier",
+          "headword_normalised": "Peculier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peculiar, private, proper, ones own.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            642
+          ]
+        },
+        {
+          "raw_entry": "Pecune : f. Coin, mony.",
+          "headword_as_printed": "Pecune",
+          "headword_normalised": "Pecune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coin, mony.",
+          "cross_references": [],
+          "y_span": [
+            639,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Pecuniaire : com. Pecuniary, of mony, in coin.",
+          "headword_as_printed": "Pecuniaire",
+          "headword_normalised": "Pecuniaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pecuniary, of mony, in coin.",
+          "cross_references": [],
+          "y_span": [
+            649,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Pecunieux : m. euſe : f. Well monied, full of mony.",
+          "headword_as_printed": "Pecunieux",
+          "headword_normalised": "Pecunieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Well monied, full of mony.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Pedagogie : f. An inſtructing, or teaching ; the Office of a Teacher ; alſo, Pedantiſm.",
+          "headword_as_printed": "Pedagogie",
+          "headword_normalised": "Pedagogie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An inſtructing, or teaching ; the Office of a Teacher ; alſo, Pedantiſm.",
+          "cross_references": [],
+          "y_span": [
+            684,
+            703
+          ]
+        },
+        {
+          "raw_entry": "Pedagogiſme : m. as Pedagogie.",
+          "headword_as_printed": "Pedagogiſme",
+          "headword_normalised": "Pedagogisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pedagogie.",
+          "cross_references": [
+            "Pedagogie"
+          ],
+          "y_span": [
+            701,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Pedagogue : m. A School-maſter, Inſtructor, Teacher, Tutor, Pedant.",
+          "headword_as_printed": "Pedagogue",
+          "headword_normalised": "Pedagogue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A School-maſter, Inſtructor, Teacher, Tutor, Pedant.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Pedales : f. (A horſes) kickings, winſings, yearkings, or flingings out with the heels.",
+          "headword_as_printed": "Pedales",
+          "headword_normalised": "Pedales",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A horſes) kickings, winſings, yearkings, or flingings out with the heels.",
+          "cross_references": [],
+          "y_span": [
+            729,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Pedanées. Iuges pedanées. Country Judges, Judges of Villages, inferiour Judges.",
+          "headword_as_printed": "Pedanées",
+          "headword_normalised": "Pedanées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Iuges pedanées. Country Judges, Judges of Villages, inferiour Judges.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Pedant : m. A Pedant, or ordinary School-maſter.",
+          "headword_as_printed": "Pedant",
+          "headword_normalised": "Pedant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pedant, or ordinary School-maſter.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Pedanteries : f. Pedantical humours, phraſe-affecting, inkhorn terms.",
+          "headword_as_printed": "Pedanteries",
+          "headword_normalised": "Pedanteries",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pedantical humours, phraſe-affecting, inkhorn terms.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            814
+          ]
+        },
+        {
+          "raw_entry": "Pedanteſque : com. Pedantical, inkhorn-izing, pedant-like.",
+          "headword_as_printed": "Pedanteſque",
+          "headword_normalised": "Pedantesque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pedantical, inkhorn-izing, pedant-like.",
+          "cross_references": [],
+          "y_span": [
+            810,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Pedantizer. To pedantize it, or play the Pedant ; to domineer over lads ; alſo, to inkhorn-ize it.",
+          "headword_as_printed": "Pedantizer",
+          "headword_normalised": "Pedantizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To pedantize it, or play the Pedant ; to domineer over lads ; alſo, to inkhorn-ize it.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            847
+          ]
+        },
+        {
+          "raw_entry": "Peder, for Petter ; To fart. ¶ Rab.",
+          "headword_as_printed": "Peder",
+          "headword_normalised": "Peder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "for Petter ; To fart. ¶ Rab.",
+          "cross_references": [
+            "Petter"
+          ],
+          "y_span": [
+            845,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Pederotte : f. An Opal.",
+          "headword_as_printed": "Pederotte",
+          "headword_normalised": "Pederotte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Opal.",
+          "cross_references": [],
+          "y_span": [
+            853,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Pediculaire : com. Lowſie.",
+          "headword_as_printed": "Pediculaire",
+          "headword_normalised": "Pediculaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lowſie.",
+          "cross_references": [],
+          "y_span": [
+            863,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PEI",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Pedicule : m. The ſtalk of a leaf, or of fruit.",
+          "headword_as_printed": "Pedicule",
+          "headword_normalised": "Pedicule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſtalk of a leaf, or of fruit.",
+          "cross_references": [],
+          "y_span": [
+            104,
+            116
+          ]
+        },
+        {
+          "raw_entry": "Pedieux. A certain muſcle, which iſſuing from the heel, and going along on the inſtup, ends in five little griſtles, couched each on the ſide of a toe.",
+          "headword_as_printed": "Pedieux",
+          "headword_normalised": "Pedieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain muſcle, which iſſuing from the heel, and going along on the inſtup, ends in five little griſtles, couched each on the ſide of a toe.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Pedion : m. The part of the inſtup that's next unto the toes, and contains five bones anſwerable unto them.",
+          "headword_as_printed": "Pedion",
+          "headword_normalised": "Pedion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The part of the inſtup that's next unto the toes, and contains five bones anſwerable unto them.",
+          "cross_references": [],
+          "y_span": [
+            148,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Pegade . f. A glaſsfull. ¶ Langued.",
+          "headword_as_printed": "Pegade",
+          "headword_normalised": "Pegade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A glaſsfull. ¶ Langued.",
+          "cross_references": [],
+          "y_span": [
+            174,
+            187
+          ]
+        },
+        {
+          "raw_entry": "Pegaſe : m. A Pegaſus, or flying horſe.",
+          "headword_as_printed": "Pegaſe",
+          "headword_normalised": "Pegase",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pegaſus, or flying horſe.",
+          "cross_references": [],
+          "y_span": [
+            184,
+            196
+          ]
+        },
+        {
+          "raw_entry": "Pege : f. Pitch.",
+          "headword_as_printed": "Pege",
+          "headword_normalised": "Pege",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pitch.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Pegé : m. ée : f. Pitched, bepitched.",
+          "headword_as_printed": "Pegé",
+          "headword_normalised": "Pegé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pitched, bepitched.",
+          "cross_references": [],
+          "y_span": [
+            202,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Pegmate : m. A ſtage, or frame whereon Pageants be ſet, or carried.",
+          "headword_as_printed": "Pegmate",
+          "headword_normalised": "Pegmate",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtage, or frame whereon Pageants be ſet, or carried.",
+          "cross_references": [],
+          "y_span": [
+            212,
+            230
+          ]
+        },
+        {
+          "raw_entry": "Pegouſe : f. A kind of Sole-fiſh, that hath eye-like ſpots on her back.",
+          "headword_as_printed": "Pegouſe",
+          "headword_normalised": "Pegouse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Sole-fiſh, that hath eye-like ſpots on her back.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            248
+          ]
+        },
+        {
+          "raw_entry": "† Pehoulle : f. Sea-cole, or ſtone-cole.",
+          "headword_as_printed": "Pehoulle",
+          "headword_normalised": "Pehoulle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sea-cole, or ſtone-cole.",
+          "cross_references": [],
+          "y_span": [
+            246,
+            257
+          ]
+        },
+        {
+          "raw_entry": "† Peignarre : m. A Comb-maker.",
+          "headword_as_printed": "Peignarre",
+          "headword_normalised": "Peignarre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Comb-maker.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            267
+          ]
+        },
+        {
+          "raw_entry": "Peigne : m. A comb ; alſo, as Metacarpe : alſo, as Parpaigne.",
+          "headword_as_printed": "Peigne",
+          "headword_normalised": "Peigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A comb ; alſo, as Metacarpe : alſo, as Parpaigne.",
+          "cross_references": [
+            "Metacarpe",
+            "Parpaigne"
+          ],
+          "y_span": [
+            263,
+            284
+          ]
+        },
+        {
+          "raw_entry": "Peigne d'Aleman. Four fingers and a thumb.",
+          "headword_as_printed": "Peigne d'Aleman",
+          "headword_normalised": "Peigne d'Aleman",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peigne",
+          "target_gloss": "Four fingers and a thumb.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Peigne de Venus. Ladies comb, wild Chervil, Shepherds-needle, mock-Chervil.",
+          "headword_as_printed": "Peigne de Venus",
+          "headword_normalised": "Peigne de Venus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peigne",
+          "target_gloss": "Ladies comb, wild Chervil, Shepherds-needle, mock-Chervil.",
+          "cross_references": [],
+          "y_span": [
+            290,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Faire un peigne. To flie, avoid, give the flip, ſlink away.",
+          "headword_as_printed": "Faire un peigne",
+          "headword_normalised": "Faire un peigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peigne",
+          "target_gloss": "To flie, avoid, give the flip, ſlink away.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Faire peigne vuide. The ſame.",
+          "headword_as_printed": "Faire peigne vuide",
+          "headword_normalised": "Faire peigne vuide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peigne",
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Tuer un mercier pour un peigne. To take a ſore revenge of a ſlight offence ; or, to inflict a great penalty on a ſmall offender.",
+          "headword_as_printed": "Tuer un mercier pour un peigne",
+          "headword_normalised": "Tuer un mercier pour un peigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peigne",
+          "target_gloss": "To take a ſore revenge of a ſlight offence ; or, to inflict a great penalty on a ſmall offender.",
+          "cross_references": [],
+          "y_span": [
+            334,
+            367
+          ]
+        },
+        {
+          "raw_entry": "Iamais teigneux n'aima le peigne ; Prov. Thoſe that are tainted love no reprehenſion.",
+          "headword_as_printed": "Iamais teigneux n'aima le peigne",
+          "headword_normalised": "Iamais teigneux n'aima le peigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peigne",
+          "target_gloss": "Thoſe that are tainted love no reprehenſion.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Peigné : m. ée : f. Combed.",
+          "headword_as_printed": "Peigné",
+          "headword_normalised": "Peigné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Combed.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            391
+          ]
+        },
+        {
+          "raw_entry": "Peigner. To comb.",
+          "headword_as_printed": "Peigner",
+          "headword_normalised": "Peigner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To comb.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Peignerre : m. A Comb-maker.",
+          "headword_as_printed": "Peignerre",
+          "headword_normalised": "Peignerre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Comb-maker.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            411
+          ]
+        },
+        {
+          "raw_entry": "Peigneur : m. A comber ; or as Peignier.",
+          "headword_as_printed": "Peigneur",
+          "headword_normalised": "Peigneur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A comber ; or as Peignier.",
+          "cross_references": [
+            "Peignier"
+          ],
+          "y_span": [
+            408,
+            419
+          ]
+        },
+        {
+          "raw_entry": "Peignier : m. A Comb-maker.",
+          "headword_as_printed": "Peignier",
+          "headword_normalised": "Peignier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Comb-maker.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Peignoir : m. A Comb-caſe.",
+          "headword_as_printed": "Peignoir",
+          "headword_normalised": "Peignoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Comb-caſe.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Peignouoir. The ſame.",
+          "headword_as_printed": "Peignouoir",
+          "headword_normalised": "Peignouoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Peinct : m. cte : f. Painted , pourtrayed, limned ; ſpotted, ſpeckled ; coloured, or ſet out in lively colours ; deſcribed, delineated.",
+          "headword_as_printed": "Peinct",
+          "headword_normalised": "Peinct",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. cte : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Painted , pourtrayed, limned ; ſpotted, ſpeckled ; coloured, or ſet out in lively colours ; deſcribed, delineated.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            473
+          ]
+        },
+        {
+          "raw_entry": "Peinctre : m. A Painter ; Pourtrayer, Limner, colourer.",
+          "headword_as_printed": "Peinctre",
+          "headword_normalised": "Peinctre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Painter ; Pourtrayer, Limner, colourer.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Peincture : f. A picture, counterfeit, piece of painting ; alſo, painting ; the art, or act of painting.",
+          "headword_as_printed": "Peincture",
+          "headword_normalised": "Peincture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A picture, counterfeit, piece of painting ; alſo, painting ; the art, or act of painting.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Sot en boſſe, & platte peincture. An abſolute fool, compleat aſs, excellent gull, hoidon in grain.",
+          "headword_as_printed": "Sot en boſſe, & platte peincture",
+          "headword_normalised": "Sot en bosse, & platte peincture",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peincture",
+          "target_gloss": "An abſolute fool, compleat aſs, excellent gull, hoidon in grain.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Le Marbre de ſoy n'a que faire de Peincture; Prov. Look Marbre.",
+          "headword_as_printed": "Le Marbre de ſoy n'a que faire de Peincture",
+          "headword_normalised": "Le Marbre de soy n'a que faire de Peincture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peincture",
+          "target_gloss": "Look Marbre.",
+          "cross_references": [
+            "Marbre"
+          ],
+          "y_span": [
+            531,
+            552
+          ]
+        },
+        {
+          "raw_entry": "† Peincturer. To picture, to paint.",
+          "headword_as_printed": "Peincturer",
+          "headword_normalised": "Peincturer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To picture, to paint.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Peindre. To paint, picture, pourtray ; counterfeit, colour, or ſet in colours ; to delineate, or deſcribe ; alſo, to write.",
+          "headword_as_printed": "Peindre",
+          "headword_normalised": "Peindre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To paint, picture, pourtray ; counterfeit, colour, or ſet in colours ; to delineate, or deſcribe ; alſo, to write.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            589
+          ]
+        },
+        {
+          "raw_entry": "Peindre à fraiz. Look Fraiz.",
+          "headword_as_printed": "Peindre à fraiz",
+          "headword_normalised": "Peindre à fraiz",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peindre",
+          "target_gloss": "Look Fraiz.",
+          "cross_references": [
+            "Fraiz"
+          ],
+          "y_span": [
+            585,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Peindre és nuées. To attempt impoſſibilities, or to loſe time.",
+          "headword_as_printed": "Peindre és nuées",
+          "headword_normalised": "Peindre és nuées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peindre",
+          "target_gloss": "To attempt impoſſibilities, or to loſe time.",
+          "cross_references": [],
+          "y_span": [
+            593,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Cela eſt pour nous achever de peindre. There wanteth but that to the filling up of our misfortunes meaſure ; that being once done, we are utterly undone.",
+          "headword_as_printed": "Cela eſt pour nous achever de peindre",
+          "headword_normalised": "Cela est pour nous achever de peindre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peindre",
+          "target_gloss": "There wanteth but that to the filling up of our misfortunes meaſure ; that being once done, we are utterly undone.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Peine : f. A pain, penalty, forfeiture, puniſhment ; alſo, pains, labour, toil, ſwink, travel ; endeavour ; alſo, pain, trouble, reſtleſneſs, affliction, anguiſh, vexation, cark, thought.",
+          "headword_as_printed": "Peine",
+          "headword_normalised": "Peine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pain, penalty, forfeiture, puniſhment ; alſo, pains, labour, toil, ſwink, travel ; endeavour ; alſo, pain, trouble, reſtleſneſs, affliction, anguiſh, vexation, cark, thought.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Peine de faux. Death. Look Faux.",
+          "headword_as_printed": "Peine de faux",
+          "headword_normalised": "Peine de faux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "Death. Look Faux.",
+          "cross_references": [
+            "Faux"
+          ],
+          "y_span": [
+            685,
+            694
+          ]
+        },
+        {
+          "raw_entry": "Peine de hart. Hanging.",
+          "headword_as_printed": "Peine de hart",
+          "headword_normalised": "Peine de hart",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "Hanging.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            704
+          ]
+        },
+        {
+          "raw_entry": "`A peine. Scant, ſcarcely, hardly, not without much ado.",
+          "headword_as_printed": "`A peine",
+          "headword_normalised": "À peine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "Scant, ſcarcely, hardly, not without much ado.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            721
+          ]
+        },
+        {
+          "raw_entry": "I'ay peine à le croire. I can hardly believe it.",
+          "headword_as_printed": "I'ay peine à le croire",
+          "headword_normalised": "I'ay peine à le croire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "I can hardly believe it.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            730
+          ]
+        },
+        {
+          "raw_entry": "C'eſt grand' peine d'aller à cheval, & une mort d'aller à pied ; Prov. A toil it is to ride, a death to go on foot.",
+          "headword_as_printed": "C'eſt grand' peine d'aller à cheval, & une mort d'aller à pied",
+          "headword_normalised": "C'est grand' peine d'aller à cheval, & une mort d'aller à pied",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "A toil it is to ride, a death to go on foot.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            748
+          ]
+        },
+        {
+          "raw_entry": "C'eſt grand' peine que d'eſtre vieux, mais il ne l'eſt pas qui veut; Prov. Though it be painful to be old, yet each one is not ſo that would.",
+          "headword_as_printed": "C'eſt grand' peine que d'eſtre vieux, mais il ne l'eſt pas qui veut",
+          "headword_normalised": "C'est grand' peine que d'estre vieux, mais il ne l'est pas qui veut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "Though it be painful to be old, yet each one is not ſo that would.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Nuls biens ſans peine ; Prov. No goods (or good thing) without grief.",
+          "headword_as_printed": "Nuls biens ſans peine",
+          "headword_normalised": "Nuls biens sans peine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "No goods (or good thing) without grief.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Nul pain ſans peine ; Prov. &, Rien ſans peine ; Prov. Nor bread , nor ought is gotten without pains.",
+          "headword_as_printed": "Nul pain ſans peine ; Prov. &, Rien ſans peine",
+          "headword_normalised": "Nul pain sans peine ; Prov. &, Rien sans peine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "Nor bread , nor ought is gotten without pains.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            829
+          ]
+        },
+        {
+          "raw_entry": "Qui d'autruy tromper ſe met en peine, ſouvent luy advient la peine ; Prov. He that doth labour others to beguile , pays oftentimes full dearly for his wile.",
+          "headword_as_printed": "Qui d'autruy tromper ſe met en peine, ſouvent luy advient la peine",
+          "headword_normalised": "Qui d'autruy tromper se met en peine, souvent luy advient la peine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peine",
+          "target_gloss": "He that doth labour others to beguile , pays oftentimes full dearly for his wile.",
+          "cross_references": [],
+          "y_span": [
+            826,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Peiner. Look Pener.",
+          "headword_as_printed": "Peiner",
+          "headword_normalised": "Peiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Pener.",
+          "cross_references": [
+            "Pener"
+          ],
+          "y_span": [
+            864,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "PEL",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Peintre, as Peinctre.",
+          "headword_as_printed": "Peintre",
+          "headword_normalised": "Peintre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Peinctre.",
+          "cross_references": [
+            "Peinctre"
+          ],
+          "y_span": [
+            112,
+            124
+          ]
+        },
+        {
+          "raw_entry": "Peinture : f. as Peincture.",
+          "headword_as_printed": "Peinture",
+          "headword_normalised": "Peinture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Peincture.",
+          "cross_references": [
+            "Peincture"
+          ],
+          "y_span": [
+            121,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Pejorer. To impair ; to make, or grow worſe.",
+          "headword_as_printed": "Pejorer",
+          "headword_normalised": "Pejorer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To impair ; to make, or grow worſe.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Peis, as Poiſon. A Fiſh. ¶Gſacon ; & Provençal ; whence,",
+          "headword_as_printed": "Peis",
+          "headword_normalised": "Peis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Poiſon. A Fiſh. ¶Gſacon ; & Provençal ; whence,",
+          "cross_references": [
+            "Poiſon"
+          ],
+          "y_span": [
+            139,
+            160
+          ]
+        },
+        {
+          "raw_entry": "Peis d'auriou. A Mackerel.",
+          "headword_as_printed": "Peis d'auriou",
+          "headword_normalised": "Peis d'auriou",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "A Mackerel.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Peis carpa. The Sea Carp. See Carpe.",
+          "headword_as_printed": "Peis carpa",
+          "headword_normalised": "Peis carpa",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "The Sea Carp. See Carpe.",
+          "cross_references": [
+            "Carpe"
+          ],
+          "y_span": [
+            165,
+            179
+          ]
+        },
+        {
+          "raw_entry": "Peis eſcome. The Sea Pike, or Spit-fiſh.",
+          "headword_as_printed": "Peis eſcome",
+          "headword_normalised": "Peis escome",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "The Sea Pike, or Spit-fiſh.",
+          "cross_references": [],
+          "y_span": [
+            174,
+            188
+          ]
+        },
+        {
+          "raw_entry": "Peis eſpaſe. The Sea Fox, or Sea Dog-fiſh.",
+          "headword_as_printed": "Peis eſpaſe",
+          "headword_normalised": "Peis espase",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "The Sea Fox, or Sea Dog-fiſh.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Peis de meſnage, as Belenne.",
+          "headword_as_printed": "Peis de meſnage",
+          "headword_normalised": "Peis de mesnage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "as Belenne.",
+          "cross_references": [
+            "Belenne"
+          ],
+          "y_span": [
+            192,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Peis mular. The huge fiſh called a whirlepool.",
+          "headword_as_printed": "Peis mular",
+          "headword_normalised": "Peis mular",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "The huge fiſh called a whirlepool.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Peis rey. The Kings fiſh ; or, as Maigre.",
+          "headword_as_printed": "Peis rey",
+          "headword_normalised": "Peis rey",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peis",
+          "target_gloss": "The Kings fiſh ; or, as Maigre.",
+          "cross_references": [
+            "Maigre"
+          ],
+          "y_span": [
+            210,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Peis : m. The breaſt, &c. as Pis.",
+          "headword_as_printed": "Peis",
+          "headword_normalised": "Peis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The breaſt, &c. as Pis.",
+          "cross_references": [
+            "Pis"
+          ],
+          "y_span": [
+            219,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Pel : m. as Peau ; alſo lome, dawbing, or plaiſter for the walls of a houſe.",
+          "headword_as_printed": "Pel",
+          "headword_normalised": "Pel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Peau ; alſo lome, dawbing, or plaiſter for the walls of a houſe.",
+          "cross_references": [
+            "Peau"
+          ],
+          "y_span": [
+            228,
+            249
+          ]
+        },
+        {
+          "raw_entry": "Pelade : f. The falling of the hair.",
+          "headword_as_printed": "Pelade",
+          "headword_normalised": "Pelade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The falling of the hair.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Pelage : m. Hairineſs ; hair ; alſo, the colour of the hair.",
+          "headword_as_printed": "Pelage",
+          "headword_normalised": "Pelage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hairineſs ; hair ; alſo, the colour of the hair.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Pelain : m. A Tanners lime pit.",
+          "headword_as_printed": "Pelain",
+          "headword_normalised": "Pelain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Tanners lime pit.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Pelamide, as Palamide.",
+          "headword_as_printed": "Pelamide",
+          "headword_normalised": "Pelamide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Palamide.",
+          "cross_references": [
+            "Palamide"
+          ],
+          "y_span": [
+            281,
+            294
+          ]
+        },
+        {
+          "raw_entry": "Pelard : m. A round, and pilled, or barked ſtick.",
+          "headword_as_printed": "Pelard",
+          "headword_normalised": "Pelard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A round, and pilled, or barked ſtick.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Pelaſſe : f. The pilling of the skin ; alſo, the paring of an apple, &c. alſo, the rind or bark of a tree.",
+          "headword_as_printed": "Pelaſſe",
+          "headword_normalised": "Pelasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pilling of the skin ; alſo, the paring of an apple, &c. alſo, the rind or bark of a tree.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Pelaudé : m. ée : f. Thwacked, ſwindged, canvaſſed, curried ; uſed roughly, intreated rudely.",
+          "headword_as_printed": "Pelaudé",
+          "headword_normalised": "Pelaudé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thwacked, ſwindged, canvaſſed, curried ; uſed roughly, intreated rudely.",
+          "cross_references": [],
+          "y_span": [
+            334,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Pelauder. To thwack, ſwindge, belabour, canvaſs, cudgel, curry ſoundly ; to uſe roughly, intreat hardly, handle rudely.",
+          "headword_as_printed": "Pelauder",
+          "headword_normalised": "Pelauder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To thwack, ſwindge, belabour, canvaſs, cudgel, curry ſoundly ; to uſe roughly, intreat hardly, handle rudely.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Pelauderie : f. A thwacking, a ſwindging, a canvaſſing, or cudgelling ; rude handling, hard dealing with, rough intreaty of ; alſo, filthy matter, beaſtly, or ugly ſtuff.",
+          "headword_as_printed": "Pelauderie",
+          "headword_normalised": "Pelauderie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thwacking, a ſwindging, a canvaſſing, or cudgelling ; rude handling, hard dealing with, rough intreaty of ; alſo, filthy matter, beaſtly, or ugly ſtuff.",
+          "cross_references": [],
+          "y_span": [
+            389,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Peldure. The name of a certain hard-skinn'd fig.",
+          "headword_as_printed": "Peldure",
+          "headword_normalised": "Peldure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a certain hard-skinn'd fig.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Pele : m. The boult of a lock.",
+          "headword_as_printed": "Pele",
+          "headword_normalised": "Pele",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The boult of a lock.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            455
+          ]
+        },
+        {
+          "raw_entry": "Pelé : m. ée : f. Pild, hairleſs, bauld ; alſo, pilled, flayed ; barked.",
+          "headword_as_printed": "Pelé",
+          "headword_normalised": "Pelé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pild, hairleſs, bauld ; alſo, pilled, flayed ; barked.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Pelegrin, as Pelerin.",
+          "headword_as_printed": "Pelegrin",
+          "headword_normalised": "Pelegrin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pelerin.",
+          "cross_references": [
+            "Pelerin"
+          ],
+          "y_span": [
+            472,
+            481
+          ]
+        },
+        {
+          "raw_entry": "Pelement : m. A pilling ; a pulling off the hair ; a paring, or barking of.",
+          "headword_as_printed": "Pelement",
+          "headword_normalised": "Pelement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pilling ; a pulling off the hair ; a paring, or barking of.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            499
+          ]
+        },
+        {
+          "raw_entry": "Peler. To bald, or pull the hair off ; alſo, to pill, pare, bark, unrind, unskin.",
+          "headword_as_printed": "Peler",
+          "headword_normalised": "Peler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bald, or pull the hair off ; alſo, to pill, pare, bark, unrind, unskin.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            518
+          ]
+        },
+        {
+          "raw_entry": "Il en pelera la prune. He will ſmart, or be plagued for it ; he is like to have the worſt of it.",
+          "headword_as_printed": "Il en pelera la prune",
+          "headword_normalised": "Il en pelera la prune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peler",
+          "target_gloss": "He will ſmart, or be plagued for it ; he is like to have the worſt of it.",
+          "cross_references": [],
+          "y_span": [
+            515,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Aller, & venir font le chemin peler ; Prov. Much travelling makes bad way.",
+          "headword_as_printed": "Aller, & venir font le chemin peler",
+          "headword_normalised": "Aller, & venir font le chemin peler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peler",
+          "target_gloss": "Prov. Much travelling makes bad way.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            553
+          ]
+        },
+        {
+          "raw_entry": "Nul ne pele ſon fromage qui n'y ait honte, ou dommage ; Prov. No man pares his cheeſe without ſhame, or loſs.",
+          "headword_as_printed": "Nul ne pele ſon fromage qui n'y ait honte, ou dommage",
+          "headword_normalised": "Nul ne pele son fromage qui n'y ait honte, ou dommage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peler",
+          "target_gloss": "Prov. No man pares his cheeſe without ſhame, or loſs.",
+          "cross_references": [],
+          "y_span": [
+            551,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Pelerin : m. A Pilgrim, Palmer, wanderer, wayfaring-man ; a traveller in a ſtrange Countrey ; alſo, a fantaſtical, giddy, hair-brain'd, or odd-humoured fellow ; alſo, a kind of long-winged, ſmall-trained, and great-headed Faulcon ; and (more generally) the Faulcon termed a Paſſenger.",
+          "headword_as_printed": "Pelerin",
+          "headword_normalised": "Pelerin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pilgrim, Palmer, wanderer, wayfaring-man ; a traveller in a ſtrange Countrey ; alſo, a fantaſtical, giddy, hair-brain'd, or odd-humoured fellow ; alſo, a kind of long-winged, ſmall-trained, and great-headed Faulcon ; and (more generally) the Faulcon termed a Paſſenger.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Dieu ſçait qui eſt bon pelerin ; Prov. God knows who's a good Pilgrim ; the hearts of Pilgrim, are beſt known to God.",
+          "headword_as_printed": "Dieu ſçait qui eſt bon pelerin",
+          "headword_normalised": "Dieu sçait qui est bon pelerin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pelerin",
+          "target_gloss": "Prov. God knows who's a good Pilgrim ; the hearts of Pilgrim, are beſt known to God.",
+          "cross_references": [],
+          "y_span": [
+            639,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Le rouge ſoir, & blanc matin, font resjouir le pelerin ; Prov. The evening red and morning gray, are hopeful ſigns of a fair day.",
+          "headword_as_printed": "Le rouge ſoir, & blanc matin, font resjouir le pelerin",
+          "headword_normalised": "Le rouge soir, & blanc matin, font resjouir le pelerin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pelerin",
+          "target_gloss": "Prov. The evening red and morning gray, are hopeful ſigns of a fair day.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Pelerin : m. ine : f. Peregrine, foreign, ſtrange, wayfaring, wandering.",
+          "headword_as_printed": "Pelerin",
+          "headword_normalised": "Pelerin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peregrine, foreign, ſtrange, wayfaring, wandering.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            714
+          ]
+        },
+        {
+          "raw_entry": "Faulcon pelerin. A Paſſenger ; or, as before in Pelerin.",
+          "headword_as_printed": "Faulcon pelerin",
+          "headword_normalised": "Faulcon pelerin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pelerin",
+          "target_gloss": "A Paſſenger ; or, as before in Pelerin.",
+          "cross_references": [
+            "Pelerin"
+          ],
+          "y_span": [
+            710,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Pelerinage : m. A Peregrination, or Pilgrimage.",
+          "headword_as_printed": "Pelerinage",
+          "headword_normalised": "Pelerinage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Peregrination, or Pilgrimage.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Pelerinant : m. ante : f. Peregrinating, wandering, or going on Pilgrimage.",
+          "headword_as_printed": "Pelerinant",
+          "headword_normalised": "Pelerinant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peregrinating, wandering, or going on Pilgrimage.",
+          "cross_references": [],
+          "y_span": [
+            745,
+            767
+          ]
+        },
+        {
+          "raw_entry": "Pelerine : f. A Pilgrimeſs ; a woman that goes on Pilgrimage.",
+          "headword_as_printed": "Pelerine",
+          "headword_normalised": "Pelerine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pilgrimeſs ; a woman that goes on Pilgrimage.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            785
+          ]
+        },
+        {
+          "raw_entry": "Pelerine de Venus. A punk, a whore.",
+          "headword_as_printed": "Pelerine de Venus",
+          "headword_normalised": "Pelerine de Venus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pelerine",
+          "target_gloss": "A punk, a whore.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Pelet : m. A little hair.",
+          "headword_as_printed": "Pelet",
+          "headword_normalised": "Pelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little hair.",
+          "cross_references": [],
+          "y_span": [
+            791,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Ie ne l'en eſtime un pelet moins. I think not a jot the worſe of him for it.",
+          "headword_as_printed": "Ie ne l'en eſtime un pelet moins",
+          "headword_normalised": "Ie ne l'en estime un pelet moins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pelet",
+          "target_gloss": "I think not a jot the worſe of him for it.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Pelican : m. The bird called a Pellican ; alſo, a Snap, or Dog ; the tool wherewith Barbers pull out teeth.",
+          "headword_as_printed": "Pelican",
+          "headword_normalised": "Pelican",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bird called a Pellican ; alſo, a Snap, or Dog ; the tool wherewith Barbers pull out teeth.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            847
+          ]
+        },
+        {
+          "raw_entry": "Pelication : f. A depilatory, or pitchy plaiſter ſerving to pull off hair.",
+          "headword_as_printed": "Pelication",
+          "headword_normalised": "Pelication",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A depilatory, or pitchy plaiſter ſerving to pull off hair.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Pelice : f. A skin of fur.",
+          "headword_as_printed": "Pelice",
+          "headword_normalised": "Pelice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A skin of fur.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n446/mode/1up",
+    "width": 6194,
+    "height": 10336,
+    "deskew_deg": -0.12,
+    "frame": {
+      "x_left": 324,
+      "x_div1": 1988,
+      "x_div2": 3660,
+      "x_right": 5328,
+      "y_frame_top": 780,
+      "y_header_bot": 1040,
+      "y_frame_bot": 9124
+    },
+    "vision_col_lines": [
+      80,
+      85,
+      86
+    ]
+  }
+}

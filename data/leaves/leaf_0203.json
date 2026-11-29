@@ -1,0 +1,1880 @@
+{
+  "leaf_num": 203,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "DIA",
+    "DIA",
+    "DIA"
+  ],
+  "signature": null,
+  "catchword": "and",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "DIA",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Devouer. To vow, devote, or deſtine unto; appoint, ordain, or provide for.",
+          "headword_as_printed": "Devouer",
+          "headword_normalised": "Devouer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vow, devote, or deſtine unto; appoint, ordain, or provide for.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Devouté: m. ée: f. Unvaulted, unarched, unbent, as a bow, &c.",
+          "headword_as_printed": "Devouté",
+          "headword_normalised": "Devouté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Unvaulted, unarched, unbent, as a bow, &c.",
+          "cross_references": [],
+          "y_span": [
+            143,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Devouter. To unvault, or unbend, as a bow in ſhooting it off.",
+          "headword_as_printed": "Devouter",
+          "headword_normalised": "Devouter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To unvault, or unbend, as a bow in ſhooting it off.",
+          "cross_references": [],
+          "y_span": [
+            160,
+            180
+          ]
+        },
+        {
+          "raw_entry": "Deuſdet: as Maſſe d'armes.",
+          "headword_as_printed": "Deuſdet",
+          "headword_normalised": "Deusdet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maſſe d'armes.",
+          "cross_references": [
+            "Maſſe d'armes"
+          ],
+          "y_span": [
+            177,
+            188
+          ]
+        },
+        {
+          "raw_entry": "Deuvet: as Duvet. Soft down.",
+          "headword_as_printed": "Deuvet",
+          "headword_normalised": "Deuvet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Duvet. Soft down.",
+          "cross_references": [
+            "Duvet"
+          ],
+          "y_span": [
+            186,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Deux. Two.",
+          "headword_as_printed": "Deux",
+          "headword_normalised": "Deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Two.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Les deux; ou tous deux. Both, or each of them.",
+          "headword_as_printed": "Les deux; ou tous deux",
+          "headword_normalised": "Les deux; ou tous deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Both, or each of them.",
+          "cross_references": [],
+          "y_span": [
+            204,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Deux à deux. By two and two, from two to two, by couples, every two.",
+          "headword_as_printed": "Deux à deux",
+          "headword_normalised": "Deux à deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "By two and two, from two to two, by couples, every two.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            243
+          ]
+        },
+        {
+          "raw_entry": "Deux fois. Twice.",
+          "headword_as_printed": "Deux fois",
+          "headword_normalised": "Deux fois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Twice.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Deux pour un. A Snipe-knave; ſo called, becauſe two of them are worth but one Snipe.",
+          "headword_as_printed": "Deux pour un",
+          "headword_normalised": "Deux pour un",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "A Snipe-knave; ſo called, becauſe two of them are worth but one Snipe.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            268
+          ]
+        },
+        {
+          "raw_entry": "Entre deux. Doubtful, indifferent, in ſuſpence, one knows not whether; alſo, in the mid-way, or between both; alſo, ready, in mind, or about to do a thing; alſo, at his own choice, as he liſts himſelf.",
+          "headword_as_printed": "Entre deux",
+          "headword_normalised": "Entre deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Doubtful, indifferent, in ſuſpence, one knows not whether; alſo, in the mid-way, or between both; alſo, ready, in mind, or about to do a thing; alſo, at his own choice, as he liſts himſelf.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Demeurer entre deux & as. Look As.",
+          "headword_as_printed": "Demeurer entre deux & as",
+          "headword_normalised": "Demeurer entre deux & as",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Look As.",
+          "cross_references": [
+            "As"
+          ],
+          "y_span": [
+            308,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Mettre en deux. To double (in foulding;) or to fould double.",
+          "headword_as_printed": "Mettre en deux",
+          "headword_normalised": "Mettre en deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "To double (in foulding;) or to fould double.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Reſpondre entre deux & as. Cunningly to frame ſo doubtful an anſwer between yea and no, that the demander knows not what to make of it; (from a Die that ſtands edgling, and thereby yields an uncertain chance.)",
+          "headword_as_printed": "Reſpondre entre deux & as",
+          "headword_normalised": "Respondre entre deux & as",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Cunningly to frame ſo doubtful an anſwer between yea and no, that the demander knows not what to make of it; (from a Die that ſtands edgling, and thereby yields an uncertain chance.)",
+          "cross_references": [],
+          "y_span": [
+            333,
+            381
+          ]
+        },
+        {
+          "raw_entry": "Deux chiens ne s'accordent point à un os; Prov. Look Accorder.",
+          "headword_as_printed": "Deux chiens ne s'accordent point à un os",
+          "headword_normalised": "Deux chiens ne s'accordent point à un os",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Look Accorder.",
+          "cross_references": [
+            "Accorder"
+          ],
+          "y_span": [
+            377,
+            397
+          ]
+        },
+        {
+          "raw_entry": "Deux hommes ſe rencontrent bien; mais jamais deux Montagnes; Prov. Two men may often meet, but mountains never.",
+          "headword_as_printed": "Deux hommes ſe rencontrent bien; mais jamais deux Montagnes",
+          "headword_normalised": "Deux hommes se rencontrent bien; mais jamais deux Montagnes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Two men may often meet, but mountains never.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Deux loups mangent bien une brebis; Prov. Two wolves can make good ſhift with one poor ſheep.",
+          "headword_as_printed": "Deux loups mangent bien une brebis",
+          "headword_normalised": "Deux loups mangent bien une brebis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Two wolves can make good ſhift with one poor ſheep.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Deux orgueilleux ne peuvent eſtre portez ſur un aſne; Prov. One ſimple Aſſe cannot bear two proud Aſſes.",
+          "headword_as_printed": "Deux orgueilleux ne peuvent eſtre portez ſur un aſne",
+          "headword_normalised": "Deux orgueilleux ne peuvent estre portez sur un asne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "One ſimple Aſſe cannot bear two proud Aſſes.",
+          "cross_references": [],
+          "y_span": [
+            446,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Deux yeux voyent plus clair qu'un; Prov. Two eyes ſee better (two men know more) than one.",
+          "headword_as_printed": "Deux yeux voyent plus clair qu'un",
+          "headword_normalised": "Deux yeux voyent plus clair qu'un",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Two eyes ſee better (two men know more) than one.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Qui bien tire deux en a; Prov. He that draws well, draws twice; a good draught countervails a double draught.",
+          "headword_as_printed": "Qui bien tire deux en a",
+          "headword_normalised": "Qui bien tire deux en a",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "He that draws well, draws twice; a good draught countervails a double draught.",
+          "cross_references": [],
+          "y_span": [
+            481,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Secret de deux ſecret de dieu; Prov. Look Dieu.",
+          "headword_as_printed": "Secret de deux ſecret de dieu",
+          "headword_normalised": "Secret de deux secret de dieu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deux",
+          "target_gloss": "Look Dieu.",
+          "cross_references": [
+            "Dieu"
+          ],
+          "y_span": [
+            523,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Dieux-pour-un. A Snipe-knave.",
+          "headword_as_printed": "Dieux-pour-un",
+          "headword_normalised": "Dieux-pour-un",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Snipe-knave.",
+          "cross_references": [],
+          "y_span": [
+            540,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Dexterité: f. Dexterity, nimbleneſſe, quickneſſe, readineſſe, aptneſſe; alſo, handſomneſſe, comelineſſe, gracefulneſſe.",
+          "headword_as_printed": "Dexterité",
+          "headword_normalised": "Dexterité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dexterity, nimbleneſſe, quickneſſe, readineſſe, aptneſſe; alſo, handſomneſſe, comelineſſe, gracefulneſſe.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Dextre: com. un homme dextre. An able, active, proper, handſome, well-behaved man. Seek Adeſtre.",
+          "headword_as_printed": "Dextre",
+          "headword_normalised": "Dextre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "un homme dextre. An able, active, proper, handſome, well-behaved man. Seek Adeſtre.",
+          "cross_references": [
+            "Adeſtre"
+          ],
+          "y_span": [
+            575,
+            604
+          ]
+        },
+        {
+          "raw_entry": "Dextre. à dextre; ou, à coſté dextre. On the right hand, or ſide.",
+          "headword_as_printed": "Dextre",
+          "headword_normalised": "Dextre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "à dextre; ou, à coſté dextre. On the right hand, or ſide.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            622
+          ]
+        },
+        {
+          "raw_entry": "Dextrement. Nimbly, aptly, actively, properly, fitly, featly, handſomely, gracefully.",
+          "headword_as_printed": "Dextrement",
+          "headword_normalised": "Dextrement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nimbly, aptly, actively, properly, fitly, featly, handſomely, gracefully.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            643
+          ]
+        },
+        {
+          "raw_entry": "Dextrier: as Deſtrier. A ſteed, or horſe of ſervice.",
+          "headword_as_printed": "Dextrier",
+          "headword_normalised": "Dextrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Deſtrier. A ſteed, or horſe of ſervice.",
+          "cross_references": [
+            "Deſtrier"
+          ],
+          "y_span": [
+            637,
+            656
+          ]
+        },
+        {
+          "raw_entry": "Dextrochere: m. The right arm (from the elbow to the wriſt) whereon there hangs a Maniple fringed at the bottom, and charged all over with Ermines.",
+          "headword_as_printed": "Dextrochere",
+          "headword_normalised": "Dextrochere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The right arm (from the elbow to the wriſt) whereon there hangs a Maniple fringed at the bottom, and charged all over with Ermines.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Dez en dez. Incontinently, by and by, forthwith; ever and anon.",
+          "headword_as_printed": "Dez en dez",
+          "headword_normalised": "Dez en dez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Incontinently, by and by, forthwith; ever and anon.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            707
+          ]
+        },
+        {
+          "raw_entry": "Dia. The cry wherewith Carters make their horſes turn on the left hand; alſo, a tearm ſet before medicinal Confections, or Electuaries, that were deviſed by the Greeks.",
+          "headword_as_printed": "Dia",
+          "headword_normalised": "Dia",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The cry wherewith Carters make their horſes turn on the left hand; alſo, a tearm ſet before medicinal Confections, or Electuaries, that were deviſed by the Greeks.",
+          "cross_references": [],
+          "y_span": [
+            705,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Diabete: m. A continual, and immoderate voiding of urine, accompanied with extreme thirſt.",
+          "headword_as_printed": "Diabete",
+          "headword_normalised": "Diabete",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A continual, and immoderate voiding of urine, accompanied with extreme thirſt.",
+          "cross_references": [],
+          "y_span": [
+            739,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Diable: m. A Devil, a Fiend, an evil Spirit.",
+          "headword_as_printed": "Diable",
+          "headword_normalised": "Diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Devil, a Fiend, an evil Spirit.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            784
+          ]
+        },
+        {
+          "raw_entry": "Diable deſchainè. A devil got looſe; a hell-hound, or fury broken out of hell; a devilliſh, horrible, or terrible fellow.",
+          "headword_as_printed": "Diable deſchainè",
+          "headword_normalised": "Diable deschainè",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "A devil got looſe; a hell-hound, or fury broken out of hell; a devilliſh, horrible, or terrible fellow.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            837
+          ]
+        },
+        {
+          "raw_entry": "Diable de mer. A ſea-Coot; or, ſea-Cormorant; alſo, the ugly wide-mouthed fiſh, called, the Sea-Frog, or Sea-Toad.",
+          "headword_as_printed": "Diable de mer",
+          "headword_normalised": "Diable de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "A ſea-Coot; or, ſea-Cormorant; alſo, the ugly wide-mouthed fiſh, called, the Sea-Frog, or Sea-Toad.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            855
+          ]
+        },
+        {
+          "raw_entry": "Diable en procez. A notable wrangler, or caviller, a wonderful plodding, ſtirring, or buſie-headed companion.",
+          "headword_as_printed": "Diable en procez",
+          "headword_normalised": "Diable en procez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "A notable wrangler, or caviller, a wonderful plodding, ſtirring, or buſie-headed companion.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Un povre diable. A poor wretch, poor ſneak;",
+          "headword_as_printed": "Un povre diable",
+          "headword_normalised": "Un povre diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "A poor wretch, poor ſneak;",
+          "cross_references": [],
+          "y_span": [
+            860,
+            871
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "DIA",
+      "printed_line_count": 84,
+      "leading_continuation_text": "ragged, needy, or beggerly fellow.",
+      "entries": [
+        {
+          "raw_entry": "Banquet de diables. Wherein there is no ſalt.",
+          "headword_as_printed": "Banquet de diables",
+          "headword_normalised": "Banquet de diables",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Wherein there is no ſalt.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Mors à diable. Herb Avens, Bennet, or Bleſſed (called ſo by ſome.)",
+          "headword_as_printed": "Mors à diable",
+          "headword_normalised": "Mors à diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Herb Avens, Bennet, or Bleſſed (called ſo by ſome.)",
+          "cross_references": [],
+          "y_span": [
+            141,
+            160
+          ]
+        },
+        {
+          "raw_entry": "Mors du diable. The herb Forbit, or Devils bit.",
+          "headword_as_printed": "Mors du diable",
+          "headword_normalised": "Mors du diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "The herb Forbit, or Devils bit.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Vallet du diable. C'eſt un val : du d ; il fait plus que l'on luy commande. Said of one that's too diligent, officious, or buſie.",
+          "headword_as_printed": "Vallet du diable. C'eſt un val : du d ; il fait plus que l'on luy commande",
+          "headword_normalised": "Vallet du diable. C'est un val : du d ; il fait plus que l'on luy commande",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Said of one that's too diligent, officious, or buſie.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Voix de diable : Aile d'Ange, & voix de diable. The deſcription, or ſtile of a Peacock.",
+          "headword_as_printed": "Voix de diable : Aile d'Ange, & voix de diable",
+          "headword_normalised": "Voix de diable : Aile d'Ange, & voix de diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "The deſcription, or ſtile of a Peacock.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Le diable y ſera bien. There will be a fowl coyl, horrible ſtir, monſtrous confuſion, or garboyle.",
+          "headword_as_printed": "Le diable y ſera bien",
+          "headword_normalised": "Le diable y sera bien",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "There will be a fowl coyl, horrible ſtir, monſtrous confuſion, or garboyle.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            256
+          ]
+        },
+        {
+          "raw_entry": "A ces diables. To it apace, and ſpare not, ſirs; forbear it not as long as it will laſt.",
+          "headword_as_printed": "A ces diables",
+          "headword_normalised": "A ces diables",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "To it apace, and ſpare not, ſirs; forbear it not as long as it will laſt.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Faire le diable de Vauvert. To keep an old coyl, horrible buſtling, terrible ſwaggering ; to play monſtrous reaks, or raksjakes.",
+          "headword_as_printed": "Faire le diable de Vauvert",
+          "headword_normalised": "Faire le diable de Vauvert",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "To keep an old coyl, horrible buſtling, terrible ſwaggering ; to play monſtrous reaks, or raksjakes.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            299
+          ]
+        },
+        {
+          "raw_entry": "Faire d'un diable deux. To make a thing the worſe by ſeeking to amend it ; to commit two errors in ſtriving to ſalve one.",
+          "headword_as_printed": "Faire d'un diable deux",
+          "headword_normalised": "Faire d'un diable deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "To make a thing the worſe by ſeeking to amend it ; to commit two errors in ſtriving to ſalve one.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            324
+          ]
+        },
+        {
+          "raw_entry": "Fuſt il plus diable qu'il n'eſt cornu. Were he much more terrible than he ſeems to be.",
+          "headword_as_printed": "Fuſt il plus diable qu'il n'eſt cornu",
+          "headword_normalised": "Fust il plus diable qu'il n'est cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Were he much more terrible than he ſeems to be.",
+          "cross_references": [],
+          "y_span": [
+            323,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Ie le rendray plus diable qu'il n'eſt cornu. I will affright him more than he fears others.",
+          "headword_as_printed": "Ie le rendray plus diable qu'il n'eſt cornu",
+          "headword_normalised": "Ie le rendray plus diable qu'il n'est cornu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "I will affright him more than he fears others.",
+          "cross_references": [],
+          "y_span": [
+            341,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Il n'ſt ſi diable qu'il eſt noir. He is not ſo lewd as he looks, nor ſo bad as he is taken for; he is nothing ſo offenſive, miſchievous, or dangerous, as he ſeems to be.",
+          "headword_as_printed": "Il n'ſt ſi diable qu'il eſt noir",
+          "headword_normalised": "Il n'st si diable qu'il est noir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "He is not ſo lewd as he looks, nor ſo bad as he is taken for; he is nothing ſo offenſive, miſchievous, or dangerous, as he ſeems to be.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Le diable n'eſt pas touſiours à un huis; Prov. The devil is not alwaies at one door ; he tempts, and attempts, men ſundry waies.",
+          "headword_as_printed": "Le diable n'eſt pas touſiours à un huis",
+          "headword_normalised": "Le diable n'est pas tousiours à un huis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "The devil is not alwaies at one door ; he tempts, and attempts, men ſundry waies.",
+          "cross_references": [],
+          "y_span": [
+            389,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Au preſter Ange, au rendre diable ; Prov. (Thus do ungrateful men when they would borrow, flatter, when they muſt repay, rail.)",
+          "headword_as_printed": "Au preſter Ange, au rendre diable",
+          "headword_normalised": "Au prester Ange, au rendre diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "(Thus do ungrateful men when they would borrow, flatter, when they muſt repay, rail.)",
+          "cross_references": [],
+          "y_span": [
+            427,
+            446
+          ]
+        },
+        {
+          "raw_entry": "De jeune Angelot vieux diable ; Prov. We ſay, a young Saint, an old Devil.",
+          "headword_as_printed": "De jeune Angelot vieux diable",
+          "headword_normalised": "De jeune Angelot vieux diable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "We ſay, a young Saint, an old Devil.",
+          "cross_references": [],
+          "y_span": [
+            445,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Et plus à le diable, & plus veut avoir; Prov. The more the devil hath, the more he would ; (And herein, as in moſt points elſe, the greedy ſcrape-good humours him.)",
+          "headword_as_printed": "Et plus à le diable, & plus veut avoir",
+          "headword_normalised": "Et plus à le diable, & plus veut avoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "The more the devil hath, the more he would ; (And herein, as in moſt points elſe, the greedy ſcrape-good humours him.)",
+          "cross_references": [],
+          "y_span": [
+            460,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Ire de Freres, ire de Diables ; Prov. Look Ire.",
+          "headword_as_printed": "Ire de Freres, ire de Diables",
+          "headword_normalised": "Ire de Freres, ire de Diables",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Look Ire.",
+          "cross_references": [
+            "Ire"
+          ],
+          "y_span": [
+            496,
+            515
+          ]
+        },
+        {
+          "raw_entry": "La farine du diable s'en va moitié en ſon ; Prov. Half of the devil's meal turns unto bran,",
+          "headword_as_printed": "La farine du diable s'en va moitié en ſon",
+          "headword_normalised": "La farine du diable s'en va moitié en son",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Half of the devil's meal turns unto bran,",
+          "cross_references": [],
+          "y_span": [
+            511,
+            543
+          ]
+        },
+        {
+          "raw_entry": "On cognoit le diable à ſes griffes ; Prov. The devil is known by his claws ; a covetous heart diſcerned by catching hands.",
+          "headword_as_printed": "On cognoit le diable à ſes griffes",
+          "headword_normalised": "On cognoit le diable à ses griffes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "The devil is known by his claws ; a covetous heart diſcerned by catching hands.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            568
+          ]
+        },
+        {
+          "raw_entry": "Quand le François dort le diable le herſe. A Proverb made by the Flemings out of patience with the impatient, and reſtleſſe humours of the French.",
+          "headword_as_printed": "Quand le François dort le diable le herſe",
+          "headword_normalised": "Quand le François dort le diable le herse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "A Proverb made by the Flemings out of patience with the impatient, and reſtleſſe humours of the French.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Qui a maraſtre il a le diable à l'atre ; Prov. Look Atre.",
+          "headword_as_printed": "Qui a maraſtre il a le diable à l'atre",
+          "headword_normalised": "Qui a marastre il a le diable à l'atre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diable",
+          "target_gloss": "Look Atre.",
+          "cross_references": [
+            "Atre"
+          ],
+          "y_span": [
+            597,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Diablerie : f. Devilliſhneſſe ; alſo, a devilliſh crue, knot, or company ; alſo, a Play, or ſhew of devils ; and hence ;",
+          "headword_as_printed": "Diablerie",
+          "headword_normalised": "Diablerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Devilliſhneſſe ; alſo, a devilliſh crue, knot, or company ; alſo, a Play, or ſhew of devils ; and hence ;",
+          "cross_references": [],
+          "y_span": [
+            618,
+            643
+          ]
+        },
+        {
+          "raw_entry": "La diablerie à quatre perſonnages. A great matter, or miſchief ; a miſchievous hap ; alſo, a wonderous rumbling, terrible coile, horrible ſtir.",
+          "headword_as_printed": "La diablerie à quatre perſonnages",
+          "headword_normalised": "La diablerie à quatre personnages",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diablerie",
+          "target_gloss": "A great matter, or miſchief ; a miſchievous hap ; alſo, a wonderous rumbling, terrible coile, horrible ſtir.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Diableſſe : f. A ſhe devil, or female devil.",
+          "headword_as_printed": "Diableſſe",
+          "headword_normalised": "Diablesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhe devil, or female devil.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Diableteau. A little devil, a young devil.",
+          "headword_as_printed": "Diableteau",
+          "headword_normalised": "Diableteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little devil, a young devil.",
+          "cross_references": [],
+          "y_span": [
+            695,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Diableteau de coeur. A lad-devil, or novice-devil (a prophane alluſion to, Enfant de coeur. A Quiriſter.) ¶ Rab.",
+          "headword_as_printed": "Diableteau de coeur",
+          "headword_normalised": "Diableteau de coeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diableteau",
+          "target_gloss": "A lad-devil, or novice-devil (a prophane alluſion to, Enfant de coeur. A Quiriſter.) ¶ Rab.",
+          "cross_references": [
+            "Enfant de coeur"
+          ],
+          "y_span": [
+            712,
+            740
+          ]
+        },
+        {
+          "raw_entry": "† Diableuſement. Moſt devilliſhly.",
+          "headword_as_printed": "† Diableuſement",
+          "headword_normalised": "Diableusement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moſt devilliſhly.",
+          "cross_references": [],
+          "y_span": [
+            738,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Diabolique : com. Diabolical, devilliſh, fiend-like.",
+          "headword_as_printed": "Diabolique",
+          "headword_normalised": "Diabolique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diabolical, devilliſh, fiend-like.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Diaboliquement. Diabolically, devilliſhly.",
+          "headword_as_printed": "Diaboliquement",
+          "headword_normalised": "Diaboliquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diabolically, devilliſhly.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Diacartami. A purging compoſition, made of ſundry ingredients.",
+          "headword_as_printed": "Diacartami",
+          "headword_normalised": "Diacartami",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A purging compoſition, made of ſundry ingredients.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Diacatholicon. A compoſition ſo tearmed, becauſe it purgeth all kind of humours.",
+          "headword_as_printed": "Diacatholicon",
+          "headword_normalised": "Diacatholicon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A compoſition ſo tearmed, becauſe it purgeth all kind of humours.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Diaciminon. A compoſition made of Simples fit to diſſolve windineſſe in the ſtomack.",
+          "headword_as_printed": "Diaciminon",
+          "headword_normalised": "Diaciminon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A compoſition made of Simples fit to diſſolve windineſſe in the ſtomack.",
+          "cross_references": [],
+          "y_span": [
+            808,
+            825
+          ]
+        },
+        {
+          "raw_entry": "Diaconal : m. ale : f. Diaconal ; of, or belonging to, a Deacon.",
+          "headword_as_printed": "Diaconal",
+          "headword_normalised": "Diaconal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diaconal ; of, or belonging to, a Deacon.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            847
+          ]
+        },
+        {
+          "raw_entry": "Diaconat : m. as Diaconie.",
+          "headword_as_printed": "Diaconat",
+          "headword_normalised": "Diaconat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Diaconie.",
+          "cross_references": [
+            "Diaconie"
+          ],
+          "y_span": [
+            851,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Diaconie : f. A Deaconry ; the place of a Deacon.",
+          "headword_as_printed": "Diaconie",
+          "headword_normalised": "Diaconie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Deaconry ; the place of a Deacon.",
+          "cross_references": [],
+          "y_span": [
+            860,
+            868
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "DIA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Diacre : m. A Deacon.",
+          "headword_as_printed": "Diacre",
+          "headword_normalised": "Diacre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Deacon.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            134
+          ]
+        },
+        {
+          "raw_entry": "Diaculon. A certain mollifying plaiſter, tearmed otherwiſe, Diachylon, becauſe it is made of juices.",
+          "headword_as_printed": "Diaculon",
+          "headword_normalised": "Diaculon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain mollifying plaiſter, tearmed otherwiſe, Diachylon, becauſe it is made of juices.",
+          "cross_references": [
+            "Diachylon"
+          ],
+          "y_span": [
+            130,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Diademe. A Diadem; a Crown, or wreath for the head of a King; properly it ſignifies, a wreathed headband (with which the ancient Kings were contented, as thinking, that the Crown belonged only to the gods.)",
+          "headword_as_printed": "Diademe",
+          "headword_normalised": "Diademe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Diadem; a Crown, or wreath for the head of a King; properly it ſignifies, a wreathed headband (with which the ancient Kings were contented, as thinking, that the Crown belonged only to the gods.)",
+          "cross_references": [],
+          "y_span": [
+            156,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Diafane : com. Clear, bright; tranſparent, tranſlucent, through-ſhining, through which one may ſee.",
+          "headword_as_printed": "Diafane",
+          "headword_normalised": "Diafane",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Clear, bright; tranſparent, tranſlucent, through-ſhining, through which one may ſee.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Diagalange. A confection, or ſalve made of Galingale.",
+          "headword_as_printed": "Diagalange",
+          "headword_normalised": "Diagalange",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A confection, or ſalve made of Galingale.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Diagonal : m. ale : f. Diagonal; or extending from one corner to another.",
+          "headword_as_printed": "Diagonal",
+          "headword_normalised": "Diagonal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diagonal; or extending from one corner to another.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Diagonalement. Diagonally; from corner to corner.",
+          "headword_as_printed": "Diagonalement",
+          "headword_normalised": "Diagonalement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diagonally; from corner to corner.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Diagone : m. A line that extends from one corner to another.",
+          "headword_as_printed": "Diagone",
+          "headword_normalised": "Diagone",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A line that extends from one corner to another.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Diagoné : m. ée : f. as Diagonal. Alſo, more high, or deep, than broad.",
+          "headword_as_printed": "Diagoné",
+          "headword_normalised": "Diagoné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Diagonal. Alſo, more high, or deep, than broad.",
+          "cross_references": [
+            "Diagonal"
+          ],
+          "y_span": [
+            295,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Diagredé. A medicine, or ointment made of the Gum Diagredi.",
+          "headword_as_printed": "Diagredé",
+          "headword_normalised": "Diagredé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A medicine, or ointment made of the Gum Diagredi.",
+          "cross_references": [
+            "Diagredi"
+          ],
+          "y_span": [
+            314,
+            333
+          ]
+        },
+        {
+          "raw_entry": "Diagredi. A ſtrong-purging Gum, which diſtilleth from the root of the herb Scammony.",
+          "headword_as_printed": "Diagredi",
+          "headword_normalised": "Diagredi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtrong-purging Gum, which diſtilleth from the root of the herb Scammony.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            359
+          ]
+        },
+        {
+          "raw_entry": "Diagredié : m. ée : f. Mixt with Diagredium, or Scammony prepared.",
+          "headword_as_printed": "Diagredié",
+          "headword_normalised": "Diagredié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mixt with Diagredium, or Scammony prepared.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Diaire : m. A diary, or Jornal; a relation of things done every day.",
+          "headword_as_printed": "Diaire",
+          "headword_normalised": "Diaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A diary, or Jornal; a relation of things done every day.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Diaire : com. Of a day, of one day, continuing for a day (and no longer.)",
+          "headword_as_printed": "Diaire",
+          "headword_normalised": "Diaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of a day, of one day, continuing for a day (and no longer.)",
+          "cross_references": [],
+          "y_span": [
+            390,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Diale. The Devil. ¶ Pic.",
+          "headword_as_printed": "Diale",
+          "headword_normalised": "Diale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Devil. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Dialecte : m. A Dialect, or propriety of language.",
+          "headword_as_printed": "Dialecte",
+          "headword_normalised": "Dialecte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Dialect, or propriety of language.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Dialecticien. A Logician.",
+          "headword_as_printed": "Dialecticien",
+          "headword_normalised": "Dialecticien",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Logician.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Dialectique : f. Logick, the Art of reaſon, or of reaſoning.",
+          "headword_as_printed": "Dialectique",
+          "headword_normalised": "Dialectique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Logick, the Art of reaſon, or of reaſoning.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Dialectiquement. Logically, by the art of Logick; as a good Logician.",
+          "headword_as_printed": "Dialectiquement",
+          "headword_normalised": "Dialectiquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Logically, by the art of Logick; as a good Logician.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            480
+          ]
+        },
+        {
+          "raw_entry": "Diallement. Devilliſhly, furiouſly, felly.",
+          "headword_as_printed": "Diallement",
+          "headword_normalised": "Diallement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Devilliſhly, furiouſly, felly.",
+          "cross_references": [],
+          "y_span": [
+            477,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Dialogiſme : m. A figure, or diſcourſe, wherein one arguing with himſelf as if he talked to another, both moves the queſtion, and makes the anſwer.",
+          "headword_as_printed": "Dialogiſme",
+          "headword_normalised": "Dialogisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A figure, or diſcourſe, wherein one arguing with himſelf as if he talked to another, both moves the queſtion, and makes the anſwer.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Dialogue : m. A dialogue, a diſcourſe between two, or more.",
+          "headword_as_printed": "Dialogue",
+          "headword_normalised": "Dialogue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dialogue, a diſcourſe between two, or more.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Dialthée. An ointment, whoſe principal ingredient is the mucilage, or ſlime of Althea, or marſh-Mallow.",
+          "headword_as_printed": "Dialthée",
+          "headword_normalised": "Dialthée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An ointment, whoſe principal ingredient is the mucilage, or ſlime of Althea, or marſh-Mallow.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Diamant : m. A Diamond; alſo, the Load-ſtone; (inſtead of Aymant.)",
+          "headword_as_printed": "Diamant",
+          "headword_normalised": "Diamant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Diamond; alſo, the Load-ſtone; (inſtead of Aymant.)",
+          "cross_references": [
+            "Aymant"
+          ],
+          "y_span": [
+            563,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Cloué à clous de diamant. Moſt faſt, moſt ſure.",
+          "headword_as_printed": "Cloué à clous de diamant",
+          "headword_normalised": "Cloué à clous de diamant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diamant",
+          "target_gloss": "Moſt faſt, moſt ſure.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            600
+          ]
+        },
+        {
+          "raw_entry": "Diamantin : m. ine : f. Of a Diamond, as hard as a Diamond.",
+          "headword_as_printed": "Diamantin",
+          "headword_normalised": "Diamantin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of a Diamond, as hard as a Diamond.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Diamargariton. An Electuary, ſo called by reaſon of the Pearls whereof it is made.",
+          "headword_as_printed": "Diamargariton",
+          "headword_normalised": "Diamargariton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Electuary, ſo called by reaſon of the Pearls whereof it is made.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            636
+          ]
+        },
+        {
+          "raw_entry": "Diambre. A confection of Amber, and other heart-comforting ſimples.",
+          "headword_as_printed": "Diambre",
+          "headword_normalised": "Diambre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A confection of Amber, and other heart-comforting ſimples.",
+          "cross_references": [],
+          "y_span": [
+            632,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Diamerdis. A confection of turds, pilgrims ſalve; alſo, a ſhitten fellow.",
+          "headword_as_printed": "Diamerdis",
+          "headword_normalised": "Diamerdis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A confection of turds, pilgrims ſalve; alſo, a ſhitten fellow.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Diametralement. Oppoſitively, right overthwart, clean croſſe, in oppoſition to, or one over againſt another.",
+          "headword_as_printed": "Diametralement",
+          "headword_normalised": "Diametralement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oppoſitively, right overthwart, clean croſſe, in oppoſition to, or one over againſt another.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            697
+          ]
+        },
+        {
+          "raw_entry": "† Diametraler à. To correſpond, or anſwer unto diametrally; to ſtand right over againſt.",
+          "headword_as_printed": "Diametraler à",
+          "headword_normalised": "Diametraler à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To correſpond, or anſwer unto diametrally; to ſtand right over againſt.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Diametre : m. A Diameter; a ſtraight line, which paſſing through the middle, or center of a ſquare, circle, or other figure, divides it into two equal parts.",
+          "headword_as_printed": "Diametre",
+          "headword_normalised": "Diametre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Diameter; a ſtraight line, which paſſing through the middle, or center of a ſquare, circle, or other figure, divides it into two equal parts.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Diammour. The Devil. ¶ Parrag.",
+          "headword_as_printed": "Diammour",
+          "headword_normalised": "Diammour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Devil. ¶ Parrag.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            767
+          ]
+        },
+        {
+          "raw_entry": "Diamouron. Syrup of Mulberries.",
+          "headword_as_printed": "Diamouron",
+          "headword_normalised": "Diamouron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Syrup of Mulberries.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Diamoſchum. A kind of cordial powder.",
+          "headword_as_printed": "Diamoſchum",
+          "headword_normalised": "Diamoschum",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of cordial powder.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            785
+          ]
+        },
+        {
+          "raw_entry": "Diane. à la diane. In the morning, at the breaking up of the watch (a military tearm.)",
+          "headword_as_printed": "Diane",
+          "headword_normalised": "Diane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "à la diane. In the morning, at the breaking up of the watch (a military tearm.)",
+          "cross_references": [],
+          "y_span": [
+            781,
+            803
+          ]
+        },
+        {
+          "raw_entry": "Bailler la diane. To give a cold pie, or mornings camiſadoe; alſo, to ſurprize, or aſſault, by moon-light.",
+          "headword_as_printed": "Bailler la diane",
+          "headword_normalised": "Bailler la diane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diane",
+          "target_gloss": "To give a cold pie, or mornings camiſadoe; alſo, to ſurprize, or aſſault, by moon-light.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            828
+          ]
+        },
+        {
+          "raw_entry": "Sonner la diane. Trumpetters to ſound in a morning to their General, and Captains.",
+          "headword_as_printed": "Sonner la diane",
+          "headword_normalised": "Sonner la diane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diane",
+          "target_gloss": "Trumpetters to ſound in a morning to their General, and Captains.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            845
+          ]
+        },
+        {
+          "raw_entry": "† Dianier : m. ere : f. Conſecrated to Diana; or that hath vowed chaſtity.",
+          "headword_as_printed": "Dianier",
+          "headword_normalised": "Dianier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conſecrated to Diana; or that hath vowed chaſtity.",
+          "cross_references": [],
+          "y_span": [
+            841,
+            861
+          ]
+        },
+        {
+          "raw_entry": "Dianiſum. An Electuary made of Anniſeeds,",
+          "headword_as_printed": "Dianiſum",
+          "headword_normalised": "Dianisum",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Electuary made of Anniſeeds,",
+          "cross_references": [],
+          "y_span": [
+            858,
+            869
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Un povre diable",
+      "headword_normalised": "Un povre diable",
+      "merged_raw_entry": "Un povre diable. A poor wretch, poor ſneak; ragged, needy, or beggerly fellow.",
+      "merged_target_gloss": "A poor wretch, poor ſneak; ragged, needy, or beggerly fellow."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n203/mode/1up",
+    "width": 6185,
+    "height": 10352,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 836,
+      "x_div1": 2504,
+      "x_div2": 4152,
+      "x_right": 5808,
+      "y_frame_top": 960,
+      "y_header_bot": 1216,
+      "y_frame_bot": 9088
+    },
+    "vision_col_lines": [
+      82,
+      84,
+      87
+    ]
+  }
+}

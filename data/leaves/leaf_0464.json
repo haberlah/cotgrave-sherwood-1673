@@ -1,0 +1,2095 @@
+{
+  "leaf_num": 464,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "POC",
+    "POI",
+    "POI"
+  ],
+  "signature": "M m m",
+  "catchword": "Pour,",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "POC",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Plus. More.",
+          "headword_as_printed": "Plus",
+          "headword_normalised": "Plus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "More.",
+          "cross_references": [],
+          "y_span": [
+            100,
+            110
+          ]
+        },
+        {
+          "raw_entry": "'A plus prés. Within a little.",
+          "headword_as_printed": "'A plus prés",
+          "headword_normalised": "'A plus prés",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "Within a little.",
+          "cross_references": [],
+          "y_span": [
+            108,
+            120
+          ]
+        },
+        {
+          "raw_entry": "Au plus. At the moft; Au plus prés. As near as poffible can be; Au plus toft. At the ſooneſt.",
+          "headword_as_printed": "Au plus",
+          "headword_normalised": "Au plus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "At the moft; Au plus prés. As near as poffible can be; Au plus toft. At the ſooneſt.",
+          "cross_references": [],
+          "y_span": [
+            142,
+            155
+          ]
+        },
+        {
+          "raw_entry": "Le moins de mon plus. The moft I can, the leaſt I ſhould.",
+          "headword_as_printed": "Le moins de mon plus",
+          "headword_normalised": "Le moins de mon plus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "The moft I can, the leaſt I ſhould.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            164
+          ]
+        },
+        {
+          "raw_entry": "Non plus. (Ils n'auront qu'un non plus.) Neither.",
+          "headword_as_printed": "Non plus",
+          "headword_normalised": "Non plus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "(Ils n'auront qu'un non plus.) Neither.",
+          "cross_references": [],
+          "y_span": [
+            160,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Qui at il plus? What is behind? what over-plus remains there?",
+          "headword_as_printed": "Qui at il plus?",
+          "headword_normalised": "Qui at il plus?",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "What is behind? what over-plus remains there?",
+          "cross_references": [],
+          "y_span": [
+            178,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Tant & plus. Exceeding much, or, as much as may be.",
+          "headword_as_printed": "Tant & plus",
+          "headword_normalised": "Tant & plus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "Exceeding much, or, as much as may be.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            218
+          ]
+        },
+        {
+          "raw_entry": "Qui plus vit plus a à ſouffrir; Prov. The longer life the more affliction.",
+          "headword_as_printed": "Qui plus vit plus a à ſouffrir",
+          "headword_normalised": "Qui plus vit plus a à souffrir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus",
+          "target_gloss": "The longer life the more affliction.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Pluſerois : m. The name of a (prohibited) fiſh-net, or fiſh-deſtroying engine.",
+          "headword_as_printed": "Pluſerois",
+          "headword_normalised": "Pluserois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a (prohibited) fiſh-net, or fiſh-deſtroying engine.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            256
+          ]
+        },
+        {
+          "raw_entry": "Pluſieur : m. as Pluſerois.",
+          "headword_as_printed": "Pluſieur",
+          "headword_normalised": "Plusieur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pluſerois.",
+          "cross_references": [
+            "Pluſerois"
+          ],
+          "y_span": [
+            252,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Pluſieurs. Many, a great number; a great ſort.",
+          "headword_as_printed": "Pluſieurs",
+          "headword_normalised": "Plusieurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Many, a great number; a great ſort.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Pluſtoſt. Rather, ſooner; alſo, moreover, or, which is more; alſo, faſter, with more ſpeed.",
+          "headword_as_printed": "Pluſtoſt",
+          "headword_normalised": "Plustost",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rather, ſooner; alſo, moreover, or, which is more; alſo, faſter, with more ſpeed.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            299
+          ]
+        },
+        {
+          "raw_entry": "Au pluſtoſt. At the moſt; &, Au pluſtoſt que faire ſe peut. With the firſt, with the ſooneſt; with as much ſpeed as may be.",
+          "headword_as_printed": "Au pluſtoſt",
+          "headword_normalised": "Au plustost",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pluſtoſt",
+          "target_gloss": "At the moſt; &, Au pluſtoſt que faire ſe peut. With the firſt, with the ſooneſt; with as much ſpeed as may be.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            325
+          ]
+        },
+        {
+          "raw_entry": "† Plus-valeur : f. An over-value, a ſurpluſage, over-plus, remainder; or a thing that's over and above the value of.",
+          "headword_as_printed": "Plus-valeur",
+          "headword_normalised": "Plus-valeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An over-value, a ſurpluſage, over-plus, remainder; or a thing that's over and above the value of.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            352
+          ]
+        },
+        {
+          "raw_entry": "Plus-valeurs d'eſtat. Look Eſtat.",
+          "headword_as_printed": "Plus-valeurs d'eſtat",
+          "headword_normalised": "Plus-valeurs d'estat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Plus-valeur",
+          "target_gloss": "Look Eſtat.",
+          "cross_references": [
+            "Eſtat"
+          ],
+          "y_span": [
+            347,
+            362
+          ]
+        },
+        {
+          "raw_entry": "Pluvial : m. ale : f. Rainy, of rain; like to rain; wateriſh.",
+          "headword_as_printed": "Pluvial",
+          "headword_normalised": "Pluvial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rainy, of rain; like to rain; wateriſh.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Pluvier : m. A Plover.",
+          "headword_as_printed": "Pluvier",
+          "headword_normalised": "Pluvier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Plover.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Pluvieux : m. euſe : f. Rainy, much raining; full of rain.",
+          "headword_as_printed": "Pluvieux",
+          "headword_normalised": "Pluvieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rainy, much raining; full of rain.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Pluvine : f. A Salamander, or Deaf-worm; alſo, as Pleuvine.",
+          "headword_as_printed": "Pluvine",
+          "headword_normalised": "Pluvine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Salamander, or Deaf-worm; alſo, as Pleuvine.",
+          "cross_references": [
+            "Pleuvine"
+          ],
+          "y_span": [
+            403,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Pluvir, as Pleuvir.",
+          "headword_as_printed": "Pluvir",
+          "headword_normalised": "Pluvir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pleuvir.",
+          "cross_references": [
+            "Pleuvir"
+          ],
+          "y_span": [
+            421,
+            432
+          ]
+        },
+        {
+          "raw_entry": "Pluye : f. Rain; alſo, a Plaice.",
+          "headword_as_printed": "Pluye",
+          "headword_normalised": "Pluye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rain; alſo, a Plaice.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            442
+          ]
+        },
+        {
+          "raw_entry": "La pluye des mois. A womans monthly flux; or the immoderate fall thereof.",
+          "headword_as_printed": "La pluye des mois",
+          "headword_normalised": "La pluye des mois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pluye",
+          "target_gloss": "A womans monthly flux; or the immoderate fall thereof.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            459
+          ]
+        },
+        {
+          "raw_entry": "La pluye l'a prins. He is wet through; he hath taken his liquor throughly.",
+          "headword_as_printed": "La pluye l'a prins",
+          "headword_normalised": "La pluye l'a prins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pluye",
+          "target_gloss": "He is wet through; he hath taken his liquor throughly.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Pluye de Fevrier vaut eſgout de fumier; Prov. February rain is the Husbandmans gain.",
+          "headword_as_printed": "Pluye de Fevrier vaut eſgout de fumier",
+          "headword_normalised": "Pluye de Fevrier vaut esgout de fumier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pluye",
+          "target_gloss": "February rain is the Husbandmans gain.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            496
+          ]
+        },
+        {
+          "raw_entry": "Pluyr, as Plouvoir.",
+          "headword_as_printed": "Pluyr",
+          "headword_normalised": "Pluyr",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Plouvoir.",
+          "cross_references": [
+            "Plouvoir"
+          ],
+          "y_span": [
+            493,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Ply. Look Pli.",
+          "headword_as_printed": "Ply",
+          "headword_normalised": "Ply",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Pli.",
+          "cross_references": [
+            "Pli"
+          ],
+          "y_span": [
+            500,
+            512
+          ]
+        },
+        {
+          "raw_entry": "Plye : f. A Plaice.",
+          "headword_as_printed": "Plye",
+          "headword_normalised": "Plye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Plaice.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Poacre : f. A kind of ſcab about the noſe, or muzzle of a ſheep, gotten by feeding too early in the dewy fallows, and a very great hinderance to her feeding.",
+          "headword_as_printed": "Poacre",
+          "headword_normalised": "Poacre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of ſcab about the noſe, or muzzle of a ſheep, gotten by feeding too early in the dewy fallows, and a very great hinderance to her feeding.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            557
+          ]
+        },
+        {
+          "raw_entry": "Poacre : com. Look Poüacre.",
+          "headword_as_printed": "Poacre",
+          "headword_normalised": "Poacre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Poüacre.",
+          "cross_references": [
+            "Poüacre"
+          ],
+          "y_span": [
+            555,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Poale : m. A ſtove, or hot-houſe; alſo, as Poille.",
+          "headword_as_printed": "Poale",
+          "headword_normalised": "Poale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtove, or hot-houſe; alſo, as Poille.",
+          "cross_references": [
+            "Poille"
+          ],
+          "y_span": [
+            562,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Poale : f. as Paelle; A frying-pan; alſo, a little pan.",
+          "headword_as_printed": "Poale",
+          "headword_normalised": "Poale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Paelle; A frying-pan; alſo, a little pan.",
+          "cross_references": [
+            "Paelle"
+          ],
+          "y_span": [
+            571,
+            600
+          ]
+        },
+        {
+          "raw_entry": "Poallier : m. The braſs wherein the ſtock of a Bell reſts, or turns.",
+          "headword_as_printed": "Poallier",
+          "headword_normalised": "Poallier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The braſs wherein the ſtock of a Bell reſts, or turns.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            620
+          ]
+        },
+        {
+          "raw_entry": "Poalon : m. A Skillet.",
+          "headword_as_printed": "Poalon",
+          "headword_normalised": "Poalon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Skillet.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Poche : f. A pocket, pouch, or poke; alſo, a meal-ſack, or corn-ſack; alſo, a purſe-net; alſo, the fowl called a Shoveler; alſo, the crop, or craw of a bird; alſo, the little narrow, and long Violin (having the back of one piece) which French dauncers, and dancing Maſters carry about with them in a caſe, when they go to teach their Schollars.",
+          "headword_as_printed": "Poche",
+          "headword_normalised": "Poche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pocket, pouch, or poke; alſo, a meal-ſack, or corn-ſack; alſo, a purſe-net; alſo, the fowl called a Shoveler; alſo, the crop, or craw of a bird; alſo, the little narrow, and long Violin (having the back of one piece) which French dauncers, and dancing Maſters carry about with them in a caſe, when they go to teach their Schollars.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Acheter chat en poche. (Like our) to buy a pig in a poke.",
+          "headword_as_printed": "Acheter chat en poche",
+          "headword_normalised": "Acheter chat en poche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poche",
+          "target_gloss": "(Like our) to buy a pig in a poke.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Il a bien rempli ſes poches. He hath filled his bags, or ſtuffed his budgets, up to the top; he hath made good uſe of his time, I warrant you.",
+          "headword_as_printed": "Il a bien rempli ſes poches",
+          "headword_normalised": "Il a bien rempli ses poches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poche",
+          "target_gloss": "He hath filled his bags, or ſtuffed his budgets, up to the top; he hath made good uſe of his time, I warrant you.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            764
+          ]
+        },
+        {
+          "raw_entry": "La poche ſent touſiours l'harenc; Prov. Corrupted once we are tainted ever; once get a blot, you are ſtained always.",
+          "headword_as_printed": "La poche ſent touſiours l'harenc",
+          "headword_normalised": "La poche sent tousiours l'harenc",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poche",
+          "target_gloss": "Corrupted once we are tainted ever; once get a blot, you are ſtained always.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Poché : m. ée : f. Poched; thruſt or digged out with the fingers; alſo, blurred.",
+          "headword_as_printed": "Poché",
+          "headword_normalised": "Poché",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poched; thruſt or digged out with the fingers; alſo, blurred.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            855
+          ]
+        },
+        {
+          "raw_entry": "Oeil poché. A black, or blood-ſhot-eye (by a blow, &c.)",
+          "headword_as_printed": "Oeil poché",
+          "headword_normalised": "Oeil poché",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poché",
+          "target_gloss": "A black, or blood-ſhot-eye (by a blow, &c.)",
+          "cross_references": [],
+          "y_span": [
+            851,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Oeuf poché. A poched egg",
+          "headword_as_printed": "Oeuf poché",
+          "headword_normalised": "Oeuf poché",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poché",
+          "target_gloss": "A poched egg",
+          "cross_references": [],
+          "y_span": [
+            851,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Pocheculier : m. A Shoveler.",
+          "headword_as_printed": "Pocheculier",
+          "headword_normalised": "Pocheculier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Shoveler.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Pochée : f. A pocket-full, poke-full, ſack-full of.",
+          "headword_as_printed": "Pochée",
+          "headword_normalised": "Pochée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pocket-full, poke-full, ſack-full of.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Pocher. To thruſt, or dig out with the fingers.",
+          "headword_as_printed": "Pocher",
+          "headword_normalised": "Pocher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To thruſt, or dig out with the fingers.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Pocher le labeur d'autruy. To poch into, or",
+          "headword_as_printed": "Pocher le labeur d'autruy",
+          "headword_normalised": "Pocher le labeur d'autruy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pocher",
+          "target_gloss": "To poch into, or",
+          "cross_references": [],
+          "y_span": [
+            852,
+            873
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "POI",
+      "printed_line_count": 86,
+      "leading_continuation_text": "incroach upon another mans imployment, practiſe, or trade.",
+      "entries": [
+        {
+          "raw_entry": "Ce encre poche. This Ink blurs.",
+          "headword_as_printed": "Ce encre poche.",
+          "headword_normalised": "Ce encre poche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pocher",
+          "target_gloss": "This Ink blurs.",
+          "cross_references": [],
+          "y_span": [
+            114,
+            128
+          ]
+        },
+        {
+          "raw_entry": "Pochette : f. A little pocket ; a poke, or little ſack ; alſo, a purſe net.",
+          "headword_as_printed": "Pochette",
+          "headword_normalised": "Pochette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little pocket ; a poke, or little ſack ; alſo, a purſe net.",
+          "cross_references": [],
+          "y_span": [
+            125,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Poçon. Look Poſſon.",
+          "headword_as_printed": "Poçon",
+          "headword_normalised": "Poçon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Poſſon.",
+          "cross_references": [
+            "Poſſon"
+          ],
+          "y_span": [
+            143,
+            155
+          ]
+        },
+        {
+          "raw_entry": "† Podagre : f. The Gout (in the legs, or feet.)",
+          "headword_as_printed": "Podagre",
+          "headword_normalised": "Podagre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Gout (in the legs, or feet.)",
+          "cross_references": [],
+          "y_span": [
+            152,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Podagre de lin. The weed Dodder. See Lin.",
+          "headword_as_printed": "Podagre de lin.",
+          "headword_normalised": "Podagre de lin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Podagre",
+          "target_gloss": "The weed Dodder. See Lin.",
+          "cross_references": [
+            "Lin"
+          ],
+          "y_span": [
+            170,
+            190
+          ]
+        },
+        {
+          "raw_entry": "Podagre : com. Gouty-leg'd.",
+          "headword_as_printed": "Podagre",
+          "headword_normalised": "Podagre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gouty-leg'd.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            200
+          ]
+        },
+        {
+          "raw_entry": "† Podagreux : m. euſe : f. Full of the Gout.",
+          "headword_as_printed": "Podagreux",
+          "headword_normalised": "Podagreux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of the Gout.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            208
+          ]
+        },
+        {
+          "raw_entry": "Poderaſte, for Pederaſte. A Sodomite, boy-lover, or boy-buggerer.",
+          "headword_as_printed": "Poderaſte",
+          "headword_normalised": "Poderaste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "for Pederaſte. A Sodomite, boy-lover, or boy-buggerer.",
+          "cross_references": [
+            "Pederaſte"
+          ],
+          "y_span": [
+            206,
+            227
+          ]
+        },
+        {
+          "raw_entry": "Podimetrie : f. Foot-meaſure, meaſuring by the foot.",
+          "headword_as_printed": "Podimetrie",
+          "headword_normalised": "Podimetrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foot-meaſure, meaſuring by the foot.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Poelle : m. A Stove, or Hot-houſe.",
+          "headword_as_printed": "Poelle",
+          "headword_normalised": "Poelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Stove, or Hot-houſe.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Poëme . m. A Poem ; a compoſition, or work in verſe.",
+          "headword_as_printed": "Poëme",
+          "headword_normalised": "Poëme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Poem ; a compoſition, or work in verſe.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Poëſie . f. Poeſie, Poetry.",
+          "headword_as_printed": "Poëſie",
+          "headword_normalised": "Poësie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poeſie, Poetry.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Poeſle : m. A Stove, or Hot-houſe.",
+          "headword_as_printed": "Poeſle",
+          "headword_normalised": "Poesle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Stove, or Hot-houſe.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Poeſle : f. as Paelle.",
+          "headword_as_printed": "Poeſle",
+          "headword_normalised": "Poesle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Paelle.",
+          "cross_references": [
+            "Paelle"
+          ],
+          "y_span": [
+            286,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Poeſlier : m. A Tinker, Braſier, Skillet-maker.",
+          "headword_as_printed": "Poeſlier",
+          "headword_normalised": "Poeslier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Tinker, Braſier, Skillet-maker.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Poeſlon : m. A Skillet, or Poſnet ; alſo, a little Frying-pan.",
+          "headword_as_printed": "Poeſlon",
+          "headword_normalised": "Poeslon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Skillet, or Poſnet ; alſo, a little Frying-pan.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            334
+          ]
+        },
+        {
+          "raw_entry": "† Poeſte. Homme de poeſte. A yeoman, Roturier, unnoble ſubject, vaſſal, or tenant.",
+          "headword_as_printed": "Poeſte",
+          "headword_normalised": "Poeste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Homme de poeſte. A yeoman, Roturier, unnoble ſubject, vaſſal, or tenant.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            355
+          ]
+        },
+        {
+          "raw_entry": "Poëtaſtre. m, An ignorant Poet.",
+          "headword_as_printed": "Poëtaſtre",
+          "headword_normalised": "Poëtastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m,",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An ignorant Poet.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            362
+          ]
+        },
+        {
+          "raw_entry": "Poëte : m. A Poet, maker, Verſifier.",
+          "headword_as_printed": "Poëte",
+          "headword_normalised": "Poëte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Poet, maker, Verſifier.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            372
+          ]
+        },
+        {
+          "raw_entry": "Bon poëte mauvais homme ; Prov. A good Poet an ill man.",
+          "headword_as_printed": "Bon poëte mauvais homme",
+          "headword_normalised": "Bon poëte mauvais homme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poëte",
+          "target_gloss": "Prov. A good Poet an ill man.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Poëterie : f. Poetry (an old word.)",
+          "headword_as_printed": "Poëterie",
+          "headword_normalised": "Poëterie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poetry (an old word.)",
+          "cross_references": [],
+          "y_span": [
+            385,
+            398
+          ]
+        },
+        {
+          "raw_entry": "Poëtiquement. Poetically, Poet like.",
+          "headword_as_printed": "Poëtiquement",
+          "headword_normalised": "Poëtiquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poetically, Poet like.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Poëtiſer. To poetize it, to make verſes.",
+          "headword_as_printed": "Poëtiſer",
+          "headword_normalised": "Poëtiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To poetize it, to make verſes.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Poëtride : f. A Poeteſs.",
+          "headword_as_printed": "Poëtride",
+          "headword_normalised": "Poëtride",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Poeteſs.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Poëtrie : f. Poetry.",
+          "headword_as_printed": "Poëtrie",
+          "headword_normalised": "Poëtrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poetry.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Poëtrons : m. (Ordinary) yellow plums.",
+          "headword_as_printed": "Poëtrons",
+          "headword_normalised": "Poëtrons",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Ordinary) yellow plums.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Poevrette, as Poivrette.",
+          "headword_as_printed": "Poevrette",
+          "headword_normalised": "Poevrette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Poivrette.",
+          "cross_references": [
+            "Poivrette"
+          ],
+          "y_span": [
+            440,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Poge, ou pogge : f. The ſheat or cable which faſtens the main yard, on the right hand of a ſhip; whence, A poge, at, or on, the right hand.",
+          "headword_as_printed": "Poge, ou pogge",
+          "headword_normalised": "Poge, ou pogge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſheat or cable which faſtens the main yard, on the right hand of a ſhip; whence, A poge, at, or on, the right hand.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            480
+          ]
+        },
+        {
+          "raw_entry": "Naviger à poge , & à ourſe. To hold an uncertain courſe at Sea , by reaſon of contrary winds , laying tack aboard ſometimes on the right, and ſometimes on the left, ſide of the Ship.",
+          "headword_as_printed": "Naviger à poge , & à ourſe.",
+          "headword_normalised": "Naviger à poge , & à ourse.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poge",
+          "target_gloss": "To hold an uncertain courſe at Sea , by reaſon of contrary winds , laying tack aboard ſometimes on the right, and ſometimes on the left, ſide of the Ship.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Pognard : m. as Poignard.",
+          "headword_as_printed": "Pognard",
+          "headword_normalised": "Pognard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Poignard.",
+          "cross_references": [
+            "Poignard"
+          ],
+          "y_span": [
+            511,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Poictevine : f. A woman of Poictou ; alſo, a French farthing, or the fourth part of the Denier Tournois.",
+          "headword_as_printed": "Poictevine",
+          "headword_normalised": "Poictevine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A woman of Poictou ; alſo, a French farthing, or the fourth part of the Denier Tournois.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            547
+          ]
+        },
+        {
+          "raw_entry": "Poictrail : m. A Petrel for a horſe ; alſo, the beam, or ſummer whereby rafters, or joyſts are upheld.",
+          "headword_as_printed": "Poictrail",
+          "headword_normalised": "Poictrail",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Petrel for a horſe ; alſo, the beam, or ſummer whereby rafters, or joyſts are upheld.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            575
+          ]
+        },
+        {
+          "raw_entry": "Poictreux : m. euſe : f. Whence , Piece poictreuſe. A piece of coin that riſes, bulches, or bears out in the middle , and is flat, or thin, about the edge.",
+          "headword_as_printed": "Poictreux",
+          "headword_normalised": "Poictreux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Whence , Piece poictreuſe. A piece of coin that riſes, bulches, or bears out in the middle , and is flat, or thin, about the edge.",
+          "cross_references": [],
+          "y_span": [
+            572,
+            611
+          ]
+        },
+        {
+          "raw_entry": "Poictrinal : m. A great, and heavy petronel ; ſhorter, but of a wider bore, then a Musket.",
+          "headword_as_printed": "Poictrinal",
+          "headword_normalised": "Poictrinal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A great, and heavy petronel ; ſhorter, but of a wider bore, then a Musket.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            630
+          ]
+        },
+        {
+          "raw_entry": "Poictrinal . m. ale : f. Belonging to the breaſt , or ſtomach ; alſo , ſtomachal , breaſt-comforting.",
+          "headword_as_printed": "Poictrinal",
+          "headword_normalised": "Poictrinal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Belonging to the breaſt , or ſtomach ; alſo , ſtomachal , breaſt-comforting.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            649
+          ]
+        },
+        {
+          "raw_entry": "Poictrinalier : m. One that ſerves with, or uſes to ſhoot in, a great and heavy Petronel.",
+          "headword_as_printed": "Poictrinalier",
+          "headword_normalised": "Poictrinalier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One that ſerves with, or uſes to ſhoot in, a great and heavy Petronel.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            675
+          ]
+        },
+        {
+          "raw_entry": "Poictrine : f. The breaſt, boſom, ſtomach ; alſo, a breaſt-plate, or armour for the breaſt.",
+          "headword_as_printed": "Poictrine",
+          "headword_normalised": "Poictrine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The breaſt, boſom, ſtomach ; alſo, a breaſt-plate, or armour for the breaſt.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Poictrine empeſchée. Obſtruction of the ſtomach ; or a dry and ſoft Cough (which we call a Sheeps Cough) proceeding thereof.",
+          "headword_as_printed": "Poictrine empeſchée.",
+          "headword_normalised": "Poictrine empeschée.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poictrine",
+          "target_gloss": "Obſtruction of the ſtomach ; or a dry and ſoft Cough (which we call a Sheeps Cough) proceeding thereof.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Poictrinette : f. A little breaſt, pretty boſom.",
+          "headword_as_printed": "Poictrinette",
+          "headword_normalised": "Poictrinette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little breaſt, pretty boſom.",
+          "cross_references": [],
+          "y_span": [
+            717,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Poictrineux : m. euſe : f. as Poictrinal ; alſo, as Poictreux.",
+          "headword_as_printed": "Poictrineux",
+          "headword_normalised": "Poictrineux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Poictrinal ; alſo, as Poictreux.",
+          "cross_references": [
+            "Poictrinal",
+            "Poictreux"
+          ],
+          "y_span": [
+            733,
+            755
+          ]
+        },
+        {
+          "raw_entry": "Poictron : m. The arſe , nockandroe , fundament.",
+          "headword_as_printed": "Poictron",
+          "headword_normalised": "Poictron",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The arſe , nockandroe , fundament.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            772
+          ]
+        },
+        {
+          "raw_entry": "Poids : m. A peiſe, or weight ; alſo, peiſe, weight ; alſo, ſubſtance, or ſoundneſs.",
+          "headword_as_printed": "Poids",
+          "headword_normalised": "Poids",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A peiſe, or weight ; alſo, peiſe, weight ; alſo, ſubſtance, or ſoundneſs.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Poids de Marc. Half a pound, or eight ounces. Look Marc.",
+          "headword_as_printed": "Poids de Marc.",
+          "headword_normalised": "Poids de Marc.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "Half a pound, or eight ounces. Look Marc.",
+          "cross_references": [
+            "Marc"
+          ],
+          "y_span": [
+            843,
+            864
+          ]
+        },
+        {
+          "raw_entry": "Poids Marchand. The weight uſed by Merchants, and Tradeſmen, is in ſome (few) places after fourteen, in others after eighteen, but in the moſt after ſixteen ounces to the pound.",
+          "headword_as_printed": "Poids Marchand.",
+          "headword_normalised": "Poids Marchand.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "The weight uſed by Merchants, and Tradeſmen, is in ſome (few) places after fourteen, in others after eighteen, but in the moſt after ſixteen ounces to the pound.",
+          "cross_references": [],
+          "y_span": [
+            862,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Poids medecinal. The weight uſed by Phyſicians , &c. is after twelve ounces to the pound.",
+          "headword_as_printed": "Poids medecinal.",
+          "headword_normalised": "Poids medecinal.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "The weight uſed by Phyſicians , &c. is after twelve ounces to the pound.",
+          "cross_references": [],
+          "y_span": [
+            862,
+            870
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "POI",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Poids de Midy. One of the Pyrrhenian Mountains, called ſo, becauſe ever about noon the Sun ſhines on it.",
+          "headword_as_printed": "Poids de Midy.",
+          "headword_normalised": "Poids de Midy.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "One of the Pyrrhenian Mountains, called ſo, becauſe ever about noon the Sun ſhines on it.",
+          "cross_references": [],
+          "y_span": [
+            125,
+            154
+          ]
+        },
+        {
+          "raw_entry": "Poids de neuf heures. Another, called ſo, becauſe the Sun is ever on it about nine a clock in the morning.",
+          "headword_as_printed": "Poids de neuf heures.",
+          "headword_normalised": "Poids de neuf heures.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "Another, called ſo, becauſe the Sun is ever on it about nine a clock in the morning.",
+          "cross_references": [],
+          "y_span": [
+            152,
+            179
+          ]
+        },
+        {
+          "raw_entry": "Poids du Roy. Is after ſixteen ounces to the pound, eight ounces to the Marc, and eight Gros to the ounce.",
+          "headword_as_printed": "Poids du Roy.",
+          "headword_normalised": "Poids du Roy.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "Is after ſixteen ounces to the pound, eight ounces to the Marc, and eight Gros to the ounce.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Gros poids. Is after 26 ounces to the pound.",
+          "headword_as_printed": "Gros poids.",
+          "headword_normalised": "Gros poids.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "Is after 26 ounces to the pound.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Petits poids. Troy weight ; twelve ounces to the pound.",
+          "headword_as_printed": "Petits poids.",
+          "headword_normalised": "Petits poids.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poids",
+          "target_gloss": "Troy weight ; twelve ounces to the pound.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            208
+          ]
+        },
+        {
+          "raw_entry": "Poifaiſt : m. Sloth, negligence, idleneſs. ¶ Breton.",
+          "headword_as_printed": "Poifaiſt",
+          "headword_normalised": "Poifaist",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sloth, negligence, idleneſs. ¶ Breton.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            226
+          ]
+        },
+        {
+          "raw_entry": "Poifaiſant : m. A negligent, ſlothful, or careleſs fellow ; one that's ever behindhand with his buſineſs. ¶ Breton.",
+          "headword_as_printed": "Poifaiſant",
+          "headword_normalised": "Poifaisant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A negligent, ſlothful, or careleſs fellow ; one that's ever behindhand with his buſineſs. ¶ Breton.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            255
+          ]
+        },
+        {
+          "raw_entry": "† Poignalarde : f. A ſtab, or thruſt with a Poniard.",
+          "headword_as_printed": "Poignalarde",
+          "headword_normalised": "Poignalarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtab, or thruſt with a Poniard.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            273
+          ]
+        },
+        {
+          "raw_entry": "† Poignalarder. To ſtab or thruſt into with a Poniard.",
+          "headword_as_printed": "Poignalarder",
+          "headword_normalised": "Poignalarder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſtab or thruſt into with a Poniard.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Poignant : m. ante : f. Pricking, ſtinging ; alſo, peeping, or peering out.",
+          "headword_as_printed": "Poignant",
+          "headword_normalised": "Poignant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pricking, ſtinging ; alſo, peeping, or peering out.",
+          "cross_references": [],
+          "y_span": [
+            315,
+            334
+          ]
+        },
+        {
+          "raw_entry": "Poignard : m. A Poinadoe, or Poniard.",
+          "headword_as_printed": "Poignard",
+          "headword_normalised": "Poignard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Poinadoe, or Poniard.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            372
+          ]
+        },
+        {
+          "raw_entry": "Poignardé : m. ée : f. Poniarded, ſtabbed with a Poniard.",
+          "headword_as_printed": "Poignardé",
+          "headword_normalised": "Poignardé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poniarded, ſtabbed with a Poniard.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Poignarder. To Poniard, to ſtab with a Poniard.",
+          "headword_as_printed": "Poignarder",
+          "headword_normalised": "Poignarder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To Poniard, to ſtab with a Poniard.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Poignaſtre. The Viver, or little Sea-Dragon.",
+          "headword_as_printed": "Poignaſtre",
+          "headword_normalised": "Poignastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Viver, or little Sea-Dragon.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Poignée : f. A handful, fiſtful, or gripe of ; alſo, the handle of a ſword, or dagger.",
+          "headword_as_printed": "Poignée",
+          "headword_normalised": "Poignée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A handful, fiſtful, or gripe of ; alſo, the handle of a ſword, or dagger.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Poignet : m. The wriſt ; the joynt that's between the hand and the arm ; alſo, a handle.",
+          "headword_as_printed": "Poignet",
+          "headword_normalised": "Poignet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The wriſt ; the joynt that's between the hand and the arm ; alſo, a handle.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Poignet de la chemiſe. The wriſt-band, or gathering at the ſleeve-hand of a ſhirt.",
+          "headword_as_printed": "Poignet de la chemiſe.",
+          "headword_normalised": "Poignet de la chemise.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poignet",
+          "target_gloss": "The wriſt-band, or gathering at the ſleeve-hand of a ſhirt.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Il a bien foncé le poignet. He hath gained ſoundly, he hath gotten ſweetly, he hath licked his fingers throughly ; (A phraſe often uſed in diſgrace of the party it is applied unto, and taxing him of no leſs then thievery, or groſs couſenage.)",
+          "headword_as_printed": "Il a bien foncé le poignet.",
+          "headword_normalised": "Il a bien foncé le poignet.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poignet",
+          "target_gloss": "He hath gained ſoundly, he hath gotten ſweetly, he hath licked his fingers throughly ; (A phraſe often uſed in diſgrace of the party it is applied unto, and taxing him of no leſs then thievery, or groſs couſenage.)",
+          "cross_references": [],
+          "y_span": [
+            430,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Poil : m. A hair.",
+          "headword_as_printed": "Poil",
+          "headword_normalised": "Poil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hair.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            496
+          ]
+        },
+        {
+          "raw_entry": "Poil de chat. A running ſore, or tetter, which we alſo term, a Cats hair ; alſo, a Whitlow in the finger.",
+          "headword_as_printed": "Poil de chat.",
+          "headword_normalised": "Poil de chat.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "A running ſore, or tetter, which we alſo term, a Cats hair ; alſo, a Whitlow in the finger.",
+          "cross_references": [],
+          "y_span": [
+            493,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Poil folet. A young moſſie beard ; alſo, the firſt down, or ſoft feathers of a young bird.",
+          "headword_as_printed": "Poil folet.",
+          "headword_normalised": "Poil folet.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "A young moſſie beard ; alſo, the firſt down, or ſoft feathers of a young bird.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Couleur de poil de ſouris. A Mouſe-colour, or Mouſe-dun.",
+          "headword_as_printed": "Couleur de poil de ſouris.",
+          "headword_normalised": "Couleur de poil de souris.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "A Mouſe-colour, or Mouſe-dun.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Fente en poil. A cleft in a bone, ſo little, as it is almoſt inviſible.",
+          "headword_as_printed": "Fente en poil.",
+          "headword_normalised": "Fente en poil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "A cleft in a bone, ſo little, as it is almoſt inviſible.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Velours à deux poils. Two-pile Velvet.",
+          "headword_as_printed": "Velours à deux poils.",
+          "headword_normalised": "Velours à deux poils.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "Two-pile Velvet.",
+          "cross_references": [],
+          "y_span": [
+            572,
+            588
+          ]
+        },
+        {
+          "raw_entry": "Velours a long poil. Shag, pluſhes, or (moſt properly) unſhorn Velvet.",
+          "headword_as_printed": "Velours a long poil.",
+          "headword_normalised": "Velours a long poil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "Shag, pluſhes, or (moſt properly) unſhorn Velvet.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Bas de poil. Lowly, or bearing a low ſail ; of poor means, of ſmall authority, that can do but little any way.",
+          "headword_as_printed": "Bas de poil.",
+          "headword_normalised": "Bas de poil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "Lowly, or bearing a low ſail ; of poor means, of ſmall authority, that can do but little any way.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Eſchauffer le poil à. To irritate, or provoke unto anger ; alſo, to beſtow a painful beating on, to bang or bethwack the skin, coat of.",
+          "headword_as_printed": "Eſchauffer le poil à.",
+          "headword_normalised": "Eschauffer le poil à.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "To irritate, or provoke unto anger ; alſo, to beſtow a painful beating on, to bang or bethwack the skin, coat of.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            660
+          ]
+        },
+        {
+          "raw_entry": "Faire changer de poil. To reform by cudgeling, or by ſevere courſes ; (from a Groom, who currying a young horſe throughly, makes the colour of his coat to alter.)",
+          "headword_as_printed": "Faire changer de poil.",
+          "headword_normalised": "Faire changer de poil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "To reform by cudgeling, or by ſevere courſes ; (from a Groom, who currying a young horſe throughly, makes the colour of his coat to alter.)",
+          "cross_references": [],
+          "y_span": [
+            654,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Fait au poil, & à la plume. A generaliſt ; one that's fit for, or can make one in, any imployment, or ſports ; (from dogs which are good at all kind of game.)",
+          "headword_as_printed": "Fait au poil, & à la plume.",
+          "headword_normalised": "Fait au poil, & à la plume.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "A generaliſt ; one that's fit for, or can make one in, any imployment, or ſports ; (from dogs which are good at all kind of game.)",
+          "cross_references": [],
+          "y_span": [
+            690,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Monter ſur un cheval à poil. To get on a horſes bare back.",
+          "headword_as_printed": "Monter ſur un cheval à poil.",
+          "headword_normalised": "Monter sur un cheval à poil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "To get on a horſes bare back.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Né à tout le poil (le Diable l'a chié en volant.) A monſtrous Cutter, a terrible Gallant, a horrible brave man.",
+          "headword_as_printed": "Né à tout le poil (le Diable l'a chié en volant.)",
+          "headword_normalised": "Né à tout le poil (le Diable l'a chié en volant.)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "A monſtrous Cutter, a terrible Gallant, a horrible brave man.",
+          "cross_references": [],
+          "y_span": [
+            745,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Prendre du poil de la beſte. Look Beſte.",
+          "headword_as_printed": "Prendre du poil de la beſte.",
+          "headword_normalised": "Prendre du poil de la beste.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "Look Beſte.",
+          "cross_references": [
+            "Beſte"
+          ],
+          "y_span": [
+            772,
+            784
+          ]
+        },
+        {
+          "raw_entry": "Des paroles ils viennent au poil. From words they fall to work, from taunting to knocking.",
+          "headword_as_printed": "Des paroles ils viennent au poil.",
+          "headword_normalised": "Des paroles ils viennent au poil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "From words they fall to work, from taunting to knocking.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            812
+          ]
+        },
+        {
+          "raw_entry": "Nous prendrons ce nom au poil plus court. We will underſtand it more ſtrictly, or in a nearer ſenſe ; or in a ſenſe againſt which leaſt may be ſaid.",
+          "headword_as_printed": "Nous prendrons ce nom au poil plus court.",
+          "headword_normalised": "Nous prendrons ce nom au poil plus court.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "We will underſtand it more ſtrictly, or in a nearer ſenſe ; or in a ſenſe againſt which leaſt may be ſaid.",
+          "cross_references": [],
+          "y_span": [
+            808,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Un poil fait ombre. The little hair a ſhadow caſts ; the leaſt things have their uſe one way or other.",
+          "headword_as_printed": "Un poil fait ombre.",
+          "headword_normalised": "Un poil fait ombre.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Poil",
+          "target_gloss": "The little hair a ſhadow caſts ; the leaſt things have their uſe one way or other.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            872
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Pocher le labeur d'autruy",
+      "headword_normalised": "Pocher le labeur d'autruy",
+      "merged_raw_entry": "Pocher le labeur d'autruy. To poch into, or incroach upon another mans imployment, practiſe, or trade.",
+      "merged_target_gloss": "To poch into, or incroach upon another mans imployment, practiſe, or trade."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n464/mode/1up",
+    "width": 6162,
+    "height": 10320,
+    "deskew_deg": -0.56,
+    "frame": {
+      "x_left": 348,
+      "x_div1": 2016,
+      "x_div2": 3692,
+      "x_right": 5372,
+      "y_frame_top": 724,
+      "y_header_bot": 972,
+      "y_frame_bot": 9092
+    },
+    "vision_col_lines": [
+      83,
+      86,
+      84
+    ]
+  }
+}

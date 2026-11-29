@@ -1,0 +1,2951 @@
+{
+  "leaf_num": 747,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PUN",
+    "PUR",
+    "PUT"
+  ],
+  "signature": null,
+  "catchword": "To",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PUN",
+      "printed_line_count": 87,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To publiſh. Publier, divulguer, manifeſter, mettre en avant, ſemer.",
+          "headword_as_printed": "publiſh",
+          "headword_normalised": "publish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Publier, divulguer, manifeſter, mettre en avant, ſemer.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Publiſhed. Publié, divulgué, mis en avant, manifeſté, ſemé.",
+          "headword_as_printed": "Publiſhed",
+          "headword_normalised": "Published",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Publié, divulgué, mis en avant, manifeſté, ſemé.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            175
+          ]
+        },
+        {
+          "raw_entry": "A Publiſher. Publieur.",
+          "headword_as_printed": "Publiſher",
+          "headword_normalised": "Publisher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Publieur.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            182
+          ]
+        },
+        {
+          "raw_entry": "To pucker. Renfrongner.",
+          "headword_as_printed": "pucker",
+          "headword_normalised": "pucker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Renfrongner.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            191
+          ]
+        },
+        {
+          "raw_entry": "Puckered. Renfrongné.",
+          "headword_as_printed": "Puckered",
+          "headword_normalised": "Puckered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Renfrongné.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            202
+          ]
+        },
+        {
+          "raw_entry": "To pudder in. Frenouiller, patrouiller.",
+          "headword_as_printed": "pudder",
+          "headword_normalised": "pudder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Frenouiller, patrouiller.",
+          "cross_references": [],
+          "y_span": [
+            199,
+            209
+          ]
+        },
+        {
+          "raw_entry": "A Puddering. Patrouillement.",
+          "headword_as_printed": "Puddering",
+          "headword_normalised": "Puddering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patrouillement.",
+          "cross_references": [],
+          "y_span": [
+            207,
+            218
+          ]
+        },
+        {
+          "raw_entry": "A pudding. Boudin, ſanchet.",
+          "headword_as_printed": "pudding",
+          "headword_normalised": "pudding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boudin, ſanchet.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            227
+          ]
+        },
+        {
+          "raw_entry": "A haſty pudding. Mique.",
+          "headword_as_printed": "A haſty pudding",
+          "headword_normalised": "A hasty pudding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pudding",
+          "target_gloss": "Mique.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Livering puddings. Fricandeaux.",
+          "headword_as_printed": "Livering puddings",
+          "headword_normalised": "Livering puddings",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pudding",
+          "target_gloss": "Fricandeaux.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            244
+          ]
+        },
+        {
+          "raw_entry": "A puddle. Lacune, patouillas, fangas, fangeat.",
+          "headword_as_printed": "puddle",
+          "headword_normalised": "puddle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lacune, patouillas, fangas, fangeat.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            264
+          ]
+        },
+        {
+          "raw_entry": "A Puet. Piette.",
+          "headword_as_printed": "Puet",
+          "headword_normalised": "Puet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piette.",
+          "cross_references": [],
+          "y_span": [
+            260,
+            271
+          ]
+        },
+        {
+          "raw_entry": "To puff up. Bouffer, bourſouffler ; auſſi, enorgueillir.",
+          "headword_as_printed": "puff",
+          "headword_normalised": "puff",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouffer, bourſouffler ; auſſi, enorgueillir.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            316
+          ]
+        },
+        {
+          "raw_entry": "A puffe. Bouffée.",
+          "headword_as_printed": "puffe",
+          "headword_normalised": "puffe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouffée.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            327
+          ]
+        },
+        {
+          "raw_entry": "A puff of wind. Rim de vent.",
+          "headword_as_printed": "A puff of wind",
+          "headword_normalised": "A puff of wind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "puffe",
+          "target_gloss": "Rim de vent.",
+          "cross_references": [],
+          "y_span": [
+            365,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Puffs in a garment. Bouffancs.",
+          "headword_as_printed": "Puffs in a garment",
+          "headword_normalised": "Puffs in a garment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "puffe",
+          "target_gloss": "Bouffancs.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Puffed. Bouffé, bourſoufflé, bouffi, boſſé ; auſſi, orgueilli.",
+          "headword_as_printed": "Puffed",
+          "headword_normalised": "Puffed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouffé, bourſoufflé, bouffi, boſſé ; auſſi, orgueilli.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Puffed up in the face. Gifflard, goujou, joffu, joufflu.",
+          "headword_as_printed": "Puffed up in the face",
+          "headword_normalised": "Puffed up in the face",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Puffed",
+          "target_gloss": "Gifflard, goujou, joffu, joufflu.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            395
+          ]
+        },
+        {
+          "raw_entry": "A puffing. Bouffemént, bourſouffleure, bourſoufflade, boſſe.",
+          "headword_as_printed": "puffing",
+          "headword_normalised": "puffing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouffemént, bourſouffleure, bourſoufflade, boſſe.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Puffing. Bouffant, bouffard.",
+          "headword_as_printed": "Puffing",
+          "headword_normalised": "Puffing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouffant, bouffard.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Puffingly. Boufément, bouffément.",
+          "headword_as_printed": "Puffingly",
+          "headword_normalised": "Puffingly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boufément, bouffément.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            403
+          ]
+        },
+        {
+          "raw_entry": "A puffin. Merge, plongeon de mer.",
+          "headword_as_printed": "puffin",
+          "headword_normalised": "puffin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Merge, plongeon de mer.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            403
+          ]
+        },
+        {
+          "raw_entry": "A pug. Saffrette, garce.",
+          "headword_as_printed": "pug",
+          "headword_normalised": "pug",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saffrette, garce.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            403
+          ]
+        },
+        {
+          "raw_entry": "My pretty pug. Ma belle m'amie.",
+          "headword_as_printed": "My pretty pug",
+          "headword_normalised": "My pretty pug",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pug",
+          "target_gloss": "Ma belle m'amie.",
+          "cross_references": [],
+          "y_span": [
+            400,
+            411
+          ]
+        },
+        {
+          "raw_entry": "Puiſſance. Puiſſance. Voyez Power.",
+          "headword_as_printed": "Puiſſance",
+          "headword_normalised": "Puissance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puiſſance. Voyez Power.",
+          "cross_references": [
+            "Power"
+          ],
+          "y_span": [
+            410,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Puiſſant. Puiſſant.",
+          "headword_as_printed": "Puiſſant",
+          "headword_normalised": "Puissant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puiſſant.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Puiſſantly. Puiſſamment.",
+          "headword_as_printed": "Puiſſantly",
+          "headword_normalised": "Puissantly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puiſſamment.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            437
+          ]
+        },
+        {
+          "raw_entry": "To pule (as whelps, young birds.) Piauler, pioler, piuler, pïeuler, pepier.",
+          "headword_as_printed": "pule",
+          "headword_normalised": "pule",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piauler, pioler, piuler, pïeuler, pepier.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            457
+          ]
+        },
+        {
+          "raw_entry": "To pull. Tirer.",
+          "headword_as_printed": "pull",
+          "headword_normalised": "pull",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirer.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            463
+          ]
+        },
+        {
+          "raw_entry": "To pull away. Arracher, oſter.",
+          "headword_as_printed": "To pull away",
+          "headword_normalised": "To pull away",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Arracher, oſter.",
+          "cross_references": [],
+          "y_span": [
+            461,
+            475
+          ]
+        },
+        {
+          "raw_entry": "To pull up by the root. Eſraciner, deſraciner, arracher.",
+          "headword_as_printed": "To pull up by the root",
+          "headword_normalised": "To pull up by the root",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Eſraciner, deſraciner, arracher.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            492
+          ]
+        },
+        {
+          "raw_entry": "To pull down. Deprimer, mettre par terre, abbaiſſer ; demolir ; rongner les ailes à, Rabaiſſer.",
+          "headword_as_printed": "To pull down",
+          "headword_normalised": "To pull down",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Deprimer, mettre par terre, abbaiſſer ; demolir ; rongner les ailes à, Rabaiſſer.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            518
+          ]
+        },
+        {
+          "raw_entry": "To pull off. Oſter.",
+          "headword_as_printed": "To pull off",
+          "headword_normalised": "To pull off",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Oſter.",
+          "cross_references": [],
+          "y_span": [
+            525,
+            535
+          ]
+        },
+        {
+          "raw_entry": "To pull off hoſe, or ſhooes. Deſchauſſer.",
+          "headword_as_printed": "To pull off hoſe, or ſhooes",
+          "headword_normalised": "To pull off hose, or shooes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Deſchauſſer.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            546
+          ]
+        },
+        {
+          "raw_entry": "To pull off boots. Deboter.",
+          "headword_as_printed": "To pull off boots",
+          "headword_normalised": "To pull off boots",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Deboter.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            546
+          ]
+        },
+        {
+          "raw_entry": "To pull out of a ſlough, or mire. Desbourder, &c.",
+          "headword_as_printed": "To pull out of a ſlough, or mire",
+          "headword_normalised": "To pull out of a slough, or mire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Desbourder, &c.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            556
+          ]
+        },
+        {
+          "raw_entry": "To pull in. Retirer.",
+          "headword_as_printed": "To pull in",
+          "headword_normalised": "To pull in",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pull",
+          "target_gloss": "Retirer.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            651
+          ]
+        },
+        {
+          "raw_entry": "A pull. Une tire, ou tirade.",
+          "headword_as_printed": "pull",
+          "headword_normalised": "pull",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Une tire, ou tirade.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Pulled. Tiré : arraché.",
+          "headword_as_printed": "Pulled",
+          "headword_normalised": "Pulled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tiré : arraché.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Pulled up by the root. Deſraciné, eſraciné, arraché.",
+          "headword_as_printed": "Pulled up by the root",
+          "headword_normalised": "Pulled up by the root",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pulled",
+          "target_gloss": "Deſraciné, eſraciné, arraché.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Pulled down. Deprimé.",
+          "headword_as_printed": "Pulled down",
+          "headword_normalised": "Pulled down",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pulled",
+          "target_gloss": "Deprimé.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Pulled in. Retiré.",
+          "headword_as_printed": "Pulled in",
+          "headword_normalised": "Pulled in",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pulled",
+          "target_gloss": "Retiré.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            705
+          ]
+        },
+        {
+          "raw_entry": "A Pulling. Tirement, tirage, revulſion.",
+          "headword_as_printed": "Pulling",
+          "headword_normalised": "Pulling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirement, tirage, revulſion.",
+          "cross_references": [],
+          "y_span": [
+            703,
+            713
+          ]
+        },
+        {
+          "raw_entry": "A pulling up by the root. Deſracinement, arrachement.",
+          "headword_as_printed": "A pulling up by the root",
+          "headword_normalised": "A pulling up by the root",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pulling",
+          "target_gloss": "Deſracinement, arrachement.",
+          "cross_references": [],
+          "y_span": [
+            714,
+            720
+          ]
+        },
+        {
+          "raw_entry": "A pulling in. Retirement.",
+          "headword_as_printed": "A pulling in",
+          "headword_normalised": "A pulling in",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pulling",
+          "target_gloss": "Retirement.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            730
+          ]
+        },
+        {
+          "raw_entry": "A violent pulling. Houſpillement, houſſepillement.",
+          "headword_as_printed": "A violent pulling",
+          "headword_normalised": "A violent pulling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pulling",
+          "target_gloss": "Houſpillement, houſſepillement.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Pullain, or pullen. Poulaille. Voyez Poultry.",
+          "headword_as_printed": "Pullain, or pullen",
+          "headword_normalised": "Pullain, or pullen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulaille. Voyez Poultry.",
+          "cross_references": [
+            "Poultry"
+          ],
+          "y_span": [
+            738,
+            749
+          ]
+        },
+        {
+          "raw_entry": "A pullet. Poulette.",
+          "headword_as_printed": "pullet",
+          "headword_normalised": "pullet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulette.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            758
+          ]
+        },
+        {
+          "raw_entry": "A pullie. Poulie, pollie, jabol.",
+          "headword_as_printed": "pullie",
+          "headword_normalised": "pullie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulie, pollie, jabol.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            766
+          ]
+        },
+        {
+          "raw_entry": "The pully-pieces (armour for the knees.) Pompes.",
+          "headword_as_printed": "pully-pieces",
+          "headword_normalised": "pully-pieces",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pompes.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            766
+          ]
+        },
+        {
+          "raw_entry": "The pulp. La pulpe.",
+          "headword_as_printed": "pulp",
+          "headword_normalised": "pulp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La pulpe.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            766
+          ]
+        },
+        {
+          "raw_entry": "A Pulpit. Poulpitre.",
+          "headword_as_printed": "Pulpit",
+          "headword_normalised": "Pulpit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulpitre.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Pulſe. Legume, legumage.",
+          "headword_as_printed": "Pulſe",
+          "headword_normalised": "Pulse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Legume, legumage.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            766
+          ]
+        },
+        {
+          "raw_entry": "The pulſe (or beating of the Arteries.) Le poulx, ou, le batement des arteres.",
+          "headword_as_printed": "pulſe",
+          "headword_normalised": "pulse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le poulx, ou, le batement des arteres.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            766
+          ]
+        },
+        {
+          "raw_entry": "A pumiſe ſtone. Pierre pumice, pierre ponce.",
+          "headword_as_printed": "pumiſe",
+          "headword_normalised": "pumise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pierre pumice, pierre ponce.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            783
+          ]
+        },
+        {
+          "raw_entry": "To ſmooth, or poliſh with a pumiſe ſtone. Poncer.",
+          "headword_as_printed": "To ſmooth, or poliſh with a pumiſe ſtone",
+          "headword_normalised": "To smooth, or polish with a pumise stone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pumiſe",
+          "target_gloss": "Poncer.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            811
+          ]
+        },
+        {
+          "raw_entry": "A ſmoothing, or poliſhing with a pumiſe ſtone. Ponceure.",
+          "headword_as_printed": "A ſmoothing, or poliſhing with a pumiſe ſtone",
+          "headword_normalised": "A smoothing, or polishing with a pumise stone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pumiſe",
+          "target_gloss": "Ponceure.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            828
+          ]
+        },
+        {
+          "raw_entry": "A Pump (to draw up water.) Pompe.",
+          "headword_as_printed": "Pump",
+          "headword_normalised": "Pump",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pompe.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            845
+          ]
+        },
+        {
+          "raw_entry": "The pump of a ſhip. La pompe d'un navire.",
+          "headword_as_printed": "The pump of a ſhip",
+          "headword_normalised": "The pump of a ship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pump",
+          "target_gloss": "La pompe d'un navire.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            864
+          ]
+        },
+        {
+          "raw_entry": "To pump. Pomper.",
+          "headword_as_printed": "pump",
+          "headword_normalised": "pump",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pomper.",
+          "cross_references": [],
+          "y_span": [
+            862,
+            873
+          ]
+        },
+        {
+          "raw_entry": "A (dancing) pump. Eſcarpin.",
+          "headword_as_printed": "pump",
+          "headword_normalised": "pump",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcarpin.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            882
+          ]
+        },
+        {
+          "raw_entry": "A pumpion. Pompon, pepon.",
+          "headword_as_printed": "pumpion",
+          "headword_normalised": "pumpion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pompon, pepon.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            882
+          ]
+        },
+        {
+          "raw_entry": "A pumple, or pimple in the face. Pompette.",
+          "headword_as_printed": "pumple",
+          "headword_normalised": "pumple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pompette.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            882
+          ]
+        },
+        {
+          "raw_entry": "A Punch, or punchion. Poinçon, poinſon.",
+          "headword_as_printed": "Punch, or punchion",
+          "headword_normalised": "Punch, or punchion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poinçon, poinſon.",
+          "cross_references": [],
+          "y_span": [
+            879,
+            898
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PUR",
+      "printed_line_count": 87,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A ſhooe-makers punch, or punchion. Porte-piece.",
+          "headword_as_printed": "punch, or punchion",
+          "headword_normalised": "punch, or punchion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Porte-piece.",
+          "cross_references": [],
+          "y_span": [
+            133,
+            153
+          ]
+        },
+        {
+          "raw_entry": "A little punchion. Poinçonnet.",
+          "headword_as_printed": "punchion",
+          "headword_normalised": "punchion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poinçonnet.",
+          "cross_references": [],
+          "y_span": [
+            151,
+            162
+          ]
+        },
+        {
+          "raw_entry": "To punch, ſtamp, or mark with a punchion. Poinçonner, poinſonner.",
+          "headword_as_printed": "punch",
+          "headword_normalised": "punch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poinçonner, poinſonner.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            173
+          ]
+        },
+        {
+          "raw_entry": "A ſtamp, or mark with a punchion. Poinſonnade.",
+          "headword_as_printed": "punchion",
+          "headword_normalised": "punchion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poinſonnade.",
+          "cross_references": [],
+          "y_span": [
+            170,
+            180
+          ]
+        },
+        {
+          "raw_entry": "Punctual. Punctual.",
+          "headword_as_printed": "Punctual",
+          "headword_normalised": "Punctual",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Punctual.",
+          "cross_references": [],
+          "y_span": [
+            178,
+            189
+          ]
+        },
+        {
+          "raw_entry": "The crab-fiſh called a Pungar. Chabre, grampelle, crape, pagul, carbaſſe, fagule, fagoule, ſquaranchon, tourteau, pagure.",
+          "headword_as_printed": "Pungar",
+          "headword_normalised": "Pungar",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chabre, grampelle, crape, pagul, carbaſſe, fagule, fagoule, ſquaranchon, tourteau, pagure.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            227
+          ]
+        },
+        {
+          "raw_entry": "A punie. Puiſné, novice.",
+          "headword_as_printed": "punie",
+          "headword_normalised": "punie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puiſné, novice.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Puniſhable. Puniſſable, chaſtiable.",
+          "headword_as_printed": "Puniſhable",
+          "headword_normalised": "Punishable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puniſſable, chaſtiable.",
+          "cross_references": [],
+          "y_span": [
+            239,
+            252
+          ]
+        },
+        {
+          "raw_entry": "To puniſh. Punir, chaſtier.",
+          "headword_as_printed": "puniſh",
+          "headword_normalised": "punish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Punir, chaſtier.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Puniſhed. Puni, chaſtié.",
+          "headword_as_printed": "Puniſhed",
+          "headword_normalised": "Punished",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puni, chaſtié.",
+          "cross_references": [],
+          "y_span": [
+            259,
+            270
+          ]
+        },
+        {
+          "raw_entry": "A puniſher. Puniſſeur, chaſtieur.",
+          "headword_as_printed": "puniſher",
+          "headword_normalised": "punisher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puniſſeur, chaſtieur.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            276
+          ]
+        },
+        {
+          "raw_entry": "A puniſhment. Punition, ſupplice, chaſtiment, peine, tourment.",
+          "headword_as_printed": "puniſhment",
+          "headword_normalised": "punishment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Punition, ſupplice, chaſtiment, peine, tourment.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            295
+          ]
+        },
+        {
+          "raw_entry": "A punk. Fille de joye, pelerine de Venus, putain, paillarde, ſaffrette, ſafrette, bagaſſe; ou, comme a Whore.",
+          "headword_as_printed": "punk",
+          "headword_normalised": "punk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fille de joye, pelerine de Venus, putain, paillarde, ſaffrette, ſafrette, bagaſſe; ou, comme a Whore.",
+          "cross_references": [
+            "a Whore"
+          ],
+          "y_span": [
+            293,
+            321
+          ]
+        },
+        {
+          "raw_entry": "A ſouldiers punk. Goujate, gouge.",
+          "headword_as_printed": "punk",
+          "headword_normalised": "punk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "punk",
+          "target_gloss": "Goujate, gouge.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            332
+          ]
+        },
+        {
+          "raw_entry": "A pupil. Pupile, pupille.",
+          "headword_as_printed": "pupil",
+          "headword_normalised": "pupil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pupile, pupille.",
+          "cross_references": [],
+          "y_span": [
+            328,
+            340
+          ]
+        },
+        {
+          "raw_entry": "Pupillary, belonging to a Pupil. Pupilaire.",
+          "headword_as_printed": "Pupillary",
+          "headword_normalised": "Pupillary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pupilaire.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            358
+          ]
+        },
+        {
+          "raw_entry": "A Puppet. Poupée, poupette, pouppée, mannequin, manequin.",
+          "headword_as_printed": "Puppet",
+          "headword_normalised": "Puppet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poupée, poupette, pouppée, mannequin, manequin.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            374
+          ]
+        },
+        {
+          "raw_entry": "A Puppie. Chiennet, chiennette, le petit d'une chienne.",
+          "headword_as_printed": "Puppie",
+          "headword_normalised": "Puppie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chiennet, chiennette, le petit d'une chienne.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            392
+          ]
+        },
+        {
+          "raw_entry": "A little puppy (or pug to play with.) Marmouſelle.",
+          "headword_as_printed": "puppy",
+          "headword_normalised": "puppy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Puppie",
+          "target_gloss": "Marmouſelle.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Purblind. Berlué, louſche.",
+          "headword_as_printed": "Purblind",
+          "headword_normalised": "Purblind",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Berlué, louſche.",
+          "cross_references": [],
+          "y_span": [
+            409,
+            419
+          ]
+        },
+        {
+          "raw_entry": "Purblinded. Berlüé.",
+          "headword_as_printed": "Purblinded",
+          "headword_normalised": "Purblinded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Berlüé.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Purblindneſſe. Berluëment, barluë.",
+          "headword_as_printed": "Purblindneſſe",
+          "headword_normalised": "Purblindnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Berluëment, barluë.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            438
+          ]
+        },
+        {
+          "raw_entry": "To purchaſe. Pourchaſſer, acqueſter, acquerir.",
+          "headword_as_printed": "purchaſe",
+          "headword_normalised": "purchase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourchaſſer, acqueſter, acquerir.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            454
+          ]
+        },
+        {
+          "raw_entry": "A purchaſe. Un acqueſt, acquiſition.",
+          "headword_as_printed": "purchaſe",
+          "headword_normalised": "purchase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Un acqueſt, acquiſition.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            464
+          ]
+        },
+        {
+          "raw_entry": "Purchaſed. Acqueſté, acquis.",
+          "headword_as_printed": "Purchaſed",
+          "headword_normalised": "Purchased",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Acqueſté, acquis.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            501
+          ]
+        },
+        {
+          "raw_entry": "A purchaſer. Acqueſteur, acqueſtereſſe, acquereur, acquiſiteur.",
+          "headword_as_printed": "purchaſer",
+          "headword_normalised": "purchaser",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Acqueſteur, acqueſtereſſe, acquereur, acquiſiteur.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            507
+          ]
+        },
+        {
+          "raw_entry": "A purchaſing. Acqueſt, acquerement, acquiſition.",
+          "headword_as_printed": "purchaſing",
+          "headword_normalised": "purchasing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Acqueſt, acquerement, acquiſition.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            507
+          ]
+        },
+        {
+          "raw_entry": "Pure. Pur, ſincere, ſyncere; monde, net; mere.",
+          "headword_as_printed": "Pure",
+          "headword_normalised": "Pure",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pur, ſincere, ſyncere; monde, net; mere.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Purely. Purement, nettement, ſyncerement.",
+          "headword_as_printed": "Purely",
+          "headword_normalised": "Purely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purement, nettement, ſyncerement.",
+          "cross_references": [],
+          "y_span": [
+            523,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Pureneſſe, or purity. Pureté, netteté, ſyncerité, ſincerité.",
+          "headword_as_printed": "Pureneſſe, or purity",
+          "headword_normalised": "Purenesse, or purity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pureté, netteté, ſyncerité, ſincerité.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            562
+          ]
+        },
+        {
+          "raw_entry": "A purfle. Pourfile.",
+          "headword_as_printed": "purfle",
+          "headword_normalised": "purfle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourfile.",
+          "cross_references": [],
+          "y_span": [
+            567,
+            578
+          ]
+        },
+        {
+          "raw_entry": "To purfle. Pourfiler d'or.",
+          "headword_as_printed": "purfle",
+          "headword_normalised": "purfle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourfiler d'or.",
+          "cross_references": [],
+          "y_span": [
+            576,
+            590
+          ]
+        },
+        {
+          "raw_entry": "A purfling lace, or work. Pourfileure, pourfilure.",
+          "headword_as_printed": "purfling",
+          "headword_normalised": "purfling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourfileure, pourfilure.",
+          "cross_references": [],
+          "y_span": [
+            586,
+            606
+          ]
+        },
+        {
+          "raw_entry": "A purgation, or purge. Purgation, medecine purgative; purge, expiation.",
+          "headword_as_printed": "purgation, or purge",
+          "headword_normalised": "purgation, or purge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purgation, medecine purgative; purge, expiation.",
+          "cross_references": [],
+          "y_span": [
+            612,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Purgatory. Purgatoire.",
+          "headword_as_printed": "Purgatory",
+          "headword_normalised": "Purgatory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purgatoire.",
+          "cross_references": [],
+          "y_span": [
+            673,
+            689
+          ]
+        },
+        {
+          "raw_entry": "To purge. Purger; purifier, appurer, mondifier, nettoyer, nettier; expier.",
+          "headword_as_printed": "purge",
+          "headword_normalised": "purge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purger; purifier, appurer, mondifier, nettoyer, nettier; expier.",
+          "cross_references": [],
+          "y_span": [
+            691,
+            723
+          ]
+        },
+        {
+          "raw_entry": "Purged. Purgé; purifie, mondifié, appuré, nettoyé, expié.",
+          "headword_as_printed": "Purged",
+          "headword_normalised": "Purged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purgé; purifie, mondifié, appuré, nettoyé, expié.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            746
+          ]
+        },
+        {
+          "raw_entry": "A purging. Purgement; appurement, purification, mondification.",
+          "headword_as_printed": "purging",
+          "headword_normalised": "purging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purgement; appurement, purification, mondification.",
+          "cross_references": [],
+          "y_span": [
+            745,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Purging. Mondificatif, purgatoire; expiatoire.",
+          "headword_as_printed": "Purging",
+          "headword_normalised": "Purging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mondificatif, purgatoire; expiatoire.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            764
+          ]
+        },
+        {
+          "raw_entry": "A purification, or purifying. Purification, mondification, appurement.",
+          "headword_as_printed": "purification, or purifying",
+          "headword_normalised": "purification, or purifying",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purification, mondification, appurement.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Purificative, or purifying. Purificatif, mondificatif.",
+          "headword_as_printed": "Purificative, or purifying",
+          "headword_normalised": "Purificative, or purifying",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purificatif, mondificatif.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            774
+          ]
+        },
+        {
+          "raw_entry": "To purifie. Purifier; mondifier, appurer, raffiner.",
+          "headword_as_printed": "purifie",
+          "headword_normalised": "purifie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purifier; mondifier, appurer, raffiner.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Purified. Purifie, mondifié, appuré, raffiné.",
+          "headword_as_printed": "Purified",
+          "headword_normalised": "Purified",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purifie, mondifié, appuré, raffiné.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "A purifier. Raffineur.",
+          "headword_as_printed": "purifier",
+          "headword_normalised": "purifier",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raffineur.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "A purifying. Raffinage, raffinement.",
+          "headword_as_printed": "purifying",
+          "headword_normalised": "purifying",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raffinage, raffinement.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "A puritane. Puritain; Saincte-n'y touche.",
+          "headword_as_printed": "puritane",
+          "headword_normalised": "puritane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puritain; Saincte-n'y touche.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Gold or ſilver purle. Canetille, cannetille.",
+          "headword_as_printed": "purle",
+          "headword_normalised": "purle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canetille, cannetille.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Set, wrought, edged with purle. Canetillé.",
+          "headword_as_printed": "purle",
+          "headword_normalised": "purle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "purle",
+          "target_gloss": "Canetillé.",
+          "cross_references": [],
+          "y_span": [
+            822,
+            838
+          ]
+        },
+        {
+          "raw_entry": "A ſmall needlework purle. Canetille, cannetille.",
+          "headword_as_printed": "purle",
+          "headword_normalised": "purle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "purle",
+          "target_gloss": "Canetille, cannetille.",
+          "cross_references": [],
+          "y_span": [
+            834,
+            845
+          ]
+        },
+        {
+          "raw_entry": "To purloin. Robber, deſrobber, fortraire, ſoubtraire, tirer de deſſous l'aile.",
+          "headword_as_printed": "purloin",
+          "headword_normalised": "purloin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Robber, deſrobber, fortraire, ſoubtraire, tirer de deſſous l'aile.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            863
+          ]
+        },
+        {
+          "raw_entry": "Purloined. Deſrobbé, fortraict, tiré de deſſous l'aile.",
+          "headword_as_printed": "Purloined",
+          "headword_normalised": "Purloined",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſrobbé, fortraict, tiré de deſſous l'aile.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            880
+          ]
+        },
+        {
+          "raw_entry": "A purloiner. Poiſſard, deſrobbeur, larronneau.",
+          "headword_as_printed": "purloiner",
+          "headword_normalised": "purloiner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poiſſard, deſrobbeur, larronneau.",
+          "cross_references": [],
+          "y_span": [
+            878,
+            897
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "PUT",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A purloining. Fortraction, furt, robberie, ſubreption.",
+          "headword_as_printed": "purloining",
+          "headword_normalised": "purloining",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortraction, furt, robberie, ſubreption.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Purple. Pourpre.",
+          "headword_as_printed": "Purple",
+          "headword_normalised": "Purple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourpre.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Purple colour. Couleur purpurine, pourpre, couleur hyacinthe.",
+          "headword_as_printed": "Purple",
+          "headword_normalised": "Purple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Purple",
+          "target_gloss": "Couleur purpurine, pourpre, couleur hyacinthe.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            177
+          ]
+        },
+        {
+          "raw_entry": "Purple in grain. Migraine.",
+          "headword_as_printed": "Purple",
+          "headword_normalised": "Purple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Purple",
+          "target_gloss": "Migraine.",
+          "cross_references": [],
+          "y_span": [
+            176,
+            187
+          ]
+        },
+        {
+          "raw_entry": "The purple ſhell fiſh. Pourpre, muret, purcelaine.",
+          "headword_as_printed": "purple",
+          "headword_normalised": "purple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Purple",
+          "target_gloss": "Pourpre, muret, purcelaine.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            231
+          ]
+        },
+        {
+          "raw_entry": "The purples. Le pourpre ; fievre peſtilentielle.",
+          "headword_as_printed": "purples",
+          "headword_normalised": "purples",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le pourpre ; fievre peſtilentielle.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            239
+          ]
+        },
+        {
+          "raw_entry": "A purpoſe. Propos.",
+          "headword_as_printed": "purpoſe",
+          "headword_normalised": "purpose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Propos.",
+          "cross_references": [],
+          "y_span": [
+            235,
+            252
+          ]
+        },
+        {
+          "raw_entry": "A full purpoſe. Reſolution.",
+          "headword_as_printed": "purpoſe",
+          "headword_normalised": "purpose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "purpoſe",
+          "target_gloss": "Reſolution.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            268
+          ]
+        },
+        {
+          "raw_entry": "To the purpoſe. `A propos ; à point nommé, ſcientemente.",
+          "headword_as_printed": "purpoſe",
+          "headword_normalised": "purpose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "purpoſe",
+          "target_gloss": "`A propos ; à point nommé, ſcientemente.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            278
+          ]
+        },
+        {
+          "raw_entry": "To purpoſe. Propoſer, deliberer.",
+          "headword_as_printed": "purpoſe",
+          "headword_normalised": "purpose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Propoſer, deliberer.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Of ſet purpoſe. De guet à penſée, à point nommé, ſcientemente.",
+          "headword_as_printed": "purpoſe",
+          "headword_normalised": "purpose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "purpoſe",
+          "target_gloss": "De guet à penſée, à point nommé, ſcientemente.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Purpoſed. Propoſé.",
+          "headword_as_printed": "Purpoſed",
+          "headword_normalised": "Purposed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Propoſé.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Fully purpoſed. Tout reſolu.",
+          "headword_as_printed": "purpoſed",
+          "headword_normalised": "purposed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Purpoſed",
+          "target_gloss": "Tout reſolu.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            304
+          ]
+        },
+        {
+          "raw_entry": "The game called purpoſes. Opinion.",
+          "headword_as_printed": "purpoſes",
+          "headword_normalised": "purposes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Opinion.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            314
+          ]
+        },
+        {
+          "raw_entry": "A purſe. Bourſe, marſupie.",
+          "headword_as_printed": "purſe",
+          "headword_normalised": "purse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bourſe, marſupie.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Shepherds purſe. Bourſe de berger, bourſe de paſteur, bourſe de curé.",
+          "headword_as_printed": "purſe",
+          "headword_normalised": "purse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "purſe",
+          "target_gloss": "Bourſe de berger, bourſe de paſteur, bourſe de curé.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Purſe-ſtrings. Pendans d'une bourſe.",
+          "headword_as_printed": "Purſe-ſtrings",
+          "headword_normalised": "Purse-strings",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pendans d'une bourſe.",
+          "cross_references": [],
+          "y_span": [
+            334,
+            347
+          ]
+        },
+        {
+          "raw_entry": "A purſe-net. Reſée.",
+          "headword_as_printed": "purſe-net",
+          "headword_normalised": "purse-net",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſée.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            355
+          ]
+        },
+        {
+          "raw_entry": "A Purſevant. Pourſuivant , ſergent, ſergeant.",
+          "headword_as_printed": "Purſevant",
+          "headword_normalised": "Pursevant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourſuivant , ſergent, ſergeant.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Purſie. Poulſif , pouſſif, haletant, aſthmatic.",
+          "headword_as_printed": "Purſie",
+          "headword_normalised": "Pursie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulſif , pouſſif, haletant, aſthmatic.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Purſineſſe. Aſthme ; haletement, pouſſe.",
+          "headword_as_printed": "Purſineſſe",
+          "headword_normalised": "Pursinesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſthme ; haletement, pouſſe.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Purſlan. Pourpied, pourcelaine, pouchaille, poulpie, poulpied, pourpier.",
+          "headword_as_printed": "Purſlan",
+          "headword_normalised": "Purslan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourpied, pourcelaine, pouchaille, poulpie, poulpied, pourpier.",
+          "cross_references": [],
+          "y_span": [
+            397,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Garden purſlan. Pourcelaine cultivée.",
+          "headword_as_printed": "purſlan",
+          "headword_normalised": "purslan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Purſlan",
+          "target_gloss": "Pourcelaine cultivée.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Sea purſlan. Pourcelaine de mer.",
+          "headword_as_printed": "purſlan",
+          "headword_normalised": "purslan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Purſlan",
+          "target_gloss": "Pourcelaine de mer.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Purſuable. Pourſuivable.",
+          "headword_as_printed": "Purſuable",
+          "headword_normalised": "Pursuable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourſuivable.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            444
+          ]
+        },
+        {
+          "raw_entry": "To purſue. Pourſuivre, pourſuyvre.",
+          "headword_as_printed": "purſue",
+          "headword_normalised": "pursue",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourſuivre, pourſuyvre.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Purſued. Pourſuivi, pourſuyvi.",
+          "headword_as_printed": "Purſued",
+          "headword_normalised": "Pursued",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourſuivi, pourſuyvi.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            464
+          ]
+        },
+        {
+          "raw_entry": "A purſuer. Pourſuivant, pourſuyvant.",
+          "headword_as_printed": "purſuer",
+          "headword_normalised": "pursuer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourſuivant, pourſuyvant.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            472
+          ]
+        },
+        {
+          "raw_entry": "A purſute. Pourſuitte, ſuitte.",
+          "headword_as_printed": "purſute",
+          "headword_normalised": "pursute",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourſuitte, ſuitte.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            481
+          ]
+        },
+        {
+          "raw_entry": "To purvey. Prouvoir, pourveoir.",
+          "headword_as_printed": "purvey",
+          "headword_normalised": "purvey",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prouvoir, pourveoir.",
+          "cross_references": [],
+          "y_span": [
+            477,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Purveyed. Prouveu.",
+          "headword_as_printed": "Purveyed",
+          "headword_normalised": "Purveyed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prouveu.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            497
+          ]
+        },
+        {
+          "raw_entry": "A purveyer. Pourvoyeur, pourvoyeuſe.",
+          "headword_as_printed": "purveyer",
+          "headword_normalised": "purveyer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourvoyeur, pourvoyeuſe.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            508
+          ]
+        },
+        {
+          "raw_entry": "A purveyance. Prouvoyance.",
+          "headword_as_printed": "purveyance",
+          "headword_normalised": "purveyance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prouvoyance.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            515
+          ]
+        },
+        {
+          "raw_entry": "To puſh. Poulſer, pouſſer , heurter , hurter, tabuter.",
+          "headword_as_printed": "puſh",
+          "headword_normalised": "push",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulſer, pouſſer , heurter , hurter, tabuter.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            530
+          ]
+        },
+        {
+          "raw_entry": "A puſh. Pouſſade, pouſſe, pouſſée, heurt, heurtade, hurt.",
+          "headword_as_printed": "puſh",
+          "headword_normalised": "push",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pouſſade, pouſſe, pouſſée, heurt, heurtade, hurt.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            550
+          ]
+        },
+        {
+          "raw_entry": "To puſh back. Repoulſer, repouſſer.",
+          "headword_as_printed": "puſh",
+          "headword_normalised": "push",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "puſh",
+          "target_gloss": "Repoulſer, repouſſer.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            562
+          ]
+        },
+        {
+          "raw_entry": "A puſh (blain, wheal, &c.) Puſtule, empoule, ſalidure.",
+          "headword_as_printed": "puſh",
+          "headword_normalised": "push",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Puſtule, empoule, ſalidure.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Puſhed. Poulſé, pouſſé, heurté.",
+          "headword_as_printed": "Puſhed",
+          "headword_normalised": "Pushed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulſé, pouſſé, heurté.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            588
+          ]
+        },
+        {
+          "raw_entry": "Puſhed back. Repoulſé, repouſſé.",
+          "headword_as_printed": "Puſhed",
+          "headword_normalised": "Pushed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Puſhed",
+          "target_gloss": "Repoulſé, repouſſé.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            597
+          ]
+        },
+        {
+          "raw_entry": "A puſher back. Repoulſeur, repouſſeur.",
+          "headword_as_printed": "puſher",
+          "headword_normalised": "pusher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Repoulſeur, repouſſeur.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            607
+          ]
+        },
+        {
+          "raw_entry": "A puſhing. Poulſement, pouſſement , poulſée, heurtement, heurtis.",
+          "headword_as_printed": "puſhing",
+          "headword_normalised": "pushing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulſement, pouſſement , poulſée, heurtement, heurtis.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            623
+          ]
+        },
+        {
+          "raw_entry": "A puſhing back. Repoulſement.",
+          "headword_as_printed": "puſhing",
+          "headword_normalised": "pushing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "puſhing",
+          "target_gloss": "Repoulſement.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            632
+          ]
+        },
+        {
+          "raw_entry": "A puſſe. Minon, chat, chatte, matou, matouard.",
+          "headword_as_printed": "puſſe",
+          "headword_normalised": "pusse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Minon, chat, chatte, matou, matouard.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            647
+          ]
+        },
+        {
+          "raw_entry": "To put. Mettre, poſer.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mettre, poſer.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            659
+          ]
+        },
+        {
+          "raw_entry": "To put again. Remettre, mettre derechef.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Remettre, mettre derechef.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            669
+          ]
+        },
+        {
+          "raw_entry": "To put aſunder, or apart. Separer, ſegreger, mettre à part.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Separer, ſegreger, mettre à part.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            683
+          ]
+        },
+        {
+          "raw_entry": "To put away. Oſter ; auſſi, repudier, remouvoir.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Oſter ; auſſi, repudier, remouvoir.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            700
+          ]
+        },
+        {
+          "raw_entry": "To put back. Repoulſer, faire reculer, retirer.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Repoulſer, faire reculer, retirer.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            714
+          ]
+        },
+        {
+          "raw_entry": "To put down. Abbaiſſer ; avaller , mettre à bas.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Abbaiſſer ; avaller , mettre à bas.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            729
+          ]
+        },
+        {
+          "raw_entry": "To put forth. Mettre en avant, publier.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Mettre en avant, publier.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            740
+          ]
+        },
+        {
+          "raw_entry": "To put into. Fourrer, mettre dedans.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Fourrer, mettre dedans.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            748
+          ]
+        },
+        {
+          "raw_entry": "To put in order. Diſpoſer , ordonner , mettre en ordre.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Diſpoſer , ordonner , mettre en ordre.",
+          "cross_references": [],
+          "y_span": [
+            742,
+            762
+          ]
+        },
+        {
+          "raw_entry": "To put in remembrance. Ramentevoir ; mettre en memoire.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Ramentevoir ; mettre en memoire.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            781
+          ]
+        },
+        {
+          "raw_entry": "To put to flight. Mettre en fuite , deſrouter.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Mettre en fuite , deſrouter.",
+          "cross_references": [],
+          "y_span": [
+            780,
+            799
+          ]
+        },
+        {
+          "raw_entry": "To put in writing. Mettre par eſcrit.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Mettre par eſcrit.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            810
+          ]
+        },
+        {
+          "raw_entry": "To put mony to uſe. Mettre argent, donner argent, à intereſt, ou uſure.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Mettre argent, donner argent, à intereſt, ou uſure.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            828
+          ]
+        },
+        {
+          "raw_entry": "To put off. Delayer, remettre.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Delayer, remettre.",
+          "cross_references": [],
+          "y_span": [
+            823,
+            838
+          ]
+        },
+        {
+          "raw_entry": "To put off clothes. Deveſtir, deſabiller.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Deveſtir, deſabiller.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            846
+          ]
+        },
+        {
+          "raw_entry": "To put off hoſe or ſhooes. Deſchauſſer.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Deſchauſſer.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            854
+          ]
+        },
+        {
+          "raw_entry": "To put off boots. Deboter.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Deboter.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            861
+          ]
+        },
+        {
+          "raw_entry": "To put on clothes. Se veſtir, s'abiller.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Se veſtir, s'abiller.",
+          "cross_references": [],
+          "y_span": [
+            859,
+            873
+          ]
+        },
+        {
+          "raw_entry": "To put on hoſe and ſhooes. Se chauſſer.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Se chauſſer.",
+          "cross_references": [],
+          "y_span": [
+            868,
+            880
+          ]
+        },
+        {
+          "raw_entry": "To put on boots. Se boter.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Se boter.",
+          "cross_references": [],
+          "y_span": [
+            878,
+            888
+          ]
+        },
+        {
+          "raw_entry": "To put upon. Impoſer ; mettre deſſus.",
+          "headword_as_printed": "put",
+          "headword_normalised": "put",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "put",
+          "target_gloss": "Impoſer ; mettre deſſus.",
+          "cross_references": [],
+          "y_span": [
+            878,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n747/mode/1up",
+    "width": 6274,
+    "height": 10400,
+    "deskew_deg": -0.17,
+    "frame": {
+      "x_left": 668,
+      "x_div1": 2332,
+      "x_div2": 3992,
+      "x_right": 5696,
+      "y_frame_top": 572,
+      "y_header_bot": 832,
+      "y_frame_bot": 9420
+    },
+    "vision_col_lines": [
+      87,
+      87,
+      83
+    ]
+  }
+}

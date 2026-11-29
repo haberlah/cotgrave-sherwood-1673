@@ -1,0 +1,3306 @@
+{
+  "leaf_num": 654,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "DAY",
+    "DEA",
+    "DEC"
+  ],
+  "signature": null,
+  "catchword": "Deceit,",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "DAY",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Daſtardly. Couardement.",
+          "headword_as_printed": "Daſtardly",
+          "headword_normalised": "Dastardly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Couardement.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Daſtardie. Couardiſe.",
+          "headword_as_printed": "Daſtardie",
+          "headword_normalised": "Dastardie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Couardiſe.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Daſtardly (Adjective.) Malhardi.",
+          "headword_as_printed": "Daſtardly",
+          "headword_normalised": "Dastardly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": "Adjective.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Malhardi.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            149
+          ]
+        },
+        {
+          "raw_entry": "A date (of writing.) Date.",
+          "headword_as_printed": "date",
+          "headword_normalised": "date",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Date.",
+          "cross_references": [],
+          "y_span": [
+            146,
+            157
+          ]
+        },
+        {
+          "raw_entry": "To date (a Letter, or Writing.) Dater.",
+          "headword_as_printed": "date",
+          "headword_normalised": "date",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dater.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Out of date. Deſcrié comme la vieille monnoye.",
+          "headword_as_printed": "Out of date",
+          "headword_normalised": "Out of date",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "date",
+          "target_gloss": "Deſcrié comme la vieille monnoye.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            185
+          ]
+        },
+        {
+          "raw_entry": "A date (fruit.) Datte, dacte, datil, dactyle, palmule, tamarind, figue royale, caryote.",
+          "headword_as_printed": "date",
+          "headword_normalised": "date",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Datte, dacte, datil, dactyle, palmule, tamarind, figue royale, caryote.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Of, or belonging to, a date, date-like. Dactilaire.",
+          "headword_as_printed": "date, date-like",
+          "headword_normalised": "date, date-like",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "date",
+          "target_gloss": "Dactilaire.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            220
+          ]
+        },
+        {
+          "raw_entry": "A date-tree. Dactier, dattier, palmier.",
+          "headword_as_printed": "date-tree",
+          "headword_normalised": "date-tree",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dactier, dattier, palmier.",
+          "cross_references": [],
+          "y_span": [
+            218,
+            230
+          ]
+        },
+        {
+          "raw_entry": "An Indian date. Tamarind.",
+          "headword_as_printed": "An Indian date",
+          "headword_normalised": "An Indian date",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "date",
+          "target_gloss": "Tamarind.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            238
+          ]
+        },
+        {
+          "raw_entry": "The Indian date-tree. Dactier d'Inde, tamarinde.",
+          "headword_as_printed": "The Indian date-tree",
+          "headword_normalised": "The Indian date-tree",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "date-tree",
+          "target_gloss": "Dactier d'Inde, tamarinde.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            256
+          ]
+        },
+        {
+          "raw_entry": "Little date ſtones. Noiſillons des dattes.",
+          "headword_as_printed": "Little date ſtones",
+          "headword_normalised": "Little date stones",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "date",
+          "target_gloss": "Noiſillons des dattes.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            264
+          ]
+        },
+        {
+          "raw_entry": "The dative caſe. Le cas datif.",
+          "headword_as_printed": "dative",
+          "headword_normalised": "dative",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le cas datif.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            273
+          ]
+        },
+        {
+          "raw_entry": "To daube. Voyez to Dawbe.",
+          "headword_as_printed": "daube",
+          "headword_normalised": "daube",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez to Dawbe.",
+          "cross_references": [
+            "to Dawbe"
+          ],
+          "y_span": [
+            271,
+            283
+          ]
+        },
+        {
+          "raw_entry": "A daughter. Fille.",
+          "headword_as_printed": "daughter",
+          "headword_normalised": "daughter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fille.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            301
+          ]
+        },
+        {
+          "raw_entry": "A daughter in law. Belle fille, bru, nore, gendreſſe.",
+          "headword_as_printed": "A daughter in law",
+          "headword_normalised": "A daughter in law",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "daughter",
+          "target_gloss": "Belle fille, bru, nore, gendreſſe.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            309
+          ]
+        },
+        {
+          "raw_entry": "A ſtep daughter. Filiaſtre, beſle, fille.",
+          "headword_as_printed": "A ſtep daughter",
+          "headword_normalised": "A step daughter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "daughter",
+          "target_gloss": "Filiaſtre, beſle, fille.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            321
+          ]
+        },
+        {
+          "raw_entry": "A little daughter. Fillette.",
+          "headword_as_printed": "A little daughter",
+          "headword_normalised": "A little daughter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "daughter",
+          "target_gloss": "Fillette.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            327
+          ]
+        },
+        {
+          "raw_entry": "A god-daughter. Filleule.",
+          "headword_as_printed": "A god-daughter",
+          "headword_normalised": "A god-daughter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "daughter",
+          "target_gloss": "Filleule.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            336
+          ]
+        },
+        {
+          "raw_entry": "A daunce. Danſé, bal; Brenſle.",
+          "headword_as_printed": "daunce",
+          "headword_normalised": "daunce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Danſé, bal; Brenſle.",
+          "cross_references": [],
+          "y_span": [
+            334,
+            345
+          ]
+        },
+        {
+          "raw_entry": "To daunce lively. Danſer en bille.",
+          "headword_as_printed": "To daunce lively",
+          "headword_normalised": "To daunce lively",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "daunce",
+          "target_gloss": "Danſer en bille.",
+          "cross_references": [],
+          "y_span": [
+            369,
+            383
+          ]
+        },
+        {
+          "raw_entry": "To daunce. Danſer, baller, baler, trepigner, caroller.",
+          "headword_as_printed": "daunce",
+          "headword_normalised": "daunce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Danſer, baller, baler, trepigner, caroller.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Daunce-loving, given to dauncing. Aime-dance.",
+          "headword_as_printed": "Daunce-loving, given to dauncing",
+          "headword_normalised": "Daunce-loving, given to dauncing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "daunce",
+          "target_gloss": "Aime-dance.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Daunced. Dancé, trepigné, trepiné.",
+          "headword_as_printed": "Daunced",
+          "headword_normalised": "Daunced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dancé, trepigné, trepiné.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            400
+          ]
+        },
+        {
+          "raw_entry": "A dauncer. Danſeur.",
+          "headword_as_printed": "dauncer",
+          "headword_normalised": "dauncer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Danſeur.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            425
+          ]
+        },
+        {
+          "raw_entry": "A common dauncer. Baladin.",
+          "headword_as_printed": "A common dauncer",
+          "headword_normalised": "A common dauncer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dauncer",
+          "target_gloss": "Baladin.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            436
+          ]
+        },
+        {
+          "raw_entry": "A woman dauncer. Danſereſſe.",
+          "headword_as_printed": "A woman dauncer",
+          "headword_normalised": "A woman dauncer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dauncer",
+          "target_gloss": "Danſereſſe.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            436
+          ]
+        },
+        {
+          "raw_entry": "A dauncing. Danſerie, danſement, bal.",
+          "headword_as_printed": "dauncing",
+          "headword_normalised": "dauncing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Danſerie, danſement, bal.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            436
+          ]
+        },
+        {
+          "raw_entry": "To daunt. Deſcourager, oſter le cœur à, abbaiſſer le courage à, faire esbahir.",
+          "headword_as_printed": "daunt",
+          "headword_normalised": "daunt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſcourager, oſter le cœur à, abbaiſſer le courage à, faire esbahir.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Daunted. Deſcouragé.",
+          "headword_as_printed": "Daunted",
+          "headword_normalised": "Daunted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſcouragé.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            462
+          ]
+        },
+        {
+          "raw_entry": "A Daw, or a Jack-daw. Choucas, chouca, chouchette, chucas, chue, chouëtte, gay.",
+          "headword_as_printed": "Daw",
+          "headword_normalised": "Daw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Choucas, chouca, chouchette, chucas, chue, chouëtte, gay.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            482
+          ]
+        },
+        {
+          "raw_entry": "To dawbe. Enduire, bouſiller.",
+          "headword_as_printed": "dawbe",
+          "headword_normalised": "dawbe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enduire, bouſiller.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Dawbed. Enduict.",
+          "headword_as_printed": "Dawbed",
+          "headword_normalised": "Dawbed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enduict.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            497
+          ]
+        },
+        {
+          "raw_entry": "A dawber. Enduiſeur, Plaſtrier.",
+          "headword_as_printed": "dawber",
+          "headword_normalised": "dawber",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enduiſeur, Plaſtrier.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            507
+          ]
+        },
+        {
+          "raw_entry": "A dawbing. Enduiſement, enduit.",
+          "headword_as_printed": "dawbing",
+          "headword_normalised": "dawbing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enduiſement, enduit.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            517
+          ]
+        },
+        {
+          "raw_entry": "To dawne. Poindre.",
+          "headword_as_printed": "dawne",
+          "headword_normalised": "dawne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poindre.",
+          "cross_references": [],
+          "y_span": [
+            514,
+            524
+          ]
+        },
+        {
+          "raw_entry": "The dawne, or dawning of the day. L'aube, l'aube du jour, le point du jour.",
+          "headword_as_printed": "dawne",
+          "headword_normalised": "dawne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "L'aube, l'aube du jour, le point du jour.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A Day. Jour.",
+          "headword_as_printed": "Day",
+          "headword_normalised": "Day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jour.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            544
+          ]
+        },
+        {
+          "raw_entry": "The artificial day. Jour artificiel; depuis le ſoleil levé, juſques à ſon coucher.",
+          "headword_as_printed": "The artificial day",
+          "headword_normalised": "The artificial day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour artificiel; depuis le ſoleil levé, juſques à ſon coucher.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            569
+          ]
+        },
+        {
+          "raw_entry": "The civill day. Jour civil; Commence à minuict, & continue 24 heures.",
+          "headword_as_printed": "The civill day",
+          "headword_normalised": "The civill day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour civil; Commence à minuict, & continue 24 heures.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            588
+          ]
+        },
+        {
+          "raw_entry": "Candlemas day. Jour de la Chandeleur.",
+          "headword_as_printed": "Candlemas day",
+          "headword_normalised": "Candlemas day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour de la Chandeleur.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            595
+          ]
+        },
+        {
+          "raw_entry": "A Hall, Court, or Law day. Jour de loy, jour de palais, jour de toille.",
+          "headword_as_printed": "A Hall, Court, or Law day",
+          "headword_normalised": "A Hall, Court, or Law day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour de loy, jour de palais, jour de toille.",
+          "cross_references": [],
+          "y_span": [
+            594,
+            615
+          ]
+        },
+        {
+          "raw_entry": "All-ſouls day. Jour des morts.",
+          "headword_as_printed": "All-ſouls day",
+          "headword_normalised": "All-souls day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour des morts.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            623
+          ]
+        },
+        {
+          "raw_entry": "The natural day. Jour naturel.",
+          "headword_as_printed": "The natural day",
+          "headword_normalised": "The natural day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour naturel.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            632
+          ]
+        },
+        {
+          "raw_entry": "The Twelfth day. Jour de Roys.",
+          "headword_as_printed": "The Twelfth day",
+          "headword_normalised": "The Twelfth day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour de Roys.",
+          "cross_references": [],
+          "y_span": [
+            629,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Crouchmes, or holy-croſs day. Jour de la ſainte croix.",
+          "headword_as_printed": "Crouchmes, or holy-croſs day",
+          "headword_normalised": "Crouchmes, or holy-cross day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour de la ſainte croix.",
+          "cross_references": [],
+          "y_span": [
+            638,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Corpus Chriſti day. Jour du S. Sacrament, la feſte Dieu.",
+          "headword_as_printed": "Corpus Chriſti day",
+          "headword_normalised": "Corpus Christi day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour du S. Sacrament, la feſte Dieu.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Shrovetueſ-day. Jour de pain perdu, Mardi-gras, Quareſme entrant, careſme prenant.",
+          "headword_as_printed": "Shrovetueſ-day",
+          "headword_normalised": "Shrovetues-day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour de pain perdu, Mardi-gras, Quareſme entrant, careſme prenant.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            695
+          ]
+        },
+        {
+          "raw_entry": "The three dayes next before Eaſter. Les trois jour de tenebres.",
+          "headword_as_printed": "The three dayes next before Eaſter",
+          "headword_normalised": "The three dayes next before Easter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Les trois jour de tenebres.",
+          "cross_references": [],
+          "y_span": [
+            691,
+            711
+          ]
+        },
+        {
+          "raw_entry": "High day, broad day, far day. Haut jour, grand jour, haute-heure.",
+          "headword_as_printed": "High day, broad day, far day",
+          "headword_normalised": "High day, broad day, far day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Haut jour, grand jour, haute-heure.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Not to day. Maiſ-huy, meſ-huy.",
+          "headword_as_printed": "Not to day",
+          "headword_normalised": "Not to day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Maiſ-huy, meſ-huy.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            740
+          ]
+        },
+        {
+          "raw_entry": "The holy dayes of Chriſtmas, Eaſter, and Whitſontide. Les bons jours de Noël, de Paſques, & de la Pentecoſte.",
+          "headword_as_printed": "The holy dayes of Chriſtmas, Eaſter, and Whitſontide",
+          "headword_normalised": "The holy dayes of Christmas, Easter, and Whitsontide",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Les bons jours de Noël, de Paſques, & de la Pentecoſte.",
+          "cross_references": [],
+          "y_span": [
+            736,
+            766
+          ]
+        },
+        {
+          "raw_entry": "A holy day. Jour de feſte.",
+          "headword_as_printed": "A holy day",
+          "headword_normalised": "A holy day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour de feſte.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            776
+          ]
+        },
+        {
+          "raw_entry": "A day appointed for hearing. Jour ſervant, journée ſervante.",
+          "headword_as_printed": "A day appointed for hearing",
+          "headword_normalised": "A day appointed for hearing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jour ſervant, journée ſervante.",
+          "cross_references": [],
+          "y_span": [
+            774,
+            793
+          ]
+        },
+        {
+          "raw_entry": "On a day certain. À jour nommé.",
+          "headword_as_printed": "On a day certain",
+          "headword_normalised": "On a day certain",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "À jour nommé.",
+          "cross_references": [],
+          "y_span": [
+            788,
+            804
+          ]
+        },
+        {
+          "raw_entry": "In the day time. De jour, en plein jour.",
+          "headword_as_printed": "In the day time",
+          "headword_normalised": "In the day time",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "De jour, en plein jour.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            812
+          ]
+        },
+        {
+          "raw_entry": "Day to break. Faire jour, s'ajourner, s'adjourner.",
+          "headword_as_printed": "Day to break",
+          "headword_normalised": "Day to break",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Faire jour, s'ajourner, s'adjourner.",
+          "cross_references": [],
+          "y_span": [
+            807,
+            822
+          ]
+        },
+        {
+          "raw_entry": "At day break. Au point de jour.",
+          "headword_as_printed": "At day break",
+          "headword_normalised": "At day break",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Au point de jour.",
+          "cross_references": [],
+          "y_span": [
+            826,
+            838
+          ]
+        },
+        {
+          "raw_entry": "The day breaks. Le jour poind, le jour s'avance.",
+          "headword_as_printed": "The day breaks",
+          "headword_normalised": "The day breaks",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Le jour poind, le jour s'avance.",
+          "cross_references": [],
+          "y_span": [
+            834,
+            855
+          ]
+        },
+        {
+          "raw_entry": "At day ſhutting in. À jour couché. ¶ Nicot.",
+          "headword_as_printed": "At day ſhutting in",
+          "headword_normalised": "At day shutting in",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "À jour couché. ¶ Nicot.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            871
+          ]
+        },
+        {
+          "raw_entry": "This day. Ce jour d'huy, hui, huy.",
+          "headword_as_printed": "This day",
+          "headword_normalised": "This day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Ce jour d'huy, hui, huy.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            884
+          ]
+        },
+        {
+          "raw_entry": "From day to day. De jour en jour.",
+          "headword_as_printed": "From day to day",
+          "headword_normalised": "From day to day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "De jour en jour.",
+          "cross_references": [],
+          "y_span": [
+            879,
+            892
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "DEA",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Vacation dayes. Jours de ceſſation.",
+          "headword_as_printed": "dayes",
+          "headword_normalised": "dayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jours de ceſſation.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            130
+          ]
+        },
+        {
+          "raw_entry": "The dog dayes. Jours caniculaires.",
+          "headword_as_printed": "dayes",
+          "headword_normalised": "dayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jours caniculaires.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            139
+          ]
+        },
+        {
+          "raw_entry": "Ember dayes, or faſting dayes. Jours maigres, jours de poiſſon.",
+          "headword_as_printed": "dayes",
+          "headword_normalised": "dayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Jours maigres, jours de poiſſon.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Every day. Tous les jours.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Tous les jours.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Workie dayes, or working dayes. Les jours ouvriers.",
+          "headword_as_printed": "dayes",
+          "headword_normalised": "dayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Les jours ouvriers.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            182
+          ]
+        },
+        {
+          "raw_entry": "At noon day. En plein jour, à midi.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "En plein jour, à midi.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            192
+          ]
+        },
+        {
+          "raw_entry": "To day. Aujour d'huy, hui, huy.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Aujour d'huy, hui, huy.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Two dayes ago. Devanthier.",
+          "headword_as_printed": "dayes",
+          "headword_normalised": "dayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Devanthier.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            210
+          ]
+        },
+        {
+          "raw_entry": "The dawning of the day. L' aube du jour.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "L' aube du jour.",
+          "cross_references": [],
+          "y_span": [
+            207,
+            219
+          ]
+        },
+        {
+          "raw_entry": "It waxeth day. Le jour commence à poindre.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Le jour commence à poindre.",
+          "cross_references": [],
+          "y_span": [
+            217,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Yeſter-day. Hier.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Hier.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Mid-day. Midi.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Midi.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            246
+          ]
+        },
+        {
+          "raw_entry": "A day-labourer. Gaigne-denier, gaigne-journée.",
+          "headword_as_printed": "day-labourer",
+          "headword_normalised": "day-labourer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaigne-denier, gaigne-journée.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Dayes-men. Arbitres, perſonnes interpoſées.",
+          "headword_as_printed": "Dayes-men",
+          "headword_normalised": "Dayes-men",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Arbitres, perſonnes interpoſées.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            282
+          ]
+        },
+        {
+          "raw_entry": "For workie dayes, or for every day. Pour à tous les jours.",
+          "headword_as_printed": "dayes",
+          "headword_normalised": "dayes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Day",
+          "target_gloss": "Pour à tous les jours.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            299
+          ]
+        },
+        {
+          "raw_entry": "A day-Lillie. Lis ſauvage.",
+          "headword_as_printed": "day",
+          "headword_normalised": "day",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lis ſauvage.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            308
+          ]
+        },
+        {
+          "raw_entry": "A Dayrie. Voyez Dairie.",
+          "headword_as_printed": "Dayrie",
+          "headword_normalised": "Dayrie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Dairie.",
+          "cross_references": [
+            "Dairie"
+          ],
+          "y_span": [
+            306,
+            317
+          ]
+        },
+        {
+          "raw_entry": "A Dayſie. Voyez Daiſie.",
+          "headword_as_printed": "Dayſie",
+          "headword_normalised": "Daysie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Daiſie.",
+          "cross_references": [
+            "Daiſie"
+          ],
+          "y_span": [
+            315,
+            327
+          ]
+        },
+        {
+          "raw_entry": "To dazle. Esberluer, esblouër les yeulx.",
+          "headword_as_printed": "dazle",
+          "headword_normalised": "dazle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Esberluer, esblouër les yeulx.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Dazled. Esberlué, esbloüi.",
+          "headword_as_printed": "Dazled",
+          "headword_normalised": "Dazled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Esberlué, esbloüi.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            353
+          ]
+        },
+        {
+          "raw_entry": "Dazling. Esblouiſſant.",
+          "headword_as_printed": "Dazling",
+          "headword_normalised": "Dazling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Esblouiſſant.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            353
+          ]
+        },
+        {
+          "raw_entry": "A dazling. Esbloüiſſement, esbloüiſſon.",
+          "headword_as_printed": "dazling",
+          "headword_normalised": "dazling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Esbloüiſſement, esbloüiſſon.",
+          "cross_references": [],
+          "y_span": [
+            351,
+            364
+          ]
+        },
+        {
+          "raw_entry": "A Deacon. Diacre.",
+          "headword_as_printed": "Deacon",
+          "headword_normalised": "Deacon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diacre.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            371
+          ]
+        },
+        {
+          "raw_entry": "A deaconry. Diaconie.",
+          "headword_as_printed": "deaconry",
+          "headword_normalised": "deaconry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diaconie.",
+          "cross_references": [],
+          "y_span": [
+            369,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Dead. Mort, defunct, treſpaſſé.",
+          "headword_as_printed": "Dead",
+          "headword_normalised": "Dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mort, defunct, treſpaſſé.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            444
+          ]
+        },
+        {
+          "raw_entry": "To dead. Admortir, amortir ; mortifier ; mater.",
+          "headword_as_printed": "dead",
+          "headword_normalised": "dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Admortir, amortir ; mortifier ; mater.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            477
+          ]
+        },
+        {
+          "raw_entry": "To dead, or make dead. Mortifier. Ou comme devant.",
+          "headword_as_printed": "dead",
+          "headword_normalised": "dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dead",
+          "target_gloss": "Mortifier. Ou comme devant.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Dead-paies. Mortes payes.",
+          "headword_as_printed": "Dead-paies",
+          "headword_normalised": "Dead-paies",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mortes payes.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Half Dead. Demi-mort.",
+          "headword_as_printed": "Dead",
+          "headword_normalised": "Dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dead",
+          "target_gloss": "Demi-mort.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            506
+          ]
+        },
+        {
+          "raw_entry": "As one that is dead. Mortement.",
+          "headword_as_printed": "dead",
+          "headword_normalised": "dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dead",
+          "target_gloss": "Mortement.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            516
+          ]
+        },
+        {
+          "raw_entry": "A dead body. Corps mort.",
+          "headword_as_printed": "dead",
+          "headword_normalised": "dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dead",
+          "target_gloss": "Corps mort.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Dead of it ſelf (without being killed.) Morienne.",
+          "headword_as_printed": "Dead",
+          "headword_normalised": "Dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dead",
+          "target_gloss": "Morienne.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Dead drunke. Extrement yvre.",
+          "headword_as_printed": "Dead",
+          "headword_normalised": "Dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dead",
+          "target_gloss": "Extrement yvre.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Dead nettle. Archange.",
+          "headword_as_printed": "Dead",
+          "headword_normalised": "Dead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Archange.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Deaded. Mat, mortifié.",
+          "headword_as_printed": "Deaded",
+          "headword_normalised": "Deaded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mat, mortifié.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Deadly. Mortel, lethal, funebre, funeſte, exitial, lethean, mortifere.",
+          "headword_as_printed": "Deadly",
+          "headword_normalised": "Deadly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mortel, lethal, funebre, funeſte, exitial, lethean, mortifere.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Deadly (Adverb.) Mortellement, mortement.",
+          "headword_as_printed": "Deadly",
+          "headword_normalised": "Deadly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": "Adverb.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mortellement, mortement.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Deafe. Sourd.",
+          "headword_as_printed": "Deafe",
+          "headword_normalised": "Deafe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sourd.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Somewhat deafe, or deafiſh. Sourdault, ſourdin, ſourdaſtre.",
+          "headword_as_printed": "deafiſh",
+          "headword_normalised": "deafish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sourdault, ſourdin, ſourdaſtre.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            569
+          ]
+        },
+        {
+          "raw_entry": "To deafen, or make deafe. Aſſourdir, faire ſourd.",
+          "headword_as_printed": "deafen",
+          "headword_normalised": "deafen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſſourdir, faire ſourd.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            586
+          ]
+        },
+        {
+          "raw_entry": "To wax deafe. Devenir ſourd.",
+          "headword_as_printed": "deafe",
+          "headword_normalised": "deafe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deafe",
+          "target_gloss": "Devenir ſourd.",
+          "cross_references": [],
+          "y_span": [
+            612,
+            622
+          ]
+        },
+        {
+          "raw_entry": "Deafened, or made deafe, grown deafe. Aſſourdi, devenu ſourd.",
+          "headword_as_printed": "Deafened",
+          "headword_normalised": "Deafened",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſſourdi, devenu ſourd.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            632
+          ]
+        },
+        {
+          "raw_entry": "Deafely. Sourdement.",
+          "headword_as_printed": "Deafely",
+          "headword_normalised": "Deafely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sourdement.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Deafeneſs. Sourdeſſe, ſourdeté, ſourdiſe.",
+          "headword_as_printed": "Deafeneſs",
+          "headword_normalised": "Deafeness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sourdeſſe, ſourdeté, ſourdiſe.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            649
+          ]
+        },
+        {
+          "raw_entry": "A deafening, or making deafe. Aſſourdiſſement.",
+          "headword_as_printed": "deafening",
+          "headword_normalised": "deafening",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſſourdiſſement.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            649
+          ]
+        },
+        {
+          "raw_entry": "The Deale tree. Sapin femelle, ſuiſſe.",
+          "headword_as_printed": "Deale",
+          "headword_normalised": "Deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sapin femelle, ſuiſſe.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            659
+          ]
+        },
+        {
+          "raw_entry": "Deale planks, or deale boards. Bois de Sapin.",
+          "headword_as_printed": "Deale",
+          "headword_normalised": "Deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Deale",
+          "target_gloss": "Bois de Sapin.",
+          "cross_references": [],
+          "y_span": [
+            655,
+            668
+          ]
+        },
+        {
+          "raw_entry": "To deale. Diſtribuer.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſtribuer.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            685
+          ]
+        },
+        {
+          "raw_entry": "To deale falſely. Prevariquer.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Prevariquer.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            693
+          ]
+        },
+        {
+          "raw_entry": "To deale in buſineſs. Negocier, traffiquer, deſmeſler un fuſeau.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Negocier, traffiquer, deſmeſler un fuſeau.",
+          "cross_references": [],
+          "y_span": [
+            691,
+            712
+          ]
+        },
+        {
+          "raw_entry": "To deale with. Faire envers, traicter avec.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Faire envers, traicter avec.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            720
+          ]
+        },
+        {
+          "raw_entry": "A ſmall deale, Tantinet.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Tantinet.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            732
+          ]
+        },
+        {
+          "raw_entry": "A filthy deale. Mallement.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Mallement.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            739
+          ]
+        },
+        {
+          "raw_entry": "To deale cards. Donner les cartes.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Donner les cartes.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            746
+          ]
+        },
+        {
+          "raw_entry": "A great deale. Beaucoup.",
+          "headword_as_printed": "deale",
+          "headword_normalised": "deale",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "deale",
+          "target_gloss": "Beaucoup.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            757
+          ]
+        },
+        {
+          "raw_entry": "A Dealer. Diſtributeur.",
+          "headword_as_printed": "Dealer",
+          "headword_normalised": "Dealer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſtributeur.",
+          "cross_references": [],
+          "y_span": [
+            755,
+            766
+          ]
+        },
+        {
+          "raw_entry": "A falſe dealer. Prevaricateur.",
+          "headword_as_printed": "dealer",
+          "headword_normalised": "dealer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealer",
+          "target_gloss": "Prevaricateur.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            773
+          ]
+        },
+        {
+          "raw_entry": "A dealer (in buſineſs.) Agent, negociateur.",
+          "headword_as_printed": "dealer",
+          "headword_normalised": "dealer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealer",
+          "target_gloss": "Agent, negociateur.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "Dealing. Diſtributif. (Adjectif.)",
+          "headword_as_printed": "Dealing",
+          "headword_normalised": "Dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": "Adjectif.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſtributif. (Adjectif.)",
+          "cross_references": [],
+          "y_span": [
+            780,
+            794
+          ]
+        },
+        {
+          "raw_entry": "A dealing. Diſtribution.",
+          "headword_as_printed": "dealing",
+          "headword_normalised": "dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſtribution.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            838
+          ]
+        },
+        {
+          "raw_entry": "Double dealing. Malengin.",
+          "headword_as_printed": "dealing",
+          "headword_normalised": "dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealing",
+          "target_gloss": "Malengin.",
+          "cross_references": [],
+          "y_span": [
+            836,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Falſe dealing. Prevarication.",
+          "headword_as_printed": "dealing",
+          "headword_normalised": "dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealing",
+          "target_gloss": "Prevarication.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Hard dealing. Maltraictement.",
+          "headword_as_printed": "dealing",
+          "headword_normalised": "dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealing",
+          "target_gloss": "Maltraictement.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Dealing. Negoce, negociation, negotiation.",
+          "headword_as_printed": "Dealing",
+          "headword_normalised": "Dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negoce, negociation, negotiation.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Ever dealing. Negocieux.",
+          "headword_as_printed": "dealing",
+          "headword_normalised": "dealing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealing",
+          "target_gloss": "Negocieux.",
+          "cross_references": [],
+          "y_span": [
+            853,
+            864
+          ]
+        },
+        {
+          "raw_entry": "Dealt. Diſtribué.",
+          "headword_as_printed": "Dealt",
+          "headword_normalised": "Dealt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſtribué.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Dealt in. Negocié.",
+          "headword_as_printed": "Dealt",
+          "headword_normalised": "Dealt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dealt",
+          "target_gloss": "Negocié.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            873
+          ]
+        },
+        {
+          "raw_entry": "A Deane. Doyen.",
+          "headword_as_printed": "Deane",
+          "headword_normalised": "Deane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Doyen.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            884
+          ]
+        },
+        {
+          "raw_entry": "A deanerie, or deaneſhip. Doyenné.",
+          "headword_as_printed": "deanerie",
+          "headword_normalised": "deanerie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Doyenné.",
+          "cross_references": [],
+          "y_span": [
+            878,
+            892
+          ]
+        },
+        {
+          "raw_entry": "Deare. Cher.",
+          "headword_as_printed": "Deare",
+          "headword_normalised": "Deare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cher.",
+          "cross_references": [],
+          "y_span": [
+            878,
+            892
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "DEC",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To make deare. Encherir.",
+          "headword_as_printed": "deare",
+          "headword_normalised": "deare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encherir.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            129
+          ]
+        },
+        {
+          "raw_entry": "Dearely. Cherement.",
+          "headword_as_printed": "Dearely",
+          "headword_normalised": "Dearely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cherement.",
+          "cross_references": [],
+          "y_span": [
+            127,
+            139
+          ]
+        },
+        {
+          "raw_entry": "A Deareling. Voyez Darling.",
+          "headword_as_printed": "Deareling",
+          "headword_normalised": "Deareling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Darling.",
+          "cross_references": [
+            "Darling"
+          ],
+          "y_span": [
+            135,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Deareneſſe, or dearth. Cherté.",
+          "headword_as_printed": "Deareneſſe, or dearth",
+          "headword_normalised": "Dearenesse, or dearth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cherté.",
+          "cross_references": [],
+          "y_span": [
+            146,
+            157
+          ]
+        },
+        {
+          "raw_entry": "To dearne up (a rent.) Rentraire.",
+          "headword_as_printed": "dearne",
+          "headword_normalised": "dearne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rentraire.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            166
+          ]
+        },
+        {
+          "raw_entry": "Dearned. Rentraict.",
+          "headword_as_printed": "Dearned",
+          "headword_normalised": "Dearned",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rentraict.",
+          "cross_references": [],
+          "y_span": [
+            171,
+            184
+          ]
+        },
+        {
+          "raw_entry": "A dearner up (of rents in cloth.) Rentraieur, rentrayeur.",
+          "headword_as_printed": "dearner",
+          "headword_normalised": "dearner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rentraieur, rentrayeur.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            201
+          ]
+        },
+        {
+          "raw_entry": "A dearning up. Rentraicture.",
+          "headword_as_printed": "dearning",
+          "headword_normalised": "dearning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rentraicture.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Death. Mort, decez, treſpas.",
+          "headword_as_printed": "Death",
+          "headword_normalised": "Death",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mort, decez, treſpas.",
+          "cross_references": [],
+          "y_span": [
+            207,
+            220
+          ]
+        },
+        {
+          "raw_entry": "The death (or fall) of a Stag. Maſſacre.",
+          "headword_as_printed": "death",
+          "headword_normalised": "death",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maſſacre.",
+          "cross_references": [],
+          "y_span": [
+            217,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Deaw. Roſée. Voyez Dew.",
+          "headword_as_printed": "Deaw",
+          "headword_normalised": "Deaw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roſée. Voyez Dew.",
+          "cross_references": [
+            "Dew"
+          ],
+          "y_span": [
+            225,
+            237
+          ]
+        },
+        {
+          "raw_entry": "To debarre. Debouter.",
+          "headword_as_printed": "debarre",
+          "headword_normalised": "debarre",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debouter.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Debarred. Debouté; Forclos.",
+          "headword_as_printed": "Debarred",
+          "headword_normalised": "Debarred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debouté; Forclos.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            257
+          ]
+        },
+        {
+          "raw_entry": "A debarring. Debarrement; forcluſion.",
+          "headword_as_printed": "debarring",
+          "headword_normalised": "debarring",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debarrement; forcluſion.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            266
+          ]
+        },
+        {
+          "raw_entry": "To debaſe. Abbaiſſer, ravaller, avaller, aviler, mettre au bas.",
+          "headword_as_printed": "debaſe",
+          "headword_normalised": "debase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abbaiſſer, ravaller, avaller, aviler, mettre au bas.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Debaſed. Avilé, avili; abbaiſſé.",
+          "headword_as_printed": "Debaſed",
+          "headword_normalised": "Debased",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Avilé, avili; abbaiſſé.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            283
+          ]
+        },
+        {
+          "raw_entry": "A debaſer. Abbaiſſeur.",
+          "headword_as_printed": "debaſer",
+          "headword_normalised": "debaser",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abbaiſſeur.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            300
+          ]
+        },
+        {
+          "raw_entry": "A debaſing. Aviliſſement; abbaiſſement.",
+          "headword_as_printed": "debaſing",
+          "headword_normalised": "debasing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aviliſſement; abbaiſſement.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            309
+          ]
+        },
+        {
+          "raw_entry": "To debate, or hold debate. Debatre; rioter, contendre, noiſer.",
+          "headword_as_printed": "debate",
+          "headword_normalised": "debate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debatre; rioter, contendre, noiſer.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            318
+          ]
+        },
+        {
+          "raw_entry": "To debate a buſineſs. Demeſler un fuſeau.",
+          "headword_as_printed": "debate",
+          "headword_normalised": "debate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Demeſler un fuſeau.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Debate. Debat, noiſe, riote, contention, caſtille.",
+          "headword_as_printed": "Debate",
+          "headword_normalised": "Debate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debat, noiſe, riote, contention, caſtille.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            416
+          ]
+        },
+        {
+          "raw_entry": "A ſmall debate. Noiſette.",
+          "headword_as_printed": "debate",
+          "headword_normalised": "debate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Noiſette.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            426
+          ]
+        },
+        {
+          "raw_entry": "A debate-maker. Qui fait debat.",
+          "headword_as_printed": "debate-maker",
+          "headword_normalised": "debate-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Qui fait debat.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Debateable. Debateable.",
+          "headword_as_printed": "Debateable",
+          "headword_normalised": "Debateable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debateable.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Debated. Debatu.",
+          "headword_as_printed": "Debated",
+          "headword_normalised": "Debated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debatu.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "A debater. Debateur.",
+          "headword_as_printed": "debater",
+          "headword_normalised": "debater",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debateur.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Debateful. Contentieux, noiſeux, rioteux, noiſif.",
+          "headword_as_printed": "Debateful",
+          "headword_normalised": "Debateful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Contentieux, noiſeux, rioteux, noiſif.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Debatefully. Contentieuſement.",
+          "headword_as_printed": "Debatefully",
+          "headword_normalised": "Debatefully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Contentieuſement.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "A debating. Debatement.",
+          "headword_as_printed": "debating",
+          "headword_normalised": "debating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debatement.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Debile. Debile. Voyez Weak.",
+          "headword_as_printed": "Debile",
+          "headword_normalised": "Debile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debile. Voyez Weak.",
+          "cross_references": [
+            "Weak"
+          ],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "To debilitate. Debiliter.",
+          "headword_as_printed": "debilitate",
+          "headword_normalised": "debilitate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debiliter.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Debilitated. Debilité.",
+          "headword_as_printed": "Debilitated",
+          "headword_normalised": "Debilitated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debilité.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            470
+          ]
+        },
+        {
+          "raw_entry": "A debilitation. Debilitation.",
+          "headword_as_printed": "debilitation",
+          "headword_normalised": "debilitation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debilitation.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            482
+          ]
+        },
+        {
+          "raw_entry": "Debilitie. Debilité.",
+          "headword_as_printed": "Debilitie",
+          "headword_normalised": "Debilitie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debilité.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            482
+          ]
+        },
+        {
+          "raw_entry": "Deboiſht. Voyez Deboſhed.",
+          "headword_as_printed": "Deboiſht",
+          "headword_normalised": "Deboisht",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Deboſhed.",
+          "cross_references": [
+            "Deboſhed"
+          ],
+          "y_span": [
+            468,
+            482
+          ]
+        },
+        {
+          "raw_entry": "Debonnaire. Debonnaire, Qui eſt doux de nature. Voyez Meek, Courteous.",
+          "headword_as_printed": "Debonnaire",
+          "headword_normalised": "Debonnaire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debonnaire, Qui eſt doux de nature. Voyez Meek, Courteous.",
+          "cross_references": [
+            "Meek",
+            "Courteous"
+          ],
+          "y_span": [
+            478,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Debonnairely. Debonnairement.",
+          "headword_as_printed": "Debonnairely",
+          "headword_normalised": "Debonnairely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debonnairement.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Debonnairitie, or debonnaireneſs. Debonnaireté.",
+          "headword_as_printed": "Debonnairitie, or debonnaireneſs",
+          "headword_normalised": "Debonnairitie, or debonnaireness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debonnaireté.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            522
+          ]
+        },
+        {
+          "raw_entry": "To deboſh. Desbaucher.",
+          "headword_as_printed": "deboſh",
+          "headword_normalised": "debosh",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desbaucher.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Deboſhed. Desbauché.",
+          "headword_as_printed": "Deboſhed",
+          "headword_normalised": "Deboshed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desbauché.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            559
+          ]
+        },
+        {
+          "raw_entry": "A deboſht courſe. Desbauche.",
+          "headword_as_printed": "deboſht",
+          "headword_normalised": "debosht",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desbauche.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            569
+          ]
+        },
+        {
+          "raw_entry": "A deboſhtment. Desbauchement.",
+          "headword_as_printed": "deboſhtment",
+          "headword_normalised": "deboshtment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desbauchement.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            569
+          ]
+        },
+        {
+          "raw_entry": "To debout. Debouter. Voyez to put or drive from.",
+          "headword_as_printed": "debout",
+          "headword_normalised": "debout",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debouter. Voyez to put or drive from.",
+          "cross_references": [
+            "put or drive from"
+          ],
+          "y_span": [
+            557,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Debouted. Debouté.",
+          "headword_as_printed": "Debouted",
+          "headword_normalised": "Debouted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debouté.",
+          "cross_references": [],
+          "y_span": [
+            575,
+            586
+          ]
+        },
+        {
+          "raw_entry": "A debt. Debte.",
+          "headword_as_printed": "debt",
+          "headword_normalised": "debt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debte.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Debts which we owe to others. Debtes paſſives.",
+          "headword_as_printed": "Debts",
+          "headword_normalised": "Debts",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debtes paſſives.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Debts which are owing to us. Debtes actives.",
+          "headword_as_printed": "Debts",
+          "headword_normalised": "Debts",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debtes actives.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Perſonal debts Debtes perſonnelles.",
+          "headword_as_printed": "debts",
+          "headword_normalised": "debts",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debtes perſonnelles.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            657
+          ]
+        },
+        {
+          "raw_entry": "To run, or grow in debt. S'endebter.",
+          "headword_as_printed": "debt",
+          "headword_normalised": "debt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S'endebter.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            666
+          ]
+        },
+        {
+          "raw_entry": "To rid out of debt. Deſdebter.",
+          "headword_as_printed": "debt",
+          "headword_normalised": "debt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſdebter.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            676
+          ]
+        },
+        {
+          "raw_entry": "In debt, or indebted. Endebté.",
+          "headword_as_printed": "debt",
+          "headword_normalised": "debt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Endebté.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            676
+          ]
+        },
+        {
+          "raw_entry": "A Debtor. Debteur.",
+          "headword_as_printed": "Debtor",
+          "headword_normalised": "Debtor",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debteur.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            676
+          ]
+        },
+        {
+          "raw_entry": "A decade. Decade.",
+          "headword_as_printed": "decade",
+          "headword_normalised": "decade",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decade.",
+          "cross_references": [],
+          "y_span": [
+            673,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Decaie. Voyez Decay.",
+          "headword_as_printed": "Decaie",
+          "headword_normalised": "Decaie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Decay.",
+          "cross_references": [
+            "Decay"
+          ],
+          "y_span": [
+            683,
+            694
+          ]
+        },
+        {
+          "raw_entry": "The Decalogue. Decalogue. Voyez Commandment.",
+          "headword_as_printed": "Decalogue",
+          "headword_normalised": "Decalogue",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decalogue. Voyez Commandment.",
+          "cross_references": [
+            "Commandment"
+          ],
+          "y_span": [
+            692,
+            710
+          ]
+        },
+        {
+          "raw_entry": "To decapitate. Decapiter, deſcoller. Voyez to behead.",
+          "headword_as_printed": "decapitate",
+          "headword_normalised": "decapitate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decapiter, deſcoller. Voyez to behead.",
+          "cross_references": [
+            "behead"
+          ],
+          "y_span": [
+            709,
+            729
+          ]
+        },
+        {
+          "raw_entry": "Decapitated. Decapité, deſcollé.",
+          "headword_as_printed": "Decapitated",
+          "headword_normalised": "Decapitated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decapité, deſcollé.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            765
+          ]
+        },
+        {
+          "raw_entry": "A decay. Decadence, deſcheance, esboulement, dechet, deſchet; jacture.",
+          "headword_as_printed": "decay",
+          "headword_normalised": "decay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decadence, deſcheance, esboulement, dechet, deſchet; jacture.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "Decay of wares or Merchandiſe. Avaris.",
+          "headword_as_printed": "Decay",
+          "headword_normalised": "Decay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Avaris.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            784
+          ]
+        },
+        {
+          "raw_entry": "To decay. Dechoir, deſcheoir; empirer; alachir.",
+          "headword_as_printed": "decay",
+          "headword_normalised": "decay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dechoir, deſcheoir; empirer; alachir.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            792
+          ]
+        },
+        {
+          "raw_entry": "To decay in colour. Se deſtaindre.",
+          "headword_as_printed": "decay",
+          "headword_normalised": "decay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se deſtaindre.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Decayed. Decheu, deſcheu; esboulé.",
+          "headword_as_printed": "Decayed",
+          "headword_normalised": "Decayed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decheu, deſcheu; esboulé.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            811
+          ]
+        },
+        {
+          "raw_entry": "Decayed in ſtrength. Affoibli, alachi.",
+          "headword_as_printed": "Decayed",
+          "headword_normalised": "Decayed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affoibli, alachi.",
+          "cross_references": [],
+          "y_span": [
+            807,
+            820
+          ]
+        },
+        {
+          "raw_entry": "Decayed with age. Caſſé de vieilleſſe.",
+          "headword_as_printed": "Decayed",
+          "headword_normalised": "Decayed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſſé de vieilleſſe.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            828
+          ]
+        },
+        {
+          "raw_entry": "A decaying. Alachiſſement; decheute, declination.",
+          "headword_as_printed": "decaying",
+          "headword_normalised": "decaying",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Alachiſſement; decheute, declination.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            845
+          ]
+        },
+        {
+          "raw_entry": "Decaying. Decheant.",
+          "headword_as_printed": "Decaying",
+          "headword_normalised": "Decaying",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decheant.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            855
+          ]
+        },
+        {
+          "raw_entry": "To deceaſe, (or depart this life.) Deceder, mourir.",
+          "headword_as_printed": "deceaſe",
+          "headword_normalised": "decease",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deceder, mourir.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            870
+          ]
+        },
+        {
+          "raw_entry": "A deceaſe. Decez.",
+          "headword_as_printed": "deceaſe",
+          "headword_normalised": "decease",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decez.",
+          "cross_references": [],
+          "y_span": [
+            870,
+            881
+          ]
+        },
+        {
+          "raw_entry": "Deceaſed. Defunct, decedé.",
+          "headword_as_printed": "Deceaſed",
+          "headword_normalised": "Deceased",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Defunct, decedé.",
+          "cross_references": [],
+          "y_span": [
+            879,
+            892
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n654/mode/1up",
+    "width": 6193,
+    "height": 10352,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 332,
+      "x_div1": 2020,
+      "x_div2": 3704,
+      "x_right": 5404,
+      "y_frame_top": 936,
+      "y_header_bot": 1188,
+      "y_frame_bot": 9304
+    },
+    "vision_col_lines": [
+      85,
+      83,
+      85
+    ]
+  }
+}

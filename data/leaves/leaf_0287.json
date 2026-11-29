@@ -1,0 +1,2128 @@
+{
+  "leaf_num": 287,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "FLE",
+    "FLE",
+    "FLE"
+  ],
+  "signature": null,
+  "catchword": "Fleuve :",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "FLE",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Flatement : m. A flattering, ſoothing, ſmoothing ; fawning on, colloguing, or glozing with.",
+          "headword_as_printed": "Flatement",
+          "headword_normalised": "Flatement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flattering, ſoothing, ſmoothing ; fawning on, colloguing, or glozing with.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Flattement aux chevaux. A ſtroaking of them with the hand ; alſo, the popping, or ſmacking uſed by riders.",
+          "headword_as_printed": "Flattement aux chevaux",
+          "headword_normalised": "Flattement aux chevaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Flatement",
+          "target_gloss": "A ſtroaking of them with the hand ; alſo, the popping, or ſmacking uſed by riders.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Flater. To flatter, ſooth, ſmooth, fawn on, gloze, or collogue, with, uſe fair words, give (over) good tearms unto ; alſo, to claw, ſtroke, clap gently.",
+          "headword_as_printed": "Flater",
+          "headword_normalised": "Flater",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To flatter, ſooth, ſmooth, fawn on, gloze, or collogue, with, uſe fair words, give (over) good tearms unto ; alſo, to claw, ſtroke, clap gently.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Sans flater le dé. Plainly, ſincerely, roundly, without making the matter better than it is.",
+          "headword_as_printed": "Sans flater le dé",
+          "headword_normalised": "Sans flater le dé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Flater",
+          "target_gloss": "Plainly, ſincerely, roundly, without making the matter better than it is.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Qui flate il grate ; Prov. He that flatters, thrives.",
+          "headword_as_printed": "Qui flate il grate",
+          "headword_normalised": "Qui flate il grate",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Flater",
+          "target_gloss": "He that flatters, thrives.",
+          "cross_references": [],
+          "y_span": [
+            232,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Flatereau : m. Half a flatterer, one that ſomewhat flatters.",
+          "headword_as_printed": "Flatereau",
+          "headword_normalised": "Flatereau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Half a flatterer, one that ſomewhat flatters.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            270
+          ]
+        },
+        {
+          "raw_entry": "Flatereſſe : f. A flattering, or cogging wench.",
+          "headword_as_printed": "Flatereſſe",
+          "headword_normalised": "Flateresse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flattering, or cogging wench.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            287
+          ]
+        },
+        {
+          "raw_entry": "Flaterie : f. Flattery, fawning, glozing, adulation, aſſentation, ſoothing, ſmoothing, cogging, foiſting.",
+          "headword_as_printed": "Flaterie",
+          "headword_normalised": "Flaterie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flattery, fawning, glozing, adulation, aſſentation, ſoothing, ſmoothing, cogging, foiſting.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Flateur : m. A flatterer, glozer, fawner, ſoother, foiſter, ſmoother ; a claw-back, Sycophant, Pickthank.",
+          "headword_as_printed": "Flateur",
+          "headword_normalised": "Flateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flatterer, glozer, fawner, ſoother, foiſter, ſmoother ; a claw-back, Sycophant, Pickthank.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Flateuſe : as Flatereſſe.",
+          "headword_as_printed": "Flateuſe",
+          "headword_normalised": "Flateuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flatereſſe.",
+          "cross_references": [
+            "Flatereſſe"
+          ],
+          "y_span": [
+            336,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Flateuſement. Glozingly, fawningly, flatteringly.",
+          "headword_as_printed": "Flateuſement",
+          "headword_normalised": "Flateusement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glozingly, fawningly, flatteringly.",
+          "cross_references": [],
+          "y_span": [
+            345,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Flatré : m. ée : f. Branded in the forehead, bored through the eare, marked for a knave.",
+          "headword_as_printed": "Flatré",
+          "headword_normalised": "Flatré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Branded in the forehead, bored through the eare, marked for a knave.",
+          "cross_references": [],
+          "y_span": [
+            361,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Flatrer. To brand, burn, or mark with an hot iron. See Flaiſtrir.",
+          "headword_as_printed": "Flatrer",
+          "headword_normalised": "Flatrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To brand, burn, or mark with an hot iron. See Flaiſtrir.",
+          "cross_references": [
+            "Flaiſtrir"
+          ],
+          "y_span": [
+            379,
+            398
+          ]
+        },
+        {
+          "raw_entry": "Flatri : as Flatré.",
+          "headword_as_printed": "Flatri",
+          "headword_normalised": "Flatri",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flatré.",
+          "cross_references": [
+            "Flatré"
+          ],
+          "y_span": [
+            397,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Flatriſſement : m. A branding in the forehead, a burning through the eare ; an open mark of diſgrace ; a publick defamation.",
+          "headword_as_printed": "Flatriſſement",
+          "headword_normalised": "Flatrissement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A branding in the forehead, a burning through the eare ; an open mark of diſgrace ; a publick defamation.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Flatti : m. ie : f. Flatted ; beaten, and made flat.",
+          "headword_as_printed": "Flatti",
+          "headword_normalised": "Flatti",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flatted ; beaten, and made flat.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Flattir. To flat ; to beat, or make flat.",
+          "headword_as_printed": "Flattir",
+          "headword_normalised": "Flattir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To flat ; to beat, or make flat.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            460
+          ]
+        },
+        {
+          "raw_entry": "† Flateux : m. euſe : f. Flatulent, windy, full of windy humours.",
+          "headword_as_printed": "Flateux",
+          "headword_normalised": "Flateux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flatulent, windy, full of windy humours.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Flatulent : as Flatueux.",
+          "headword_as_printed": "Flatulent",
+          "headword_normalised": "Flatulent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flatueux.",
+          "cross_references": [
+            "Flatueux"
+          ],
+          "y_span": [
+            474,
+            484
+          ]
+        },
+        {
+          "raw_entry": "† Flatuoſité : f. Flatulency, windineſſe, fulneſſe of wind.",
+          "headword_as_printed": "Flatuoſité",
+          "headword_normalised": "Flatuosité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flatulency, windineſſe, fulneſſe of wind.",
+          "cross_references": [],
+          "y_span": [
+            483,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Flavelle : f. Trifling. (v. m.)",
+          "headword_as_printed": "Flavelle",
+          "headword_normalised": "Flavelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trifling. (v. m.)",
+          "cross_references": [],
+          "y_span": [
+            500,
+            512
+          ]
+        },
+        {
+          "raw_entry": "Flayau : m. A flail to threſh with.",
+          "headword_as_printed": "Flayau",
+          "headword_normalised": "Flayau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flail to threſh with.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            520
+          ]
+        },
+        {
+          "raw_entry": "Fleau : m. as Flayau ; Alſo, the beam of a great ballance ; alſo, the tendrel, or tender ſhute of a vine, whereby it catcheth hold on what is next unto it ; It is alſo much uſed, by metaphor, for a ſcourge, plague, or judgement of God.",
+          "headword_as_printed": "Fleau",
+          "headword_normalised": "Fleau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flayau ; Alſo, the beam of a great ballance ; alſo, the tendrel, or tender ſhute of a vine, whereby it catcheth hold on what is next unto it ; It is alſo much uſed, by metaphor, for a ſcourge, plague, or judgement of God.",
+          "cross_references": [
+            "Flayau"
+          ],
+          "y_span": [
+            517,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Les Fleaux des poiſſons. The fins of fiſhes.",
+          "headword_as_printed": "Les Fleaux des poiſſons",
+          "headword_normalised": "Les Fleaux des poissons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleau",
+          "target_gloss": "The fins of fiſhes.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Les Fleaux des rameaux des arbres. The ſmall tops, or twigs of branches.",
+          "headword_as_printed": "Les Fleaux des rameaux des arbres",
+          "headword_normalised": "Les Fleaux des rameaux des arbres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleau",
+          "target_gloss": "The ſmall tops, or twigs of branches.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            589
+          ]
+        },
+        {
+          "raw_entry": "† Fleble : as Foible.",
+          "headword_as_printed": "Fleble",
+          "headword_normalised": "Fleble",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Foible.",
+          "cross_references": [
+            "Foible"
+          ],
+          "y_span": [
+            587,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Fleche : f. A ſhaft, an arrow ; alſo, a piece of wood in the beakhead of a ſhip ; the ſpit ſail whereof it ſerves to hold in.",
+          "headword_as_printed": "Fleche",
+          "headword_normalised": "Fleche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhaft, an arrow ; alſo, a piece of wood in the beakhead of a ſhip ; the ſpit ſail whereof it ſerves to hold in.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            623
+          ]
+        },
+        {
+          "raw_entry": "Fleche d'un arbre. The trunk, or body of a tree.",
+          "headword_as_printed": "Fleche d'un arbre",
+          "headword_normalised": "Fleche d'un arbre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleche",
+          "target_gloss": "The trunk, or body of a tree.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Fleche de lard. A flitch of Bacon.",
+          "headword_as_printed": "Fleche de lard",
+          "headword_normalised": "Fleche de lard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleche",
+          "target_gloss": "A flitch of Bacon.",
+          "cross_references": [],
+          "y_span": [
+            638,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Faire de tout bois fleches. Look Bois.",
+          "headword_as_printed": "Faire de tout bois fleches",
+          "headword_normalised": "Faire de tout bois fleches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleche",
+          "target_gloss": "Look Bois.",
+          "cross_references": [
+            "Bois"
+          ],
+          "y_span": [
+            647,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Il ne ſçait plus de quel bois faire fleches. He knows no longer what wood to make arrows of, xiz. what ſtuff to make uſe of, what helps to rely on, what friends to recourſe to.",
+          "headword_as_printed": "Il ne ſçait plus de quel bois faire fleches",
+          "headword_normalised": "Il ne sçait plus de quel bois faire fleches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleche",
+          "target_gloss": "He knows no longer what wood to make arrows of, xiz. what ſtuff to make uſe of, what helps to rely on, what friends to recourſe to.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Flecheurs. Benders, pliers, bowers ; (and more particularly) the muſcles that ſerve to bow the joynts of the fingers.",
+          "headword_as_printed": "Flecheurs",
+          "headword_normalised": "Flecheurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Benders, pliers, bowers ; (and more particularly) the muſcles that ſerve to bow the joynts of the fingers.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            717
+          ]
+        },
+        {
+          "raw_entry": "Flechi : m. ie : f. Bent, bowed, plied, moved, turned, gone awry, or on the one ſide.",
+          "headword_as_printed": "Flechi",
+          "headword_normalised": "Flechi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bent, bowed, plied, moved, turned, gone awry, or on the one ſide.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Flechir. To bend, bow, plie ; to move, turn, go awry, or on the one ſide.",
+          "headword_as_printed": "Flechir",
+          "headword_normalised": "Flechir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bend, bow, plie ; to move, turn, go awry, or on the one ſide.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            744
+          ]
+        },
+        {
+          "raw_entry": "Facile à flechir. Gentle, pliant, flexible, tractable, turnable, tender ; inconſtant, movable ; ſoon bent, eaſily bowed.",
+          "headword_as_printed": "Facile à flechir",
+          "headword_normalised": "Facile à flechir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Flechir",
+          "target_gloss": "Gentle, pliant, flexible, tractable, turnable, tender ; inconſtant, movable ; ſoon bent, eaſily bowed.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Flechiſſant. Yielding, plying, bending, bowing unto.",
+          "headword_as_printed": "Flechiſſant",
+          "headword_normalised": "Flechissant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Yielding, plying, bending, bowing unto.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Flechiſſement : m. A bowing, bending, plying.",
+          "headword_as_printed": "Flechiſſement",
+          "headword_normalised": "Flechissement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bowing, bending, plying.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Flechiſſure : f. A bought, or crookedneſſe ; alſo, a bending, crooking, bowing.",
+          "headword_as_printed": "Flechiſſure",
+          "headword_normalised": "Flechissure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bought, or crookedneſſe ; alſo, a bending, crooking, bowing.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            829
+          ]
+        },
+        {
+          "raw_entry": "Flection : as Flechiſſement.",
+          "headword_as_printed": "Flection",
+          "headword_normalised": "Flection",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flechiſſement.",
+          "cross_references": [
+            "Flechiſſement"
+          ],
+          "y_span": [
+            826,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Flegart. A common place, or way. ¶ Pic.",
+          "headword_as_printed": "Flegart",
+          "headword_normalised": "Flegart",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A common place, or way. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Flegmatique : com. Flegmatick ; full of flegm; breeding flegm ; ſubject unto flegm.",
+          "headword_as_printed": "Flegmatique",
+          "headword_normalised": "Flegmatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flegmatick ; full of flegm; breeding flegm ; ſubject unto flegm.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            863
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "FLE",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Flegme : m. Flegm.",
+          "headword_as_printed": "Flegme",
+          "headword_normalised": "Flegme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flegm.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            131
+          ]
+        },
+        {
+          "raw_entry": "Flegmon : m. An hot, and red ſwelling, or inflammation of bloud, called by Phyſitians a Flegmon.",
+          "headword_as_printed": "Flegmon",
+          "headword_normalised": "Flegmon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An hot, and red ſwelling, or inflammation of bloud, called by Phyſitians a Flegmon.",
+          "cross_references": [],
+          "y_span": [
+            129,
+            150
+          ]
+        },
+        {
+          "raw_entry": "Fleiche : as Fleche.",
+          "headword_as_printed": "Fleiche",
+          "headword_normalised": "Fleiche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fleche.",
+          "cross_references": [
+            "Fleche"
+          ],
+          "y_span": [
+            154,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Fleichade : f. A wound, or prick of an arrow.",
+          "headword_as_printed": "Fleichade",
+          "headword_normalised": "Fleichade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wound, or prick of an arrow.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Fleſche : as Fleche ; Alſo, a kind of water graſſe.",
+          "headword_as_printed": "Fleſche",
+          "headword_normalised": "Flesche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fleche ; Alſo, a kind of water graſſe.",
+          "cross_references": [
+            "Fleche"
+          ],
+          "y_span": [
+            181,
+            201
+          ]
+        },
+        {
+          "raw_entry": "Fleſchier : m. An Archer.",
+          "headword_as_printed": "Fleſchier",
+          "headword_normalised": "Fleschier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Archer.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            208
+          ]
+        },
+        {
+          "raw_entry": "Fleſchiſſant : as Flechiſſant.",
+          "headword_as_printed": "Fleſchiſſant",
+          "headword_normalised": "Fleschissant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flechiſſant.",
+          "cross_references": [
+            "Flechiſſant"
+          ],
+          "y_span": [
+            206,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Fleſtri : as Flatré ; Alſo, faded, withered ; quailed, decayed.",
+          "headword_as_printed": "Fleſtri",
+          "headword_normalised": "Flestri",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flatré ; Alſo, faded, withered ; quailed, decayed.",
+          "cross_references": [
+            "Flatré"
+          ],
+          "y_span": [
+            215,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Fleſtrir : as Flatrer ; Alſo, to fade, wither ; flag, droop, decay, or dry up ; to quail, fail, or fall away.",
+          "headword_as_printed": "Fleſtrir",
+          "headword_normalised": "Flestrir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flatrer ; Alſo, to fade, wither ; flag, droop, decay, or dry up ; to quail, fail, or fall away.",
+          "cross_references": [
+            "Flatrer"
+          ],
+          "y_span": [
+            232,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Laiſſer fleſtrir pour graine. To let run to ſeed. See Graine.",
+          "headword_as_printed": "Laiſſer fleſtrir pour graine",
+          "headword_normalised": "Laisser flestrir pour graine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleſtrir",
+          "target_gloss": "To let run to ſeed. See Graine.",
+          "cross_references": [
+            "Graine"
+          ],
+          "y_span": [
+            258,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Fleſtriſſeure : f. A withering, fading, quailing, decaying ; a failing, drooping, flaggines, falling away ; alſo, as Flaiſtriſſure.",
+          "headword_as_printed": "Fleſtriſſeure",
+          "headword_normalised": "Flestrisseure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A withering, fading, quailing, decaying ; a failing, drooping, flaggines, falling away ; alſo, as Flaiſtriſſure.",
+          "cross_references": [
+            "Flaiſtriſſure"
+          ],
+          "y_span": [
+            275,
+            304
+          ]
+        },
+        {
+          "raw_entry": "Fletan : as Flettan.",
+          "headword_as_printed": "Fletan",
+          "headword_normalised": "Fletan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flettan.",
+          "cross_references": [
+            "Flettan"
+          ],
+          "y_span": [
+            300,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Fletelet. An Hallibut, or holy-but fiſh.",
+          "headword_as_printed": "Fletelet",
+          "headword_normalised": "Fletelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Hallibut, or holy-but fiſh.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Flettan. The greateſt kind of Sole-fiſh.",
+          "headword_as_printed": "Flettan",
+          "headword_normalised": "Flettan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The greateſt kind of Sole-fiſh.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            329
+          ]
+        },
+        {
+          "raw_entry": "Flette. A Lighter, a ſmall Bark ; alſo, a Flounder.",
+          "headword_as_printed": "Flette",
+          "headword_normalised": "Flette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lighter, a ſmall Bark ; alſo, a Flounder.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Fleve : com. as Foible.",
+          "headword_as_printed": "Fleve",
+          "headword_normalised": "Fleve",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Foible.",
+          "cross_references": [
+            "Foible"
+          ],
+          "y_span": [
+            344,
+            353
+          ]
+        },
+        {
+          "raw_entry": "Fleumatique : com. Flegmatick, ſubject unto flegm.",
+          "headword_as_printed": "Fleumatique",
+          "headword_normalised": "Fleumatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flegmatick, ſubject unto flegm.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Fleume : as Flegme.",
+          "headword_as_printed": "Fleume",
+          "headword_normalised": "Fleume",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Flegme.",
+          "cross_references": [
+            "Flegme"
+          ],
+          "y_span": [
+            368,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Fleur : f. A flower ; bloom, bloſſome ; a catkin, or blowing.",
+          "headword_as_printed": "Fleur",
+          "headword_normalised": "Fleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flower ; bloom, bloſſome ; a catkin, or blowing.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            399
+          ]
+        },
+        {
+          "raw_entry": "Fleurs. A womans monethly flux, or flowers.",
+          "headword_as_printed": "Fleurs",
+          "headword_normalised": "Fleurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "A womans monethly flux, or flowers.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            407
+          ]
+        },
+        {
+          "raw_entry": "Fleur d'aage. The prime, or moſt flouriſhing time of ones age.",
+          "headword_as_printed": "Fleur d'aage",
+          "headword_normalised": "Fleur d'aage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The prime, or moſt flouriſhing time of ones age.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            422
+          ]
+        },
+        {
+          "raw_entry": "Fleur d'amour. Flower-gentle, Flower-amour.",
+          "headword_as_printed": "Fleur d'amour",
+          "headword_normalised": "Fleur d'amour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Flower-gentle, Flower-amour.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Fleurs blanches. The whites ; (a diſeaſe well known among women.)",
+          "headword_as_printed": "Fleurs blanches",
+          "headword_normalised": "Fleurs blanches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The whites ; (a diſeaſe well known among women.)",
+          "cross_references": [],
+          "y_span": [
+            430,
+            448
+          ]
+        },
+        {
+          "raw_entry": "Fleur des Chardons. Thiſtle-down.",
+          "headword_as_printed": "Fleur des Chardons",
+          "headword_normalised": "Fleur des Chardons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Thiſtle-down.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            457
+          ]
+        },
+        {
+          "raw_entry": "Fleurs cordiales. Les trois fleurs cordiales. The three cordial flowers, Roſes, Bugloſſe, and Bourrage flowers.",
+          "headword_as_printed": "Fleurs cordiales. Les trois fleurs cordiales",
+          "headword_normalised": "Fleurs cordiales. Les trois fleurs cordiales",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The three cordial flowers, Roſes, Bugloſſe, and Bourrage flowers.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            484
+          ]
+        },
+        {
+          "raw_entry": "La fleur du cuir. The grain, or upper part of leather.",
+          "headword_as_printed": "La fleur du cuir",
+          "headword_normalised": "La fleur du cuir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The grain, or upper part of leather.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Fleur d'eau. The water Lilly, water Roſe, yellow, or white Nenuphar.",
+          "headword_as_printed": "Fleur d'eau",
+          "headword_normalised": "Fleur d'eau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The water Lilly, water Roſe, yellow, or white Nenuphar.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            520
+          ]
+        },
+        {
+          "raw_entry": "Fleur d'erain. Little red, and ſhining grains that fall from the ſmoak ariſing of clear water caſt upon melted, liquid, and red-hot braſſe ; (of great uſe in Phyſick, and Chirurgery.)",
+          "headword_as_printed": "Fleur d'erain",
+          "headword_normalised": "Fleur d'erain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Little red, and ſhining grains that fall from the ſmoak ariſing of clear water caſt upon melted, liquid, and red-hot braſſe ; (of great uſe in Phyſick, and Chirurgery.)",
+          "cross_references": [],
+          "y_span": [
+            515,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Fleur de farine. Flower, or the fineſt meal ; alſo, meal-duſt, or mill-duſt.",
+          "headword_as_printed": "Fleur de farine",
+          "headword_normalised": "Fleur de farine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Flower, or the fineſt meal ; alſo, meal-duſt, or mill-duſt.",
+          "cross_references": [],
+          "y_span": [
+            550,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Fleur d'huyle : as Mere goutte.",
+          "headword_as_printed": "Fleur d'huyle",
+          "headword_normalised": "Fleur d'huyle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "as Mere goutte.",
+          "cross_references": [
+            "Mere goutte"
+          ],
+          "y_span": [
+            569,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Fleur S. Jaques. Ragwort, Staggerwort, Staverwort, S. James-wort.",
+          "headword_as_printed": "Fleur S. Jaques",
+          "headword_normalised": "Fleur S. Jaques",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Ragwort, Staggerwort, Staverwort, S. James-wort.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Fleur à jaulnir. Diers weed, greening weed, wood-waxen, baſe broom.",
+          "headword_as_printed": "Fleur à jaulnir",
+          "headword_normalised": "Fleur à jaulnir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Diers weed, greening weed, wood-waxen, baſe broom.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            615
+          ]
+        },
+        {
+          "raw_entry": "La Fleur de mouton. The beſt of the rack ; and the ribs of the breſt which be not under the ſhoulder.",
+          "headword_as_printed": "La Fleur de mouton",
+          "headword_normalised": "La Fleur de mouton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The beſt of the rack ; and the ribs of the breſt which be not under the ſhoulder.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Fleur de la pierre Aſſienne. The ſaltiſh mold, or hoare, that grows on that ſtone ; an excellent preſerver of the things which are ſeaſoned withall.",
+          "headword_as_printed": "Fleur de la pierre Aſſienne",
+          "headword_normalised": "Fleur de la pierre Assienne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The ſaltiſh mold, or hoare, that grows on that ſtone ; an excellent preſerver of the things which are ſeaſoned withall.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Fleur de ſel : as in Sel.",
+          "headword_as_printed": "Fleur de ſel",
+          "headword_normalised": "Fleur de sel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "as in Sel.",
+          "cross_references": [
+            "Sel"
+          ],
+          "y_span": [
+            705,
+            716
+          ]
+        },
+        {
+          "raw_entry": "Fleur du vin. The mother of wine ; the white, or mouldy ſpots that float on the top of old wine.",
+          "headword_as_printed": "Fleur du vin",
+          "headword_normalised": "Fleur du vin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The mother of wine ; the white, or mouldy ſpots that float on the top of old wine.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            724
+          ]
+        },
+        {
+          "raw_entry": "Choux fleurs. Colly-flory, Cypres Coleworts.",
+          "headword_as_printed": "Choux fleurs",
+          "headword_normalised": "Choux fleurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Colly-flory, Cypres Coleworts.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            724
+          ]
+        },
+        {
+          "raw_entry": "Couleur de fleur de Peſcher. A Peach colour.",
+          "headword_as_printed": "Couleur de fleur de Peſcher",
+          "headword_normalised": "Couleur de fleur de Pescher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "A Peach colour.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            724
+          ]
+        },
+        {
+          "raw_entry": "La noble fleur. Flower-gentle, Velvet-flower, Flower amour, Flower valure.",
+          "headword_as_printed": "La noble fleur",
+          "headword_normalised": "La noble fleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Flower-gentle, Velvet-flower, Flower amour, Flower valure.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            744
+          ]
+        },
+        {
+          "raw_entry": "A fleur. Blanchir de la toile à fleur. To bleach, or whiten linnen.",
+          "headword_as_printed": "A fleur. Blanchir de la toile à fleur",
+          "headword_normalised": "A fleur. Blanchir de la toile à fleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "To bleach, or whiten linnen.",
+          "cross_references": [],
+          "y_span": [
+            738,
+            758
+          ]
+        },
+        {
+          "raw_entry": "A fleur d'eau. Cloſe by the water, between wind and water.",
+          "headword_as_printed": "A fleur d'eau",
+          "headword_normalised": "A fleur d'eau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Cloſe by the water, between wind and water.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            775
+          ]
+        },
+        {
+          "raw_entry": "A fleur de terre. Cloſe unto, even with, hard at, the ground.",
+          "headword_as_printed": "A fleur de terre",
+          "headword_normalised": "A fleur de terre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "Cloſe unto, even with, hard at, the ground.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            794
+          ]
+        },
+        {
+          "raw_entry": "La fleur n'eſt que cendre. The beſt is but traſh ; the faireſt no better than a dead flouriſh.",
+          "headword_as_printed": "La fleur n'eſt que cendre",
+          "headword_normalised": "La fleur n'est que cendre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleur",
+          "target_gloss": "The beſt is but traſh ; the faireſt no better than a dead flouriſh.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            845
+          ]
+        },
+        {
+          "raw_entry": "Fleuvage : m. Flourineſſe ; an heap, or abundance of flowers.",
+          "headword_as_printed": "Fleuvage",
+          "headword_normalised": "Fleuvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flourineſſe ; an heap, or abundance of flowers.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Fleurant le plan de la terre : as à Fleur de terre.",
+          "headword_as_printed": "Fleurant le plan de la terre",
+          "headword_normalised": "Fleurant le plan de la terre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuvage",
+          "target_gloss": "as à Fleur de terre.",
+          "cross_references": [
+            "à Fleur de terre"
+          ],
+          "y_span": [
+            852,
+            861
+          ]
+        },
+        {
+          "raw_entry": "Fleurant comme le calemard d'un retraict.",
+          "headword_as_printed": "Fleurant comme le calemard d'un retraict",
+          "headword_normalised": "Fleurant comme le calemard d'un retraict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuvage",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            852,
+            861
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "FLE",
+      "printed_line_count": 85,
+      "leading_continuation_text": "Smelling, or caſting a ſcent, like the funnel of an Ajax.",
+      "entries": [
+        {
+          "raw_entry": "Fleurdeliſé. Branded, or marked, for a rogue, with the print of a Flowerdeluce, between his ſhoulders, &c.",
+          "headword_as_printed": "Fleurdeliſé",
+          "headword_normalised": "Fleurdelisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Branded, or marked, for a rogue, with the print of a Flowerdeluce, between his ſhoulders, &c.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Fleurdeliſé d'or. Set, inriched, flouriſhed, beautified, with golden Flowerdeluces.",
+          "headword_as_printed": "Fleurdeliſé d'or",
+          "headword_normalised": "Fleurdelisé d'or",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleurdeliſé",
+          "target_gloss": "Set, inriched, flouriſhed, beautified, with golden Flowerdeluces.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Fleurdeliſer. To ſet a Flowerdeluce between the ſhoulders with an hot Iron (the mark of a rogue;) alſo, to flouriſh, beautifie, ſtick, ſet thick with Flowerdeluces.",
+          "headword_as_printed": "Fleurdeliſer",
+          "headword_normalised": "Fleurdeliser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſet a Flowerdeluce between the ſhoulders with an hot Iron (the mark of a rogue;) alſo, to flouriſh, beautifie, ſtick, ſet thick with Flowerdeluces.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Fleurée : f. The froth, fome, or upmoſt flowery ſcum of a thing that boyls.",
+          "headword_as_printed": "Fleurée",
+          "headword_normalised": "Fleurée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The froth, fome, or upmoſt flowery ſcum of a thing that boyls.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Fleuret. Courſe ſilk, floret ſilk; alſo, an inſtrument of Fencers, called in Latin, Rudis.",
+          "headword_as_printed": "Fleuret",
+          "headword_normalised": "Fleuret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Courſe ſilk, floret ſilk; alſo, an inſtrument of Fencers, called in Latin, Rudis.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Meſler la ſoye avec le fleuret. To mingle good and bad, fine and courſe, dear and cheap together.",
+          "headword_as_printed": "Meſler la ſoye avec le fleuret",
+          "headword_normalised": "Mesler la soye avec le fleuret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuret",
+          "target_gloss": "To mingle good and bad, fine and courſe, dear and cheap together.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Fleuretant. Sleightly running, lightly paſſing over; only touching in the paſſing by; alſo, venting, or winding.",
+          "headword_as_printed": "Fleuretant",
+          "headword_normalised": "Fleuretant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sleightly running, lightly paſſing over; only touching in the paſſing by; alſo, venting, or winding.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Fleureter. Sleightly to run, lightly to paſſe over; only to touch a thing in going by it (metaphorically from the little Bees nimble skipping from flower to flower as ſhe feeds;) alſo, as Fleuretter.",
+          "headword_as_printed": "Fleureter",
+          "headword_normalised": "Fleureter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sleightly to run, lightly to paſſe over; only to touch a thing in going by it (metaphorically from the little Bees nimble skipping from flower to flower as ſhe feeds;) alſo, as Fleuretter.",
+          "cross_references": [
+            "Fleuretter"
+          ],
+          "y_span": [
+            300,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Fleuretis de paroles: Fine tearms to ſmall purpoſe; an idle flouriſh of words.",
+          "headword_as_printed": "Fleuretis de paroles",
+          "headword_normalised": "Fleuretis de paroles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fine tearms to ſmall purpoſe; an idle flouriſh of words.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            363
+          ]
+        },
+        {
+          "raw_entry": "Fleurette : f. A little flower, ſmall bloom, or bloſſome.",
+          "headword_as_printed": "Fleurette",
+          "headword_normalised": "Fleurette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little flower, ſmall bloom, or bloſſome.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Fleuretté. Fleuretty (a tearm of Blazon;) alſo, vented, or winded.",
+          "headword_as_printed": "Fleuretté",
+          "headword_normalised": "Fleuretté",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fleuretty (a tearm of Blazon;) alſo, vented, or winded.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Fleuretter. To vent, or wind; alſo, to ſneak, or eave-drop it; alſo, as Fleuretter.",
+          "headword_as_printed": "Fleuretter",
+          "headword_normalised": "Fleuretter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vent, or wind; alſo, to ſneak, or eave-drop it; alſo, as Fleuretter.",
+          "cross_references": [
+            "Fleuretter"
+          ],
+          "y_span": [
+            393,
+            423
+          ]
+        },
+        {
+          "raw_entry": "† Fleureux : m. euſe : f. Flowry; ſtored with choice of flowers; alſo, fragrant, odoriferous, ſweet-ſmelling.",
+          "headword_as_printed": "Fleureux",
+          "headword_normalised": "Fleureux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flowry; ſtored with choice of flowers; alſo, fragrant, odoriferous, ſweet-ſmelling.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Fleuri : m. ie : f. Flouriſhing, flowred, bloſſomed.",
+          "headword_as_printed": "Fleuri",
+          "headword_normalised": "Fleuri",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flouriſhing, flowred, bloſſomed.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Choux fleuris. Colly flory; Cypres cole.",
+          "headword_as_printed": "Choux fleuris",
+          "headword_normalised": "Choux fleuris",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuri",
+          "target_gloss": "Colly flory; Cypres cole.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            501
+          ]
+        },
+        {
+          "raw_entry": "Paſques fleuries. Palm-Sunday.",
+          "headword_as_printed": "Paſques fleuries",
+          "headword_normalised": "Pasques fleuries",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuri",
+          "target_gloss": "Palm-Sunday.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            501
+          ]
+        },
+        {
+          "raw_entry": "Vieilleſſe fleurie. White, or gray-headed.",
+          "headword_as_printed": "Vieilleſſe fleurie",
+          "headword_normalised": "Vieillesse fleurie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuri",
+          "target_gloss": "White, or gray-headed.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            501
+          ]
+        },
+        {
+          "raw_entry": "Fleurin : m. as Florin; Or, a Low-Countrey coyn worth about ii s. ſterl.",
+          "headword_as_printed": "Fleurin",
+          "headword_normalised": "Fleurin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Florin; Or, a Low-Countrey coyn worth about ii s. ſterl.",
+          "cross_references": [
+            "Florin"
+          ],
+          "y_span": [
+            498,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Fleurir. To bloſſome, bloom, flower, bring or bear, flowers; alſo, to proſper, excell, flouriſh, be renowned, come into credit, have much reputation in the World.",
+          "headword_as_printed": "Fleurir",
+          "headword_normalised": "Fleurir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bloſſome, bloom, flower, bring or bear, flowers; alſo, to proſper, excell, flouriſh, be renowned, come into credit, have much reputation in the World.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Fleuriſſant. Blooming, bloſſoming, flouriſhing, bearing many flowers; alſo, proſperous, renowned, had in eſtimation.",
+          "headword_as_printed": "Fleuriſſant",
+          "headword_normalised": "Fleurissant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blooming, bloſſoming, flouriſhing, bearing many flowers; alſo, proſperous, renowned, had in eſtimation.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Fleuron : m. A fleuron, or fleuret; a ſmall flower, little bloſſome, young bloom.",
+          "headword_as_printed": "Fleuron",
+          "headword_normalised": "Fleuron",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fleuron, or fleuret; a ſmall flower, little bloſſome, young bloom.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            649
+          ]
+        },
+        {
+          "raw_entry": "Fleuronné : m. ée : f. Flouriſhing; decked, or ſet thick, with young flowers, bloſſomes, blooms.",
+          "headword_as_printed": "Fleuronné",
+          "headword_normalised": "Fleuronné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flouriſhing; decked, or ſet thick, with young flowers, bloſſomes, blooms.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Croix fleuronnée. A croſſe botony; (in Blazon.)",
+          "headword_as_printed": "Croix fleuronnée",
+          "headword_normalised": "Croix fleuronnée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleuronné",
+          "target_gloss": "A croſſe botony; (in Blazon.)",
+          "cross_references": [],
+          "y_span": [
+            654,
+            664
+          ]
+        },
+        {
+          "raw_entry": "Fleuronner. To bloom, to blow; to begin to bloſſome.",
+          "headword_as_printed": "Fleuronner",
+          "headword_normalised": "Fleuronner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bloom, to blow; to begin to bloſſome.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Fleurtis : m. A flouriſh, or flouriſhing.",
+          "headword_as_printed": "Fleurtis",
+          "headword_normalised": "Fleurtis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flouriſh, or flouriſhing.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Fleurtis des oyſillons. The warbling of little birds.",
+          "headword_as_printed": "Fleurtis des oyſillons",
+          "headword_normalised": "Fleurtis des oysillons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleurtis",
+          "target_gloss": "The warbling of little birds.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Fleury : as Fleuri.",
+          "headword_as_printed": "Fleury",
+          "headword_normalised": "Fleury",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fleuri.",
+          "cross_references": [
+            "Fleuri"
+          ],
+          "y_span": [
+            671,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Fleute : f. A flute, a pipe.",
+          "headword_as_printed": "Fleute",
+          "headword_normalised": "Fleute",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flute, a pipe.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Le fleute d'un Alambic. The beak, or noſe of a Limbeck.",
+          "headword_as_printed": "Le fleute d'un Alambic",
+          "headword_normalised": "Le fleute d'un Alambic",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleute",
+          "target_gloss": "The beak, or noſe of a Limbeck.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Fleute d'Aleman. A Lamprey; called ſo in ſome places by reaſon of the little holes which ſhe hath in the upper part of her body.",
+          "headword_as_printed": "Fleute d'Aleman",
+          "headword_normalised": "Fleute d'Aleman",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleute",
+          "target_gloss": "A Lamprey; called ſo in ſome places by reaſon of the little holes which ſhe hath in the upper part of her body.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Il y a de l'ordure dans leurs fleutes. All goes not well with them; ſomewhat is amiſs among them.",
+          "headword_as_printed": "Il y a de l'ordure dans leurs fleutes",
+          "headword_normalised": "Il y a de l'ordure dans leurs fleutes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleute",
+          "target_gloss": "All goes not well with them; ſomewhat is amiſs among them.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Ils ont accordé leurs fleutes. They are agreed upon the matter.",
+          "headword_as_printed": "Ils ont accordé leurs fleutes",
+          "headword_normalised": "Ils ont accordé leurs fleutes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleute",
+          "target_gloss": "They are agreed upon the matter.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            767
+          ]
+        },
+        {
+          "raw_entry": "Ce qui eſt venu par la fleute s'en retourne avec le Tabourin; Prov. What the Pipe hath gathered, the Taber ſcattereth; goods ill gotten are commonly ill ſpent.",
+          "headword_as_printed": "Ce qui eſt venu par la fleute s'en retourne avec le Tabourin",
+          "headword_normalised": "Ce qui est venu par la fleute s'en retourne avec le Tabourin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleute",
+          "target_gloss": "What the Pipe hath gathered, the Taber ſcattereth; goods ill gotten are commonly ill ſpent.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Robin le ſovient tous jours de ſa fleute; Prov. Look Robin.",
+          "headword_as_printed": "Robin le ſovient tous jours de ſa fleute",
+          "headword_normalised": "Robin le sovient tous jours de sa fleute",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fleute",
+          "target_gloss": "Look Robin.",
+          "cross_references": [
+            "Robin"
+          ],
+          "y_span": [
+            799,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Fleuter. To play on the flute.",
+          "headword_as_printed": "Fleuter",
+          "headword_normalised": "Fleuter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play on the flute.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            828
+          ]
+        },
+        {
+          "raw_entry": "Fleuteur : m. A Fluter, a Piper.",
+          "headword_as_printed": "Fleuteur",
+          "headword_normalised": "Fleuteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Fluter, a Piper.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            838
+          ]
+        },
+        {
+          "raw_entry": "Fleuteuſe : f. A Flutereſſe, a woman that plaies on a flute.",
+          "headword_as_printed": "Fleuteuſe",
+          "headword_normalised": "Fleuteuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Flutereſſe, a woman that plaies on a flute.",
+          "cross_references": [],
+          "y_span": [
+            834,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Fleutrer. See Flatrer.",
+          "headword_as_printed": "Fleutrer",
+          "headword_normalised": "Fleutrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Flatrer.",
+          "cross_references": [
+            "Flatrer"
+          ],
+          "y_span": [
+            851,
+            861
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Fleurant comme le calemard d'un retraict",
+      "headword_normalised": "Fleurant comme le calemard d'un retraict",
+      "merged_raw_entry": "Fleurant comme le calemard d'un retraict. Smelling, or caſting a ſcent, like the funnel of an Ajax.",
+      "merged_target_gloss": " Smelling, or caſting a ſcent, like the funnel of an Ajax."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n287/mode/1up",
+    "width": 6201,
+    "height": 10384,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 844,
+      "x_div1": 2492,
+      "x_div2": 4144,
+      "x_right": 5784,
+      "y_frame_top": 936,
+      "y_header_bot": 1196,
+      "y_frame_bot": 9032
+    },
+    "vision_col_lines": [
+      82,
+      85,
+      86
+    ]
+  }
+}

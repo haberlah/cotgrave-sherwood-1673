@@ -1,0 +1,1819 @@
+{
+  "leaf_num": 290,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "FOL",
+    "FON",
+    "FON"
+  ],
+  "signature": "M m 2",
+  "catchword": "† Fongne",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "FOL",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Paille folle de bled. The upmoſt thin rind, or outſide of ſtraw.",
+          "headword_as_printed": "Paille folle de bled",
+          "headword_normalised": "Paille folle de bled",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fol",
+          "target_gloss": "The upmoſt thin rind, or outſide of ſtraw.",
+          "cross_references": [],
+          "y_span": [
+            107,
+            129
+          ]
+        },
+        {
+          "raw_entry": "De fol Juge breve ſentence; Prov. A fool ſoon gives his verdict.",
+          "headword_as_printed": "De fol Juge breve ſentence",
+          "headword_normalised": "De fol Juge breve sentence",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fol",
+          "target_gloss": "Prov. A fool ſoon gives his verdict.",
+          "cross_references": [],
+          "y_span": [
+            125,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Vuides chambres font les Dames folles; Prov. Look Chambre.",
+          "headword_as_printed": "Vuides chambres font les Dames folles",
+          "headword_normalised": "Vuides chambres font les Dames folles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fol",
+          "target_gloss": "Prov. Look Chambre.",
+          "cross_references": [
+            "Chambre"
+          ],
+          "y_span": [
+            143,
+            162
+          ]
+        },
+        {
+          "raw_entry": "Folaſtre: com. Wanton, laſcivious, toying, fond, effeminate.",
+          "headword_as_printed": "Folaſtre",
+          "headword_normalised": "Folastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wanton, laſcivious, toying, fond, effeminate.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            180
+          ]
+        },
+        {
+          "raw_entry": "Folaſtrement: m. Wantonneß, ribaldry, laſcivious toying, effeminacy, fooliſh dalliance.",
+          "headword_as_printed": "Folaſtrement",
+          "headword_normalised": "Folastrement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wantonneß, ribaldry, laſcivious toying, effeminacy, fooliſh dalliance.",
+          "cross_references": [],
+          "y_span": [
+            176,
+            198
+          ]
+        },
+        {
+          "raw_entry": "Folaſtrément. Wantonly, fondly, laſciviouſly, effeminately.",
+          "headword_as_printed": "Folaſtrément",
+          "headword_normalised": "Folastrément",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wantonly, fondly, laſciviouſly, effeminately.",
+          "cross_references": [],
+          "y_span": [
+            194,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Folaſtrer. To play the wanton, leacher it, uſe laſcivious tricks.",
+          "headword_as_printed": "Folaſtrer",
+          "headword_normalised": "Folastrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the wanton, leacher it, uſe laſcivious tricks.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            230
+          ]
+        },
+        {
+          "raw_entry": "Folaſtrerie: f. A faſhion of taking woodcocks; alſo, as Folaſtrement.",
+          "headword_as_printed": "Folaſtrerie",
+          "headword_normalised": "Folastrerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A faſhion of taking woodcocks; alſo, as Folaſtrement.",
+          "cross_references": [
+            "Folaſtrement"
+          ],
+          "y_span": [
+            227,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Folatre, Folatrément: as Folaſtre, Folaſtrément.",
+          "headword_as_printed": "Folatre, Folatrément",
+          "headword_normalised": "Folatre, Folatrément",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Folaſtre, Folaſtrément.",
+          "cross_references": [
+            "Folaſtre",
+            "Folaſtrément"
+          ],
+          "y_span": [
+            244,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Folatrar: as Folaſtrer.",
+          "headword_as_printed": "Folatrar",
+          "headword_normalised": "Folatrar",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Folaſtrer.",
+          "cross_references": [
+            "Folaſtrer"
+          ],
+          "y_span": [
+            260,
+            274
+          ]
+        },
+        {
+          "raw_entry": "Folatreries: f. Fond tricks, laſcivious pranks, wanton faſhions, effeminate actions.",
+          "headword_as_printed": "Folatreries",
+          "headword_normalised": "Folatreries",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fond tricks, laſcivious pranks, wanton faſhions, effeminate actions.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Folatrie: f. Wantonneß, foppery, foolery.",
+          "headword_as_printed": "Folatrie",
+          "headword_normalised": "Folatrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wantonneß, foppery, foolery.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Folement. Fondly, ſimply, foppiſhly, witleſly, fooliſhly, unadviſedly, raſhly.",
+          "headword_as_printed": "Folement",
+          "headword_normalised": "Folement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fondly, ſimply, foppiſhly, witleſly, fooliſhly, unadviſedly, raſhly.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Folet: m. A pretty fool, a little fop, a young coxe, none of the wiſeſt.",
+          "headword_as_printed": "Folet",
+          "headword_normalised": "Folet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pretty fool, a little fop, a young coxe, none of the wiſeſt.",
+          "cross_references": [],
+          "y_span": [
+            314,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Folet: m. ette: f. Somewhat fond, pretty and foppiſh, a little fooliſh, or, young and fooliſh.",
+          "headword_as_printed": "Folet",
+          "headword_normalised": "Folet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Somewhat fond, pretty and foppiſh, a little fooliſh, or, young and fooliſh.",
+          "cross_references": [],
+          "y_span": [
+            331,
+            370
+          ]
+        },
+        {
+          "raw_entry": "Eſprit folet. An Hobgoblin, Robin-good-fellow.",
+          "headword_as_printed": "Eſprit folet",
+          "headword_normalised": "Esprit folet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folet",
+          "target_gloss": "An Hobgoblin, Robin-good-fellow.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Poil folet. A young moſſie beard; alſo, the firſt down of young birds.",
+          "headword_as_printed": "Poil folet",
+          "headword_normalised": "Poil folet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folet",
+          "target_gloss": "A young moſſie beard; alſo, the firſt down of young birds.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            393
+          ]
+        },
+        {
+          "raw_entry": "Foleton: as Folet.",
+          "headword_as_printed": "Foleton",
+          "headword_normalised": "Foleton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Folet.",
+          "cross_references": [
+            "Folet"
+          ],
+          "y_span": [
+            391,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Folie: f. Folly, ſimplicity, fooliſhneſs, fondneß, unadviſedneß, foppiſhneß, indiſcretion, ideotiſm; alſo, a kind of ſpiced bread.",
+          "headword_as_printed": "Folie",
+          "headword_normalised": "Folie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Folly, ſimplicity, fooliſhneſs, fondneß, unadviſedneß, foppiſhneß, indiſcretion, ideotiſm; alſo, a kind of ſpiced bread.",
+          "cross_references": [],
+          "y_span": [
+            401,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Folie aux garçons. Leachery; and hence;",
+          "headword_as_printed": "Folie aux garçons",
+          "headword_normalised": "Folie aux garçons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Leachery; and hence;",
+          "cross_references": [],
+          "y_span": [
+            426,
+            438
+          ]
+        },
+        {
+          "raw_entry": "Faire folie. A woman to play falſe, enter a man more than ſhe ought, or tread her ſhooe awry.",
+          "headword_as_printed": "Faire folie",
+          "headword_normalised": "Faire folie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "A woman to play falſe, enter a man more than ſhe ought, or tread her ſhooe awry.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Folie faire, & folie recognoiſtre, ſont deux pairs de folie; Prov. He's doubly fond that juſtifies his fondneß.",
+          "headword_as_printed": "Folie faire, & folie recognoiſtre, ſont deux pairs de folie",
+          "headword_normalised": "Folie faire, & folie recognoistre, sont deux pairs de folie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Prov. He's doubly fond that juſtifies his fondneß.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            496
+          ]
+        },
+        {
+          "raw_entry": "C'eſt folie de ſe prendre aux femmes, & aux beſtes; Prov. Mad is the man that brabbles with women, and beaſts.",
+          "headword_as_printed": "C'eſt folie de ſe prendre aux femmes, & aux beſtes",
+          "headword_normalised": "C'est folie de se prendre aux femmes, & aux bestes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Prov. Mad is the man that brabbles with women, and beaſts.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Courtes folies ſont les meilleures; Prov. Short follies are the beſt; or, the beſt of a fond act is the ſhortneß of it; or, follies the leß while they laſt the more they are to be born with.",
+          "headword_as_printed": "Courtes folies ſont les meilleures",
+          "headword_normalised": "Courtes folies sont les meilleures",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Prov. Short follies are the beſt; or, the beſt of a fond act is the ſhortneß of it; or, follies the leß while they laſt the more they are to be born with.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            548
+          ]
+        },
+        {
+          "raw_entry": "En amour eſt folie, & ſens; Prov. In love there is both wit, and witaldry.",
+          "headword_as_printed": "En amour eſt folie, & ſens",
+          "headword_normalised": "En amour est folie, & sens",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Prov. In love there is both wit, and witaldry.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            567
+          ]
+        },
+        {
+          "raw_entry": "Il peche ſagement qui fait folie par conſeil; Prov. He wiſely fails whom counſel makes to fail; or, faults done by adviſe are moſt excuſable.",
+          "headword_as_printed": "Il peche ſagement qui fait folie par conſeil",
+          "headword_normalised": "Il peche sagement qui fait folie par conseil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Prov. He wiſely fails whom counſel makes to fail; or, faults done by adviſe are moſt excuſable.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Qui le bien void, & le mal prend, fait folie en bon eſcient; Prov. He that ſees what's good, and takes what's bad, is guilty of wilful ideotiſm.",
+          "headword_as_printed": "Qui le bien void, & le mal prend, fait folie en bon eſcient",
+          "headword_normalised": "Qui le bien void, & le mal prend, fait folie en bon escient",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folie",
+          "target_gloss": "Prov. He that ſees what's good, and takes what's bad, is guilty of wilful ideotiſm.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            634
+          ]
+        },
+        {
+          "raw_entry": "Folier. To play the fool, do like an aß, behave himſelf like an ideot.",
+          "headword_as_printed": "Folier",
+          "headword_normalised": "Folier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the fool, do like an aß, behave himſelf like an ideot.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Il n'eſt ſi ſage qui ne fait folie aucunes fois; Prov. The wiſeſt man is fooliſh now and then.",
+          "headword_as_printed": "Il n'eſt ſi ſage qui ne fait folie aucunes fois",
+          "headword_normalised": "Il n'est si sage qui ne fait folie aucunes fois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folier",
+          "target_gloss": "Prov. The wiſeſt man is fooliſh now and then.",
+          "cross_references": [],
+          "y_span": [
+            649,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Si le fol ne folie il perd ſa ſaiſon; Prov. A fool is moſt abſurd when he playes not the fool.",
+          "headword_as_printed": "Si le fol ne folie il perd ſa ſaiſon",
+          "headword_normalised": "Si le fol ne folie il perd sa saison",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Folier",
+          "target_gloss": "Prov. A fool is moſt abſurd when he playes not the fool.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Follaſſes: f. The herb Beets.",
+          "headword_as_printed": "Follaſſes",
+          "headword_normalised": "Follasses",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Beets.",
+          "cross_references": [],
+          "y_span": [
+            691,
+            703
+          ]
+        },
+        {
+          "raw_entry": "Follaſtrerie: f. as Folaſtrerie.",
+          "headword_as_printed": "Follaſtrerie",
+          "headword_normalised": "Follastrerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Folaſtrerie.",
+          "cross_references": [
+            "Folaſtrerie"
+          ],
+          "y_span": [
+            700,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Follet; or Eſprit follet. An Hobgoblin, Robin-good-fellow, Bugbear.",
+          "headword_as_printed": "Follet; or Eſprit follet",
+          "headword_normalised": "Follet; or Esprit follet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Hobgoblin, Robin-good-fellow, Bugbear.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Follettes. Orage, Atriplex, golden herb.",
+          "headword_as_printed": "Follettes",
+          "headword_normalised": "Follettes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orage, Atriplex, golden herb.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Follicule: m. A little bag, powch, or ſack; alſo, an husk, hull, peel, or skin incloſing ſeed.",
+          "headword_as_printed": "Follicule",
+          "headword_normalised": "Follicule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little bag, powch, or ſack; alſo, an husk, hull, peel, or skin incloſing ſeed.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Follier: as Folier.",
+          "headword_as_printed": "Follier",
+          "headword_normalised": "Follier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Folier.",
+          "cross_references": [
+            "Folier"
+          ],
+          "y_span": [
+            770,
+            780
+          ]
+        },
+        {
+          "raw_entry": "Folliner. To play the wanton, to uſe laſcivious tricks.",
+          "headword_as_printed": "Folliner",
+          "headword_normalised": "Folliner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the wanton, to uſe laſcivious tricks.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            780
+          ]
+        },
+        {
+          "raw_entry": "Fomentation: f. A fomentation, or fomenting; a comforting, cheriſhing, eaſing, aſſwaging; a thing applied in a bladder, ſpunge, &c. (if it be moiſt) or within a bag, or quill (if it be dry) either to cheriſh, comfort, or eaſe the part that is layed on, or to make way, by opening the pores, for ointments, or plaiſters to be layed on it.",
+          "headword_as_printed": "Fomentation",
+          "headword_normalised": "Fomentation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fomentation, or fomenting; a comforting, cheriſhing, eaſing, aſſwaging; a thing applied in a bladder, ſpunge, &c. (if it be moiſt) or within a bag, or quill (if it be dry) either to cheriſh, comfort, or eaſe the part that is layed on, or to make way, by opening the pores, for ointments, or plaiſters to be layed on it.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            849
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "FON",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Fomenté : m. ée : f. Fomented ; cheriſhed ; comforted, refreſhed, eaſed.",
+          "headword_as_printed": "Fomenté",
+          "headword_normalised": "Fomenté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fomented ; cheriſhed ; comforted, refreſhed, eaſed.",
+          "cross_references": [],
+          "y_span": [
+            108,
+            127
+          ]
+        },
+        {
+          "raw_entry": "Fomenter. To foment ; cheriſh, comfort, refreſh, eaſe, or aſſwage the pain of ; as in Fomentation.",
+          "headword_as_printed": "Fomenter",
+          "headword_normalised": "Fomenter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To foment ; cheriſh, comfort, refreſh, eaſe, or aſſwage the pain of ; as in Fomentation.",
+          "cross_references": [
+            "Fomentation"
+          ],
+          "y_span": [
+            126,
+            151
+          ]
+        },
+        {
+          "raw_entry": "† Foncé : m. ée : f. Furniſhed, well grounded, whoſe ground is ſtrewed, or ſtored with ; alſo, headed, that (as a piece of cask, &c.) hath an head, or bottom ſet into it.",
+          "headword_as_printed": "Foncé",
+          "headword_normalised": "Foncé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Furniſhed, well grounded, whoſe ground is ſtrewed, or ſtored with ; alſo, headed, that (as a piece of cask, &c.) hath an head, or bottom ſet into it.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            189
+          ]
+        },
+        {
+          "raw_entry": "Fonceau : m. A little bottom, hole, hollow, or deep place.",
+          "headword_as_printed": "Fonceau",
+          "headword_normalised": "Fonceau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little bottom, hole, hollow, or deep place.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Fonceau d'un Canon. The big, or broad end of a Canon bit.",
+          "headword_as_printed": "Fonceau d'un Canon",
+          "headword_normalised": "Fonceau d'un Canon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fonceau",
+          "target_gloss": "The big, or broad end of a Canon bit.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            220
+          ]
+        },
+        {
+          "raw_entry": "Foncer. To head a piece of Cask ; to ſet a bottom, or head into any ſuch veſſel.",
+          "headword_as_printed": "Foncer",
+          "headword_normalised": "Foncer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To head a piece of Cask ; to ſet a bottom, or head into any ſuch veſſel.",
+          "cross_references": [],
+          "y_span": [
+            218,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Foncier : m. ere : f. Fundamental ; or, of the ſoyl, for the ſoyl, belonging to the ſoyl.",
+          "headword_as_printed": "Foncier",
+          "headword_normalised": "Foncier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fundamental ; or, of the ſoyl, for the ſoyl, belonging to the ſoyl.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Cour fonciere. A Court Baron, or, Court of baſe Juriſdiction.",
+          "headword_as_printed": "Cour fonciere",
+          "headword_normalised": "Cour fonciere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foncier",
+          "target_gloss": "A Court Baron, or, Court of baſe Juriſdiction.",
+          "cross_references": [],
+          "y_span": [
+            253,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Juſtice fonciere. Low Juriſdiction, or a kind thereof, exerciſed by the Lords of Fiefs, for the recovery of their rights from their vaſſals ; and often too far ſtrained, and therefore diſallowed, and forbidden by the Cuſtoms of divers Provinces.",
+          "headword_as_printed": "Juſtice fonciere",
+          "headword_normalised": "Justice fonciere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foncier",
+          "target_gloss": "Low Juriſdiction, or a kind thereof, exerciſed by the Lords of Fiefs, for the recovery of their rights from their vaſſals ; and often too far ſtrained, and therefore diſallowed, and forbidden by the Cuſtoms of divers Provinces.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Rente fonciere. A rent-ſervice, Rent-charge, or fee-farm-rent ; an acceſſion unto Cens ; or, a ſecond charge impoſed on land upon the ſecond grant thereof, called thus, becauſe the ſoyl is ever after lyable unto it.",
+          "headword_as_printed": "Rente fonciere",
+          "headword_normalised": "Rente fonciere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foncier",
+          "target_gloss": "A rent-ſervice, Rent-charge, or fee-farm-rent ; an acceſſion unto Cens ; or, a ſecond charge impoſed on land upon the ſecond grant thereof, called thus, becauſe the ſoyl is ever after lyable unto it.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            367
+          ]
+        },
+        {
+          "raw_entry": "Seigneur foncier. The (direct) Lord of a Fief ; the Lord of the Soyl.",
+          "headword_as_printed": "Seigneur foncier",
+          "headword_normalised": "Seigneur foncier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foncier",
+          "target_gloss": "The (direct) Lord of a Fief ; the Lord of the Soyl.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Cerfs fonciers. Such as having been conquered by the ancient French, received lands of them, on the Condition of doing them any ſervice ; theſe were by no means permitted to change the habitation they firſt betook them to.",
+          "headword_as_printed": "Cerfs fonciers",
+          "headword_normalised": "Cerfs fonciers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foncier",
+          "target_gloss": "Such as having been conquered by the ancient French, received lands of them, on the Condition of doing them any ſervice ; theſe were by no means permitted to change the habitation they firſt betook them to.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Fond : m. A bottom ; floor ; ground, foundation, deep, or depth ; alſo, land, ſoyl ; mould ; a plot, or piece of ground ; (vn fond.) alſo, the drawing out of a (cut) garment ; alſo, the head of a Cask, or of any hollow veſſel ; alſo, a Merchants ſtock, whether it be money, or money worth.",
+          "headword_as_printed": "Fond",
+          "headword_normalised": "Fond",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bottom ; floor ; ground, foundation, deep, or depth ; alſo, land, ſoyl ; mould ; a plot, or piece of ground ; (vn fond.) alſo, the drawing out of a (cut) garment ; alſo, the head of a Cask, or of any hollow veſſel ; alſo, a Merchants ſtock, whether it be money, or money worth.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Fond de terre. So was the Tax, or Aide (which in the year 1412. ſhould have been impoſed on every Arpent) called.",
+          "headword_as_printed": "Fond de terre",
+          "headword_normalised": "Fond de terre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "So was the Tax, or Aide (which in the year 1412. ſhould have been impoſed on every Arpent) called.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Vn bon fond de deniers. A good round ſum of money , gathered beforehand for the bearing out of, or going through with, an action ; and hence ;",
+          "headword_as_printed": "Vn bon fond de deniers",
+          "headword_normalised": "Vn bon fond de deniers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "A good round ſum of money , gathered beforehand for the bearing out of, or going through with, an action ; and hence ;",
+          "cross_references": [],
+          "y_span": [
+            513,
+            547
+          ]
+        },
+        {
+          "raw_entry": "Il n'a point de fond. He is not within, or not in the leather, or hath it not in the leather ; he wants wherewithal ; he hath made no proviſion, or but ſmall proviſion of money.",
+          "headword_as_printed": "Il n'a point de fond",
+          "headword_normalised": "Il n'a point de fond",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "He is not within, or not in the leather, or hath it not in the leather ; he wants wherewithal ; he hath made no proviſion, or but ſmall proviſion of money.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            583
+          ]
+        },
+        {
+          "raw_entry": "A fonds de cuve. Throughly, fully, largely, home.",
+          "headword_as_printed": "A fonds de cuve",
+          "headword_normalised": "A fonds de cuve",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "Throughly, fully, largely, home.",
+          "cross_references": [],
+          "y_span": [
+            579,
+            598
+          ]
+        },
+        {
+          "raw_entry": "Foſſé faict à fonds de cuve. Broad, and flat-bottomed.",
+          "headword_as_printed": "Foſſé faict à fonds de cuve",
+          "headword_normalised": "Fossé faict à fonds de cuve",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "Broad, and flat-bottomed.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            617
+          ]
+        },
+        {
+          "raw_entry": "De fond en comble. See Comble ; or, Fons.",
+          "headword_as_printed": "De fond en comble",
+          "headword_normalised": "De fond en comble",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "See Comble ; or, Fons.",
+          "cross_references": [
+            "Comble",
+            "Fons"
+          ],
+          "y_span": [
+            615,
+            627
+          ]
+        },
+        {
+          "raw_entry": "A fin fond de. From the very midſt ; out of the depth, or bottom of.",
+          "headword_as_printed": "A fin fond de",
+          "headword_normalised": "A fin fond de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "From the very midſt ; out of the depth, or bottom of.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            643
+          ]
+        },
+        {
+          "raw_entry": "A pleind fond. Large ; deep , ſide , full enough.",
+          "headword_as_printed": "A pleind fond",
+          "headword_normalised": "A pleind fond",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "Large ; deep , ſide , full enough.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            662
+          ]
+        },
+        {
+          "raw_entry": "Donner fond. To caſt anchor ; or to let fall an anchor.",
+          "headword_as_printed": "Donner fond",
+          "headword_normalised": "Donner fond",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "To caſt anchor ; or to let fall an anchor.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Labourer en fond. To plough very deep.",
+          "headword_as_printed": "Labourer en fond",
+          "headword_normalised": "Labourer en fond",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "To plough very deep.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Mettre à fonds. To ſink (a ſhip) &c.",
+          "headword_as_printed": "Mettre à fonds",
+          "headword_normalised": "Mettre à fonds",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "To ſink (a ſhip) &c.",
+          "cross_references": [],
+          "y_span": [
+            684,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Au matin les monts, au ſoir les fonds ; Prov. Look Mont.",
+          "headword_as_printed": "Au matin les monts, au ſoir les fonds",
+          "headword_normalised": "Au matin les monts, au soir les fonds",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "Look Mont.",
+          "cross_references": [
+            "Mont"
+          ],
+          "y_span": [
+            692,
+            704
+          ]
+        },
+        {
+          "raw_entry": "Il eſt plus aiſé ſe tirer de la rive que du fond ; Prov. It is more eaſie to leave a buſineſs in the beginning, than in the midſt of it ; or, a man may better deſiſt when he hath but entered, than when he is far engaged.",
+          "headword_as_printed": "Il eſt plus aiſé ſe tirer de la rive que du fond",
+          "headword_normalised": "Il est plus aisé se tirer de la rive que du fond",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fond",
+          "target_gloss": "It is more eaſie to leave a buſineſs in the beginning, than in the midſt of it ; or, a man may better deſiſt when he hath but entered, than when he is far engaged.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Fond de cire : f. The melting of wax.",
+          "headword_as_printed": "Fond de cire",
+          "headword_normalised": "Fond de cire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The melting of wax.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            771
+          ]
+        },
+        {
+          "raw_entry": "† Fondalité ; f. Fundality ; right of, or intereſt in, the ſoyl ; the title or eſtate of the Lord of a ſoyl.",
+          "headword_as_printed": "Fondalité",
+          "headword_normalised": "Fondalité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fundality ; right of, or intereſt in, the ſoyl ; the title or eſtate of the Lord of a ſoyl.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Fondamental : m. ale : f. Fundamental ; belonging to a foundation, or ground-work.",
+          "headword_as_printed": "Fondamental",
+          "headword_normalised": "Fondamental",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fundamental ; belonging to a foundation, or ground-work.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Pierre fondamentale. The principal ſtone, the chief ſtrength of a foundation.",
+          "headword_as_printed": "Pierre fondamentale",
+          "headword_normalised": "Pierre fondamentale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondamental",
+          "target_gloss": "The principal ſtone, the chief ſtrength of a foundation.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Fondamment : as Fondéement.",
+          "headword_as_printed": "Fondamment",
+          "headword_normalised": "Fondamment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fondéement.",
+          "cross_references": [
+            "Fondéement"
+          ],
+          "y_span": [
+            830,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Fondant. Founding, or grounding ; alſo, melting, reſolving ; conſuming ; waſting away ; alſo,",
+          "headword_as_printed": "Fondant",
+          "headword_normalised": "Fondant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Founding, or grounding ; alſo, melting, reſolving ; conſuming ; waſting away ; alſo,",
+          "cross_references": [],
+          "y_span": [
+            830,
+            849
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "FON",
+      "printed_line_count": 78,
+      "leading_continuation_text": "ſinking, falling, or coming down on a ſudden.",
+      "entries": [
+        {
+          "raw_entry": "Fondateur. A founder, maker, creator, builder, firſt inventer, chief deviſer, principal author of.",
+          "headword_as_printed": "Fondateur",
+          "headword_normalised": "Fondateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A founder, maker, creator, builder, firſt inventer, chief deviſer, principal author of.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Fondation. A foundation, or ground-work; the firſt building, or erection of.",
+          "headword_as_printed": "Fondation",
+          "headword_normalised": "Fondation",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A foundation, or ground-work; the firſt building, or erection of.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            162
+          ]
+        },
+        {
+          "raw_entry": "Fonde : f. A fling, to caſt ſtones with.",
+          "headword_as_printed": "Fonde",
+          "headword_normalised": "Fonde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fling, to caſt ſtones with.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Fondé : m. ée : f. Founded, grounded; built; erected, eſtabliſhed; reſting in, conſiſting of.",
+          "headword_as_printed": "Fondé",
+          "headword_normalised": "Fondé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Founded, grounded; built; erected, eſtabliſhed; reſting in, conſiſting of.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            189
+          ]
+        },
+        {
+          "raw_entry": "Fondé par deſſoubs. Underſet, underlayed, or layed under.",
+          "headword_as_printed": "Fondé par deſſoubs",
+          "headword_normalised": "Fondé par dessoubs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondé",
+          "target_gloss": "Underſet, underlayed, or layed under.",
+          "cross_references": [],
+          "y_span": [
+            184,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Je ſuis fondé en equité. The right is on my ſide; I ſtand on juſt, and honeſt terms; my cauſe I am ſure is good.",
+          "headword_as_printed": "Je ſuis fondé en equité",
+          "headword_normalised": "Je suis fondé en equité",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondé",
+          "target_gloss": "The right is on my ſide; I ſtand on juſt, and honeſt terms; my cauſe I am ſure is good.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Nous y ſommes auſſi bien fondez l'un que l'autre. Our cauſes are much of one goodneſs, or much after one; we have both reaſon alike.",
+          "headword_as_printed": "Nous y ſommes auſſi bien fondez l'un que l'autre",
+          "headword_normalised": "Nous y sommes aussi bien fondez l'un que l'autre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondé",
+          "target_gloss": "Our cauſes are much of one goodneſs, or much after one; we have both reaſon alike.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Fondéement. Pleurer fondéement. To weep extreamly, to reſolve, or melt, into tears.",
+          "headword_as_printed": "Fondéement",
+          "headword_normalised": "Fondéement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pleurer fondéement. To weep extreamly, to reſolve, or melt, into tears.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Fondegue : f. A Merchants ware-houſe, or ſtorehouſe.",
+          "headword_as_printed": "Fondegue",
+          "headword_normalised": "Fondegue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Merchants ware-houſe, or ſtorehouſe.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Fondelfe. A kind of Engine for battery; uſed in old time.",
+          "headword_as_printed": "Fondelfe",
+          "headword_normalised": "Fondelfe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Engine for battery; uſed in old time.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Fondement : m. A foundation, ground, ground-work; a principal ſtay, chief means; good beginning, or way; alſo, a melting, reſolving; waſting, conſuming away; alſo, the fundament.",
+          "headword_as_printed": "Fondement",
+          "headword_normalised": "Fondement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A foundation, ground, ground-work; a principal ſtay, chief means; good beginning, or way; alſo, a melting, reſolving; waſting, conſuming away; alſo, the fundament.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Il faiſoit grand fondement de. He relyed, or built very much upon.",
+          "headword_as_printed": "Il faiſoit grand fondement de",
+          "headword_normalised": "Il faisoit grand fondement de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondement",
+          "target_gloss": "He relyed, or built very much upon.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Rien ne peut eſtre grand qui n'a bon fondement; Prov. Nothing that wants ground can be great.",
+          "headword_as_printed": "Rien ne peut eſtre grand qui n'a bon fondement",
+          "headword_normalised": "Rien ne peut estre grand qui n'a bon fondement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondement",
+          "target_gloss": "Nothing that wants ground can be great.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Fonder. To found, ground, lay the foundation of, make a beginning to; to build, ſettle, reſt, or ſtay upon.",
+          "headword_as_printed": "Fonder",
+          "headword_normalised": "Fonder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To found, ground, lay the foundation of, make a beginning to; to build, ſettle, reſt, or ſtay upon.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            447
+          ]
+        },
+        {
+          "raw_entry": "Fonderie : f. Bell-founding, the trade of melting, or of caſting things in metal.",
+          "headword_as_printed": "Fonderie",
+          "headword_normalised": "Fonderie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bell-founding, the trade of melting, or of caſting things in metal.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Fondeur : m. A melter, or trier of metals; a founder.",
+          "headword_as_printed": "Fondeur",
+          "headword_normalised": "Fondeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A melter, or trier of metals; a founder.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Eſtonnez comme fondeurs de cloches (quand la fonte n'a pas bien pris) extreamly amazed, appalled, abaſhed out of countenance.",
+          "headword_as_printed": "Eſtonnez comme fondeurs de cloches (quand la fonte n'a pas bien pris)",
+          "headword_normalised": "Estonnez comme fondeurs de cloches (quand la fonte n'a pas bien pris)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondeur",
+          "target_gloss": "extreamly amazed, appalled, abaſhed out of countenance.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Fondier : m. A ſlinger; one that throws ſtones out of a ſling.",
+          "headword_as_printed": "Fondier",
+          "headword_normalised": "Fondier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſlinger; one that throws ſtones out of a ſling.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Fondileures : f. Chops, rifts, choans, in a womans over-full breaſts.",
+          "headword_as_printed": "Fondileures",
+          "headword_normalised": "Fondileures",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chops, rifts, choans, in a womans over-full breaſts.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Fondrailles : f. The grounds, lees, or dregs of liquor.",
+          "headword_as_printed": "Fondrailles",
+          "headword_normalised": "Fondrailles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The grounds, lees, or dregs of liquor.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Fondre. To melt, or caſt, as metals, &c. to reſolve, as ſnow before an hot Sun; alſo, to pour, or ſhed abroad; alſo, to ſink; fall, or go down; and hence;",
+          "headword_as_printed": "Fondre",
+          "headword_normalised": "Fondre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To melt, or caſt, as metals, &c. to reſolve, as ſnow before an hot Sun; alſo, to pour, or ſhed abroad; alſo, to ſink; fall, or go down; and hence;",
+          "cross_references": [],
+          "y_span": [
+            537,
+            572
+          ]
+        },
+        {
+          "raw_entry": "Fondre d'enhaut. To ſtoop; to fall down plump; to come down amain, as an eager, and high-flying hawk does upon her prey.",
+          "headword_as_printed": "Fondre d'enhaut",
+          "headword_normalised": "Fondre d'enhaut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondre",
+          "target_gloss": "To ſtoop; to fall down plump; to come down amain, as an eager, and high-flying hawk does upon her prey.",
+          "cross_references": [],
+          "y_span": [
+            570,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Fondre a terre. The ſame; or to ſtoop, as an hawk; to drop as a partridge.",
+          "headword_as_printed": "Fondre a terre",
+          "headword_normalised": "Fondre a terre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondre",
+          "target_gloss": "The ſame; or to ſtoop, as an hawk; to drop as a partridge.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Se Fondre. To melt, waſte, reſolve, conſume away; to ſink down on a ſudden.",
+          "headword_as_printed": "Se Fondre",
+          "headword_normalised": "Se Fondre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondre",
+          "target_gloss": "To melt, waſte, reſolve, conſume away; to ſink down on a ſudden.",
+          "cross_references": [],
+          "y_span": [
+            630,
+            642
+          ]
+        },
+        {
+          "raw_entry": "Fondreau : as Fondrillon.",
+          "headword_as_printed": "Fondreau",
+          "headword_normalised": "Fondreau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fondrillon.",
+          "cross_references": [
+            "Fondrillon"
+          ],
+          "y_span": [
+            640,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Fondrée : f. as Fondrilles.",
+          "headword_as_printed": "Fondrée",
+          "headword_normalised": "Fondrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fondrilles.",
+          "cross_references": [
+            "Fondrilles"
+          ],
+          "y_span": [
+            648,
+            663
+          ]
+        },
+        {
+          "raw_entry": "Fondriere : f. A bog, or quagmire; alſo, a great bottom, or large, and deep valley; alſo, as;",
+          "headword_as_printed": "Fondriere",
+          "headword_normalised": "Fondriere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bog, or quagmire; alſo, a great bottom, or large, and deep valley; alſo, as;",
+          "cross_references": [
+            "Fondrilles"
+          ],
+          "y_span": [
+            674,
+            704
+          ]
+        },
+        {
+          "raw_entry": "Fondrilles : f. The grounds, dregs, lees, or thick grown bottom of liquor that hath ſtood any time; the ſetlings of liquor.",
+          "headword_as_printed": "Fondrilles",
+          "headword_normalised": "Fondrilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The grounds, dregs, lees, or thick grown bottom of liquor that hath ſtood any time; the ſetlings of liquor.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            720
+          ]
+        },
+        {
+          "raw_entry": "Fondrillon : m. A bottom to wind ſilk, thread, or yarn on; alſo, a knot tangled in thread.",
+          "headword_as_printed": "Fondrillon",
+          "headword_normalised": "Fondrillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bottom to wind ſilk, thread, or yarn on; alſo, a knot tangled in thread.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Fondroyer. To hang down to the ground; to hang low, or towards the ground; to hang ſo low that it touches the ground.",
+          "headword_as_printed": "Fondroyer",
+          "headword_normalised": "Fondroyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To hang down to the ground; to hang low, or towards the ground; to hang ſo low that it touches the ground.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Fonds. Look Fond; Alſo, a font. Look Fons.",
+          "headword_as_printed": "Fonds",
+          "headword_normalised": "Fonds",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Fond; Alſo, a font. Look Fons.",
+          "cross_references": [
+            "Fond",
+            "Fons"
+          ],
+          "y_span": [
+            743,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Fondu : m. uë : f. Melted, reſolved; caſt as metal, founded, as a thing of metal; conſumed, worn, waſted unto nothing.",
+          "headword_as_printed": "Fondu",
+          "headword_normalised": "Fondu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Melted, reſolved; caſt as metal, founded, as a thing of metal; conſumed, worn, waſted unto nothing.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Baſtiment fondu. Sunk, or fallen down.",
+          "headword_as_printed": "Baſtiment fondu",
+          "headword_normalised": "Bastiment fondu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondu",
+          "target_gloss": "Sunk, or fallen down.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Poix fonduë. Tar.",
+          "headword_as_printed": "Poix fonduë",
+          "headword_normalised": "Poix fonduë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fondu",
+          "target_gloss": "Tar.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Fondure : f. A founding, melting; or caſting of metals, &c.",
+          "headword_as_printed": "Fondure",
+          "headword_normalised": "Fondure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A founding, melting; or caſting of metals, &c.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Fonge : m. A Muſhrome, or toads-ſtool.",
+          "headword_as_printed": "Fonge",
+          "headword_normalised": "Fonge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Muſhrome, or toads-ſtool.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Fongeux : m. euſe : f. Spungie; light, or full of holes, as a ſpunge.",
+          "headword_as_printed": "Fongeux",
+          "headword_normalised": "Fongeux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spungie; light, or full of holes, as a ſpunge.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            859
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Fondant",
+      "headword_normalised": "Fondant",
+      "merged_raw_entry": "Fondant. Founding, or grounding ; alſo, melting, reſolving ; conſuming ; waſting away ; alſo, ſinking, falling, or coming down on a ſudden.",
+      "merged_target_gloss": "Founding, or grounding ; alſo, melting, reſolving ; conſuming ; waſting away ; alſo, ſinking, falling, or coming down on a ſudden."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n290/mode/1up",
+    "width": 6201,
+    "height": 10384,
+    "deskew_deg": -0.4,
+    "frame": {
+      "x_left": 320,
+      "x_div1": 1976,
+      "x_div2": 3624,
+      "x_right": 5292,
+      "y_frame_top": 816,
+      "y_header_bot": 1068,
+      "y_frame_bot": 8904
+    },
+    "vision_col_lines": [
+      83,
+      86,
+      79
+    ]
+  }
+}

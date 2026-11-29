@@ -1,0 +1,1818 @@
+{
+  "leaf_num": 576,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "TRA",
+    "TRA",
+    "TRA"
+  ],
+  "signature": "Cccc",
+  "catchword": "a diſ-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "TRA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Trace : f. A trace, footing, print of the foot, ſtep, footſtep ; alſo, a path, or tract.",
+          "headword_as_printed": "Trace",
+          "headword_normalised": "Trace",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A trace, footing, print of the foot, ſtep, footſtep ; alſo, a path, or tract.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            136
+          ]
+        },
+        {
+          "raw_entry": "Les traces d'un ſanglier. The tract, heels, or tallons of a Boar.",
+          "headword_as_printed": "Les traces d'un ſanglier",
+          "headword_normalised": "Les traces d'un sanglier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trace",
+          "target_gloss": "The tract, heels, or tallons of a Boar.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            152
+          ]
+        },
+        {
+          "raw_entry": "Tracement : m, A tracing, inquiſition, following, or hunting after by the foot.",
+          "headword_as_printed": "Tracement",
+          "headword_normalised": "Tracement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tracing, inquiſition, following, or hunting after by the foot.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            196
+          ]
+        },
+        {
+          "raw_entry": "Tracer. To trace, follow, purſue, inquire, ſeek out, hunt after, by the foot ; alſo, as Traſſer ; whence,",
+          "headword_as_printed": "Tracer",
+          "headword_normalised": "Tracer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To trace, follow, purſue, inquire, ſeek out, hunt after, by the foot ; alſo, as Traſſer ; whence,",
+          "cross_references": [
+            "Traſſer"
+          ],
+          "y_span": [
+            194,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Tracer une harengue. To minute, or make the firſt draught of, an Oration.",
+          "headword_as_printed": "Tracer une harengue",
+          "headword_normalised": "Tracer une harengue",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tracer",
+          "target_gloss": "To minute, or make the firſt draught of, an Oration.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            243
+          ]
+        },
+        {
+          "raw_entry": "Nature fait chien tracer ; Prov. The hound by nature's taught to hunt.",
+          "headword_as_printed": "Nature fait chien tracer",
+          "headword_normalised": "Nature fait chien tracer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tracer",
+          "target_gloss": "The hound by nature's taught to hunt.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Tracette : f. A little trace, tract, or footing.",
+          "headword_as_printed": "Tracette",
+          "headword_normalised": "Tracette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little trace, tract, or footing.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            267
+          ]
+        },
+        {
+          "raw_entry": "Traceure : f. as Trace ; or as Tracement.",
+          "headword_as_printed": "Traceure",
+          "headword_normalised": "Traceure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Trace ; or as Tracement.",
+          "cross_references": [
+            "Trace",
+            "Tracement"
+          ],
+          "y_span": [
+            266,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Traceux : m. euſe : f. Tracing out, following the tract, or footing of.",
+          "headword_as_printed": "Traceux",
+          "headword_normalised": "Traceux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tracing out, following the tract, or footing of.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Trache. A cluſter of fruits (as of Apples, Pears, &c.) growing together.",
+          "headword_as_printed": "Trache",
+          "headword_normalised": "Trache",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cluſter of fruits (as of Apples, Pears, &c.) growing together.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            304
+          ]
+        },
+        {
+          "raw_entry": "Tracher, as Tracer. (Ruſtically.)",
+          "headword_as_printed": "Tracher",
+          "headword_normalised": "Tracher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Tracer. (Ruſtically.)",
+          "cross_references": [
+            "Tracer"
+          ],
+          "y_span": [
+            301,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Trachet : m. as Trache ; or, a little cluſter.",
+          "headword_as_printed": "Trachet",
+          "headword_normalised": "Trachet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Trache ; or, a little cluſter.",
+          "cross_references": [
+            "Trache"
+          ],
+          "y_span": [
+            310,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Trachiartere. The pipe of the lungs ; one of the three principal Arteries in mans body ; begins at the Larinx, ends at the Lungs, and is the inſtrument of the voice, and of breathing.",
+          "headword_as_printed": "Trachiartere",
+          "headword_normalised": "Trachiartere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pipe of the lungs ; one of the three principal Arteries in mans body ; begins at the Larinx, ends at the Lungs, and is the inſtrument of the voice, and of breathing.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            366
+          ]
+        },
+        {
+          "raw_entry": "† Trachie, as Trachiartere ; or the wind-pipe.",
+          "headword_as_printed": "Trachie",
+          "headword_normalised": "Trachie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Trachiartere ; or the wind-pipe.",
+          "cross_references": [
+            "Trachiartere"
+          ],
+          "y_span": [
+            362,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Traction : f. A draught, or extraction ; a drawing out.",
+          "headword_as_printed": "Traction",
+          "headword_normalised": "Traction",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A draught, or extraction ; a drawing out.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            400
+          ]
+        },
+        {
+          "raw_entry": "Tradiment : m. Treachery, betraying, treaſon.",
+          "headword_as_printed": "Tradiment",
+          "headword_normalised": "Tradiment",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Treachery, betraying, treaſon.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Traditif : m. iue : f. Traditive, or of tradition ; whence, Science traditive ; a Science delivered by word of mouth from father to ſon ; or continued, or left unto poſterity by tradition.",
+          "headword_as_printed": "Traditif",
+          "headword_normalised": "Traditif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Traditive, or of tradition ; whence, Science traditive ; a Science delivered by word of mouth from father to ſon ; or continued, or left unto poſterity by tradition.",
+          "cross_references": [],
+          "y_span": [
+            415,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Traditive : f. A method of teaching, or of ſpeaking.",
+          "headword_as_printed": "Traditive",
+          "headword_normalised": "Traditive",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A method of teaching, or of ſpeaking.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            481
+          ]
+        },
+        {
+          "raw_entry": "Traduire. To tranſlate out of one tongue into another.",
+          "headword_as_printed": "Traduire",
+          "headword_normalised": "Traduire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To tranſlate out of one tongue into another.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            496
+          ]
+        },
+        {
+          "raw_entry": "Traduit : m. te : f. Tranſlated.",
+          "headword_as_printed": "Traduit",
+          "headword_normalised": "Traduit",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. te : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tranſlated.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Trafique : f. Traffick, trade, commerce, or intercourſe of merchandizing : alſo, couzening, deceit, over reaching.",
+          "headword_as_printed": "Trafique",
+          "headword_normalised": "Trafique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Traffick, trade, commerce, or intercourſe of merchandizing : alſo, couzening, deceit, over reaching.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Trafiquer. To traffick, trade, occupy, uſe, commerce, deal in merchandize ; alſo, to couzen, deceive, beguile, over-reach.",
+          "headword_as_printed": "Trafiquer",
+          "headword_normalised": "Trafiquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To traffick, trade, occupy, uſe, commerce, deal in merchandize ; alſo, to couzen, deceive, beguile, over-reach.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            569
+          ]
+        },
+        {
+          "raw_entry": "† Trafiquerie : f. A trafficking ; alſo, merchandiſe, ware, or ſtuff to traffick with ; alſo, a deceiving, beguiling, over reaching.",
+          "headword_as_printed": "Trafiquerie",
+          "headword_normalised": "Trafiquerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A trafficking ; alſo, merchandiſe, ware, or ſtuff to traffick with ; alſo, a deceiving, beguiling, over reaching.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Trafiqueur : m. A trafficker, trader, merchant, occupier, dealer in the world ; alſo, a couzener, deceiver, over-reacher.",
+          "headword_as_printed": "Trafiqueur",
+          "headword_normalised": "Trafiqueur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A trafficker, trader, merchant, occupier, dealer in the world ; alſo, a couzener, deceiver, over-reacher.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Tragedie : f, A Tragedy ; a ſtately Play, whoſe concluſion is doleful, and doubtful.",
+          "headword_as_printed": "Tragedie",
+          "headword_normalised": "Tragedie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Tragedy ; a ſtately Play, whoſe concluſion is doleful, and doubtful.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            632
+          ]
+        },
+        {
+          "raw_entry": "† Tragée. Look Dragée.",
+          "headword_as_printed": "Tragée",
+          "headword_normalised": "Tragée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Dragée.",
+          "cross_references": [
+            "Dragée"
+          ],
+          "y_span": [
+            629,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Tragelaphe : m. The great and blackiſh Deer, called a Stone-buck, Deer-Goat, or Goat-hart, becauſe conceived between a Buck-goat, and the Hind.",
+          "headword_as_printed": "Tragelaphe",
+          "headword_normalised": "Tragelaphe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The great and blackiſh Deer, called a Stone-buck, Deer-Goat, or Goat-hart, becauſe conceived between a Buck-goat, and the Hind.",
+          "cross_references": [],
+          "y_span": [
+            637,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Traget : m. as Traject.",
+          "headword_as_printed": "Traget",
+          "headword_normalised": "Traget",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Traject.",
+          "cross_references": [
+            "Traject"
+          ],
+          "y_span": [
+            673,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Tragique : com. Tragical, tragick, of or belonging to Tragedies, Tragedy-like ; bloody, deadly, doleful, diſmal.",
+          "headword_as_printed": "Tragique",
+          "headword_normalised": "Tragique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tragical, tragick, of or belonging to Tragedies, Tragedy-like ; bloody, deadly, doleful, diſmal.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Tragiquement. Tragically ; dolefully, diſmally.",
+          "headword_as_printed": "Tragiquement",
+          "headword_normalised": "Tragiquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tragically ; dolefully, diſmally.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            728
+          ]
+        },
+        {
+          "raw_entry": "Tragon : m. The herb Tarragon ; alſo, Amelcorn, or Starch-corn.",
+          "headword_as_printed": "Tragon",
+          "headword_normalised": "Tragon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Tarragon ; alſo, Amelcorn, or Starch-corn.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Tragoncée : f. as Tragon.",
+          "headword_as_printed": "Tragoncée",
+          "headword_normalised": "Tragoncée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Tragon.",
+          "cross_references": [
+            "Tragon"
+          ],
+          "y_span": [
+            745,
+            755
+          ]
+        },
+        {
+          "raw_entry": "† Traguetter. See Trajetter.",
+          "headword_as_printed": "Traguetter",
+          "headword_normalised": "Traguetter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Trajetter.",
+          "cross_references": [
+            "Trajetter"
+          ],
+          "y_span": [
+            754,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Trahi : m. ie : f. Betrayed, treacherouſly dealt with.",
+          "headword_as_printed": "Trahi",
+          "headword_normalised": "Trahi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Betrayed, treacherouſly dealt with.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            781
+          ]
+        },
+        {
+          "raw_entry": "Trahi trahi. Is in ancient Authors a cry of War, importing as well fear as treaſon ; as when an Army fighting in front was on a ſudden charged in the reer by a troop of unexpected enemies ; or in the forcing of a Garriſon : We may Engliſh it with a double, ſurpriſ'd, incloſed, forced, or taken.",
+          "headword_as_printed": "Trahi trahi",
+          "headword_normalised": "Trahi trahi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trahi",
+          "target_gloss": "Is in ancient Authors a cry of War, importing as well fear as treaſon ; as when an Army fighting in front was on a ſudden charged in the reer by a troop of unexpected enemies ; or in the forcing of a Garriſon : We may Engliſh it with a double, ſurpriſ'd, incloſed, forced, or taken.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Trahir. To betray, or deal treacherouſly with.",
+          "headword_as_printed": "Trahir",
+          "headword_normalised": "Trahir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To betray, or deal treacherouſly with.",
+          "cross_references": [],
+          "y_span": [
+            841,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Trahiſon : f. Treaſon, treachery, a betraying ; alſo, any lewdneſs, villany, or diſloyalty.",
+          "headword_as_printed": "Trahiſon",
+          "headword_normalised": "Trahison",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Treaſon, treachery, a betraying ; alſo, any lewdneſs, villany, or diſloyalty.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "TRA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Bois de la trahiſon. The name of a wood near unto Saint Germain en Laye, the branches of whoſe trees caſt into the water, ſink like ſtones, and lopped off, nothing doth afterwards come out in the place of them.",
+          "headword_as_printed": "Bois de la trahiſon",
+          "headword_normalised": "Bois de la trahison",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trahiſon",
+          "target_gloss": "The name of a wood near unto Saint Germain en Laye, the branches of whoſe trees caſt into the water, ſink like ſtones, and lopped off, nothing doth afterwards come out in the place of them.",
+          "cross_references": [],
+          "y_span": [
+            112,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Frapper en trahiſon. To ſtrike a man behind his back, or e're he be aware.",
+          "headword_as_printed": "Frapper en trahiſon",
+          "headword_normalised": "Frapper en trahison",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trahiſon",
+          "target_gloss": "To ſtrike a man behind his back, or e're he be aware.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Traiclou : m. The tool wherewith Shooe-makers pull their Tacks out.",
+          "headword_as_printed": "Traiclou",
+          "headword_normalised": "Traiclou",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The tool wherewith Shooe-makers pull their Tacks out.",
+          "cross_references": [],
+          "y_span": [
+            176,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Traict : m. A Dart, Arrow, or Shaft; alſo, a ſhot, or ſhoot; (and thence a nip, taunt, quip, cut;) alſo, a draught, line, ſtreak, or ſtroke, made by a pen, or pencil; (and thence, the form, ſhape, figure, feature, lineaments of the face, or body, or of any other thing;) alſo, length, drawing out, prolonging of, leaſure in, things; alſo, the whole courſe, progreſs, or proceeding of a matter; alſo, a ſubtil or ingenious trick, part, act, prank, ſhift; alſo, a draught of drink; alſo, a team, trace, or trait, the cord or chain that runs between the horſes, &c. alſo, the draught tree of a Caroch, &c. alſo, a lime, or line wherein a blood-hound is led, and ſtayed in his purſuit.",
+          "headword_as_printed": "Traict",
+          "headword_normalised": "Traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Dart, Arrow, or Shaft; alſo, a ſhot, or ſhoot; (and thence a nip, taunt, quip, cut;) alſo, a draught, line, ſtreak, or ſtroke, made by a pen, or pencil; (and thence, the form, ſhape, figure, feature, lineaments of the face, or body, or of any other thing;) alſo, length, drawing out, prolonging of, leaſure in, things; alſo, the whole courſe, progreſs, or proceeding of a matter; alſo, a ſubtil or ingenious trick, part, act, prank, ſhift; alſo, a draught of drink; alſo, a team, trace, or trait, the cord or chain that runs between the horſes, &c. alſo, the draught tree of a Caroch, &c. alſo, a lime, or line wherein a blood-hound is led, and ſtayed in his purſuit.",
+          "cross_references": [],
+          "y_span": [
+            194,
+            329
+          ]
+        },
+        {
+          "raw_entry": "Un traict du laict d'une beſte. A meals milk.",
+          "headword_as_printed": "Un traict du laict d'une beſte",
+          "headword_normalised": "Un traict du laict d'une beste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "A meals milk.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Cheval de traict. A drag-horſe, or draught-horſe.",
+          "headword_as_printed": "Cheval de traict",
+          "headword_normalised": "Cheval de traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "A drag-horſe, or draught-horſe.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            355
+          ]
+        },
+        {
+          "raw_entry": "Gens de traict. The bow-men, or ſmall ſhot, of an Army.",
+          "headword_as_printed": "Gens de traict",
+          "headword_normalised": "Gens de traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "The bow-men, or ſmall ſhot, of an Army.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Franc au traict. Look Franc.",
+          "headword_as_printed": "Franc au traict",
+          "headword_normalised": "Franc au traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "Look Franc.",
+          "cross_references": [
+            "Franc"
+          ],
+          "y_span": [
+            372,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Par traict de temps. In tract of time, at length, in time, one time or another.",
+          "headword_as_printed": "Par traict de temps",
+          "headword_normalised": "Par traict de temps",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "In tract of time, at length, in time, one time or another.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Tout à traict. Eaſily, fair and ſoftly, by leaſure.",
+          "headword_as_printed": "Tout à traict",
+          "headword_normalised": "Tout à traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "Eaſily, fair and ſoftly, by leaſure.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Tout d'un meſme traict. At once, all under one.",
+          "headword_as_printed": "Tout d'un meſme traict",
+          "headword_normalised": "Tout d'un mesme traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "At once, all under one.",
+          "cross_references": [],
+          "y_span": [
+            414,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Parler à traicts. To ſpeak leaſurely, ſoberly, ſoftly, by pauſes, without haſte.",
+          "headword_as_printed": "Parler à traicts",
+          "headword_normalised": "Parler à traicts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "To ſpeak leaſurely, ſoberly, ſoftly, by pauſes, without haſte.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Tirer un traict ſus la lie. Seek Lie.",
+          "headword_as_printed": "Tirer un traict ſus la lie",
+          "headword_normalised": "Tirer un traict sus la lie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "Seek Lie.",
+          "cross_references": [
+            "Lie"
+          ],
+          "y_span": [
+            451,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Du dire au faict y a grand traict; Prov. There is between (moſt) mens word and deed, great ſpace, and but a little ſpeed.",
+          "headword_as_printed": "Du dire au faict y a grand traict",
+          "headword_normalised": "Du dire au faict y a grand traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "There is between (moſt) mens word and deed, great ſpace, and but a little ſpeed.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Traict : m. cte f. Drawn, pulled out; prolonged; alſo, pliant.",
+          "headword_as_printed": "Traict",
+          "headword_normalised": "Traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. cte f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Drawn, pulled out; prolonged; alſo, pliant.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            507
+          ]
+        },
+        {
+          "raw_entry": "Or traict. Gold wire.",
+          "headword_as_printed": "Or traict",
+          "headword_normalised": "Or traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traict",
+          "target_gloss": "Gold wire.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Traictable : com. Tractable, pliant, facile, intreatable, courteous, gracious.",
+          "headword_as_printed": "Traictable",
+          "headword_normalised": "Traictable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tractable, pliant, facile, intreatable, courteous, gracious.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Traicte : m. A treaty, a league, agreement or alliance, talked of (as alſo, one that is concluded on) between Princes, &c. alſo, a Treatiſe, Pamplet, ſmall book, or part of a book.",
+          "headword_as_printed": "Traicte",
+          "headword_normalised": "Traicte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A treaty, a league, agreement or alliance, talked of (as alſo, one that is concluded on) between Princes, &c. alſo, a Treatiſe, Pamplet, ſmall book, or part of a book.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Traicte : f. A draught, prolonging, or drawing out in length; alſo, a courſe, trace, way, journey, progreſs, proceeding; alſo, a tranſportation, outward vent, or ſhipping over; and an Impoſition upon commodities exported; whence, Droict de traicte, as under Droict; alſo, that which is due to the King, and to the Maſter of the Mint upon the coining of mony.",
+          "headword_as_printed": "Traicte",
+          "headword_normalised": "Traicte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A draught, prolonging, or drawing out in length; alſo, a courſe, trace, way, journey, progreſs, proceeding; alſo, a tranſportation, outward vent, or ſhipping over; and an Impoſition upon commodities exported; whence, Droict de traicte, as under Droict; alſo, that which is due to the King, and to the Maſter of the Mint upon the coining of mony.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            567,
+            642
+          ]
+        },
+        {
+          "raw_entry": "Traicté : m. ée : f. Treated, intreated of; entertained, handled, uſed; made, contracted, agreed on.",
+          "headword_as_printed": "Traicté",
+          "headword_normalised": "Traicté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Treated, intreated of; entertained, handled, uſed; made, contracted, agreed on.",
+          "cross_references": [],
+          "y_span": [
+            638,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Traictement : m. A treating, intreating; entertaining, uſing, handling; a contracting, or concluding of a treaty.",
+          "headword_as_printed": "Traictement",
+          "headword_normalised": "Traictement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A treating, intreating; entertaining, uſing, handling; a contracting, or concluding of a treaty.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Traicter. To treat, intreat, entertain, uſe, handle, tend or look unto; to deal in, or meddle with; to diſcourſe, debate, or make mention of; alſo, to covenant, or contract with.",
+          "headword_as_printed": "Traicter",
+          "headword_normalised": "Traicter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To treat, intreat, entertain, uſe, handle, tend or look unto; to deal in, or meddle with; to diſcourſe, debate, or make mention of; alſo, to covenant, or contract with.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Traicter à la fourche. Look Fourche.",
+          "headword_as_printed": "Traicter à la fourche",
+          "headword_normalised": "Traicter à la fourche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traicter",
+          "target_gloss": "Look Fourche.",
+          "cross_references": [
+            "Fourche"
+          ],
+          "y_span": [
+            728,
+            739
+          ]
+        },
+        {
+          "raw_entry": "† Traictif. nez traictif. A pretty long noſe; a noſe of a graceful length.",
+          "headword_as_printed": "Traictif",
+          "headword_normalised": "Traictif",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "nez traictif. A pretty long noſe; a noſe of a graceful length.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Traictis : m. iſſe : f whence, Traictiſſes mains. Long, and ſlender hands.",
+          "headword_as_printed": "Traictis",
+          "headword_normalised": "Traictis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iſſe : f",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "whence, Traictiſſes mains. Long, and ſlender hands.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            775
+          ]
+        },
+        {
+          "raw_entry": "† Traictoire de tonnelier, as Tourtoire (in the latter ſenſe.)",
+          "headword_as_printed": "Traictoire de tonnelier",
+          "headword_normalised": "Traictoire de tonnelier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Tourtoire (in the latter ſenſe.)",
+          "cross_references": [
+            "Tourtoire"
+          ],
+          "y_span": [
+            772,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Traject : m. A ferry; a paſſage over.",
+          "headword_as_printed": "Traject",
+          "headword_normalised": "Traject",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ferry; a paſſage over.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Trajectaire : m. A Ferry-man; alſo, one that tumbles through a hoop held up; alſo, a Jugler, Impoſtor, Couzener.",
+          "headword_as_printed": "Trajectaire",
+          "headword_normalised": "Trajectaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Ferry-man; alſo, one that tumbles through a hoop held up; alſo, a Jugler, Impoſtor, Couzener.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            829
+          ]
+        },
+        {
+          "raw_entry": "† Trajecter. To ferry, tranſport, paſs, convey or carry over from ſhore to ſhore; alſo, to ſend, thruſt, transfer, put, or caſt through.",
+          "headword_as_printed": "Trajecter",
+          "headword_normalised": "Trajecter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ferry, tranſport, paſs, convey or carry over from ſhore to ſhore; alſo, to ſend, thruſt, transfer, put, or caſt through.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            854
+          ]
+        },
+        {
+          "raw_entry": "† Trajectoire : m. The cannon, or tail of a perfuming funnel.",
+          "headword_as_printed": "Trajectoire",
+          "headword_normalised": "Trajectoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The cannon, or tail of a perfuming funnel.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            871
+          ]
+        },
+        {
+          "raw_entry": "† Trajectoire : com. Caſting, thruſting, put-",
+          "headword_as_printed": "Trajectoire",
+          "headword_normalised": "Trajectoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſting, thruſting, put-",
+          "cross_references": [],
+          "y_span": [
+            868,
+            882
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "TRA",
+      "printed_line_count": 86,
+      "leading_continuation_text": "ting, ſending, paſſing, tranſporting, conveying through, or over.",
+      "entries": [
+        {
+          "raw_entry": "Trajetter, as Trajecter.",
+          "headword_as_printed": "Trajetter",
+          "headword_normalised": "Trajetter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Trajecter.",
+          "cross_references": [
+            "Trajecter"
+          ],
+          "y_span": [
+            131,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Traigne : f. The ſea-Dragon, Viver, Quaviver. ¶ Marſeillois.",
+          "headword_as_printed": "Traigne",
+          "headword_normalised": "Traigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſea-Dragon, Viver, Quaviver. ¶ Marſeillois.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            160
+          ]
+        },
+        {
+          "raw_entry": "Traillant. Reeling, or winding yarn; alſo, trailing a Deer ; hunting him upon a cold ſcent, or with a lime-hound.",
+          "headword_as_printed": "Traillant",
+          "headword_normalised": "Traillant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reeling, or winding yarn; alſo, trailing a Deer ; hunting him upon a cold ſcent, or with a lime-hound.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Traille. Uſed ſometimes inſtead of Treille.",
+          "headword_as_printed": "Traille",
+          "headword_normalised": "Traille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſed ſometimes inſtead of Treille.",
+          "cross_references": [
+            "Treille"
+          ],
+          "y_span": [
+            184,
+            198
+          ]
+        },
+        {
+          "raw_entry": "Trailler. To reel, or wind yarn; alſo, to trail a Deer, or hunt him upon a cold ſcent ; as alſo, to hunt or purſue him with a lime-hound.",
+          "headword_as_printed": "Trailler",
+          "headword_normalised": "Trailler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To reel, or wind yarn; alſo, to trail a Deer, or hunt him upon a cold ſcent ; as alſo, to hunt or purſue him with a lime-hound.",
+          "cross_references": [],
+          "y_span": [
+            193,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Traine : f. The woof, or weft in weaving ; alſo, a garment of courſe cloth ; alſo, a plot, practice, conſpiracy, device.",
+          "headword_as_printed": "Traine",
+          "headword_normalised": "Traine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The woof, or weft in weaving ; alſo, a garment of courſe cloth ; alſo, a plot, practice, conſpiracy, device.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Trainer. To weave ; alſo, to plot, contrive, practice, conſpire, deviſe.",
+          "headword_as_printed": "Trainer",
+          "headword_normalised": "Trainer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To weave ; alſo, to plot, contrive, practice, conſpire, deviſe.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            268
+          ]
+        },
+        {
+          "raw_entry": "Train : m. A (great mans) train, retinue, or followers ; alſo, the train, or hinder part of a beaſt ; alſo, the pace of a horſe, or moile, &c. alſo, the trace, way, or courſe, taken by a wild beaſt, or made of purpoſe for it ; alſo, any way, courſe ; work, dealing, trade, practiſe, traffick uſed, or entred into ; alſo, a crupper for a loaden horſe, &c. alſo, a ſled, a drag, or dray without wheels.",
+          "headword_as_printed": "Train",
+          "headword_normalised": "Train",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A (great mans) train, retinue, or followers ; alſo, the train, or hinder part of a beaſt ; alſo, the pace of a horſe, or moile, &c. alſo, the trace, way, or courſe, taken by a wild beaſt, or made of purpoſe for it ; alſo, any way, courſe ; work, dealing, trade, practiſe, traffick uſed, or entred into ; alſo, a crupper for a loaden horſe, &c. alſo, a ſled, a drag, or dray without wheels.",
+          "cross_references": [],
+          "y_span": [
+            266,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Le train de devant d'une coche. The fore-wheels of a Coach.",
+          "headword_as_printed": "Le train de devant d'une coche",
+          "headword_normalised": "Le train de devant d'une coche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "The fore-wheels of a Coach.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Le train de guerre. Warfare.",
+          "headword_as_printed": "Le train de guerre",
+          "headword_normalised": "Le train de guerre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "Warfare.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Le train de practique. The ſtile, or form of a pleading, or of proceeding, in a Court.",
+          "headword_as_printed": "Le train de practique",
+          "headword_normalised": "Le train de practique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "The ſtile, or form of a pleading, or of proceeding, in a Court.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            393
+          ]
+        },
+        {
+          "raw_entry": "D'un train. Together, at one clap, at once.",
+          "headword_as_printed": "D'un train",
+          "headword_normalised": "D'un train",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "Together, at one clap, at once.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            404
+          ]
+        },
+        {
+          "raw_entry": "En bon train. In a good forwardneſs.",
+          "headword_as_printed": "En bon train",
+          "headword_normalised": "En bon train",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "In a good forwardneſs.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            410
+          ]
+        },
+        {
+          "raw_entry": "Mener le train de quelqu'un. To do any mans buſineſs for him.",
+          "headword_as_printed": "Mener le train de quelqu'un",
+          "headword_normalised": "Mener le train de quelqu'un",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "To do any mans buſineſs for him.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Mettre en train. To make a motion, break the ice ; introduce, or bring in, ſet in the way.",
+          "headword_as_printed": "Mettre en train",
+          "headword_normalised": "Mettre en train",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "To make a motion, break the ice ; introduce, or bring in, ſet in the way.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Se mettre en train. To ſet forward, or take his way ; alſo, to bring himſelf into practiſe, put himſelf in ure.",
+          "headword_as_printed": "Se mettre en train",
+          "headword_normalised": "Se mettre en train",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "To ſet forward, or take his way ; alſo, to bring himſelf into practiſe, put himſelf in ure.",
+          "cross_references": [],
+          "y_span": [
+            444,
+            471
+          ]
+        },
+        {
+          "raw_entry": "De grand train à l'eſtrain ; Prov. From a great train into the ſtraw.",
+          "headword_as_printed": "De grand train à l'eſtrain",
+          "headword_normalised": "De grand train à l'estrain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Train",
+          "target_gloss": "From a great train into the ſtraw.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Trainacer, as Trainer.",
+          "headword_as_printed": "Trainacer",
+          "headword_normalised": "Trainacer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Trainer.",
+          "cross_references": [
+            "Trainer"
+          ],
+          "y_span": [
+            497,
+            508
+          ]
+        },
+        {
+          "raw_entry": "Trainage : m. Trainage ; or, as Droict de ſuitte de Diſme, under Droict.",
+          "headword_as_printed": "Trainage",
+          "headword_normalised": "Trainage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trainage ; or, as Droict de ſuitte de Diſme, under Droict.",
+          "cross_references": [
+            "Droict de ſuitte de Diſme",
+            "Droict"
+          ],
+          "y_span": [
+            532,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Trainant : m. ante : f. Trailing, draging, drawing after.",
+          "headword_as_printed": "Trainant",
+          "headword_normalised": "Trainant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trailing, draging, drawing after.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Trainant la vie. Living ſorrily, or but from hand to mouth, alſo, a leading an irkſome, or weariſome life.",
+          "headword_as_printed": "Trainant la vie",
+          "headword_normalised": "Trainant la vie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trainant",
+          "target_gloss": "Living ſorrily, or but from hand to mouth, alſo, a leading an irkſome, or weariſome life.",
+          "cross_references": [],
+          "y_span": [
+            568,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Trainard : m. as Traine-gain.",
+          "headword_as_printed": "Trainard",
+          "headword_normalised": "Trainard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Traine-gain.",
+          "cross_references": [
+            "Traine-gain"
+          ],
+          "y_span": [
+            595,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Trainard : m. arde : f. as Trainant ; alſo, crawling, or creeping along cloſe by the ground.",
+          "headword_as_printed": "Trainard",
+          "headword_normalised": "Trainard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. arde : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Trainant ; alſo, crawling, or creeping along cloſe by the ground.",
+          "cross_references": [
+            "Trainant"
+          ],
+          "y_span": [
+            639,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Trainaſſé : m. ée : f. Dragged, or trailed along.",
+          "headword_as_printed": "Trainaſſé",
+          "headword_normalised": "Trainassé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dragged, or trailed along.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            678
+          ]
+        },
+        {
+          "raw_entry": "† Trainaſſer. To drag, or trail along.",
+          "headword_as_printed": "Trainaſſer",
+          "headword_normalised": "Trainasser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To drag, or trail along.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            695
+          ]
+        },
+        {
+          "raw_entry": "† Trainaſſerie : f. A train, trail, or long tail ; alſo, a trailing, or dragging along.",
+          "headword_as_printed": "Trainaſſerie",
+          "headword_normalised": "Trainasserie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A train, trail, or long tail ; alſo, a trailing, or dragging along.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            714
+          ]
+        },
+        {
+          "raw_entry": "Traine . f, A ſled ; a drag, or dray without wheels ; alſo, a drag-net, or draw-net.",
+          "headword_as_printed": "Traine",
+          "headword_normalised": "Traine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f,",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſled ; a drag, or dray without wheels ; alſo, a drag-net, or draw-net.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Traineau : m. as Traine ; alſo, a draggage, or carriage.",
+          "headword_as_printed": "Traineau",
+          "headword_normalised": "Traineau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Traine ; alſo, a draggage, or carriage.",
+          "cross_references": [
+            "Traine"
+          ],
+          "y_span": [
+            719,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Traineau à plommée. A Stelleer ; Roman, or Venice beam, for the weighing of things.",
+          "headword_as_printed": "Traineau à plommée",
+          "headword_normalised": "Traineau à plommée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Traineau",
+          "target_gloss": "A Stelleer ; Roman, or Venice beam, for the weighing of things.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Trainée : f. A train for a Woulf, or any other ſuch wild, and ravenous beaſt ; alſo, as Trainement.",
+          "headword_as_printed": "Trainée",
+          "headword_normalised": "Trainée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A train for a Woulf, or any other ſuch wild, and ravenous beaſt ; alſo, as Trainement.",
+          "cross_references": [
+            "Trainement"
+          ],
+          "y_span": [
+            764,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Trainegain : m. A draw-latch, lazy companion, ſlovenly lowt ; one that trails the ſcabbard of his ſword after him, or wears it ſo low, and ſo looſely, that it drags on the ground as he goes.",
+          "headword_as_printed": "Trainegain",
+          "headword_normalised": "Trainegain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A draw-latch, lazy companion, ſlovenly lowt ; one that trails the ſcabbard of his ſword after him, or wears it ſo low, and ſo looſely, that it drags on the ground as he goes.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            819
+          ]
+        },
+        {
+          "raw_entry": "Traineller. To trammel for Larks.",
+          "headword_as_printed": "Traineller",
+          "headword_normalised": "Traineller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To trammel for Larks.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            830
+          ]
+        },
+        {
+          "raw_entry": "Trainement : m. A trailing, dragging, or drawing along ; alſo, a creeping, crawling, or running cloſe by the ground.",
+          "headword_as_printed": "Trainement",
+          "headword_normalised": "Trainement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A trailing, dragging, or drawing along ; alſo, a creeping, crawling, or running cloſe by the ground.",
+          "cross_references": [],
+          "y_span": [
+            828,
+            864
+          ]
+        },
+        {
+          "raw_entry": "Traine-pieds : m. One that lazily, or weakly, trails his legs after him.",
+          "headword_as_printed": "Traine-pieds",
+          "headword_normalised": "Traine-pieds",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One that lazily, or weakly, trails his legs after him.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Trainer. To trail, drag, draw, carry or lead after him, alſo, to be thrown up and down, as a thing that's not well laid up.",
+          "headword_as_printed": "Trainer",
+          "headword_normalised": "Trainer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To trail, drag, draw, carry or lead after him, alſo, to be thrown up and down, as a thing that's not well laid up.",
+          "cross_references": [],
+          "y_span": [
+            871,
+            882
+          ]
+        },
+        {
+          "raw_entry": "Se trainer. To creep, or crawl along cloſe by the ground.",
+          "headword_as_printed": "Se trainer",
+          "headword_normalised": "Se trainer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trainer",
+          "target_gloss": "To creep, or crawl along cloſe by the ground.",
+          "cross_references": [],
+          "y_span": [
+            871,
+            882
+          ]
+        },
+        {
+          "raw_entry": "Trainer ſon lien. See Lien.",
+          "headword_as_printed": "Trainer ſon lien",
+          "headword_normalised": "Trainer son lien",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trainer",
+          "target_gloss": "See Lien.",
+          "cross_references": [
+            "Lien"
+          ],
+          "y_span": [
+            871,
+            882
+          ]
+        },
+        {
+          "raw_entry": "Trainer longuement. To be long ſick of",
+          "headword_as_printed": "Trainer longuement",
+          "headword_normalised": "Trainer longuement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trainer",
+          "target_gloss": "To be long ſick of",
+          "cross_references": [],
+          "y_span": [
+            871,
+            882
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Trajectoire",
+      "headword_normalised": "Trajectoire",
+      "merged_raw_entry": "† Trajectoire : com. Caſting, thruſting, putting, ſending, paſſing, tranſporting, conveying through, or over.",
+      "merged_target_gloss": "Caſting, thruſting, putting, ſending, paſſing, tranſporting, conveying through, or over."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n576/mode/1up",
+    "width": 6241,
+    "height": 10400,
+    "deskew_deg": -0.23,
+    "frame": {
+      "x_left": 396,
+      "x_div1": 2080,
+      "x_div2": 3748,
+      "x_right": 5432,
+      "y_frame_top": 904,
+      "y_header_bot": 1144,
+      "y_frame_bot": 9248
+    },
+    "vision_col_lines": [
+      86,
+      86,
+      87
+    ]
+  }
+}

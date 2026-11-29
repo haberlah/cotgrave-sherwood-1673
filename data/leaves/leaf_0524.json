@@ -1,0 +1,1983 @@
+{
+  "leaf_num": 524,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "ROU",
+    "ROU",
+    "ROY"
+  ],
+  "signature": null,
+  "catchword": "Le",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "ROU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Les plus rouges y ſont pris. The craftieſt, or cunningeſt of them are intrapped there.",
+          "headword_as_printed": "Les plus rouges y ſont pris.",
+          "headword_normalised": "Les plus rouges y sont pris.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouge",
+          "target_gloss": "The craftieſt, or cunningeſt of them are intrapped there.",
+          "cross_references": [],
+          "y_span": [
+            106,
+            130
+          ]
+        },
+        {
+          "raw_entry": "Rouge viſage, & groſſe pance ne ſont ſignes de penitence; Prov. A ſwagging belly, and a drunken face, are not the ſigns of repentant grace.",
+          "headword_as_printed": "Rouge viſage, & groſſe pance ne ſont ſignes de penitence",
+          "headword_normalised": "Rouge visage, & grosse pance ne sont signes de penitence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouge",
+          "target_gloss": "A ſwagging belly, and a drunken face, are not the ſigns of repentant grace.",
+          "cross_references": [],
+          "y_span": [
+            124,
+            167
+          ]
+        },
+        {
+          "raw_entry": "Rougeaſtre: com. Reddiſh, ruddy, ſomewhat red.",
+          "headword_as_printed": "Rougeaſtre",
+          "headword_normalised": "Rougeastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reddiſh, ruddy, ſomewhat red.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Rouge-bourſe, as Rouge-gorge.",
+          "headword_as_printed": "Rouge-bourſe",
+          "headword_normalised": "Rouge-bourse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Rouge-gorge.",
+          "cross_references": [
+            "Rouge-gorge"
+          ],
+          "y_span": [
+            178,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Rouge-brun: m. A dark red which Painters lay for a ground to their Vermillion.",
+          "headword_as_printed": "Rouge-brun",
+          "headword_normalised": "Rouge-brun",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dark red which Painters lay for a ground to their Vermillion.",
+          "cross_references": [],
+          "y_span": [
+            186,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Rouge-clair: m. An excellent Enammel (made of Gold, Quick-ſilver, and the ſpirit of Copper) which will not ſettle on any thing but Gold.",
+          "headword_as_printed": "Rouge-clair",
+          "headword_normalised": "Rouge-clair",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An excellent Enammel (made of Gold, Quick-ſilver, and the ſpirit of Copper) which will not ſettle on any thing but Gold.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Rouge-gorge. The ſmall bird called a Robin-red-breaſt.",
+          "headword_as_printed": "Rouge-gorge",
+          "headword_normalised": "Rouge-gorge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſmall bird called a Robin-red-breaſt.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Rougelet: m. The name of an Apple.",
+          "headword_as_printed": "Rougelet",
+          "headword_normalised": "Rougelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of an Apple.",
+          "cross_references": [],
+          "y_span": [
+            258,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Rougement. Redly.",
+          "headword_as_printed": "Rougement",
+          "headword_normalised": "Rougement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Redly.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Rougeolle: f. The Meazles.",
+          "headword_as_printed": "Rougeolle",
+          "headword_normalised": "Rougeolle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Meazles.",
+          "cross_references": [],
+          "y_span": [
+            276,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Rouget: m. A Rochet-fiſh: alſo, a great round Apple that yields excellent Cyder.",
+          "headword_as_printed": "Rouget",
+          "headword_normalised": "Rouget",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Rochet-fiſh: alſo, a great round Apple that yields excellent Cyder.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Rouget barbé. The ſore Mullet.",
+          "headword_as_printed": "Rouget barbé.",
+          "headword_normalised": "Rouget barbé.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouget",
+          "target_gloss": "The ſore Mullet.",
+          "cross_references": [],
+          "y_span": [
+            303,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Rougette: f. The red-fiſh; very like a Gurnard, and by ſome held to be the ſame.",
+          "headword_as_printed": "Rougette",
+          "headword_normalised": "Rougette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The red-fiſh; very like a Gurnard, and by ſome held to be the ſame.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            334
+          ]
+        },
+        {
+          "raw_entry": "Rougeur: f. Redneſs.",
+          "headword_as_printed": "Rougeur",
+          "headword_normalised": "Rougeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Redneſs.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Rougir. To bluſh, to grow red.",
+          "headword_as_printed": "Rougir",
+          "headword_normalised": "Rougir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bluſh, to grow red.",
+          "cross_references": [],
+          "y_span": [
+            339,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Rougiſſant. Bluſhing, waxing red.",
+          "headword_as_printed": "Rougiſſant",
+          "headword_normalised": "Rougissant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bluſhing, waxing red.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Rougnette. Look Rongnette.",
+          "headword_as_printed": "Rougnette",
+          "headword_normalised": "Rougnette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Rongnette.",
+          "cross_references": [
+            "Rongnette"
+          ],
+          "y_span": [
+            357,
+            369
+          ]
+        },
+        {
+          "raw_entry": "† Rouhard: m. arde: f. Crooing, crying, mourning, like a Woodculver, or Turtle-dove.",
+          "headword_as_printed": "Rouhard",
+          "headword_normalised": "Rouhard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. arde: f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crooing, crying, mourning, like a Woodculver, or Turtle-dove.",
+          "cross_references": [],
+          "y_span": [
+            365,
+            388
+          ]
+        },
+        {
+          "raw_entry": "† Rouhaſtre: m. A ſcuffling, incounter, conflict, contention, bickering, debate.",
+          "headword_as_printed": "Rouhaſtre",
+          "headword_normalised": "Rouhastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſcuffling, incounter, conflict, contention, bickering, debate.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            404
+          ]
+        },
+        {
+          "raw_entry": "Rouille: f. Ruſt, ruſtineſs.",
+          "headword_as_printed": "Rouille",
+          "headword_normalised": "Rouille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ruſt, ruſtineſs.",
+          "cross_references": [],
+          "y_span": [
+            402,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Rouillé: m. ée: f. Ruſty, full of ruſt.",
+          "headword_as_printed": "Rouillé",
+          "headword_normalised": "Rouillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ruſty, full of ruſt.",
+          "cross_references": [],
+          "y_span": [
+            410,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Plus rouillé que la claveure d'un vieil charnier. See Claveure.",
+          "headword_as_printed": "Plus rouillé que la claveure d'un vieil charnier.",
+          "headword_normalised": "Plus rouillé que la claveure d'un vieil charnier.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouillé",
+          "target_gloss": "See Claveure.",
+          "cross_references": [
+            "Claveure"
+          ],
+          "y_span": [
+            417,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Rouiller. To pummel, or beat about the ears. (v. m.)",
+          "headword_as_printed": "Rouiller",
+          "headword_normalised": "Rouiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To pummel, or beat about the ears. (v. m.)",
+          "cross_references": [],
+          "y_span": [
+            437,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Se Rouiller. To ruſt.",
+          "headword_as_printed": "Se Rouiller.",
+          "headword_normalised": "Se Rouiller.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouiller",
+          "target_gloss": "To ruſt.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Rouillons: m. Cichlings, petty Fiches, or Vetches.",
+          "headword_as_printed": "Rouillons",
+          "headword_normalised": "Rouillons",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cichlings, petty Fiches, or Vetches.",
+          "cross_references": [],
+          "y_span": [
+            483,
+            493
+          ]
+        },
+        {
+          "raw_entry": "Rouillure: f. Ruſtineſs.",
+          "headword_as_printed": "Rouillure",
+          "headword_normalised": "Rouillure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ruſtineſs.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Rouïr du chanure. To ſteep or water Hemp.",
+          "headword_as_printed": "Rouïr du chanure",
+          "headword_normalised": "Rouïr du chanure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſteep or water Hemp.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Rouïſſe: f. The name of a great Pear.",
+          "headword_as_printed": "Rouïſſe",
+          "headword_normalised": "Rouïsse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a great Pear.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Rouïſſoir: m. A Pond, or pool to water Flax, or Hemp in.",
+          "headword_as_printed": "Rouïſſoir",
+          "headword_normalised": "Rouïssoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pond, or pool to water Flax, or Hemp in.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Roul: m. The ſtay of a Weavers Loom, having teeth of Reed, &c. like a comb.",
+          "headword_as_printed": "Roul",
+          "headword_normalised": "Roul",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſtay of a Weavers Loom, having teeth of Reed, &c. like a comb.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            549
+          ]
+        },
+        {
+          "raw_entry": "Roulant: m. ante: f. Rowling, folding into a rowl, turning round.",
+          "headword_as_printed": "Roulant",
+          "headword_normalised": "Roulant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rowling, folding into a rowl, turning round.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Chardon roulant. The hundred-headed Thiſtle, field Eringus, Levant ſea-holm, champion ſea-Holly.",
+          "headword_as_printed": "Chardon roulant.",
+          "headword_normalised": "Chardon roulant.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roulant",
+          "target_gloss": "The hundred-headed Thiſtle, field Eringus, Levant ſea-holm, champion ſea-Holly.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            591
+          ]
+        },
+        {
+          "raw_entry": "Roule: m. A rowl, a Liſt, Inventory, Catalogue, Bill, Scrowl, Regiſter, of Names, or of Cauſes; alſo, a rowling, folding, turning, rounding; alſo, mutability, unſteadineſs, continual motion.",
+          "headword_as_printed": "Roule",
+          "headword_normalised": "Roule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rowl, a Liſt, Inventory, Catalogue, Bill, Scrowl, Regiſter, of Names, or of Cauſes; alſo, a rowling, folding, turning, rounding; alſo, mutability, unſteadineſs, continual motion.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            636
+          ]
+        },
+        {
+          "raw_entry": "Tour du roule. The Catalogue of cauſes to be heard that day, to be delivered to the Judges at their ſitting down in Courts.",
+          "headword_as_printed": "Tour du roule.",
+          "headword_normalised": "Tour du roule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roule",
+          "target_gloss": "The Catalogue of cauſes to be heard that day, to be delivered to the Judges at their ſitting down in Courts.",
+          "cross_references": [],
+          "y_span": [
+            634,
+            664
+          ]
+        },
+        {
+          "raw_entry": "À tour du roule. In courſe, or order, by turns, one after another.",
+          "headword_as_printed": "À tour du roule.",
+          "headword_normalised": "À tour du roule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roule",
+          "target_gloss": "In courſe, or order, by turns, one after another.",
+          "cross_references": [],
+          "y_span": [
+            662,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Gaigner le tour du roule. Which an advocate is ſaid to do, when he procures the hearing of a cauſe which he is towards (and which is called on in courſe) to be put off unto a further day.",
+          "headword_as_printed": "Gaigner le tour du roule.",
+          "headword_normalised": "Gaigner le tour du roule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roule",
+          "target_gloss": "Which an advocate is ſaid to do, when he procures the hearing of a cauſe which he is towards (and which is called on in courſe) to be put off unto a further day.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            716
+          ]
+        },
+        {
+          "raw_entry": "Iouër ſon roule. To play his part.",
+          "headword_as_printed": "Iouër ſon roule.",
+          "headword_normalised": "Iouër son roule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roule",
+          "target_gloss": "To play his part.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Roule: f. The high-way for Carts; and Waggons; the Rut, or ſtreet way.",
+          "headword_as_printed": "Roule",
+          "headword_normalised": "Roule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The high-way for Carts; and Waggons; the Rut, or ſtreet way.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Rouleau: m. A roll of Paper, or of Parchment; alſo, the round pin, ſtritchel, or ſtrickle uſed in the meaſuring of Corn; and, more generally, any rolling pin; alſo, the cloth termed Cotton; or, a courſe woollen ſtuff of the making of Cottons.",
+          "headword_as_printed": "Rouleau",
+          "headword_normalised": "Rouleau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A roll of Paper, or of Parchment; alſo, the round pin, ſtritchel, or ſtrickle uſed in the meaſuring of Corn; and, more generally, any rolling pin; alſo, the cloth termed Cotton; or, a courſe woollen ſtuff of the making of Cottons.",
+          "cross_references": [],
+          "y_span": [
+            742,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Rouleaux. Long and round Leavers whereon Ships are gotten into a Dock, and lanched into the water again; alſo, (in Architecture) Rolls, Cartridges, or Cartouſes.",
+          "headword_as_printed": "Rouleaux",
+          "headword_normalised": "Rouleaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Long and round Leavers whereon Ships are gotten into a Dock, and lanched into the water again; alſo, (in Architecture) Rolls, Cartridges, or Cartouſes.",
+          "cross_references": [],
+          "y_span": [
+            793,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Roulement: m. A rowling, turning, folding up or inwards; a rowling, or running along.",
+          "headword_as_printed": "Roulement",
+          "headword_normalised": "Roulement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rowling, turning, folding up or inwards; a rowling, or running along.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Rouler. To rowl, turn round, fold up, wrap inwards; alſo, to rowl along; whence,",
+          "headword_as_printed": "Rouler",
+          "headword_normalised": "Rouler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rowl, turn round, fold up, wrap inwards; alſo, to rowl along; whence,",
+          "cross_references": [],
+          "y_span": [
+            865,
+            879
+          ]
+        },
+        {
+          "raw_entry": "Roule boule. Run bowl; and hence alſo,",
+          "headword_as_printed": "Roule boule.",
+          "headword_normalised": "Roule boule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouler",
+          "target_gloss": "Run bowl; and hence alſo,",
+          "cross_references": [],
+          "y_span": [
+            865,
+            879
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "ROU",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Il fait beau rouler en eſté. 'Tis good travelling by Coach, or driving of a Cart, in Summer.",
+          "headword_as_printed": "Il fait beau rouler en eſté.",
+          "headword_normalised": "Il fait beau rouler en esté.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouler",
+          "target_gloss": "'Tis good travelling by Coach, or driving of a Cart, in Summer.",
+          "cross_references": [],
+          "y_span": [
+            103,
+            128
+          ]
+        },
+        {
+          "raw_entry": "Roulet : m. A Liſt, Roll, Inventory, Catalogue, Scrowl; alſo, a ſet ſpeech.",
+          "headword_as_printed": "Roulet",
+          "headword_normalised": "Roulet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Liſt, Roll, Inventory, Catalogue, Scrowl; alſo, a ſet ſpeech.",
+          "cross_references": [],
+          "y_span": [
+            126,
+            154
+          ]
+        },
+        {
+          "raw_entry": "Baſtir (ou faire) à quelqu'un ſon roulet. To prompt, appoint, inſtruct, or teach one what he ſhall ſpeak or do.",
+          "headword_as_printed": "Baſtir (ou faire) à quelqu'un ſon roulet.",
+          "headword_normalised": "Bastir (ou faire) à quelqu'un son roulet.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roulet",
+          "target_gloss": "To prompt, appoint, inſtruct, or teach one what he ſhall ſpeak or do.",
+          "cross_references": [],
+          "y_span": [
+            152,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Qui ſçait bien ſon roulet. That knows his liripoop, that's throughly provided to ſpeak.",
+          "headword_as_printed": "Qui ſçait bien ſon roulet.",
+          "headword_normalised": "Qui sçait bien son roulet.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roulet",
+          "target_gloss": "That knows his liripoop, that's throughly provided to ſpeak.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Roulier : m. A Carter, Carrier, Waine-man, Waggon-man, that carries other mens things from place to place; generally, any one that guides, drives, or goes with, a Cart, Waggon, &c, alſo, a Hogs-flie.",
+          "headword_as_printed": "Roulier",
+          "headword_normalised": "Roulier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Carter, Carrier, Waine-man, Waggon-man, that carries other mens things from place to place; generally, any one that guides, drives, or goes with, a Cart, Waggon, &c, alſo, a Hogs-flie.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            233
+          ]
+        },
+        {
+          "raw_entry": "Roulier : m. ere : f. Whence, Cheval roulier. A ſtrong Cart-horſe, a luſty tugging jade.",
+          "headword_as_printed": "Roulier",
+          "headword_normalised": "Roulier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Whence, Cheval roulier. A ſtrong Cart-horſe, a luſty tugging jade.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Roulis : m. Great round ſtakes, or piles.",
+          "headword_as_printed": "Roulis",
+          "headword_normalised": "Roulis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Great round ſtakes, or piles.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            270
+          ]
+        },
+        {
+          "raw_entry": "Roulle, & Roulleau, as Roule & Rouleau.",
+          "headword_as_printed": "Roulle, & Roulleau",
+          "headword_normalised": "Roulle, & Roulleau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Roule & Rouleau.",
+          "cross_references": [
+            "Roule",
+            "Rouleau"
+          ],
+          "y_span": [
+            267,
+            288
+          ]
+        },
+        {
+          "raw_entry": "Rouller, as Rouler; alſo, to drive, or guide a Cart, Waggon, Waine, &c.",
+          "headword_as_printed": "Rouller",
+          "headword_normalised": "Rouller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Rouler; alſo, to drive, or guide a Cart, Waggon, Waine, &c.",
+          "cross_references": [
+            "Rouler"
+          ],
+          "y_span": [
+            285,
+            296
+          ]
+        },
+        {
+          "raw_entry": "Roullis. Look Roulis.",
+          "headword_as_printed": "Roullis",
+          "headword_normalised": "Roullis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Roulis.",
+          "cross_references": [
+            "Roulis"
+          ],
+          "y_span": [
+            294,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Roumarin. Roſemary.",
+          "headword_as_printed": "Roumarin",
+          "headword_normalised": "Roumarin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roſemary.",
+          "cross_references": [],
+          "y_span": [
+            294,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Roupeau : m. A little Heron which haunteth rocks, and hills, and hath a peak of Feathers falling backwards on the hinder parts of his head.",
+          "headword_as_printed": "Roupeau",
+          "headword_normalised": "Roupeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Heron which haunteth rocks, and hills, and hath a peak of Feathers falling backwards on the hinder parts of his head.",
+          "cross_references": [],
+          "y_span": [
+            303,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Roupie : f. An Iſicle; or (more properly) the ſnot, ſnivel, or watery drop that hangs at the noſe end in cold weather; alſo, a Robin-red-breaſt.",
+          "headword_as_printed": "Roupie",
+          "headword_normalised": "Roupie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Iſicle; or (more properly) the ſnot, ſnivel, or watery drop that hangs at the noſe end in cold weather; alſo, a Robin-red-breaſt.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Coffin à roupies. A womans Mask.",
+          "headword_as_printed": "Coffin à roupies.",
+          "headword_normalised": "Coffin à roupies.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roupie",
+          "target_gloss": "A womans Mask.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            385
+          ]
+        },
+        {
+          "raw_entry": "Roupieux : m. euſe : f. Snotty, ſnivelly, whoſe noſe is ever dropping.",
+          "headword_as_printed": "Roupieux",
+          "headword_normalised": "Roupieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Snotty, ſnivelly, whoſe noſe is ever dropping.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Il fut bien roupieux. He was mightily aſhamed, or much deceived.",
+          "headword_as_printed": "Il fut bien roupieux.",
+          "headword_normalised": "Il fut bien roupieux.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roupieux",
+          "target_gloss": "He was mightily aſhamed, or much deceived.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Roupille : f. A Caſſock.",
+          "headword_as_printed": "Roupille",
+          "headword_normalised": "Roupille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Caſſock.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            430
+          ]
+        },
+        {
+          "raw_entry": "Rouppeau, as Roupeau.",
+          "headword_as_printed": "Rouppeau",
+          "headword_normalised": "Rouppeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Roupeau.",
+          "cross_references": [
+            "Roupeau"
+          ],
+          "y_span": [
+            429,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Roupt : m. pte : f. Broken, burſt in pieces.",
+          "headword_as_printed": "Roupt",
+          "headword_normalised": "Roupt",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. pte : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Broken, burſt in pieces.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            457
+          ]
+        },
+        {
+          "raw_entry": "† Roupte : f. Look Route.",
+          "headword_as_printed": "Roupte",
+          "headword_normalised": "Roupte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Route.",
+          "cross_references": [
+            "Route"
+          ],
+          "y_span": [
+            456,
+            466
+          ]
+        },
+        {
+          "raw_entry": "Rovre : m. The moſt hard, moſt ſtrong, and moſt branchy kind of Oak; alſo, the great Gall-tree; (a kind thereof.)",
+          "headword_as_printed": "Rovre",
+          "headword_normalised": "Rovre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The moſt hard, moſt ſtrong, and moſt branchy kind of Oak; alſo, the great Gall-tree; (a kind thereof.)",
+          "cross_references": [],
+          "y_span": [
+            465,
+            493
+          ]
+        },
+        {
+          "raw_entry": "Rous : m. Rouſſe : f. Look Roux.",
+          "headword_as_printed": "Rous",
+          "headword_normalised": "Rous",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. Rouſſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Roux.",
+          "cross_references": [
+            "Roux"
+          ],
+          "y_span": [
+            491,
+            501
+          ]
+        },
+        {
+          "raw_entry": "Rouſeau : m. A flower which flies away with the wind like the down of a thiſtle; alſo, the herb Water-torch, Cats tail, red Mace, March-Peſtil, Douch-down.",
+          "headword_as_printed": "Rouſeau",
+          "headword_normalised": "Rouseau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flower which flies away with the wind like the down of a thiſtle; alſo, the herb Water-torch, Cats tail, red Mace, March-Peſtil, Douch-down.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Poire de rouſeau. A very tender and delicate Pear, good to make Perry of.",
+          "headword_as_printed": "Poire de rouſeau.",
+          "headword_normalised": "Poire de rouseau.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouſeau",
+          "target_gloss": "A very tender and delicate Pear, good to make Perry of.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Rouſſée : f. as Roſée.",
+          "headword_as_printed": "Rouſſée",
+          "headword_normalised": "Roussée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Roſée.",
+          "cross_references": [
+            "Roſée"
+          ],
+          "y_span": [
+            598,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Rouſoyer. To bedew; to wet gently.",
+          "headword_as_printed": "Rouſoyer",
+          "headword_normalised": "Rousoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bedew; to wet gently.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            618
+          ]
+        },
+        {
+          "raw_entry": "Rouſſable : m. The cloſe room wherein Herrings are ſmoked until they be red. Look Saurir.",
+          "headword_as_printed": "Rouſſable",
+          "headword_normalised": "Roussable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The cloſe room wherein Herrings are ſmoked until they be red. Look Saurir.",
+          "cross_references": [
+            "Saurir"
+          ],
+          "y_span": [
+            608,
+            618
+          ]
+        },
+        {
+          "raw_entry": "Rouſſaſtre : com. Reddiſh, or between red and yellow.",
+          "headword_as_printed": "Rouſſaſtre",
+          "headword_normalised": "Roussastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reddiſh, or between red and yellow.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            618
+          ]
+        },
+        {
+          "raw_entry": "Rouſſau : m. The name of a Fig.",
+          "headword_as_printed": "Rouſſau",
+          "headword_normalised": "Roussau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a Fig.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Rouſſe : f. A red-haired, or freckled woman.",
+          "headword_as_printed": "Rouſſe",
+          "headword_normalised": "Rousse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A red-haired, or freckled woman.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Rouſſeau : m. A freckled, or red-haired man; alſo, the Bittern; or a fowl that's leſs then a Heron, but otherwiſe reſembles her; alſo, the Crab-fiſh termed a Pungar; (Normand.) alſo, a very tender, and delicate Pear.",
+          "headword_as_printed": "Rouſſeau",
+          "headword_normalised": "Rousseau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A freckled, or red-haired man; alſo, the Bittern; or a fowl that's leſs then a Heron, but otherwiſe reſembles her; alſo, the Crab-fiſh termed a Pungar; (Normand.) alſo, a very tender, and delicate Pear.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Rouſſelet : m. The name of a delicate ſmall Pear.",
+          "headword_as_printed": "Rouſſelet",
+          "headword_normalised": "Rousselet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a delicate ſmall Pear.",
+          "cross_references": [],
+          "y_span": [
+            699,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Rouſſelet : m. ette : f. Reddiſh, ruddy, ſomewhat red.",
+          "headword_as_printed": "Rouſſelet",
+          "headword_normalised": "Rousselet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reddiſh, ruddy, ſomewhat red.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Rouſſer. To groan, or complain like a grunting woman, or overworn Jade.",
+          "headword_as_printed": "Rouſſer",
+          "headword_normalised": "Rousser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To groan, or complain like a grunting woman, or overworn Jade.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Rouſſerole : f. The River Nightingale; a kind of Kings-fiſher.",
+          "headword_as_printed": "Rouſſerole",
+          "headword_normalised": "Rousserole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The River Nightingale; a kind of Kings-fiſher.",
+          "cross_references": [],
+          "y_span": [
+            739,
+            763
+          ]
+        },
+        {
+          "raw_entry": "Rouſſet : m. A little ruddy Dog-fiſh, alſo, red wheat, Duck-bill wheat, Normandy-wheat.",
+          "headword_as_printed": "Rouſſet",
+          "headword_normalised": "Rousset",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little ruddy Dog-fiſh, alſo, red wheat, Duck-bill wheat, Normandy-wheat.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Rouſſet : m. ette : f. Ruſſet, brown, ruddy, inclining to a dark red.",
+          "headword_as_printed": "Rouſſet",
+          "headword_normalised": "Rousset",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ruſſet, brown, ruddy, inclining to a dark red.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Pain rouſſet. Cheat or booted bread; houſehold bread, made of Wheat and Rie mingled.",
+          "headword_as_printed": "Pain rouſſet.",
+          "headword_normalised": "Pain rousset.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouſſet",
+          "target_gloss": "Cheat or booted bread; houſehold bread, made of Wheat and Rie mingled.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Rouſſette : f. A ruſſetin Apple; alſo, a little Dog-fiſh, whoſe ruddy skin is powdered all over with black ſpots; alſo, a certain ruddy, or dun-red bird, no bigger then a Titmouſe.",
+          "headword_as_printed": "Rouſſette",
+          "headword_normalised": "Roussette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ruſſetin Apple; alſo, a little Dog-fiſh, whoſe ruddy skin is powdered all over with black ſpots; alſo, a certain ruddy, or dun-red bird, no bigger then a Titmouſe.",
+          "cross_references": [],
+          "y_span": [
+            841,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Rouſſeurs. Little, red, wan, or blackiſh pimples, or ſpots in the face, &c. freckles, or a kind thereof.",
+          "headword_as_printed": "Rouſſeurs",
+          "headword_normalised": "Rousseurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Little, red, wan, or blackiſh pimples, or ſpots in the face, &c. freckles, or a kind thereof.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            879
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "ROY",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Rouſſin: m. A Curtal, or ſtrong German horſe.",
+          "headword_as_printed": "Rouſſin",
+          "headword_normalised": "Roussin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Curtal, or ſtrong German horſe.",
+          "cross_references": [],
+          "y_span": [
+            107,
+            126
+          ]
+        },
+        {
+          "raw_entry": "Rouſſin de ſervice. A horſe of arms, or for the war; a good ſtrong horſe fit to ſerve on, due to a Lord Feodal from every vaſſal (that holds ten pounds a year or upwards) once during his life; or in lieu thereof (if there be no certain rate uſed, or agreed on) the fifth part of a years Revenue: The rate of this Rouſſin is 60 ſolz Tourn.",
+          "headword_as_printed": "Rouſſin de ſervice",
+          "headword_normalised": "Roussin de service",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouſſin",
+          "target_gloss": "A horſe of arms, or for the war; a good ſtrong horſe fit to ſerve on, due to a Lord Feodal from every vaſſal (that holds ten pounds a year or upwards) once during his life; or in lieu thereof (if there be no certain rate uſed, or agreed on) the fifth part of a years Revenue: The rate of this Rouſſin is 60 ſolz Tourn.",
+          "cross_references": [],
+          "y_span": [
+            125,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Homme mutin, bruſque rouſſin, flaſcon de vin, prennent toſt fin; Prov. Look Homme.",
+          "headword_as_printed": "Homme mutin, bruſque rouſſin, flaſcon de vin, prennent toſt fin",
+          "headword_normalised": "Homme mutin, brusque roussin, flascon de vin, prennent tost fin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouſſin",
+          "target_gloss": "Look Homme.",
+          "cross_references": [
+            "Homme"
+          ],
+          "y_span": [
+            196,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Qui a florin, Latin, & rouſſin, par tout il trouve le chemin; Prov. He that's well lined, well ſpoken, and well mounted, ſhall never be out of his way.",
+          "headword_as_printed": "Qui a florin, Latin, & rouſſin, par tout il trouve le chemin",
+          "headword_normalised": "Qui a florin, Latin, & roussin, par tout il trouve le chemin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rouſſin",
+          "target_gloss": "He that's well lined, well ſpoken, and well mounted, ſhall never be out of his way.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Rouſſiner. To whinny after Mares, like a rammiſh, or lecherous Jade; alſo, to leap a Mare.",
+          "headword_as_printed": "Rouſſiner",
+          "headword_normalised": "Roussiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To whinny after Mares, like a rammiſh, or lecherous Jade; alſo, to leap a Mare.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Rouſſir. To wax red.",
+          "headword_as_printed": "Rouſſir",
+          "headword_normalised": "Roussir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wax red.",
+          "cross_references": [],
+          "y_span": [
+            276,
+            288
+          ]
+        },
+        {
+          "raw_entry": "Rouſſoyer. To wax ruddy, grow reddiſh.",
+          "headword_as_printed": "Rouſſoyer",
+          "headword_normalised": "Roussoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wax ruddy, grow reddiſh.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            301
+          ]
+        },
+        {
+          "raw_entry": "Rouſte de bois. A With; or, as Riorte.",
+          "headword_as_printed": "Rouſte de bois",
+          "headword_normalised": "Rouste de bois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A With; or, as Riorte.",
+          "cross_references": [
+            "Riorte"
+          ],
+          "y_span": [
+            294,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Route: f. A belch, or belching; alſo, a rowt, overthrow, defeature, diſcomfiture, the breaking of a troop, or ſquadron of men; alſo, a rut, way, path, ſtreet, courſe, paſſage, trace, tract, or footing; alſo, a rowt, heard, flock, troop, company, multitude of men, or beaſts; alſo, a glade in a wood; or, as Rote.",
+          "headword_as_printed": "Route",
+          "headword_normalised": "Route",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A belch, or belching; alſo, a rowt, overthrow, defeature, diſcomfiture, the breaking of a troop, or ſquadron of men; alſo, a rut, way, path, ſtreet, courſe, paſſage, trace, tract, or footing; alſo, a rowt, heard, flock, troop, company, multitude of men, or beaſts; alſo, a glade in a wood; or, as Rote.",
+          "cross_references": [
+            "Rote"
+          ],
+          "y_span": [
+            304,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Routes. The footing of ravenous, or biting beaſts, ſuch as the Wolf, Bore, Fox, Otter, &c.",
+          "headword_as_printed": "Routes",
+          "headword_normalised": "Routes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The footing of ravenous, or biting beaſts, ſuch as the Wolf, Bore, Fox, Otter, &c.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            387
+          ]
+        },
+        {
+          "raw_entry": "La route d'une branche. The broken piece of a bough; the truncheon of a broken bough.",
+          "headword_as_printed": "La route d'une branche",
+          "headword_normalised": "La route d'une branche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Route",
+          "target_gloss": "The broken piece of a bough; the truncheon of a broken bough.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Chaſcun ſa route. Every one in his courſe, place, order, when his turn or time comes.",
+          "headword_as_printed": "Chaſcun ſa route",
+          "headword_normalised": "Chascun sa route",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Route",
+          "target_gloss": "Every one in his courſe, place, order, when his turn or time comes.",
+          "cross_references": [],
+          "y_span": [
+            401,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Frapper à la route. To rooſe a Deer with a lime hound.",
+          "headword_as_printed": "Frapper à la route",
+          "headword_normalised": "Frapper à la route",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Route",
+          "target_gloss": "To rooſe a Deer with a lime hound.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Il n'y a route que de vieux regnards; Prov. Look Regnard.",
+          "headword_as_printed": "Il n'y a route que de vieux regnards",
+          "headword_normalised": "Il n'y a route que de vieux regnards",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Route",
+          "target_gloss": "Look Regnard.",
+          "cross_references": [
+            "Regnard"
+          ],
+          "y_span": [
+            436,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Router. To belch, or break wind upwards.",
+          "headword_as_printed": "Router",
+          "headword_normalised": "Router",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To belch, or break wind upwards.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            469
+          ]
+        },
+        {
+          "raw_entry": "Routier: m. A Ruttier; a directory for the knowledge, or finding out of courſes, whether by ſea or land; alſo, an old traveller, one that by much trotting up and down is grown acquainted with moſt ways; and hence an old beaten ſouldier; one whom a long practiſe hath made of great experience in, or abſolute maſter of, his profeſſion; and (in evil part) an old crafty Fox, notable beguiler, ordinary deceiver, ſubtil knave; alſo, a Purſe-taker, or a robber by the high-way ſide.",
+          "headword_as_printed": "Routier",
+          "headword_normalised": "Routier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Ruttier; a directory for the knowledge, or finding out of courſes, whether by ſea or land; alſo, an old traveller, one that by much trotting up and down is grown acquainted with moſt ways; and hence an old beaten ſouldier; one whom a long practiſe hath made of great experience in, or abſolute maſter of, his profeſſion; and (in evil part) an old crafty Fox, notable beguiler, ordinary deceiver, ſubtil knave; alſo, a Purſe-taker, or a robber by the high-way ſide.",
+          "cross_references": [],
+          "y_span": [
+            465,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Routine. Look Rotine: or Rottine.",
+          "headword_as_printed": "Routine",
+          "headword_normalised": "Routine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Rotine: or Rottine.",
+          "cross_references": [
+            "Rotine",
+            "Rottine"
+          ],
+          "y_span": [
+            554,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Routte: f. as Route; alſo, a kind of tumbling or vaulting trick.",
+          "headword_as_printed": "Routte",
+          "headword_normalised": "Routte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Route; alſo, a kind of tumbling or vaulting trick.",
+          "cross_references": [
+            "Route"
+          ],
+          "y_span": [
+            562,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Routtier, as Routier.",
+          "headword_as_printed": "Routtier",
+          "headword_normalised": "Routtier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Routier.",
+          "cross_references": [
+            "Routier"
+          ],
+          "y_span": [
+            581,
+            594
+          ]
+        },
+        {
+          "raw_entry": "Routure. Look Roture.",
+          "headword_as_printed": "Routure",
+          "headword_normalised": "Routure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Roture.",
+          "cross_references": [
+            "Roture"
+          ],
+          "y_span": [
+            589,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Routures d'eauës. Bracks, breaches, paths, ways made, or worn out, in rocks, by a continual running, or beating of waters.",
+          "headword_as_printed": "Routures d'eauës",
+          "headword_normalised": "Routures d'eauës",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bracks, breaches, paths, ways made, or worn out, in rocks, by a continual running, or beating of waters.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            630
+          ]
+        },
+        {
+          "raw_entry": "Rouveau. Pomme de rou. The Ruddock, Redding, Summer Golding.",
+          "headword_as_printed": "Rouveau",
+          "headword_normalised": "Rouveau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pomme de rou. The Ruddock, Redding, Summer Golding.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Rouvieres. The name of a kind of Olives.",
+          "headword_as_printed": "Rouvieres",
+          "headword_normalised": "Rouvieres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a kind of Olives.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Rouvraye: f. A Forreſt, Wood, Grove, or tuft of ſtrong Oaks, or great Gall-trees.",
+          "headword_as_printed": "Rouvraye",
+          "headword_normalised": "Rouvraye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Forreſt, Wood, Grove, or tuft of ſtrong Oaks, or great Gall-trees.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Rouvre, as Rovre.",
+          "headword_as_printed": "Rouvre",
+          "headword_normalised": "Rouvre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Rovre.",
+          "cross_references": [
+            "Rovre"
+          ],
+          "y_span": [
+            672,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Rouvroye, as Rouvraye.",
+          "headword_as_printed": "Rouvroye",
+          "headword_normalised": "Rouvroye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Rouvraye.",
+          "cross_references": [
+            "Rouvraye"
+          ],
+          "y_span": [
+            680,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Roux: m. Rouſſe: f. Reddiſh, ruddy, red Deer colour; a ruddy or ſad yellow, Lion tawny.",
+          "headword_as_printed": "Roux",
+          "headword_normalised": "Roux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. Rouſſe: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reddiſh, ruddy, red Deer colour; a ruddy or ſad yellow, Lion tawny.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Beſtes rouſſes. All kind of Deer, or harmleſs Game.",
+          "headword_as_printed": "Beſtes rouſſes",
+          "headword_normalised": "Bestes rousses",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roux",
+          "target_gloss": "All kind of Deer, or harmleſs Game.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            727
+          ]
+        },
+        {
+          "raw_entry": "Rouy: m. ye: f. Overſodden, and wanting liquor in ſeething; alſo, ſteeped, or ſoaked in water, as Hemp.",
+          "headword_as_printed": "Rouy",
+          "headword_normalised": "Rouy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ye: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Overſodden, and wanting liquor in ſeething; alſo, ſteeped, or ſoaked in water, as Hemp.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Roy: m. A King; alſo, the chief, or head man in a company.",
+          "headword_as_printed": "Roy",
+          "headword_normalised": "Roy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A King; alſo, the chief, or head man in a company.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Le Roy d'Ivetot. Is a petty King in Low Normandy, whoſe Demain was made a Kingdom by a King of France upon the Popes requeſt, to make ſatisfaction for the injury done to the Lord of it, who was wrongfully put to death by the Kings command for intereſſing himſelf in the Popes affairs.",
+          "headword_as_printed": "Le Roy d'Ivetot",
+          "headword_normalised": "Le Roy d'Ivetot",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roy",
+          "target_gloss": "Is a petty King in Low Normandy, whoſe Demain was made a Kingdom by a King of France upon the Popes requeſt, to make ſatisfaction for the injury done to the Lord of it, who was wrongfully put to death by the Kings command for intereſſing himſelf in the Popes affairs.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Les Roys. The Epiphany, or Twelfth-day in Chriſtmas.",
+          "headword_as_printed": "Les Roys",
+          "headword_normalised": "Les Roys",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roy",
+          "target_gloss": "The Epiphany, or Twelfth-day in Chriſtmas.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Roy d'armes. A Principal Herald, a King of Arms.",
+          "headword_as_printed": "Roy d'armes",
+          "headword_normalised": "Roy d'armes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roy",
+          "target_gloss": "A Principal Herald, a King of Arms.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Roy de la baſoche. Look Baſoche.",
+          "headword_as_printed": "Roy de la baſoche",
+          "headword_normalised": "Roy de la basoche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Roy",
+          "target_gloss": "Look Baſoche.",
+          "cross_references": [
+            "Baſoche"
+          ],
+          "y_span": [
+            868,
+            880
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n524/mode/1up",
+    "width": 6144,
+    "height": 10336,
+    "deskew_deg": -0.2,
+    "frame": {
+      "x_left": 380,
+      "x_div1": 2044,
+      "x_div2": 3704,
+      "x_right": 5380,
+      "y_frame_top": 808,
+      "y_header_bot": 1064,
+      "y_frame_bot": 9172
+    },
+    "vision_col_lines": [
+      86,
+      85,
+      86
+    ]
+  }
+}

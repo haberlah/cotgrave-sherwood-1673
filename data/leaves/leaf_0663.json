@@ -1,0 +1,3341 @@
+{
+  "leaf_num": 663,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "DRA",
+    "DRI",
+    "DRO"
+  ],
+  "signature": null,
+  "catchword": "A",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "DRA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A ſluttiſh draggletaile. Houſſepaillée.",
+          "headword_as_printed": "draggletaile",
+          "headword_normalised": "draggletaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Houſſepaillée.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            134
+          ]
+        },
+        {
+          "raw_entry": "A dragon. Dragon.",
+          "headword_as_printed": "dragon",
+          "headword_normalised": "dragon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dragon.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            144
+          ]
+        },
+        {
+          "raw_entry": "A young or little dragon. Dragonneau.",
+          "headword_as_printed": "dragon",
+          "headword_normalised": "dragon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dragon",
+          "target_gloss": "Dragonneau.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            179
+          ]
+        },
+        {
+          "raw_entry": "The ſea-dragon. Dragon marin. Voyez a Viver.",
+          "headword_as_printed": "dragon",
+          "headword_normalised": "dragon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dragon",
+          "target_gloss": "Dragon marin. Voyez a Viver.",
+          "cross_references": [
+            "a Viver"
+          ],
+          "y_span": [
+            186,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Dragons-bloud. Sang de dragon.",
+          "headword_as_printed": "Dragons-bloud",
+          "headword_normalised": "Dragons-bloud",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sang de dragon.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Dragons-ſtone. Draconite.",
+          "headword_as_printed": "Dragons-ſtone",
+          "headword_normalised": "Dragons-stone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Draconite.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Herb dragons, or dragon-wort. Dragontée, Dragoncelle.",
+          "headword_as_printed": "dragons, or dragon-wort",
+          "headword_normalised": "dragons, or dragon-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dragon",
+          "target_gloss": "Dragontée, Dragoncelle.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Small dragon-wort. Dragontée mineur.",
+          "headword_as_printed": "dragon-wort",
+          "headword_normalised": "dragon-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dragon",
+          "target_gloss": "Dragontée mineur.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Dragony. Dragonné (en blaſon.)",
+          "headword_as_printed": "Dragony",
+          "headword_normalised": "Dragony",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dragonné (en blaſon.)",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "A Draie. Voyez a Dray.",
+          "headword_as_printed": "Draie",
+          "headword_normalised": "Draie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Dray.",
+          "cross_references": [
+            "a Dray"
+          ],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "To draine. Eſcouler, mettre à l'eſſor.",
+          "headword_as_printed": "draine",
+          "headword_normalised": "draine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcouler, mettre à l'eſſor.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Draineable. Eſcoulable.",
+          "headword_as_printed": "Draineable",
+          "headword_normalised": "Draineable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcoulable.",
+          "cross_references": [],
+          "y_span": [
+            239,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Drained. Eſcoulé.",
+          "headword_as_printed": "Drained",
+          "headword_normalised": "Drained",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcoulé.",
+          "cross_references": [],
+          "y_span": [
+            239,
+            250
+          ]
+        },
+        {
+          "raw_entry": "A draining. Eſcoulement, eſcoulant.",
+          "headword_as_printed": "draining",
+          "headword_normalised": "draining",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcoulement, eſcoulant.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            260
+          ]
+        },
+        {
+          "raw_entry": "A Drake. Canard, Canart.",
+          "headword_as_printed": "Drake",
+          "headword_normalised": "Drake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Canard, Canart.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            269
+          ]
+        },
+        {
+          "raw_entry": "A wild drake. Malart.",
+          "headword_as_printed": "drake",
+          "headword_normalised": "drake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drake",
+          "target_gloss": "Malart.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Fire drakes. Flammerolles.",
+          "headword_as_printed": "drakes",
+          "headword_normalised": "drakes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drake",
+          "target_gloss": "Flammerolles.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            284
+          ]
+        },
+        {
+          "raw_entry": "A dram. Drachme, drame, dragme.",
+          "headword_as_printed": "dram",
+          "headword_normalised": "dram",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Drachme, drame, dragme.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            295
+          ]
+        },
+        {
+          "raw_entry": "A Draper Drapier.",
+          "headword_as_printed": "Draper",
+          "headword_normalised": "Draper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Drapier.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            321
+          ]
+        },
+        {
+          "raw_entry": "A Woollen Draper. Vendeur de drap de laine, Drapier, Marchand de draps.",
+          "headword_as_printed": "Draper",
+          "headword_normalised": "Draper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Draper",
+          "target_gloss": "Vendeur de drap de laine, Drapier, Marchand de draps.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            330
+          ]
+        },
+        {
+          "raw_entry": "A linnen Draper. Vendeur de toile.",
+          "headword_as_printed": "Draper",
+          "headword_normalised": "Draper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Draper",
+          "target_gloss": "Vendeur de toile.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            330
+          ]
+        },
+        {
+          "raw_entry": "A Draught, or firſt draught of a writing. Extraict, protocolle, minute.",
+          "headword_as_printed": "Draught",
+          "headword_normalised": "Draught",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Extraict, protocolle, minute.",
+          "cross_references": [],
+          "y_span": [
+            328,
+            348
+          ]
+        },
+        {
+          "raw_entry": "A draught, (pull, pluck, &c.) Tirade, tire, tirée, traicte.",
+          "headword_as_printed": "draught",
+          "headword_normalised": "draught",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirade, tire, tirée, traicte.",
+          "cross_references": [],
+          "y_span": [
+            345,
+            366
+          ]
+        },
+        {
+          "raw_entry": "The draught-tree of a Chariot. Aiguille de chariot.",
+          "headword_as_printed": "draught-tree",
+          "headword_normalised": "draught-tree",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Draught",
+          "target_gloss": "Aiguille de chariot.",
+          "cross_references": [],
+          "y_span": [
+            363,
+            381
+          ]
+        },
+        {
+          "raw_entry": "A Draught (with a net.) Tirade, gect.",
+          "headword_as_printed": "Draught",
+          "headword_normalised": "Draught",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirade, gect.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            401
+          ]
+        },
+        {
+          "raw_entry": "A draught (of drink.) Un traict.",
+          "headword_as_printed": "draught",
+          "headword_normalised": "draught",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Un traict.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            419
+          ]
+        },
+        {
+          "raw_entry": "A draught, or privy. Retraicts.",
+          "headword_as_printed": "draught",
+          "headword_normalised": "draught",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Retraicts.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            448
+          ]
+        },
+        {
+          "raw_entry": "Draughts (a play.) Dames, jeu des dames; auſſi, forçat.",
+          "headword_as_printed": "Draughts",
+          "headword_normalised": "Draughts",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dames, jeu des dames; auſſi, forçat.",
+          "cross_references": [],
+          "y_span": [
+            445,
+            463
+          ]
+        },
+        {
+          "raw_entry": "To draw. Tirer; traire.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirer; traire.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            472
+          ]
+        },
+        {
+          "raw_entry": "To draw back. Retirer, retraire; retrainer; rentrainer.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Retirer, retraire; retrainer; rentrainer.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To draw forth. Extraire.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Extraire.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To draw out the half of. Mi-tirer.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Mi-tirer.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To draw by fair means. Attraire. Voyez to allure.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Attraire. Voyez to allure.",
+          "cross_references": [
+            "to allure"
+          ],
+          "y_span": [
+            470,
+            490
+          ]
+        },
+        {
+          "raw_entry": "To draw a draught of writing. Minuter.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Minuter.",
+          "cross_references": [],
+          "y_span": [
+            489,
+            499
+          ]
+        },
+        {
+          "raw_entry": "To draw near, or nigh to. Approcher, accōſter.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Approcher, accōſter.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            518
+          ]
+        },
+        {
+          "raw_entry": "To draw near unto the ears of, or with the ears. Accouſter.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Accouſter.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            536
+          ]
+        },
+        {
+          "raw_entry": "To draw in length. Prolonger, alonger.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Prolonger, alonger.",
+          "cross_references": [],
+          "y_span": [
+            534,
+            545
+          ]
+        },
+        {
+          "raw_entry": "To draw or limn Pourtraire.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Pourtraire.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            554
+          ]
+        },
+        {
+          "raw_entry": "To draw in. Induire, introduire.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Induire, introduire.",
+          "cross_references": [],
+          "y_span": [
+            552,
+            563
+          ]
+        },
+        {
+          "raw_entry": "To draw pullets. Vuider les poulets.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Vuider les poulets.",
+          "cross_references": [],
+          "y_span": [
+            561,
+            571
+          ]
+        },
+        {
+          "raw_entry": "To draw water. Puiſſer de l'eau.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Puiſſer de l'eau.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            583
+          ]
+        },
+        {
+          "raw_entry": "A draw net. Trameau. Voyez Dragnet.",
+          "headword_as_printed": "draw net",
+          "headword_normalised": "draw net",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trameau. Voyez Dragnet.",
+          "cross_references": [
+            "Dragnet"
+          ],
+          "y_span": [
+            579,
+            591
+          ]
+        },
+        {
+          "raw_entry": "To draw the ſword haſtily. Sacquer l'eſpée.",
+          "headword_as_printed": "draw",
+          "headword_normalised": "draw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "draw",
+          "target_gloss": "Sacquer l'eſpée.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            598
+          ]
+        },
+        {
+          "raw_entry": "A drawer of broad cloth. Rentraieur, rentrayeur, rentreur.",
+          "headword_as_printed": "drawer",
+          "headword_normalised": "drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawer",
+          "target_gloss": "Rentraieur, rentrayeur, rentreur.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            619
+          ]
+        },
+        {
+          "raw_entry": "A drawer. Tireur.",
+          "headword_as_printed": "drawer",
+          "headword_normalised": "drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tireur.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            627
+          ]
+        },
+        {
+          "raw_entry": "A (wine) drawer. Qui tire du vin en une taverne.",
+          "headword_as_printed": "drawer",
+          "headword_normalised": "drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawer",
+          "target_gloss": "Qui tire du vin en une taverne.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            644
+          ]
+        },
+        {
+          "raw_entry": "A drawer of water. Puiſeur de l'eau.",
+          "headword_as_printed": "drawer",
+          "headword_normalised": "drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawer",
+          "target_gloss": "Puiſeur de l'eau.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Drawers (courſe ſtockings to draw over others.) Houſſeaux, houſée, houſeaux, houſe, heuſe, boſeaux.",
+          "headword_as_printed": "Drawers",
+          "headword_normalised": "Drawers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Houſſeaux, houſée, houſeaux, houſe, heuſe, boſeaux.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            682
+          ]
+        },
+        {
+          "raw_entry": "To put on drawers. Se houſer, ſe houzer.",
+          "headword_as_printed": "drawers",
+          "headword_normalised": "drawers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawers",
+          "target_gloss": "Se houſer, ſe houzer.",
+          "cross_references": [],
+          "y_span": [
+            677,
+            691
+          ]
+        },
+        {
+          "raw_entry": "That hath drawers on. Houſé, houzé.",
+          "headword_as_printed": "drawers",
+          "headword_normalised": "drawers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawers",
+          "target_gloss": "Houſé, houzé.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            698
+          ]
+        },
+        {
+          "raw_entry": "A drawer back. Retrayeur.",
+          "headword_as_printed": "drawer",
+          "headword_normalised": "drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawer",
+          "target_gloss": "Retrayeur.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            709
+          ]
+        },
+        {
+          "raw_entry": "A drawer (under a Table, or cupbord.) Tirouër, tirouoir.",
+          "headword_as_printed": "drawer",
+          "headword_normalised": "drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirouër, tirouoir.",
+          "cross_references": [],
+          "y_span": [
+            713,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Drawers (or boxes) in a Cabinet or Preſs. Caſſetins.",
+          "headword_as_printed": "Drawers",
+          "headword_normalised": "Drawers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſſetins.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            745
+          ]
+        },
+        {
+          "raw_entry": "A drawing. Tirée, tirade, tirement.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tirée, tirade, tirement.",
+          "cross_references": [],
+          "y_span": [
+            740,
+            752
+          ]
+        },
+        {
+          "raw_entry": "A drawing back. Retirement, retirée.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Retirement, retirée.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            761
+          ]
+        },
+        {
+          "raw_entry": "A drawing away. Abſtraction.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Abſtraction.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            771
+          ]
+        },
+        {
+          "raw_entry": "A drawing forth. Extraction.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Extraction.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            779
+          ]
+        },
+        {
+          "raw_entry": "A drawing by fair means. Allichement.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Allichement.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            788
+          ]
+        },
+        {
+          "raw_entry": "A drawing near, or nigh to. Approchement, approche.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Approchement, approche.",
+          "cross_references": [],
+          "y_span": [
+            784,
+            806
+          ]
+        },
+        {
+          "raw_entry": "A drawing in length. Traicte, alongement, prolongement.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Traicte, alongement, prolongement.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            824
+          ]
+        },
+        {
+          "raw_entry": "A drawing near with the ear, or unto the ear of. Accouſtement.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Accouſtement.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            841
+          ]
+        },
+        {
+          "raw_entry": "A drawing in. Induction.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Induction.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            850
+          ]
+        },
+        {
+          "raw_entry": "A drawing, or limning. Pourtraicture.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Pourtraicture.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            858
+          ]
+        },
+        {
+          "raw_entry": "A drawing water. Puiſement d'eau.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Puiſement d'eau.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            868
+          ]
+        },
+        {
+          "raw_entry": "A haſty drawing, or offer to draw the ſword. Sacquement d'eſpée.",
+          "headword_as_printed": "drawing",
+          "headword_normalised": "drawing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drawing",
+          "target_gloss": "Sacquement d'eſpée.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "DRI",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Drawn. Tiré, traict.",
+          "headword_as_printed": "Drawn",
+          "headword_normalised": "Drawn",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tiré, traict.",
+          "cross_references": [],
+          "y_span": [
+            114,
+            125
+          ]
+        },
+        {
+          "raw_entry": "Drawn Retiré, retraict, retrait.",
+          "headword_as_printed": "Drawn",
+          "headword_normalised": "Drawn",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Retiré, retraict, retrait.",
+          "cross_references": [],
+          "y_span": [
+            122,
+            135
+          ]
+        },
+        {
+          "raw_entry": "Drawn (as a writing.) Minuté.",
+          "headword_as_printed": "Drawn (as a writing.)",
+          "headword_normalised": "Drawn (as a writing.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawn",
+          "target_gloss": "Minuté.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Drawn forth. Extraict.",
+          "headword_as_printed": "Drawn forth",
+          "headword_normalised": "Drawn forth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawn",
+          "target_gloss": "Extraict.",
+          "cross_references": [],
+          "y_span": [
+            141,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Drawn near to. Approché, accoſté.",
+          "headword_as_printed": "Drawn near to",
+          "headword_normalised": "Drawn near to",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawn",
+          "target_gloss": "Approché, accoſté.",
+          "cross_references": [],
+          "y_span": [
+            149,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Drawn in length. Alongé, prolongé.",
+          "headword_as_printed": "Drawn in length",
+          "headword_normalised": "Drawn in length",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawn",
+          "target_gloss": "Alongé, prolongé.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            170
+          ]
+        },
+        {
+          "raw_entry": "Drawn up (as water.) Puiſé.",
+          "headword_as_printed": "Drawn up (as water.)",
+          "headword_normalised": "Drawn up (as water.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawn",
+          "target_gloss": "Puiſé.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Which may be drawn back. Retrayable.",
+          "headword_as_printed": "Which may be drawn back",
+          "headword_normalised": "Which may be drawn back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drawn",
+          "target_gloss": "Retrayable.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            188
+          ]
+        },
+        {
+          "raw_entry": "A dray. Traine, traineau, haquet, hacquet, trainoir.",
+          "headword_as_printed": "dray",
+          "headword_normalised": "dray",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Traine, traineau, haquet, hacquet, trainoir.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            204
+          ]
+        },
+        {
+          "raw_entry": "A dray-man. Traineur, haquettier, hacquetier.",
+          "headword_as_printed": "dray-man",
+          "headword_normalised": "dray-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Traineur, haquettier, hacquetier.",
+          "cross_references": [],
+          "y_span": [
+            202,
+            240
+          ]
+        },
+        {
+          "raw_entry": "To dread. Craindre, avoir peur.",
+          "headword_as_printed": "dread",
+          "headword_normalised": "dread",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Craindre, avoir peur.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Dread. Eſpouvente, eſpouventement, peur, crainte, hideur, horreur.",
+          "headword_as_printed": "Dread",
+          "headword_normalised": "Dread",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpouvente, eſpouventement, peur, crainte, hideur, horreur.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            251
+          ]
+        },
+        {
+          "raw_entry": "Dreaded. Craint.",
+          "headword_as_printed": "Dreaded",
+          "headword_normalised": "Dreaded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Craint.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Dreadful. Eſpouventable, eſpoventable; havé, hideux.",
+          "headword_as_printed": "Dreadful",
+          "headword_normalised": "Dreadful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpouventable, eſpoventable; havé, hideux.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            275
+          ]
+        },
+        {
+          "raw_entry": "Dreadfully. Eſpouventablement.",
+          "headword_as_printed": "Dreadfully",
+          "headword_normalised": "Dreadfully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpouventablement.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Dreading. Craignant, craintif.",
+          "headword_as_printed": "Dreading",
+          "headword_normalised": "Dreading",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Craignant, craintif.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            295
+          ]
+        },
+        {
+          "raw_entry": "A dream. Songe.",
+          "headword_as_printed": "dream",
+          "headword_normalised": "dream",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Songe.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            321
+          ]
+        },
+        {
+          "raw_entry": "To dream. Songer; muſer.",
+          "headword_as_printed": "dream",
+          "headword_normalised": "dream",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Songer; muſer.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            334
+          ]
+        },
+        {
+          "raw_entry": "Dreamed. Songé.",
+          "headword_as_printed": "Dreamed",
+          "headword_normalised": "Dreamed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Songé.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            334
+          ]
+        },
+        {
+          "raw_entry": "A dreamer. Songeur, ſongeard; muſard.",
+          "headword_as_printed": "dreamer",
+          "headword_normalised": "dreamer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Songeur, ſongeard; muſard.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            339
+          ]
+        },
+        {
+          "raw_entry": "A dreaming. Muſardie.",
+          "headword_as_printed": "dreaming",
+          "headword_normalised": "dreaming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Muſardie.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            339
+          ]
+        },
+        {
+          "raw_entry": "A dreaming coxcomb. Songe-creux, guillot le ſongeur; muſard.",
+          "headword_as_printed": "A dreaming coxcomb",
+          "headword_normalised": "A dreaming coxcomb",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreaming",
+          "target_gloss": "Songe-creux, guillot le ſongeur; muſard.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            357
+          ]
+        },
+        {
+          "raw_entry": "Dregs. La lie, fondrille, effondrille, fece, marc.",
+          "headword_as_printed": "Dregs",
+          "headword_normalised": "Dregs",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La lie, fondrille, effondrille, fece, marc.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            373
+          ]
+        },
+        {
+          "raw_entry": "The dregs of oyl. Le marc d'huile.",
+          "headword_as_printed": "The dregs of oyl",
+          "headword_normalised": "The dregs of oyl",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dregs",
+          "target_gloss": "Le marc d'huile.",
+          "cross_references": [],
+          "y_span": [
+            371,
+            384
+          ]
+        },
+        {
+          "raw_entry": "The dregs of the people. Racaille, canaille.",
+          "headword_as_printed": "The dregs of the people",
+          "headword_normalised": "The dregs of the people",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dregs",
+          "target_gloss": "Racaille, canaille.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Full of dregs, or dreggy. Feculent; fecal, plein de lie, ou de fece.",
+          "headword_as_printed": "Full of dregs, or dreggy",
+          "headword_normalised": "Full of dregs, or dreggy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dregs",
+          "target_gloss": "Feculent; fecal, plein de lie, ou de fece.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            420
+          ]
+        },
+        {
+          "raw_entry": "The dregs of courſeſt ſugar. Malece.",
+          "headword_as_printed": "The dregs of courſeſt ſugar",
+          "headword_normalised": "The dregs of coursest sugar",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dregs",
+          "target_gloss": "Malece.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            428
+          ]
+        },
+        {
+          "raw_entry": "A drench. Bruvage, dont on medicine des beſtes.",
+          "headword_as_printed": "drench",
+          "headword_normalised": "drench",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bruvage, dont on medicine des beſtes.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            444
+          ]
+        },
+        {
+          "raw_entry": "To drench, or give a drench to. Donner un breuvage à.",
+          "headword_as_printed": "To drench, or give a drench to",
+          "headword_normalised": "To drench, or give a drench to",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Donner un breuvage à.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            464
+          ]
+        },
+        {
+          "raw_entry": "To drench, or wet. Mouiller, tremper.",
+          "headword_as_printed": "To drench, or wet",
+          "headword_normalised": "To drench, or wet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drench",
+          "target_gloss": "Mouiller, tremper.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Drenched. Trempé.",
+          "headword_as_printed": "Drenched",
+          "headword_normalised": "Drenched",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trempé.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To dreſs (or prune) a vine. Narquotter. Voyez to Prune.",
+          "headword_as_printed": "To dreſs (or prune) a vine",
+          "headword_normalised": "To dress (or prune) a vine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſs",
+          "target_gloss": "Narquotter. Voyez to Prune.",
+          "cross_references": [
+            "to Prune"
+          ],
+          "y_span": [
+            480,
+            499
+          ]
+        },
+        {
+          "raw_entry": "To dreſs. Habiller, adouber, veſtir, affaicter, agençer; atourer, orner, accouſtrer, achemmer, achemer, attourner, mettre à point.",
+          "headword_as_printed": "dreſs",
+          "headword_normalised": "dress",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Habiller, adouber, veſtir, affaicter, agençer; atourer, orner, accouſtrer, achemmer, achemer, attourner, mettre à point.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            527
+          ]
+        },
+        {
+          "raw_entry": "To dreſs up a chamber. Faire une chambre",
+          "headword_as_printed": "To dreſs up a chamber",
+          "headword_normalised": "To dress up a chamber",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſs",
+          "target_gloss": "Faire une chambre",
+          "cross_references": [],
+          "y_span": [
+            524,
+            534
+          ]
+        },
+        {
+          "raw_entry": "To dreſs meat. Appareiller, ou cuire la viande, faire la cuiſine.",
+          "headword_as_printed": "To dreſs meat",
+          "headword_normalised": "To dress meat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſs",
+          "target_gloss": "Appareiller, ou cuire la viande, faire la cuiſine.",
+          "cross_references": [],
+          "y_span": [
+            534,
+            553
+          ]
+        },
+        {
+          "raw_entry": "To dreſs or ſtiffen with wire. Affiler.",
+          "headword_as_printed": "To dreſs or ſtiffen with wire",
+          "headword_normalised": "To dress or stiffen with wire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſs",
+          "target_gloss": "Affiler.",
+          "cross_references": [],
+          "y_span": [
+            551,
+            562
+          ]
+        },
+        {
+          "raw_entry": "Dreſſed. Accouſtré, achemé, attourné, affaicté, agencé, habillé.",
+          "headword_as_printed": "Dreſſed",
+          "headword_normalised": "Dressed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accouſtré, achemé, attourné, affaicté, agencé, habillé.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Dreſſed with wire. Affilé.",
+          "headword_as_printed": "Dreſſed with wire",
+          "headword_normalised": "Dressed with wire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dreſſed",
+          "target_gloss": "Affilé.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            590
+          ]
+        },
+        {
+          "raw_entry": "Dreſſed (as a vine.) Margotté.",
+          "headword_as_printed": "Dreſſed (as a vine.)",
+          "headword_normalised": "Dressed (as a vine.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dreſſed",
+          "target_gloss": "Margotté.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            599
+          ]
+        },
+        {
+          "raw_entry": "A dreſſer. Attourneur, addoubeur.",
+          "headword_as_printed": "dreſſer",
+          "headword_normalised": "dresser",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attourneur, addoubeur.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            608
+          ]
+        },
+        {
+          "raw_entry": "A dreſſer of meat. Cuiſinier, Qui appareille la viande.",
+          "headword_as_printed": "A dreſſer of meat",
+          "headword_normalised": "A dresser of meat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſer",
+          "target_gloss": "Cuiſinier, Qui appareille la viande.",
+          "cross_references": [],
+          "y_span": [
+            604,
+            623
+          ]
+        },
+        {
+          "raw_entry": "A dreſſer of leather. Affaicteur de cuirs.",
+          "headword_as_printed": "A dreſſer of leather",
+          "headword_normalised": "A dresser of leather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſer",
+          "target_gloss": "Affaicteur de cuirs.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            635
+          ]
+        },
+        {
+          "raw_entry": "A dreſſer of old things. Fripier.",
+          "headword_as_printed": "A dreſſer of old things",
+          "headword_normalised": "A dresser of old things",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſer",
+          "target_gloss": "Fripier.",
+          "cross_references": [],
+          "y_span": [
+            631,
+            643
+          ]
+        },
+        {
+          "raw_entry": "A dreſſer-boord. Dreſſoir.",
+          "headword_as_printed": "dreſſer-boord",
+          "headword_normalised": "dresser-boord",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dreſſoir.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            652
+          ]
+        },
+        {
+          "raw_entry": "A dreſſing. Accouſtrement, attournement, affaicterie; agencement.",
+          "headword_as_printed": "dreſſing",
+          "headword_normalised": "dressing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accouſtrement, attournement, affaicterie; agencement.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            671
+          ]
+        },
+        {
+          "raw_entry": "A new dreſſing of things. Interpolation.",
+          "headword_as_printed": "A new dreſſing of things",
+          "headword_normalised": "A new dressing of things",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſing",
+          "target_gloss": "Interpolation.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            679
+          ]
+        },
+        {
+          "raw_entry": "A dreſſing with wire. Affilement.",
+          "headword_as_printed": "A dreſſing with wire",
+          "headword_normalised": "A dressing with wire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſing",
+          "target_gloss": "Affilement.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            688
+          ]
+        },
+        {
+          "raw_entry": "A dreſſing of meat. Cuiſinement.",
+          "headword_as_printed": "A dreſſing of meat",
+          "headword_normalised": "A dressing of meat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſing",
+          "target_gloss": "Cuiſinement.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            697
+          ]
+        },
+        {
+          "raw_entry": "Dreſſings for women. Achemes.",
+          "headword_as_printed": "Dreſſings for women",
+          "headword_normalised": "Dressings for women",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſing",
+          "target_gloss": "Achemes.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            707
+          ]
+        },
+        {
+          "raw_entry": "The dreſſing of pullen (as pulling, drawing, &c.) Habillage de poullailles.",
+          "headword_as_printed": "The dreſſing of pullen (as pulling, drawing, &c.)",
+          "headword_normalised": "The dressing of pullen (as pulling, drawing, &c.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dreſſing",
+          "target_gloss": "Habillage de poullailles.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Drie. Sec.",
+          "headword_as_printed": "Drie",
+          "headword_normalised": "Drie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sec.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            731
+          ]
+        },
+        {
+          "raw_entry": "To drie, or be dried up. Treſaler.",
+          "headword_as_printed": "To drie, or be dried up",
+          "headword_normalised": "To drie, or be dried up",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drie",
+          "target_gloss": "Treſaler.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Drie, or thirſty. Qui a ſoif.",
+          "headword_as_printed": "Drie, or thirſty",
+          "headword_normalised": "Drie, or thirsty",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drie",
+          "target_gloss": "Qui a ſoif.",
+          "cross_references": [],
+          "y_span": [
+            739,
+            751
+          ]
+        },
+        {
+          "raw_entry": "To drie. Seicher.",
+          "headword_as_printed": "drie",
+          "headword_normalised": "drie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seicher.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            769
+          ]
+        },
+        {
+          "raw_entry": "To drie in the Sun. Seicher au ſoleil, ſoleiller.",
+          "headword_as_printed": "To drie in the Sun",
+          "headword_normalised": "To drie in the Sun",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drie",
+          "target_gloss": "Seicher au ſoleil, ſoleiller.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            849
+          ]
+        },
+        {
+          "raw_entry": "To drie in the ſmoak. Enfumer.",
+          "headword_as_printed": "To drie in the ſmoak",
+          "headword_normalised": "To drie in the smoak",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drie",
+          "target_gloss": "Enfumer.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            858
+          ]
+        },
+        {
+          "raw_entry": "To drie (or wipe) the hands. Eſſuyer les mains.",
+          "headword_as_printed": "To drie (or wipe) the hands",
+          "headword_normalised": "To drie (or wipe) the hands",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drie",
+          "target_gloss": "Eſſuyer les mains.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            866
+          ]
+        },
+        {
+          "raw_entry": "To drie and ſeaſon herrings for the barrel. Varander.",
+          "headword_as_printed": "To drie and ſeaſon herrings for the barrel",
+          "headword_normalised": "To drie and season herrings for the barrel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drie",
+          "target_gloss": "Varander.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Dried. Seiché.",
+          "headword_as_printed": "Dried",
+          "headword_normalised": "Dried",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seiché.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Dried in the Sun. Soleillé, ſeiché au ſoleil.",
+          "headword_as_printed": "Dried in the Sun",
+          "headword_normalised": "Dried in the Sun",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dried",
+          "target_gloss": "Soleillé, ſeiché au ſoleil.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        },
+        {
+          "raw_entry": "Dried up. Eſſuié, matti, treſalé.",
+          "headword_as_printed": "Dried up",
+          "headword_normalised": "Dried up",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dried",
+          "target_gloss": "Eſſuié, matti, treſalé.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        },
+        {
+          "raw_entry": "Dried in the ſmoak. Enfumé.",
+          "headword_as_printed": "Dried in the ſmoak",
+          "headword_normalised": "Dried in the smoak",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dried",
+          "target_gloss": "Enfumé.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        },
+        {
+          "raw_entry": "Driely. Seichément.",
+          "headword_as_printed": "Driely",
+          "headword_normalised": "Driely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seichément.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        },
+        {
+          "raw_entry": "Drieneſs. Sechereſſe, Seichereſſe, ſeicheur, treſalé.",
+          "headword_as_printed": "Drieneſs",
+          "headword_normalised": "Drieness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sechereſſe, Seichereſſe, ſeicheur, treſalé.",
+          "cross_references": [],
+          "y_span": [
+            874,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "DRO",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A drift. Ce à quoy on tend, pretend, ou viſe.",
+          "headword_as_printed": "drift",
+          "headword_normalised": "drift",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ce à quoy on tend, pretend, ou viſe.",
+          "cross_references": [],
+          "y_span": [
+            114,
+            129
+          ]
+        },
+        {
+          "raw_entry": "Drying up by extreme heat. Treſalent.",
+          "headword_as_printed": "Drying up by extreme heat",
+          "headword_normalised": "Drying up by extreme heat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Treſalent.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            138
+          ]
+        },
+        {
+          "raw_entry": "A drill. Foret, touret.",
+          "headword_as_printed": "drill",
+          "headword_normalised": "drill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foret, touret.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            145
+          ]
+        },
+        {
+          "raw_entry": "A ſtone-cutters drill. Trappan.",
+          "headword_as_printed": "A ſtone-cutters drill",
+          "headword_normalised": "A stone-cutters drill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drill",
+          "target_gloss": "Trappan.",
+          "cross_references": [],
+          "y_span": [
+            141,
+            152
+          ]
+        },
+        {
+          "raw_entry": "Drinke. Boiſſon, breuvage, bruvage, boire, piot.",
+          "headword_as_printed": "Drinke",
+          "headword_normalised": "Drinke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boiſſon, breuvage, bruvage, boire, piot.",
+          "cross_references": [],
+          "y_span": [
+            149,
+            168
+          ]
+        },
+        {
+          "raw_entry": "To drinke. Boire.",
+          "headword_as_printed": "drinke",
+          "headword_normalised": "drinke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boire.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            178
+          ]
+        },
+        {
+          "raw_entry": "To drinke by ſips. Buvetter, beuveter, buveter.",
+          "headword_as_printed": "To drinke by ſips",
+          "headword_normalised": "To drinke by sips",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinke",
+          "target_gloss": "Buvetter, beuveter, buveter.",
+          "cross_references": [],
+          "y_span": [
+            175,
+            195
+          ]
+        },
+        {
+          "raw_entry": "To drinke up all. Boire alout, esboire tout.",
+          "headword_as_printed": "To drinke up all",
+          "headword_normalised": "To drinke up all",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinke",
+          "target_gloss": "Boire alout, esboire tout.",
+          "cross_references": [],
+          "y_span": [
+            193,
+            208
+          ]
+        },
+        {
+          "raw_entry": "To drinke exceſſively. Beuvailler, cabalanizer.",
+          "headword_as_printed": "To drinke exceſſively",
+          "headword_normalised": "To drinke excessively",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinke",
+          "target_gloss": "Beuvailler, cabalanizer.",
+          "cross_references": [],
+          "y_span": [
+            202,
+            217
+          ]
+        },
+        {
+          "raw_entry": "To drinke unto. Boire à, faire un bringue à.",
+          "headword_as_printed": "To drinke unto",
+          "headword_normalised": "To drinke unto",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinke",
+          "target_gloss": "Boire à, faire un bringue à.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            234
+          ]
+        },
+        {
+          "raw_entry": "I drinke to you ſir. À voſtre bonne grace Monſieur, à vos bonnes graces Monſieur.",
+          "headword_as_printed": "I drinke to you ſir",
+          "headword_normalised": "I drinke to you sir",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinke",
+          "target_gloss": "À voſtre bonne grace Monſieur, à vos bonnes graces Monſieur.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            251
+          ]
+        },
+        {
+          "raw_entry": "Good drinke. Eau beniſte de cave.",
+          "headword_as_printed": "Good drinke",
+          "headword_normalised": "Good drinke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drinke",
+          "target_gloss": "Eau beniſte de cave.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            260
+          ]
+        },
+        {
+          "raw_entry": "To drinke up, (or ſwallow up.) Abſorber.",
+          "headword_as_printed": "To drinke up, (or ſwallow up.)",
+          "headword_normalised": "To drinke up, (or swallow up.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinke",
+          "target_gloss": "Abſorber.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            280
+          ]
+        },
+        {
+          "raw_entry": "A drinke made of cold hard wine and hony. Bergerette.",
+          "headword_as_printed": "A drinke made of cold hard wine and hony",
+          "headword_normalised": "A drinke made of cold hard wine and hony",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Drinke",
+          "target_gloss": "Bergerette.",
+          "cross_references": [],
+          "y_span": [
+            276,
+            295
+          ]
+        },
+        {
+          "raw_entry": "A drinker Beuveur.",
+          "headword_as_printed": "drinker",
+          "headword_normalised": "drinker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beuveur.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            324
+          ]
+        },
+        {
+          "raw_entry": "A great wine drinker. Sac à vin.",
+          "headword_as_printed": "A great wine drinker",
+          "headword_normalised": "A great wine drinker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinker",
+          "target_gloss": "Sac à vin.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            331
+          ]
+        },
+        {
+          "raw_entry": "A water drinker. Boileau, boileſve.",
+          "headword_as_printed": "A water drinker",
+          "headword_normalised": "A water drinker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinker",
+          "target_gloss": "Boileau, boileſve.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            331
+          ]
+        },
+        {
+          "raw_entry": "An exceſſive drinker. Grand beuveur.",
+          "headword_as_printed": "An exceſſive drinker",
+          "headword_normalised": "An excessive drinker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinker",
+          "target_gloss": "Grand beuveur.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            331
+          ]
+        },
+        {
+          "raw_entry": "A drinking. Buverie.",
+          "headword_as_printed": "drinking",
+          "headword_normalised": "drinking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Buverie.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            331
+          ]
+        },
+        {
+          "raw_entry": "Exceſſive drinking. Beuverie.",
+          "headword_as_printed": "Exceſſive drinking",
+          "headword_normalised": "Excessive drinking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drinking",
+          "target_gloss": "Beuverie.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            340
+          ]
+        },
+        {
+          "raw_entry": "A drinking. Collation.",
+          "headword_as_printed": "drinking",
+          "headword_normalised": "drinking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Collation.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            349
+          ]
+        },
+        {
+          "raw_entry": "To Drip. Degoutter.",
+          "headword_as_printed": "Drip",
+          "headword_normalised": "Drip",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Degoutter.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            359
+          ]
+        },
+        {
+          "raw_entry": "Dripped. Gegoutté.",
+          "headword_as_printed": "Dripped",
+          "headword_normalised": "Dripped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gegoutté.",
+          "cross_references": [],
+          "y_span": [
+            356,
+            367
+          ]
+        },
+        {
+          "raw_entry": "A dripping. Degouttement.",
+          "headword_as_printed": "dripping",
+          "headword_normalised": "dripping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Degouttement.",
+          "cross_references": [],
+          "y_span": [
+            365,
+            376
+          ]
+        },
+        {
+          "raw_entry": "The dripping of meat. Le degout du roſt.",
+          "headword_as_printed": "The dripping of meat",
+          "headword_normalised": "The dripping of meat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dripping",
+          "target_gloss": "Le degout du roſt.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            387
+          ]
+        },
+        {
+          "raw_entry": "A dripping-pan. Lechefrite.",
+          "headword_as_printed": "dripping-pan",
+          "headword_normalised": "dripping-pan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lechefrite.",
+          "cross_references": [],
+          "y_span": [
+            382,
+            393
+          ]
+        },
+        {
+          "raw_entry": "To driſel. Voyez to Drizel.",
+          "headword_as_printed": "driſel",
+          "headword_normalised": "drisel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez to Drizel.",
+          "cross_references": [
+            "to Drizel"
+          ],
+          "y_span": [
+            391,
+            403
+          ]
+        },
+        {
+          "raw_entry": "To drive. Chaſſer, pouſſer, poulſer.",
+          "headword_as_printed": "drive",
+          "headword_normalised": "drive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chaſſer, pouſſer, poulſer.",
+          "cross_references": [],
+          "y_span": [
+            400,
+            412
+          ]
+        },
+        {
+          "raw_entry": "To drive down (piles, or ſtones.) Hier.",
+          "headword_as_printed": "To drive down (piles, or ſtones.)",
+          "headword_normalised": "To drive down (piles, or stones.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Hier.",
+          "cross_references": [],
+          "y_span": [
+            409,
+            422
+          ]
+        },
+        {
+          "raw_entry": "To drive away. Chaſſer, dechaſſer.",
+          "headword_as_printed": "To drive away",
+          "headword_normalised": "To drive away",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Chaſſer, dechaſſer.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            430
+          ]
+        },
+        {
+          "raw_entry": "To drive out. Forbannir.",
+          "headword_as_printed": "To drive out",
+          "headword_normalised": "To drive out",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Forbannir.",
+          "cross_references": [],
+          "y_span": [
+            428,
+            437
+          ]
+        },
+        {
+          "raw_entry": "To drive back. Repoulſer, rechaſſer.",
+          "headword_as_printed": "To drive back",
+          "headword_normalised": "To drive back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Repoulſer, rechaſſer.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            448
+          ]
+        },
+        {
+          "raw_entry": "To drive before him. Mener batant.",
+          "headword_as_printed": "To drive before him",
+          "headword_normalised": "To drive before him",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Mener batant.",
+          "cross_references": [],
+          "y_span": [
+            445,
+            456
+          ]
+        },
+        {
+          "raw_entry": "To drive toward. Achaſſer.",
+          "headword_as_printed": "To drive toward",
+          "headword_normalised": "To drive toward",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Achaſſer.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            465
+          ]
+        },
+        {
+          "raw_entry": "To drive off time. Delayer, faire le long, faire muſer.",
+          "headword_as_printed": "To drive off time",
+          "headword_normalised": "To drive off time",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Delayer, faire le long, faire muſer.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To drive a cart, wain, or waggon. Rouler.",
+          "headword_as_printed": "To drive a cart, wain, or waggon",
+          "headword_normalised": "To drive a cart, wain, or waggon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drive",
+          "target_gloss": "Rouler.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Driven away. Chaſſé, dechaſſé.",
+          "headword_as_printed": "Driven away",
+          "headword_normalised": "Driven away",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chaſſé, dechaſſé.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            502
+          ]
+        },
+        {
+          "raw_entry": "Driven down. Hié.",
+          "headword_as_printed": "Driven down",
+          "headword_normalised": "Driven down",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Driven",
+          "target_gloss": "Hié.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            509
+          ]
+        },
+        {
+          "raw_entry": "Driven back. Repoulſé, rechaſſé.",
+          "headword_as_printed": "Driven back",
+          "headword_normalised": "Driven back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Driven",
+          "target_gloss": "Repoulſé, rechaſſé.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            520
+          ]
+        },
+        {
+          "raw_entry": "Driven out. Forbanni.",
+          "headword_as_printed": "Driven out",
+          "headword_normalised": "Driven out",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Driven",
+          "target_gloss": "Forbanni.",
+          "cross_references": [],
+          "y_span": [
+            517,
+            527
+          ]
+        },
+        {
+          "raw_entry": "A driver. Qui chaſſe, dechaſſe, poulſe, ou deboute.",
+          "headword_as_printed": "driver",
+          "headword_normalised": "driver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Qui chaſſe, dechaſſe, poulſe, ou deboute.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            545
+          ]
+        },
+        {
+          "raw_entry": "A driver away. Dechaſſeur.",
+          "headword_as_printed": "A driver away",
+          "headword_normalised": "A driver away",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "driver",
+          "target_gloss": "Dechaſſeur.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            556
+          ]
+        },
+        {
+          "raw_entry": "An Aſs-driver. Aſnier.",
+          "headword_as_printed": "An Aſs-driver",
+          "headword_normalised": "An Ass-driver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "driver",
+          "target_gloss": "Aſnier.",
+          "cross_references": [],
+          "y_span": [
+            552,
+            563
+          ]
+        },
+        {
+          "raw_entry": "An Oxe-driver. Pique-bœuf.",
+          "headword_as_printed": "An Oxe-driver",
+          "headword_normalised": "An Oxe-driver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "driver",
+          "target_gloss": "Pique-bœuf.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            572
+          ]
+        },
+        {
+          "raw_entry": "A driving Poulſement.",
+          "headword_as_printed": "driving",
+          "headword_normalised": "driving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poulſement.",
+          "cross_references": [],
+          "y_span": [
+            570,
+            581
+          ]
+        },
+        {
+          "raw_entry": "A driving of ſtones, or piles. Hiement.",
+          "headword_as_printed": "A driving of ſtones, or piles",
+          "headword_normalised": "A driving of stones, or piles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "driving",
+          "target_gloss": "Hiement.",
+          "cross_references": [],
+          "y_span": [
+            579,
+            591
+          ]
+        },
+        {
+          "raw_entry": "A driving away. Chaſſerie.",
+          "headword_as_printed": "A driving away",
+          "headword_normalised": "A driving away",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "driving",
+          "target_gloss": "Chaſſerie.",
+          "cross_references": [],
+          "y_span": [
+            588,
+            599
+          ]
+        },
+        {
+          "raw_entry": "A driving forth. Forbanniſſement.",
+          "headword_as_printed": "A driving forth",
+          "headword_normalised": "A driving forth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "driving",
+          "target_gloss": "Forbanniſſement.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            608
+          ]
+        },
+        {
+          "raw_entry": "To drivel Baver.",
+          "headword_as_printed": "drivel",
+          "headword_normalised": "drivel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baver.",
+          "cross_references": [],
+          "y_span": [
+            606,
+            616
+          ]
+        },
+        {
+          "raw_entry": "Drivel. Bave.",
+          "headword_as_printed": "Drivel",
+          "headword_normalised": "Drivel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bave.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            626
+          ]
+        },
+        {
+          "raw_entry": "A driveller. Bavard, baveur.",
+          "headword_as_printed": "driveller",
+          "headword_normalised": "driveller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bavard, baveur.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            636
+          ]
+        },
+        {
+          "raw_entry": "A drivelling. Baverie.",
+          "headword_as_printed": "drivelling",
+          "headword_normalised": "drivelling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baverie.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            644
+          ]
+        },
+        {
+          "raw_entry": "To drizle. Greſiller.",
+          "headword_as_printed": "drizle",
+          "headword_normalised": "drizle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Greſiller.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Drizled on. Greſillé.",
+          "headword_as_printed": "Drizled on",
+          "headword_normalised": "Drizled on",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Greſillé.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            679
+          ]
+        },
+        {
+          "raw_entry": "A drizling. Greſil.",
+          "headword_as_printed": "drizling",
+          "headword_normalised": "drizling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Greſil.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            679
+          ]
+        },
+        {
+          "raw_entry": "A dromedary. Dromadaire.",
+          "headword_as_printed": "dromedary",
+          "headword_normalised": "dromedary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dromadaire.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            679
+          ]
+        },
+        {
+          "raw_entry": "A drone. Bourdon, baradon; faineant.",
+          "headword_as_printed": "drone",
+          "headword_normalised": "drone",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bourdon, baradon; faineant.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            690
+          ]
+        },
+        {
+          "raw_entry": "To droop. Languir; accrouër, fleſtrir.",
+          "headword_as_printed": "droop",
+          "headword_normalised": "droop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Languir; accrouër, fleſtrir.",
+          "cross_references": [],
+          "y_span": [
+            712,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Drooped. Langui, accroüé; fleſtri.",
+          "headword_as_printed": "Drooped",
+          "headword_normalised": "Drooped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Langui, accroüé; fleſtri.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Drooping. Hallebrené.",
+          "headword_as_printed": "Drooping",
+          "headword_normalised": "Drooping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hallebrené.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            732
+          ]
+        },
+        {
+          "raw_entry": "A drooping. Langueur, languiſſon, fleſtriſſeure.",
+          "headword_as_printed": "drooping",
+          "headword_normalised": "drooping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Langueur, languiſſon, fleſtriſſeure.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            732
+          ]
+        },
+        {
+          "raw_entry": "A drop. Goutte.",
+          "headword_as_printed": "drop",
+          "headword_normalised": "drop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goutte.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Drop after drop, one drop after another. Goutte à goutte.",
+          "headword_as_printed": "Drop after drop, one drop after another",
+          "headword_normalised": "Drop after drop, one drop after another",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drop",
+          "target_gloss": "Goutte à goutte.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            768
+          ]
+        },
+        {
+          "raw_entry": "To drop. Degoutter.",
+          "headword_as_printed": "drop",
+          "headword_normalised": "drop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Degoutter.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            804
+          ]
+        },
+        {
+          "raw_entry": "A little drop. Goutteron.",
+          "headword_as_printed": "A little drop",
+          "headword_normalised": "A little drop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drop",
+          "target_gloss": "Goutteron.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            813
+          ]
+        },
+        {
+          "raw_entry": "To drop from a houſe eaves. Agoutter.",
+          "headword_as_printed": "To drop from a houſe eaves",
+          "headword_normalised": "To drop from a house eaves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "drop",
+          "target_gloss": "Agoutter.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Dropped. Degoutté.",
+          "headword_as_printed": "Dropped",
+          "headword_normalised": "Dropped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Degoutté.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            813
+          ]
+        },
+        {
+          "raw_entry": "A dropping. Degouttement, degout.",
+          "headword_as_printed": "dropping",
+          "headword_normalised": "dropping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Degouttement, degout.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            813
+          ]
+        },
+        {
+          "raw_entry": "The dropping of the houſe eaves. Stillicide.",
+          "headword_as_printed": "The dropping of the houſe eaves",
+          "headword_normalised": "The dropping of the house eaves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dropping",
+          "target_gloss": "Stillicide.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            822
+          ]
+        },
+        {
+          "raw_entry": "The dropping of the noſe. Reupe, reuppe.",
+          "headword_as_printed": "The dropping of the noſe",
+          "headword_normalised": "The dropping of the nose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "dropping",
+          "target_gloss": "Reupe, reuppe.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            832
+          ]
+        },
+        {
+          "raw_entry": "The Dropſie. Hydropiſie, hypoſarque.",
+          "headword_as_printed": "Dropſie",
+          "headword_normalised": "Dropsie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hydropiſie, hypoſarque.",
+          "cross_references": [],
+          "y_span": [
+            828,
+            840
+          ]
+        },
+        {
+          "raw_entry": "That hath the dropſie. Hydropique.",
+          "headword_as_printed": "That hath the dropſie",
+          "headword_normalised": "That hath the dropsie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dropſie",
+          "target_gloss": "Hydropique.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            848
+          ]
+        },
+        {
+          "raw_entry": "The white dropſie. Leucophlegmaſſie.",
+          "headword_as_printed": "The white dropſie",
+          "headword_normalised": "The white dropsie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dropſie",
+          "target_gloss": "Leucophlegmaſſie.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Droſſe. Fondrille, eſcume de metal.",
+          "headword_as_printed": "Droſſe",
+          "headword_normalised": "Drosse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fondrille, eſcume de metal.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Droſſe of Iron. Mache-fer, macheure de fer, maſchefer, merde de fer, merdifer.",
+          "headword_as_printed": "Droſſe of Iron",
+          "headword_normalised": "Drosse of Iron",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Droſſe",
+          "target_gloss": "Mache-fer, macheure de fer, maſchefer, merde de fer, merdifer.",
+          "cross_references": [],
+          "y_span": [
+            862,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n663/mode/1up",
+    "width": 6193,
+    "height": 10352,
+    "deskew_deg": -0.24,
+    "frame": {
+      "x_left": 748,
+      "x_div1": 2428,
+      "x_div2": 4092,
+      "x_right": 5784,
+      "y_frame_top": 900,
+      "y_header_bot": 1140,
+      "y_frame_bot": 9240
+    },
+    "vision_col_lines": [
+      86,
+      84,
+      85
+    ]
+  }
+}

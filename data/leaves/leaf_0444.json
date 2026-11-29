@@ -1,0 +1,1972 @@
+{
+  "leaf_num": 444,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PAT",
+    "PAT",
+    "PAT"
+  ],
+  "signature": null,
+  "catchword": "led",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PAT",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Paſtre: m. as Paſteur.",
+          "headword_as_printed": "Paſtre",
+          "headword_normalised": "Pastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Paſteur.",
+          "cross_references": [
+            "Paſteur"
+          ],
+          "y_span": [
+            110,
+            123
+          ]
+        },
+        {
+          "raw_entry": "Paſturable: com. Paſturable; which may be turned into, or put unto, paſture; which may be fed on.",
+          "headword_as_printed": "Paſturable",
+          "headword_normalised": "Pasturable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſturable; which may be turned into, or put unto, paſture; which may be fed on.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Paſturage: m. Paſturage; a paſture ground; alſo, a grazing, feeding, paſturing in, or eating of, paſture grounds.",
+          "headword_as_printed": "Paſturage",
+          "headword_normalised": "Pasturage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſturage; a paſture ground; alſo, a grazing, feeding, paſturing in, or eating of, paſture grounds.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Vain paſturage, as Vaine paſture; or, an eating thereof with cattel.",
+          "headword_as_printed": "Vain paſturage",
+          "headword_normalised": "Vain pasturage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſturage",
+          "target_gloss": "as Vaine paſture; or, an eating thereof with cattel.",
+          "cross_references": [
+            "Vaine paſture"
+          ],
+          "y_span": [
+            171,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Paſture: f. Paſture, graſs, fodder, grazing, forrage; meat, food, nouriſhment, ſuſtenance, refection, feeding.",
+          "headword_as_printed": "Paſture",
+          "headword_normalised": "Pasture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſture, graſs, fodder, grazing, forrage; meat, food, nouriſhment, ſuſtenance, refection, feeding.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Paſture de chameau. Camels hay, Squinant.",
+          "headword_as_printed": "Paſture de chameau",
+          "headword_normalised": "Pasture de chameau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſture",
+          "target_gloss": "Camels hay, Squinant.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Vaine paſture. Meadows whoſe hay, arable ground, whoſe corn is got in; held ſo from St. Remies day unto mid March; alſo, waſte grounds; and generally, any ground that's not incloſed, or lies unfenced, and hath neither ſeed in, nor fruit upon, it.",
+          "headword_as_printed": "Vaine paſture",
+          "headword_normalised": "Vaine pasture",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſture",
+          "target_gloss": "Meadows whoſe hay, arable ground, whoſe corn is got in; held ſo from St. Remies day unto mid March; alſo, waſte grounds; and generally, any ground that's not incloſed, or lies unfenced, and hath neither ſeed in, nor fruit upon, it.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Vive paſture. le temps de la vive paſture. Is from Michaelmas to Saint Andrew's tide, or feeding time in corn grounds, and the ſeaſon of pawnage or Agiſting of ſwine in woods (which by our Law is to begin at Holy-rood day, and to end about Martilmas.)",
+          "headword_as_printed": "Vive paſture. le temps de la vive paſture",
+          "headword_normalised": "Vive pasture. le temps de la vive pasture",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſture",
+          "target_gloss": "Is from Michaelmas to Saint Andrew's tide, or feeding time in corn grounds, and the ſeaſon of pawnage or Agiſting of ſwine in woods (which by our Law is to begin at Holy-rood day, and to end about Martilmas.)",
+          "cross_references": [],
+          "y_span": [
+            279,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Folles femmes n'aiment que pour paſture; Prov. Whores love no longer than they are fed.",
+          "headword_as_printed": "Folles femmes n'aiment que pour paſture",
+          "headword_normalised": "Folles femmes n'aiment que pour pasture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſture",
+          "target_gloss": "Whores love no longer than they are fed.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            362
+          ]
+        },
+        {
+          "raw_entry": "† Paſturement: m. A paſturing, grazing, feeding.",
+          "headword_as_printed": "Paſturement",
+          "headword_normalised": "Pasturement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A paſturing, grazing, feeding.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Paſturer. To paſture, graze, feed; fodder; alſo, to eat, as grounds with Cattel.",
+          "headword_as_printed": "Paſturer",
+          "headword_normalised": "Pasturer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To paſture, graze, feed; fodder; alſo, to eat, as grounds with Cattel.",
+          "cross_references": [],
+          "y_span": [
+            369,
+            391
+          ]
+        },
+        {
+          "raw_entry": "Vain paſturer. To turn his cattel into, or let them run in, grounds held Vaine paſture.",
+          "headword_as_printed": "Vain paſturer",
+          "headword_normalised": "Vain pasturer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſturer",
+          "target_gloss": "To turn his cattel into, or let them run in, grounds held Vaine paſture.",
+          "cross_references": [
+            "Vaine paſture"
+          ],
+          "y_span": [
+            386,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Paſturier: m. A Grazier.",
+          "headword_as_printed": "Paſturier",
+          "headword_normalised": "Pasturier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Grazier.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Uſagiers vain paſturiers. Which have the priviledge to eat with their cattel, grounds held Vaine paſture.",
+          "headword_as_printed": "Uſagiers vain paſturiers",
+          "headword_normalised": "Usagiers vain pasturiers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Paſturier",
+          "target_gloss": "Which have the priviledge to eat with their cattel, grounds held Vaine paſture.",
+          "cross_references": [
+            "Vaine paſture"
+          ],
+          "y_span": [
+            413,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Paſturon, as Paturon.",
+          "headword_as_printed": "Paſturon",
+          "headword_normalised": "Pasturon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Paturon.",
+          "cross_references": [
+            "Paturon"
+          ],
+          "y_span": [
+            442,
+            453
+          ]
+        },
+        {
+          "raw_entry": "Patache: f. A Pinnace.",
+          "headword_as_printed": "Patache",
+          "headword_normalised": "Patache",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pinnace.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Patact: m. A tack, clap, knock, flap, ſlamp. ¶ Gaſc.",
+          "headword_as_printed": "Patact",
+          "headword_normalised": "Patact",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tack, clap, knock, flap, ſlamp. ¶ Gaſc.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Patafle: f. The ſize of bread allowed by Authority.",
+          "headword_as_printed": "Patafle",
+          "headword_normalised": "Patafle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſize of bread allowed by Authority.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Pataflerie: f. Foppery, foolery, idiotiſme, idle trifling.",
+          "headword_as_printed": "Pataflerie",
+          "headword_normalised": "Pataflerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foppery, foolery, idiotiſme, idle trifling.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Pataque: f. A Neopolitane coin worth 200 Quadrins.",
+          "headword_as_printed": "Pataque",
+          "headword_normalised": "Pataque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Neopolitane coin worth 200 Quadrins.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Pataraſſe. Look Petaraſſe.",
+          "headword_as_printed": "Pataraſſe",
+          "headword_normalised": "Patarasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Petaraſſe.",
+          "cross_references": [
+            "Petaraſſe"
+          ],
+          "y_span": [
+            529,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Patart: m. A Low-Country Coin worth a Sol Tournois, or the Stiver, five whereof amount unto 6 d. ſterl.",
+          "headword_as_printed": "Patart",
+          "headword_normalised": "Patart",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Low-Country Coin worth a Sol Tournois, or the Stiver, five whereof amount unto 6 d. ſterl.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            567
+          ]
+        },
+        {
+          "raw_entry": "Pataut: m. aute: f. Groſs, corpulent, big, fat.",
+          "headword_as_printed": "Pataut",
+          "headword_normalised": "Pataut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. aute: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Groſs, corpulent, big, fat.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Pate: f. as Patte; alſo, a plate or band of iron, &c. for the ſtrengthening of a thing.",
+          "headword_as_printed": "Pate",
+          "headword_normalised": "Pate",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Patte; alſo, a plate or band of iron, &c. for the ſtrengthening of a thing.",
+          "cross_references": [
+            "Patte"
+          ],
+          "y_span": [
+            578,
+            606
+          ]
+        },
+        {
+          "raw_entry": "Paté. m. ée: f. Pawed, broad-footed, or broad at the foot, well underlaid.",
+          "headword_as_printed": "Paté",
+          "headword_normalised": "Paté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pawed, broad-footed, or broad at the foot, well underlaid.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Pateade. ¶ Rab. Look Pareade.",
+          "headword_as_printed": "Pateade",
+          "headword_normalised": "Pateade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "¶ Rab. Look Pareade.",
+          "cross_references": [
+            "Pareade"
+          ],
+          "y_span": [
+            618,
+            632
+          ]
+        },
+        {
+          "raw_entry": "Patelin: m. A cogger, colloguer, flatterer, ſoother, ſmoother; a couſener; a pratler, or fond dallier; alſo, a Buffoon, or Vice in a Play.",
+          "headword_as_printed": "Patelin",
+          "headword_normalised": "Patelin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cogger, colloguer, flatterer, ſoother, ſmoother; a couſener; a pratler, or fond dallier; alſo, a Buffoon, or Vice in a Play.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Patelinage: f. A colloguing, flattering, cogging; couſening; a pratling, babbling, idle tatling; fond ſporting, or dalliance; a buffoonizing, or acting the Vice in a Play.",
+          "headword_as_printed": "Patelinage",
+          "headword_normalised": "Patelinage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A colloguing, flattering, cogging; couſening; a pratling, babbling, idle tatling; fond ſporting, or dalliance; a buffoonizing, or acting the Vice in a Play.",
+          "cross_references": [],
+          "y_span": [
+            655,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Pateliner. To cog, flatter, ſooth, collogue with; to entertain with idle chat, or vain dalliance; to couſen, or deceive with fond fair words; alſo, to buffoonize it, or act the Vices part in a Play.",
+          "headword_as_printed": "Pateliner",
+          "headword_normalised": "Pateliner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cog, flatter, ſooth, collogue with; to entertain with idle chat, or vain dalliance; to couſen, or deceive with fond fair words; alſo, to buffoonize it, or act the Vices part in a Play.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            738
+          ]
+        },
+        {
+          "raw_entry": "Patelion, as Patelin.",
+          "headword_as_printed": "Patelion",
+          "headword_normalised": "Patelion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Patelin.",
+          "cross_references": [
+            "Patelin"
+          ],
+          "y_span": [
+            736,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Patelle: f. The ball or whirle-bone, of the knee; alſo, the little ſhell-fiſh called a Lympine.",
+          "headword_as_printed": "Patelle",
+          "headword_normalised": "Patelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ball or whirle-bone, of the knee; alſo, the little ſhell-fiſh called a Lympine.",
+          "cross_references": [],
+          "y_span": [
+            745,
+            774
+          ]
+        },
+        {
+          "raw_entry": "† Pateller. To chatter, warble, or as a young bird, record the notes ſhe would learn.",
+          "headword_as_printed": "Pateller",
+          "headword_normalised": "Pateller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To chatter, warble, or as a young bird, record the notes ſhe would learn.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            793
+          ]
+        },
+        {
+          "raw_entry": "Patellette de la teſtiere. The head-dag, the broad piece of leather that runs over-croſs, or through, the top of a head-ſtall.",
+          "headword_as_printed": "Patellette de la teſtiere",
+          "headword_normalised": "Patellette de la testiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The head-dag, the broad piece of leather that runs over-croſs, or through, the top of a head-ſtall.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Patene, as Patine.",
+          "headword_as_printed": "Patene",
+          "headword_normalised": "Patene",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Patine.",
+          "cross_references": [
+            "Patine"
+          ],
+          "y_span": [
+            808,
+            819
+          ]
+        },
+        {
+          "raw_entry": "Patenoſtrages: m. Beads.",
+          "headword_as_printed": "Patenoſtrages",
+          "headword_normalised": "Patenostrages",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beads.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            828
+          ]
+        },
+        {
+          "raw_entry": "Patenoſtre. la p. The Pater-noſter; the Lords Prayer.",
+          "headword_as_printed": "Patenoſtre",
+          "headword_normalised": "Patenostre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "la p.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Pater-noſter; the Lords Prayer.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            845
+          ]
+        },
+        {
+          "raw_entry": "Dire la patenoſtre à l'envers. To curſe.",
+          "headword_as_printed": "Dire la patenoſtre à l'envers",
+          "headword_normalised": "Dire la patenostre à l'envers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patenoſtre",
+          "target_gloss": "To curſe.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Dire la patenoſtre du ſinge. To didder or chatter with the teeth.",
+          "headword_as_printed": "Dire la patenoſtre du ſinge",
+          "headword_normalised": "Dire la patenostre du singe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patenoſtre",
+          "target_gloss": "To didder or chatter with the teeth.",
+          "cross_references": [],
+          "y_span": [
+            852,
+            871
+          ]
+        },
+        {
+          "raw_entry": "Patenoſtrier . m. A maker, or ſeller of",
+          "headword_as_printed": "Patenoſtrier",
+          "headword_normalised": "Patenostrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maker, or ſeller of",
+          "cross_references": [],
+          "y_span": [
+            870,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "PAT",
+      "printed_line_count": 86,
+      "leading_continuation_text": "beads; alſo, an hypocrite, &c. as Patino-ſtrier.",
+      "entries": [
+        {
+          "raw_entry": "Patent : m. ente : f. Patent, wide open, diſ-covered; manifeſt, evident, apparent.",
+          "headword_as_printed": "Patent",
+          "headword_normalised": "Patent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ente : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patent, wide open, diſ-covered; manifeſt, evident, apparent.",
+          "cross_references": [],
+          "y_span": [
+            127,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Patepeluë : com. Hairy-handed, rough-footed.",
+          "headword_as_printed": "Patepeluë",
+          "headword_normalised": "Patepeluë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hairy-handed, rough-footed.",
+          "cross_references": [],
+          "y_span": [
+            142,
+            163
+          ]
+        },
+        {
+          "raw_entry": "† Paterliquer. To play the father, to be fa-therly.",
+          "headword_as_printed": "Paterliquer",
+          "headword_normalised": "Paterliquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the father, to be fa-therly.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Paternel : m. elle : f. Paternal, fatherly, of a father, of the fathers ſide.",
+          "headword_as_printed": "Paternel",
+          "headword_normalised": "Paternel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. elle : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paternal, fatherly, of a father, of the fathers ſide.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            218
+          ]
+        },
+        {
+          "raw_entry": "Paternellement. Paternally, fatherly, fa-ther-like.",
+          "headword_as_printed": "Paternellement",
+          "headword_normalised": "Paternellement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paternally, fatherly, fa-ther-like.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Paternité f. Paternity, fatherhood; father-lineſs, fatherly goodneſs.",
+          "headword_as_printed": "Paternité",
+          "headword_normalised": "Paternité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paternity, fatherhood; father-lineſs, fatherly goodneſs.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Pater-noſter, as la Patenoſtre.",
+          "headword_as_printed": "Pater-noſter",
+          "headword_normalised": "Pater-noster",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as la Patenoſtre.",
+          "cross_references": [
+            "la Patenoſtre"
+          ],
+          "y_span": [
+            243,
+            255
+          ]
+        },
+        {
+          "raw_entry": "Pathetique : com. Pathetical, paſſionate; perſwaſive, affection-moving.",
+          "headword_as_printed": "Pathetique",
+          "headword_normalised": "Pathetique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pathetical, paſſionate; perſwaſive, affection-moving.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Pathetiquement. Pathetically, paſſionately.",
+          "headword_as_printed": "Pathetiquement",
+          "headword_normalised": "Pathetiquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pathetically, paſſionately.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Pathologie : f. That part of Phyſick which intreats of the cauſes, qualities, and differences of diſeaſes.",
+          "headword_as_printed": "Pathologie",
+          "headword_normalised": "Pathologie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "That part of Phyſick which intreats of the cauſes, qualities, and differences of diſeaſes.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Pathologique : com. Of, or belonging to, Pathology.",
+          "headword_as_printed": "Pathologique",
+          "headword_normalised": "Pathologique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to, Pathology.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Pathonomique : f. A neceſſary, and undou-bted ſign.",
+          "headword_as_printed": "Pathonomique",
+          "headword_normalised": "Pathonomique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A neceſſary, and undou-bted ſign.",
+          "cross_references": [],
+          "y_span": [
+            312,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Patible : com. Patible, paſſive, ſufferable.",
+          "headword_as_printed": "Patible",
+          "headword_normalised": "Patible",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patible, paſſive, ſufferable.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Patibulaire : com. Deſerving the gallows; of, or belonging to the gallows.",
+          "headword_as_printed": "Patibulaire",
+          "headword_normalised": "Patibulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſerving the gallows; of, or belonging to the gallows.",
+          "cross_references": [],
+          "y_span": [
+            341,
+            363
+          ]
+        },
+        {
+          "raw_entry": "Fourche patibulaire. A gibbet, or gallows. Look Fourche.",
+          "headword_as_printed": "Fourche patibulaire",
+          "headword_normalised": "Fourche patibulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patibulaire",
+          "target_gloss": "A gibbet, or gallows. Look Fourche.",
+          "cross_references": [
+            "Fourche"
+          ],
+          "y_span": [
+            358,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Juſtice patibulaire. High Juriſdiction; power to hang offenders. Look Pilier.",
+          "headword_as_printed": "Juſtice patibulaire",
+          "headword_normalised": "Justice patibulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patibulaire",
+          "target_gloss": "High Juriſdiction; power to hang offenders. Look Pilier.",
+          "cross_references": [
+            "Pilier"
+          ],
+          "y_span": [
+            378,
+            398
+          ]
+        },
+        {
+          "raw_entry": "Signe patibulaire. A gibbet, or gallows; a mark or ſign of high juriſdiction in the owner.",
+          "headword_as_printed": "Signe patibulaire",
+          "headword_normalised": "Signe patibulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patibulaire",
+          "target_gloss": "A gibbet, or gallows; a mark or ſign of high juriſdiction in the owner.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            415
+          ]
+        },
+        {
+          "raw_entry": "Paticier. Look Paſtiſſier.",
+          "headword_as_printed": "Paticier",
+          "headword_normalised": "Paticier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Paſtiſſier.",
+          "cross_references": [
+            "Paſtiſſier"
+          ],
+          "y_span": [
+            413,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Paticiere : f. A pye-maker's Wife; or a woman that makes pyes, or paſte-meats to ſell.",
+          "headword_as_printed": "Paticiere",
+          "headword_normalised": "Paticiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pye-maker's Wife; or a woman that makes pyes, or paſte-meats to ſell.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            442
+          ]
+        },
+        {
+          "raw_entry": "Patiemment. Patiently, mildly, quietly, meek-ly, obediently; alſo, reſolutely, or conſtantly.",
+          "headword_as_printed": "Patiemment",
+          "headword_normalised": "Patiemment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patiently, mildly, quietly, meek-ly, obediently; alſo, reſolutely, or conſtantly.",
+          "cross_references": [],
+          "y_span": [
+            440,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Patience : f. Patience, long-ſufferance; much abiding; a conſtancy in bearing, a courage in induring evil; alſo, meekneſs, mildneſs, qui-etneſs, obedience; alſo, as la Patiencie.",
+          "headword_as_printed": "Patience",
+          "headword_normalised": "Patience",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patience, long-ſufferance; much abiding; a conſtancy in bearing, a courage in induring evil; alſo, meekneſs, mildneſs, qui-etneſs, obedience; alſo, as la Patiencie.",
+          "cross_references": [
+            "la Patiencie"
+          ],
+          "y_span": [
+            457,
+            496
+          ]
+        },
+        {
+          "raw_entry": "Patience de Lombard; Prov. A forced pa-tience.",
+          "headword_as_printed": "Patience de Lombard",
+          "headword_normalised": "Patience de Lombard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patience",
+          "target_gloss": "A forced pa-tience.",
+          "cross_references": [],
+          "y_span": [
+            493,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Patience paſſe ſcience; Prov. Patience paſ-ſeth ſcience.",
+          "headword_as_printed": "Patience paſſe ſcience",
+          "headword_normalised": "Patience passe science",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patience",
+          "target_gloss": "Patience paſ-ſeth ſcience.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Qui n'a patience il n'a rien; Prov. He that hath no patience hath nothing.",
+          "headword_as_printed": "Qui n'a patience il n'a rien",
+          "headword_normalised": "Qui n'a patience il n'a rien",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patience",
+          "target_gloss": "He that hath no patience hath nothing.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Patient. Patient; ſuffering, induring, bear-ing, abiding, meek, mild, quiet; obedient; alſo, diſeaſed, hurt, affected, afflicted.",
+          "headword_as_printed": "Patient",
+          "headword_normalised": "Patient",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patient; ſuffering, induring, bear-ing, abiding, meek, mild, quiet; obedient; alſo, diſeaſed, hurt, affected, afflicted.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Au patient demeurent les terres; Prov. The juſt ſhall inherit the land (ſays the Pſal-miſt.)",
+          "headword_as_printed": "Au patient demeurent les terres",
+          "headword_normalised": "Au patient demeurent les terres",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patient",
+          "target_gloss": "The juſt ſhall inherit the land (ſays the Pſal-miſt.)",
+          "cross_references": [],
+          "y_span": [
+            574,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Patienter. To bear, indure, or attend with patience.",
+          "headword_as_printed": "Patienter",
+          "headword_normalised": "Patienter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bear, indure, or attend with patience.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Patientie : f. Herb patience, Monks Rhu-barb.",
+          "headword_as_printed": "Patientie",
+          "headword_normalised": "Patientie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herb patience, Monks Rhu-barb.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Patin : m. A pattin, or clog; alſo, the foot-ſtall of a piller.",
+          "headword_as_printed": "Patin",
+          "headword_normalised": "Patin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pattin, or clog; alſo, the foot-ſtall of a piller.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Patine : f. The patine, or cover of a Chalice.",
+          "headword_as_printed": "Patine",
+          "headword_normalised": "Patine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The patine, or cover of a Chalice.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Patiner. To handle rudely, or careleſly; or to toſs, and turn a (brittle) thing often between the fingers.",
+          "headword_as_printed": "Patiner",
+          "headword_normalised": "Patiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To handle rudely, or careleſly; or to toſs, and turn a (brittle) thing often between the fingers.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Patinoſtres : f. Beads.",
+          "headword_as_printed": "Patinoſtres",
+          "headword_normalised": "Patinostres",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beads.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            701
+          ]
+        },
+        {
+          "raw_entry": "Patinoſtrier : m. A Bead-maker, &c. as Patenoſtrier; alſo, Beads; or a ſtring, liſt, or ſet of Beads.",
+          "headword_as_printed": "Patinoſtrier",
+          "headword_normalised": "Patinostrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Bead-maker, &c. as Patenoſtrier; alſo, Beads; or a ſtring, liſt, or ſet of Beads.",
+          "cross_references": [
+            "Patenoſtrier"
+          ],
+          "y_span": [
+            698,
+            729
+          ]
+        },
+        {
+          "raw_entry": "ſe Pationner. Look ſe Paſſionner.",
+          "headword_as_printed": "ſe Pationner",
+          "headword_normalised": "se Pationner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look ſe Paſſionner.",
+          "cross_references": [
+            "ſe Paſſionner"
+          ],
+          "y_span": [
+            727,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Patir. To ſuffer, indure, bear, ſuſtain, abide.",
+          "headword_as_printed": "Patir",
+          "headword_normalised": "Patir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſuffer, indure, bear, ſuſtain, abide.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            748
+          ]
+        },
+        {
+          "raw_entry": "Tu en patiras. Thou wilt ſurely ſmart, or ſmoak for it.",
+          "headword_as_printed": "Tu en patiras",
+          "headword_normalised": "Tu en patiras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patir",
+          "target_gloss": "Thou wilt ſurely ſmart, or ſmoak for it.",
+          "cross_references": [],
+          "y_span": [
+            744,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Tel en patit qui n'en peut mais; Prov. Said of one that's puniſhed for another mans fault.",
+          "headword_as_printed": "Tel en patit qui n'en peut mais",
+          "headword_normalised": "Tel en patit qui n'en peut mais",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patir",
+          "target_gloss": "Said of one that's puniſhed for another mans fault.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            783
+          ]
+        },
+        {
+          "raw_entry": "Patois : m. Gibridge; clowniſh language, ruſtical ſpeech (or behaviour.)",
+          "headword_as_printed": "Patois",
+          "headword_normalised": "Patois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gibridge; clowniſh language, ruſtical ſpeech (or behaviour.)",
+          "cross_references": [],
+          "y_span": [
+            780,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Patoüil : m. A paddling, dabling, ſlabber-ing; a making foul by much ſtirring.",
+          "headword_as_printed": "Patoüil",
+          "headword_normalised": "Patoüil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A paddling, dabling, ſlabber-ing; a making foul by much ſtirring.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Patoüillard : m. A padler, dabler, ſlabbe-rer; one that tramples with his feet in plaſhes of dirty water.",
+          "headword_as_printed": "Patoüillard",
+          "headword_normalised": "Patoüillard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A padler, dabler, ſlabbe-rer; one that tramples with his feet in plaſhes of dirty water.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Patoüillas : m. A plaſh, or puddle.",
+          "headword_as_printed": "Patoüillas",
+          "headword_normalised": "Patoüillas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A plaſh, or puddle.",
+          "cross_references": [],
+          "y_span": [
+            869,
+            882
+          ]
+        },
+        {
+          "raw_entry": "Patoüille : f. as Patroüille (in the firſt ſence.)",
+          "headword_as_printed": "Patoüille",
+          "headword_normalised": "Patoüille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Patroüille (in the firſt ſence.)",
+          "cross_references": [
+            "Patroüille"
+          ],
+          "y_span": [
+            869,
+            882
+          ]
+        },
+        {
+          "raw_entry": "Patoüillé : m. ée : f. Slabbered; palled,",
+          "headword_as_printed": "Patoüillé",
+          "headword_normalised": "Patoüillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Slabbered; palled,",
+          "cross_references": [],
+          "y_span": [
+            869,
+            882
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "PAT",
+      "printed_line_count": 83,
+      "leading_continuation_text": "or dabled in with the feet; alſo, troubled, or fouled, as liquor by ſtirring, or by being ſtirred.",
+      "entries": [
+        {
+          "raw_entry": "Patoüiller. To ſlabber; to paddle, or dable in with the feet; to ſtir up and down, and trouble, or make foul, by ſtirring.",
+          "headword_as_printed": "Patoüiller",
+          "headword_normalised": "Patoüiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſlabber; to paddle, or dable in with the feet; to ſtir up and down, and trouble, or make foul, by ſtirring.",
+          "cross_references": [],
+          "y_span": [
+            126,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Patriarchat : m. A Patriarchy, or Patriarkſhip.",
+          "headword_as_printed": "Patriarchat",
+          "headword_normalised": "Patriarchat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Patriarchy, or Patriarkſhip.",
+          "cross_references": [],
+          "y_span": [
+            152,
+            173
+          ]
+        },
+        {
+          "raw_entry": "Patriarche : m. A Patriarch; a chief Father.",
+          "headword_as_printed": "Patriarche",
+          "headword_normalised": "Patriarche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Patriarch; a chief Father.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            190
+          ]
+        },
+        {
+          "raw_entry": "Patriarchie : f. as Patriarchat.",
+          "headword_as_printed": "Patriarchie",
+          "headword_normalised": "Patriarchie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Patriarchat.",
+          "cross_references": [
+            "Patriarchat"
+          ],
+          "y_span": [
+            189,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Patrice : m. A Senator of Rome; alſo, a great Prince; two whereof (ſays a French Author) a full, and abſolute King is to have under him; and they two four Dukes apiece under them.",
+          "headword_as_printed": "Patrice",
+          "headword_normalised": "Patrice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Senator of Rome; alſo, a great Prince; two whereof (ſays a French Author) a full, and abſolute King is to have under him; and they two four Dukes apiece under them.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            243
+          ]
+        },
+        {
+          "raw_entry": "Patricotage : m. Wrangling, brangling; idle, or unjuſt contention in words.",
+          "headword_as_printed": "Patricotage",
+          "headword_normalised": "Patricotage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wrangling, brangling; idle, or unjuſt contention in words.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            263
+          ]
+        },
+        {
+          "raw_entry": "Patrie : f. A mans Country, or native ſoil; the Region, or place wherein he was born.",
+          "headword_as_printed": "Patrie",
+          "headword_normalised": "Patrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mans Country, or native ſoil; the Region, or place wherein he was born.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            282
+          ]
+        },
+        {
+          "raw_entry": "Patrimoine : m. Patrimony, birth-right, inheritance, livelihood.",
+          "headword_as_printed": "Patrimoine",
+          "headword_normalised": "Patrimoine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patrimony, birth-right, inheritance, livelihood.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Patrimonial : m. ale : f. Patrimonial; of, or belonging to, the patrimony, or inheritance of.",
+          "headword_as_printed": "Patrimonial",
+          "headword_normalised": "Patrimonial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patrimonial; of, or belonging to, the patrimony, or inheritance of.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            324
+          ]
+        },
+        {
+          "raw_entry": "Deniers patrimoniaux. Look Denier.",
+          "headword_as_printed": "Deniers patrimoniaux",
+          "headword_normalised": "Deniers patrimoniaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patrimonial",
+          "target_gloss": "Look Denier.",
+          "cross_references": [
+            "Denier"
+          ],
+          "y_span": [
+            323,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Fief patrimonial. A patrimonial fief; viz. which deſcends, or came by deſcent.",
+          "headword_as_printed": "Fief patrimonial",
+          "headword_normalised": "Fief patrimonial",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patrimonial",
+          "target_gloss": "A patrimonial fief; viz. which deſcends, or came by deſcent.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            353
+          ]
+        },
+        {
+          "raw_entry": "Patriot : m. A Father, or protector of the Country, or Commonwealth; alſo, as Patriote.",
+          "headword_as_printed": "Patriot",
+          "headword_normalised": "Patriot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Father, or protector of the Country, or Commonwealth; alſo, as Patriote.",
+          "cross_references": [
+            "Patriote"
+          ],
+          "y_span": [
+            349,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Patriote : m. A Patriot, one's Country-man.",
+          "headword_as_printed": "Patriote",
+          "headword_normalised": "Patriote",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Patriot, one's Country-man.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Patrociner. To patrocinate, maintain, defend, protect, ſupport, uphold.",
+          "headword_as_printed": "Patrociner",
+          "headword_normalised": "Patrociner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To patrocinate, maintain, defend, protect, ſupport, uphold.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Patron : m. A Patron, Protector, maintainer, defender, ſupporter, upholder; alſo, the Maſter of a Ship; alſo, the Lord, owner, or maſter of a houſe; alſo, a pattern, ſample, example, precedent.",
+          "headword_as_printed": "Patron",
+          "headword_normalised": "Patron",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Patron, Protector, maintainer, defender, ſupporter, upholder; alſo, the Maſter of a Ship; alſo, the Lord, owner, or maſter of a houſe; alſo, a pattern, ſample, example, precedent.",
+          "cross_references": [],
+          "y_span": [
+            446,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Patronal : m. ale : f. Patronal; of, or belonging to a Patron, done in remembrance, or ſolemnized in honour of a Patron.",
+          "headword_as_printed": "Patronal",
+          "headword_normalised": "Patronal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patronal; of, or belonging to a Patron, done in remembrance, or ſolemnized in honour of a Patron.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            551
+          ]
+        },
+        {
+          "raw_entry": "Patronnage : m. Patronage; defence, protection; alſo, a patronſhip.",
+          "headword_as_printed": "Patronnage",
+          "headword_normalised": "Patronnage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Patronage; defence, protection; alſo, a patronſhip.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Droict de patronnage. An Advowſon; the right of Seigneury in, or of preſentation unto, a Benefice; reſerved by the Lord, or firſt giver of the glebe thereof. Look under Droict.",
+          "headword_as_printed": "Droict de patronnage",
+          "headword_normalised": "Droict de patronnage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patronnage",
+          "target_gloss": "An Advowſon; the right of Seigneury in, or of preſentation unto, a Benefice; reſerved by the Lord, or firſt giver of the glebe thereof. Look under Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            555,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Patronner. To make or frame by a pattern; to make the like of; to imitate, or take example by, or follow the precedent of; alſo, to patronize, take into protection, avow, or allow of.",
+          "headword_as_printed": "Patronner",
+          "headword_normalised": "Patronner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To make or frame by a pattern; to make the like of; to imitate, or take example by, or follow the precedent of; alſo, to patronize, take into protection, avow, or allow of.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            620
+          ]
+        },
+        {
+          "raw_entry": "† Patronymique : com. Derived of the Fathers, or Anceſters names.",
+          "headword_as_printed": "Patronymique",
+          "headword_normalised": "Patronymique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Derived of the Fathers, or Anceſters names.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Patrouille : f. A ſtill night-watch in War; alſo, a maulkin wherewith an oven is made clean.",
+          "headword_as_printed": "Patrouille",
+          "headword_normalised": "Patrouille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtill night-watch in War; alſo, a maulkin wherewith an oven is made clean.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Faire la patrouille. Look Faire.",
+          "headword_as_printed": "Faire la patrouille",
+          "headword_normalised": "Faire la patrouille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patrouille",
+          "target_gloss": "Look Faire.",
+          "cross_references": [
+            "Faire"
+          ],
+          "y_span": [
+            672,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Patrouillé : m. ée : f. Smeeched, beſmeared, begrimed; alſo, ſwept, or made clean with a maulkin.",
+          "headword_as_printed": "Patrouillé",
+          "headword_normalised": "Patrouillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smeeched, beſmeared, begrimed; alſo, ſwept, or made clean with a maulkin.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Patrouillement : m. A ſmeeching, begriming, beſmearing; alſo, a depraving; alſo, a ſweeping with a maulking; alſo, a padling, or puddering, as in the water.",
+          "headword_as_printed": "Patrouillement",
+          "headword_normalised": "Patrouillement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſmeeching, begriming, beſmearing; alſo, a depraving; alſo, a ſweeping with a maulking; alſo, a padling, or puddering, as in the water.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            738
+          ]
+        },
+        {
+          "raw_entry": "Patrouiller. To ſmeech, begrime, bleach, beſmear; alſo, maliciouſly to carp, taunt, or deprave; alſo, to ſweep, or make clean with a maulkin; alſo, to paddle or pudder in the water.",
+          "headword_as_printed": "Patrouiller",
+          "headword_normalised": "Patrouiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſmeech, begrime, bleach, beſmear; alſo, maliciouſly to carp, taunt, or deprave; alſo, to ſweep, or make clean with a maulkin; alſo, to paddle or pudder in the water.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Patrouilleur : m. A ſmeecher, begrimer, beſmearer; alſo, a malicious carper, or depraver.",
+          "headword_as_printed": "Patrouilleur",
+          "headword_normalised": "Patrouilleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſmeecher, begrimer, beſmearer; alſo, a malicious carper, or depraver.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Patte : f. The paw, or foot of a Beaſt; alſo, the foot-ſtal of a Piller.",
+          "headword_as_printed": "Patte",
+          "headword_normalised": "Patte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The paw, or foot of a Beaſt; alſo, the foot-ſtal of a Piller.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            772
+          ]
+        },
+        {
+          "raw_entry": "Patte de chat. Cats-foot, Alehoof, Tune-hoof, ground Ivy, Gill creep by the ground.",
+          "headword_as_printed": "Patte de chat",
+          "headword_normalised": "Patte de chat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patte",
+          "target_gloss": "Cats-foot, Alehoof, Tune-hoof, ground Ivy, Gill creep by the ground.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            790
+          ]
+        },
+        {
+          "raw_entry": "Patte de cheval. Horſe-foot, Colts-foot, Fole-foot, Hall-foot.",
+          "headword_as_printed": "Patte de cheval",
+          "headword_normalised": "Patte de cheval",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patte",
+          "target_gloss": "Horſe-foot, Colts-foot, Fole-foot, Hall-foot.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            809
+          ]
+        },
+        {
+          "raw_entry": "Patte de lion. Baſtard black Ellebore, Bears-foot, Setterwort, Settergraſs; alſo, as Pied de lion.",
+          "headword_as_printed": "Patte de lion",
+          "headword_normalised": "Patte de lion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patte",
+          "target_gloss": "Baſtard black Ellebore, Bears-foot, Setterwort, Settergraſs; alſo, as Pied de lion.",
+          "cross_references": [
+            "Pied de lion"
+          ],
+          "y_span": [
+            804,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Patte de loup. The Theſſalian, and love-provoking, Catanance; or, as,",
+          "headword_as_printed": "Patte de loup",
+          "headword_normalised": "Patte de loup",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patte",
+          "target_gloss": "The Theſſalian, and love-provoking, Catanance; or, as,",
+          "cross_references": [
+            "Patte louvine"
+          ],
+          "y_span": [
+            832,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Patte louvine. Yellow, or black Wolves-bane; moſt poiſonous herbs.",
+          "headword_as_printed": "Patte louvine",
+          "headword_normalised": "Patte louvine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patte",
+          "target_gloss": "Yellow, or black Wolves-bane; moſt poiſonous herbs.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Patte d'ours. Brankurſin, Bears-breech; cal-",
+          "headword_as_printed": "Patte d'ours",
+          "headword_normalised": "Patte d'ours",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Patte",
+          "target_gloss": "Brankurſin, Bears-breech; cal-",
+          "cross_references": [],
+          "y_span": [
+            868,
+            882
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Patenoſtrier",
+      "headword_normalised": "Patenostrier",
+      "merged_raw_entry": "Patenoſtrier . m. A maker, or ſeller of beads; alſo, an hypocrite, &c. as Patino-ſtrier.",
+      "merged_target_gloss": "A maker, or ſeller of beads; alſo, an hypocrite, &c. as Patino-ſtrier."
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Patoüillé",
+      "headword_normalised": "Patoüillé",
+      "merged_raw_entry": "Patoüillé : m. ée : f. Slabbered; palled, or dabled in with the feet; alſo, troubled, or fouled, as liquor by ſtirring, or by being ſtirred.",
+      "merged_target_gloss": "Slabbered; palled, or dabled in with the feet; alſo, troubled, or fouled, as liquor by ſtirring, or by being ſtirred."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n444/mode/1up",
+    "width": 6177,
+    "height": 10368,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 288,
+      "x_div1": 1960,
+      "x_div2": 3624,
+      "x_right": 5312,
+      "y_frame_top": 824,
+      "y_header_bot": 1088,
+      "y_frame_bot": 9212
+    },
+    "vision_col_lines": [
+      83,
+      86,
+      83
+    ]
+  }
+}

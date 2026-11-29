@@ -1,0 +1,3406 @@
+{
+  "leaf_num": 763,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "SEN",
+    "SER",
+    "SET"
+  ],
+  "signature": null,
+  "catchword": "A ſet-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "SEN",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A ſeeming. Semblance, ſemblant.",
+          "headword_as_printed": "ſeeming",
+          "headword_normalised": "seeming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Semblance, ſemblant.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            134
+          ]
+        },
+        {
+          "raw_entry": "Seeming. Mineux,",
+          "headword_as_printed": "Seeming",
+          "headword_normalised": "Seeming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mineux,",
+          "cross_references": [],
+          "y_span": [
+            130,
+            141
+          ]
+        },
+        {
+          "raw_entry": "Seen. Veu, regardé, Participe du verbe to See.",
+          "headword_as_printed": "Seen",
+          "headword_normalised": "Seen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veu, regardé, Participe du verbe to See.",
+          "cross_references": [
+            "to See"
+          ],
+          "y_span": [
+            139,
+            158
+          ]
+        },
+        {
+          "raw_entry": "To ſeeth. Cuire, bouillir.",
+          "headword_as_printed": "ſeeth",
+          "headword_normalised": "seeth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cuire, bouillir.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            168
+          ]
+        },
+        {
+          "raw_entry": "To ſeeth over. Bouillonner.",
+          "headword_as_printed": "ſeeth over",
+          "headword_normalised": "seeth over",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſeeth",
+          "target_gloss": "Bouillonner.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            193
+          ]
+        },
+        {
+          "raw_entry": "A ſeething. Bouillon, cuiſſon.",
+          "headword_as_printed": "ſeething",
+          "headword_normalised": "seething",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouillon, cuiſſon.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            203
+          ]
+        },
+        {
+          "raw_entry": "A ſeething over. Bouillonnement.",
+          "headword_as_printed": "ſeething over",
+          "headword_normalised": "seething over",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſeething",
+          "target_gloss": "Bouillonnement.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Seething. Bouillonneux.",
+          "headword_as_printed": "Seething",
+          "headword_normalised": "Seething",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouillonneux.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            213
+          ]
+        },
+        {
+          "raw_entry": "To ſegregate. Segreger.",
+          "headword_as_printed": "ſegregate",
+          "headword_normalised": "segregate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Segreger.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Segregated. Segregé.",
+          "headword_as_printed": "Segregated",
+          "headword_normalised": "Segregated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Segregé.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            229
+          ]
+        },
+        {
+          "raw_entry": "A ſegregation, or ſegregating. Segregation.",
+          "headword_as_printed": "ſegregation, or ſegregating",
+          "headword_normalised": "segregation, or segregating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Segregation.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            237
+          ]
+        },
+        {
+          "raw_entry": "Seigniory. Seigneurie, ſeigneuriage. Voyez Lordſhip, Dominion.",
+          "headword_as_printed": "Seigniory",
+          "headword_normalised": "Seigniory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seigneurie, ſeigneuriage. Voyez Lordſhip, Dominion.",
+          "cross_references": [
+            "Lordſhip",
+            "Dominion"
+          ],
+          "y_span": [
+            236,
+            247
+          ]
+        },
+        {
+          "raw_entry": "To Seigniorize. Seigneurier.",
+          "headword_as_printed": "Seigniorize",
+          "headword_normalised": "Seigniorize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seigneurier.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            265
+          ]
+        },
+        {
+          "raw_entry": "To ſeiſe, or ſeize on. Saiſir, gripper, grippeminer, perprendre, gruper, herper, mettre la main ſur le collet de, occuper.",
+          "headword_as_printed": "ſeiſe, or ſeize on",
+          "headword_normalised": "seise, or seize on",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saiſir, gripper, grippeminer, perprendre, gruper, herper, mettre la main ſur le collet de, occuper.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Seiſed on. Saiſi, grippé, grupé, herpé, occupé.",
+          "headword_as_printed": "Seiſed on",
+          "headword_normalised": "Seised on",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saiſi, grippé, grupé, herpé, occupé.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Seiſin. Saiſine.",
+          "headword_as_printed": "Seiſin",
+          "headword_normalised": "Seisin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saiſine.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Livery, and ſeiſin. Livrément de fuſt & terre.",
+          "headword_as_printed": "Livery, and ſeiſin",
+          "headword_normalised": "Livery, and seisin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Seiſin",
+          "target_gloss": "Livrément de fuſt & terre.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            319
+          ]
+        },
+        {
+          "raw_entry": "A ſeiſing on. Saiſiſſement, grippement, harpade; perpriſon, perprinſe, repreſaille.",
+          "headword_as_printed": "ſeiſing on",
+          "headword_normalised": "seising on",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saiſiſſement, grippement, harpade; perpriſon, perprinſe, repreſaille.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            343
+          ]
+        },
+        {
+          "raw_entry": "A ſeiſure. Saiſie, gruppade, gruppement, main miſe; occupation.",
+          "headword_as_printed": "ſeiſure",
+          "headword_normalised": "seisure",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saiſie, gruppade, gruppement, main miſe; occupation.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Seld, or ſeild. Rare, cler ſemé, eſchars.",
+          "headword_as_printed": "Seld, or ſeild",
+          "headword_normalised": "Seld, or seild",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rare, cler ſemé, eſchars.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            372
+          ]
+        },
+        {
+          "raw_entry": "Seldom. Peu ſouvent, guere ſouvent, rarement.",
+          "headword_as_printed": "Seldom",
+          "headword_normalised": "Seldom",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peu ſouvent, guere ſouvent, rarement.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            388
+          ]
+        },
+        {
+          "raw_entry": "Seldomneſs. Rareté.",
+          "headword_as_printed": "Seldomneſs",
+          "headword_normalised": "Seldomness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rareté.",
+          "cross_references": [],
+          "y_span": [
+            386,
+            397
+          ]
+        },
+        {
+          "raw_entry": "To ſelect. Eſlire, eſplucher, ſegreger.",
+          "headword_as_printed": "ſelect",
+          "headword_normalised": "select",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſlire, eſplucher, ſegreger.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            442
+          ]
+        },
+        {
+          "raw_entry": "Self. Meſme. Comme",
+          "headword_as_printed": "Self",
+          "headword_normalised": "Self",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſme. Comme",
+          "cross_references": [],
+          "y_span": [
+            459,
+            468
+          ]
+        },
+        {
+          "raw_entry": "My ſelf. Moy-meſme.",
+          "headword_as_printed": "My ſelf",
+          "headword_normalised": "My self",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Self",
+          "target_gloss": "Moy-meſme.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Your ſelf. Vous-meſme.",
+          "headword_as_printed": "Your ſelf",
+          "headword_normalised": "Your self",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Self",
+          "target_gloss": "Vous-meſme.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Him-ſelf. Luy-meſme.",
+          "headword_as_printed": "Him-ſelf",
+          "headword_normalised": "Him-self",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Self",
+          "target_gloss": "Luy-meſme.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Them-ſelves. Eux meſmes.",
+          "headword_as_printed": "Them-ſelves",
+          "headword_normalised": "Them-selves",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Self",
+          "target_gloss": "Eux meſmes.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Self-conceit. Oultrecuidance.",
+          "headword_as_printed": "Self-conceit",
+          "headword_normalised": "Self-conceit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oultrecuidance.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Self-conceited. Oultrecuidé.",
+          "headword_as_printed": "Self-conceited",
+          "headword_normalised": "Self-conceited",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oultrecuidé.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Self-heal. Oingtereule, ſanicle.",
+          "headword_as_printed": "Self-heal",
+          "headword_normalised": "Self-heal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oingtereule, ſanicle.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Self-love. Philautie.",
+          "headword_as_printed": "Self-love",
+          "headword_normalised": "Self-love",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Philautie.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Selfneſs. Meſmeté.",
+          "headword_as_printed": "Selfneſs",
+          "headword_normalised": "Selfness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meſmeté.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Self-will. Obſtination.",
+          "headword_as_printed": "Self-will",
+          "headword_normalised": "Self-will",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Obſtination.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Self-wilde. Obſtiné, opiniaſtré, teſtard.",
+          "headword_as_printed": "Self-wilde",
+          "headword_normalised": "Self-wilde",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Obſtiné, opiniaſtré, teſtard.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            549
+          ]
+        },
+        {
+          "raw_entry": "Self-willineſs. Teſtarderie.",
+          "headword_as_printed": "Self-willineſs",
+          "headword_normalised": "Self-williness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Teſtarderie.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            558
+          ]
+        },
+        {
+          "raw_entry": "To ſell. Vendre.",
+          "headword_as_printed": "ſell",
+          "headword_normalised": "sell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendre.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Sellable. Vendible, vendable, venal.",
+          "headword_as_printed": "Sellable",
+          "headword_normalised": "Sellable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendible, vendable, venal.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            585
+          ]
+        },
+        {
+          "raw_entry": "A ſeller. Vendeur.",
+          "headword_as_printed": "ſeller",
+          "headword_normalised": "seller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendeur.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            585
+          ]
+        },
+        {
+          "raw_entry": "A woman ſeller. Vendereſſe, vendeuſe.",
+          "headword_as_printed": "woman ſeller",
+          "headword_normalised": "woman seller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſeller",
+          "target_gloss": "Vendereſſe, vendeuſe.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            585
+          ]
+        },
+        {
+          "raw_entry": "A ſelling. Vendition, vente, venduë.",
+          "headword_as_printed": "ſelling",
+          "headword_normalised": "selling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendition, vente, venduë.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Sellably. Venalement.",
+          "headword_as_printed": "Sellably",
+          "headword_normalised": "Sellably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Venalement.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            585
+          ]
+        },
+        {
+          "raw_entry": "A ſeller. Solier. Voyez a Celler.",
+          "headword_as_printed": "ſeller",
+          "headword_normalised": "seller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solier. Voyez a Celler.",
+          "cross_references": [
+            "a Celler"
+          ],
+          "y_span": [
+            573,
+            585
+          ]
+        },
+        {
+          "raw_entry": "A Selvidge. Orle, orlure, liſte.",
+          "headword_as_printed": "Selvidge",
+          "headword_normalised": "Selvidge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orle, orlure, liſte.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            594
+          ]
+        },
+        {
+          "raw_entry": "To ſelvidge. Orler.",
+          "headword_as_printed": "ſelvidge",
+          "headword_normalised": "selvidge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orler.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            602
+          ]
+        },
+        {
+          "raw_entry": "A little ſelvidge. Orlet, liſteau, lyſteau.",
+          "headword_as_printed": "little ſelvidge",
+          "headword_normalised": "little selvidge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Selvidge",
+          "target_gloss": "Orlet, liſteau, lyſteau.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Selvidged. Orlé.",
+          "headword_as_printed": "Selvidged",
+          "headword_normalised": "Selvidged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orlé.",
+          "cross_references": [],
+          "y_span": [
+            609,
+            620
+          ]
+        },
+        {
+          "raw_entry": "A ſelvidging. Orlure, orlement.",
+          "headword_as_printed": "ſelvidging",
+          "headword_normalised": "selvidging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orlure, orlement.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Semblable. Semblable, pareil.",
+          "headword_as_printed": "Semblable",
+          "headword_normalised": "Semblable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Semblable, pareil.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Semblably. Semblablement, pareillement.",
+          "headword_as_printed": "Semblably",
+          "headword_normalised": "Semblably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Semblablement, pareillement.",
+          "cross_references": [],
+          "y_span": [
+            644,
+            656
+          ]
+        },
+        {
+          "raw_entry": "A Semblance. Semblance, ſemblant.",
+          "headword_as_printed": "Semblance",
+          "headword_normalised": "Semblance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Semblance, ſemblant.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            663
+          ]
+        },
+        {
+          "raw_entry": "Semicircular. Mirond.",
+          "headword_as_printed": "Semicircular",
+          "headword_normalised": "Semicircular",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mirond.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            663
+          ]
+        },
+        {
+          "raw_entry": "A Semibreefe in Muſick. Repoſe.",
+          "headword_as_printed": "Semibreefe in Muſick",
+          "headword_normalised": "Semibreefe in Musick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Repoſe.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            672
+          ]
+        },
+        {
+          "raw_entry": "A Seminarie. Pepiniere, pepinerie, Noïalliere, ſource.",
+          "headword_as_printed": "Seminarie",
+          "headword_normalised": "Seminarie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pepiniere, pepinerie, Noïalliere, ſource.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            691
+          ]
+        },
+        {
+          "raw_entry": "A ſemiquaver. Fredon.",
+          "headword_as_printed": "ſemiquaver",
+          "headword_normalised": "semiquaver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fredon.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Full of ſemiquavers. Frendonneux.",
+          "headword_as_printed": "Full of ſemiquavers",
+          "headword_normalised": "Full of semiquavers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſemiquaver",
+          "target_gloss": "Frendonneux.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            707
+          ]
+        },
+        {
+          "raw_entry": "A ſemiter. Cimeterre.",
+          "headword_as_printed": "ſemiter",
+          "headword_normalised": "semiter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cimeterre.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            716
+          ]
+        },
+        {
+          "raw_entry": "Sempiternall. Sempiternel, ſempiterneux",
+          "headword_as_printed": "Sempiternall",
+          "headword_normalised": "Sempiternall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sempiternel, ſempiterneux",
+          "cross_references": [],
+          "y_span": [
+            714,
+            734
+          ]
+        },
+        {
+          "raw_entry": "A Senate. Senat.",
+          "headword_as_printed": "Senate",
+          "headword_normalised": "Senate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senat.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            742
+          ]
+        },
+        {
+          "raw_entry": "A Senator. Senateur.",
+          "headword_as_printed": "Senator",
+          "headword_normalised": "Senator",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senateur.",
+          "cross_references": [],
+          "y_span": [
+            742,
+            751
+          ]
+        },
+        {
+          "raw_entry": "Sence. Sens, nez, ſignification.",
+          "headword_as_printed": "Sence",
+          "headword_normalised": "Sence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sens, nez, ſignification.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            760
+          ]
+        },
+        {
+          "raw_entry": "Senceleſs with cold. Gourd.",
+          "headword_as_printed": "Senceleſs with cold",
+          "headword_normalised": "Senceless with cold",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gourd.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            769
+          ]
+        },
+        {
+          "raw_entry": "To be ſenceleſs with cold. Se gourdir.",
+          "headword_as_printed": "be ſenceleſs with cold",
+          "headword_normalised": "be senceless with cold",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Senceleſs with cold",
+          "target_gloss": "Se gourdir.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Senſible. Senſible, ſenſitif.",
+          "headword_as_printed": "Senſible",
+          "headword_normalised": "Sensible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senſible, ſenſitif.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            789
+          ]
+        },
+        {
+          "raw_entry": "Senſibly. Senſiblement.",
+          "headword_as_printed": "Senſibly",
+          "headword_normalised": "Sensibly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senſiblement.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            796
+          ]
+        },
+        {
+          "raw_entry": "To ſend. Envoyer, mander.",
+          "headword_as_printed": "ſend",
+          "headword_normalised": "send",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Envoyer, mander.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            806
+          ]
+        },
+        {
+          "raw_entry": "To ſend for. Mander, remander.",
+          "headword_as_printed": "ſend for",
+          "headword_normalised": "send for",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſend",
+          "target_gloss": "Mander, remander.",
+          "cross_references": [],
+          "y_span": [
+            804,
+            814
+          ]
+        },
+        {
+          "raw_entry": "To ſend back. Renvoyer.",
+          "headword_as_printed": "ſend back",
+          "headword_normalised": "send back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſend",
+          "target_gloss": "Renvoyer.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "A ſending for. Mandement.",
+          "headword_as_printed": "ſending for",
+          "headword_normalised": "sending for",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mandement.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            833
+          ]
+        },
+        {
+          "raw_entry": "A ſending back. Renvoy.",
+          "headword_as_printed": "ſending back",
+          "headword_normalised": "sending back",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Renvoy.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Sene. Sené, ſenné.",
+          "headword_as_printed": "Sene",
+          "headword_normalised": "Sene",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sené, ſenné.",
+          "cross_references": [],
+          "y_span": [
+            839,
+            850
+          ]
+        },
+        {
+          "raw_entry": "The ſene tree, or baſtard ſene. Baguenaudier.",
+          "headword_as_printed": "ſene tree, or baſtard ſene",
+          "headword_normalised": "sene tree, or bastard sene",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sene",
+          "target_gloss": "Baguenaudier.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            860
+          ]
+        },
+        {
+          "raw_entry": "A Seneſchal. Seneſchal.",
+          "headword_as_printed": "Seneſchal",
+          "headword_normalised": "Seneschal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seneſchal.",
+          "cross_references": [],
+          "y_span": [
+            858,
+            869
+          ]
+        },
+        {
+          "raw_entry": "A ſeneſchalſhyp. Seneſchauſſée.",
+          "headword_as_printed": "ſeneſchalſhyp",
+          "headword_normalised": "seneschalshyp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seneſchauſſée.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "SER",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Sengreen Sempervive ouye.",
+          "headword_as_printed": "Sengreen",
+          "headword_normalised": "Sengreen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sempervive ouye.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            131
+          ]
+        },
+        {
+          "raw_entry": "A Senior. Superieur.",
+          "headword_as_printed": "Senior",
+          "headword_normalised": "Senior",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Superieur.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            141
+          ]
+        },
+        {
+          "raw_entry": "Seniority. Superiorité.",
+          "headword_as_printed": "Seniority",
+          "headword_normalised": "Seniority",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Superiorité.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            149
+          ]
+        },
+        {
+          "raw_entry": "A ſenſe. Sens.",
+          "headword_as_printed": "ſenſe",
+          "headword_normalised": "sense",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sens.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            157
+          ]
+        },
+        {
+          "raw_entry": "Senſeleſs. Stupide, morne.",
+          "headword_as_printed": "Senſeleſs",
+          "headword_normalised": "Senseless",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Stupide, morne.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            167
+          ]
+        },
+        {
+          "raw_entry": "To make ſenſeleſs. Aſſopir.",
+          "headword_as_printed": "ſenſeleſs",
+          "headword_normalised": "senseless",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Senſeleſs",
+          "target_gloss": "Aſſopir.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            184
+          ]
+        },
+        {
+          "raw_entry": "Senſeleſly. Stupidement.",
+          "headword_as_printed": "Senſeleſly",
+          "headword_normalised": "Senselesly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Stupidement.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Senſeleſneſs. Stupidité.",
+          "headword_as_printed": "Senſeleſneſs",
+          "headword_normalised": "Senselesness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Stupidité.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            201
+          ]
+        },
+        {
+          "raw_entry": "Senſible. Senſible.",
+          "headword_as_printed": "Senſible",
+          "headword_normalised": "Sensible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senſible.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            211
+          ]
+        },
+        {
+          "raw_entry": "To be ſenſible of. Se reſentir, ſe reſſentir de.",
+          "headword_as_printed": "ſenſible",
+          "headword_normalised": "sensible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Senſible",
+          "target_gloss": "Se reſentir, ſe reſſentir de.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            227
+          ]
+        },
+        {
+          "raw_entry": "Senſibility of. Reſſentiment.",
+          "headword_as_printed": "Senſibility",
+          "headword_normalised": "Sensibility",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſſentiment.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Senſitive. Senſitif.",
+          "headword_as_printed": "Senſitive",
+          "headword_normalised": "Sensitive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senſitif.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Senſuall. Senſuel, mondain.",
+          "headword_as_printed": "Senſuall",
+          "headword_normalised": "Sensuall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senſuel, mondain.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            257
+          ]
+        },
+        {
+          "raw_entry": "To be ſenſuall. Aiſer.",
+          "headword_as_printed": "ſenſuall",
+          "headword_normalised": "sensuall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Senſuall",
+          "target_gloss": "Aiſer.",
+          "cross_references": [],
+          "y_span": [
+            253,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Senſuality. Senſualité, mondaineté, libertinage.",
+          "headword_as_printed": "Senſuality",
+          "headword_normalised": "Sensuality",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senſualité, mondaineté, libertinage.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            282
+          ]
+        },
+        {
+          "raw_entry": "Sent. Envoyé.",
+          "headword_as_printed": "Sent",
+          "headword_normalised": "Sent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Envoyé.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Sent for. Mandé, remandé.",
+          "headword_as_printed": "Sent",
+          "headword_normalised": "Sent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sent",
+          "target_gloss": "Mandé, remandé.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            331
+          ]
+        },
+        {
+          "raw_entry": "Sent back. Renvoyé.",
+          "headword_as_printed": "Sent",
+          "headword_normalised": "Sent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sent",
+          "target_gloss": "Renvoyé.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            389
+          ]
+        },
+        {
+          "raw_entry": "To ſent. Odorer, flairer, ſentir.",
+          "headword_as_printed": "ſent",
+          "headword_normalised": "sent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odorer, flairer, ſentir.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            399
+          ]
+        },
+        {
+          "raw_entry": "A ſent. Odeur, ſenteur.",
+          "headword_as_printed": "ſent",
+          "headword_normalised": "sent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odeur, ſenteur.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            399
+          ]
+        },
+        {
+          "raw_entry": "Sented. Odoré, flairé, ſenti.",
+          "headword_as_printed": "Sented",
+          "headword_normalised": "Sented",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odoré, flairé, ſenti.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            399
+          ]
+        },
+        {
+          "raw_entry": "A Sentence. Sentence, arreſt, reſolution, opinion.",
+          "headword_as_printed": "Sentence",
+          "headword_normalised": "Sentence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sentence, arreſt, reſolution, opinion.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            399
+          ]
+        },
+        {
+          "raw_entry": "The ſentence of a Biſhop in Eccleſiaſtical Courts. Monitoire, ou ſentence d'un eveſque en la cour Eccleſiaſtique.",
+          "headword_as_printed": "ſentence",
+          "headword_normalised": "sentence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sentence",
+          "target_gloss": "Monitoire, ou ſentence d'un eveſque en la cour Eccleſiaſtique.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            399
+          ]
+        },
+        {
+          "raw_entry": "To ſentence. Sententier, donner arreſt.",
+          "headword_as_printed": "ſentence",
+          "headword_normalised": "sentence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sententier, donner arreſt.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Sententious. Sententieux.",
+          "headword_as_printed": "Sententious",
+          "headword_normalised": "Sententious",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sententieux.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Sententiouſly. Sententieuſement.",
+          "headword_as_printed": "Sententiouſly",
+          "headword_normalised": "Sententiously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sententieuſement.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            405
+          ]
+        },
+        {
+          "raw_entry": "A ſenting. Odorement, odoration, ſentement, ſentiment.",
+          "headword_as_printed": "ſenting",
+          "headword_normalised": "senting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odorement, odoration, ſentement, ſentiment.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            415
+          ]
+        },
+        {
+          "raw_entry": "Senting. Odorant, ſentant.",
+          "headword_as_printed": "Senting",
+          "headword_normalised": "Senting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odorant, ſentant.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            425
+          ]
+        },
+        {
+          "raw_entry": "A Sentinell, or ſentry. Sentinelle.",
+          "headword_as_printed": "Sentinell",
+          "headword_normalised": "Sentinell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sentinelle.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            425
+          ]
+        },
+        {
+          "raw_entry": "To relieve, or diſlodge a ſentinel. Lever de ſentinelle.",
+          "headword_as_printed": "ſentinel",
+          "headword_normalised": "sentinel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sentinell",
+          "target_gloss": "Lever de ſentinelle.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            440
+          ]
+        },
+        {
+          "raw_entry": "A Sentry (or watch tower.) Guerité.",
+          "headword_as_printed": "Sentry",
+          "headword_normalised": "Sentry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Guerité.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            452
+          ]
+        },
+        {
+          "raw_entry": "Senvie (or muſtard ſeed.) Senevé.",
+          "headword_as_printed": "Senvie",
+          "headword_normalised": "Senvie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senevé.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            461
+          ]
+        },
+        {
+          "raw_entry": "To Separate. Separer, ſegreger.",
+          "headword_as_printed": "Separate",
+          "headword_normalised": "Separate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Separer, ſegreger.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Separately. Separément.",
+          "headword_as_printed": "Separately",
+          "headword_normalised": "Separately",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Separément.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Separated. Separé, ſegregé.",
+          "headword_as_printed": "Separated",
+          "headword_normalised": "Separated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Separé, ſegregé.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Separated from. Abſcis.",
+          "headword_as_printed": "Separated",
+          "headword_normalised": "Separated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Separated",
+          "target_gloss": "Abſcis.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            532
+          ]
+        },
+        {
+          "raw_entry": "A Separation. Separation, ſegregation, ſecretion, abſtraict, aſtraict, ſeparaiſon.",
+          "headword_as_printed": "Separation",
+          "headword_normalised": "Separation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Separation, ſegregation, ſecretion, abſtraict, aſtraict, ſeparaiſon.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Separatory. Separatoire.",
+          "headword_as_printed": "Separatory",
+          "headword_normalised": "Separatory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Separatoire.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            549
+          ]
+        },
+        {
+          "raw_entry": "The Seps (the rotting ſerpent.) Sepe, ſepedon, pourriſſeur.",
+          "headword_as_printed": "Seps",
+          "headword_normalised": "Seps",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sepe, ſepedon, pourriſſeur.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            557
+          ]
+        },
+        {
+          "raw_entry": "September. Septembre.",
+          "headword_as_printed": "September",
+          "headword_normalised": "September",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Septembre.",
+          "cross_references": [],
+          "y_span": [
+            554,
+            568
+          ]
+        },
+        {
+          "raw_entry": "Of, or in September. Septembrin.",
+          "headword_as_printed": "September",
+          "headword_normalised": "September",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "September",
+          "target_gloss": "Septembrin.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Septenary. Septenaire.",
+          "headword_as_printed": "Septenary",
+          "headword_normalised": "Septenary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Septenaire.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            577
+          ]
+        },
+        {
+          "raw_entry": "A Sepulcher. Sepulchre, monument.",
+          "headword_as_printed": "Sepulcher",
+          "headword_normalised": "Sepulcher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sepulchre, monument.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            577
+          ]
+        },
+        {
+          "raw_entry": "A maker of Sepulchers. Sepulchralier.",
+          "headword_as_printed": "Sepulchers",
+          "headword_normalised": "Sepulchers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sepulcher",
+          "target_gloss": "Sepulchralier.",
+          "cross_references": [],
+          "y_span": [
+            571,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Sepulchral, of, or in a ſepulcher. Sepulchral.",
+          "headword_as_printed": "Sepulchral",
+          "headword_normalised": "Sepulchral",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sepulchral.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Sepulture (burying, or intombing.) Sepulture.",
+          "headword_as_printed": "Sepulture",
+          "headword_normalised": "Sepulture",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sepulture.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            639
+          ]
+        },
+        {
+          "raw_entry": "A Sequele. Sequele, ſuitte.",
+          "headword_as_printed": "Sequele",
+          "headword_normalised": "Sequele",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sequele, ſuitte.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Sequence. Sequence.",
+          "headword_as_printed": "Sequence",
+          "headword_normalised": "Sequence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sequence.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            664
+          ]
+        },
+        {
+          "raw_entry": "Sequent. Sequent.",
+          "headword_as_printed": "Sequent",
+          "headword_normalised": "Sequent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sequent.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            681
+          ]
+        },
+        {
+          "raw_entry": "To Sequeſter. Sequeſtrer, entiercer.",
+          "headword_as_printed": "Sequeſter",
+          "headword_normalised": "Sequester",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sequeſtrer, entiercer.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Sequeſtred. Sequeſtré, entiercé.",
+          "headword_as_printed": "Sequeſtred",
+          "headword_normalised": "Sequestred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sequeſtré, entiercé.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            697
+          ]
+        },
+        {
+          "raw_entry": "He into whoſe hands a thing is ſequeſtred. Sequeſtre.",
+          "headword_as_printed": "ſequeſtred",
+          "headword_normalised": "sequestred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sequeſtred",
+          "target_gloss": "Sequeſtre.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            697
+          ]
+        },
+        {
+          "raw_entry": "A Sequeſtration. Sequeſtration, entiercement.",
+          "headword_as_printed": "Sequeſtration",
+          "headword_normalised": "Sequestration",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sequeſtration, entiercement.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            697
+          ]
+        },
+        {
+          "raw_entry": "A Seraphin. Seraphin.",
+          "headword_as_printed": "Seraphin",
+          "headword_normalised": "Seraphin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seraphin.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Seraphical, or Seraphin like. Seraphique.",
+          "headword_as_printed": "Seraphical",
+          "headword_normalised": "Seraphical",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seraphique.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Serenity. Serenité. Voyez Cleerneſs, brightneſs.",
+          "headword_as_printed": "Serenity",
+          "headword_normalised": "Serenity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serenité. Voyez Cleerneſs, brightneſs.",
+          "cross_references": [
+            "Cleerneſs",
+            "brightneſs"
+          ],
+          "y_span": [
+            724,
+            742
+          ]
+        },
+        {
+          "raw_entry": "A Sergeant, or ſerjant. Sergent, ſergeant, officier, sbirre, cranequinier.",
+          "headword_as_printed": "Sergeant",
+          "headword_normalised": "Sergeant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sergent, ſergeant, officier, sbirre, cranequinier.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Sergeants. Sergentaillerie.",
+          "headword_as_printed": "Sergeants",
+          "headword_normalised": "Sergeants",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sergentaillerie.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            798
+          ]
+        },
+        {
+          "raw_entry": "To play the ſergeant. Sergenter, ſergeanter.",
+          "headword_as_printed": "ſergeant",
+          "headword_normalised": "sergeant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sergeant",
+          "target_gloss": "Sergenter, ſergeanter.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            816
+          ]
+        },
+        {
+          "raw_entry": "A Sergeantſhip. Sergenterie, ſergentie, ſergentiſe.",
+          "headword_as_printed": "Sergeantſhip",
+          "headword_normalised": "Sergeantship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sergenterie, ſergentie, ſergentiſe.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            825
+          ]
+        },
+        {
+          "raw_entry": "Sergeant-like. Sergenteux.",
+          "headword_as_printed": "Sergeant-like",
+          "headword_normalised": "Sergeant-like",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sergenteux.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            825
+          ]
+        },
+        {
+          "raw_entry": "(The ſtuff) Serge. Seyette, ſarge.",
+          "headword_as_printed": "Serge",
+          "headword_normalised": "Serge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seyette, ſarge.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            825
+          ]
+        },
+        {
+          "raw_entry": "Fine thin ſerge. Sargette.",
+          "headword_as_printed": "ſerge",
+          "headword_normalised": "serge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Serge",
+          "target_gloss": "Sargette.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Serious. Serieux, ſoigneux.",
+          "headword_as_printed": "Serious",
+          "headword_normalised": "Serious",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serieux, ſoigneux.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            842
+          ]
+        },
+        {
+          "raw_entry": "Seriouſly. Serieuſement, ſoigneuſement.",
+          "headword_as_printed": "Seriouſly",
+          "headword_normalised": "Seriously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serieuſement, ſoigneuſement.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            851
+          ]
+        },
+        {
+          "raw_entry": "A Sermon. Sermon, Predication.",
+          "headword_as_printed": "Sermon",
+          "headword_normalised": "Sermon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sermon, Predication.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            860
+          ]
+        },
+        {
+          "raw_entry": "To make a Sermon. Sermonner.",
+          "headword_as_printed": "Sermon",
+          "headword_normalised": "Sermon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sermon",
+          "target_gloss": "Sermonner.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            869
+          ]
+        },
+        {
+          "raw_entry": "A Sermon-maker. Sermonneur, predicateur.",
+          "headword_as_printed": "Sermon-maker",
+          "headword_normalised": "Sermon-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sermonneur, predicateur.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "SET",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Seroſity (or wateriſhneſs of bloud.) Seroſité.",
+          "headword_as_printed": "Seroſity",
+          "headword_normalised": "Serosity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seroſité.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Serous. Sereux.",
+          "headword_as_printed": "Serous",
+          "headword_normalised": "Serous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sereux.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            148
+          ]
+        },
+        {
+          "raw_entry": "A Serpent. Serpent, ſerpente.",
+          "headword_as_printed": "Serpent",
+          "headword_normalised": "Serpent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serpent, ſerpente.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            158
+          ]
+        },
+        {
+          "raw_entry": "The ſea ſerpent. Serpent marin.",
+          "headword_as_printed": "ſerpent",
+          "headword_normalised": "serpent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Serpent",
+          "target_gloss": "Serpent marin.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            166
+          ]
+        },
+        {
+          "raw_entry": "A little ſerpent. Serpenteau.",
+          "headword_as_printed": "ſerpent",
+          "headword_normalised": "serpent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Serpent",
+          "target_gloss": "Serpenteau.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Of, or like a ſerpent. Serpentin.",
+          "headword_as_printed": "ſerpent",
+          "headword_normalised": "serpent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Serpent",
+          "target_gloss": "Serpentin.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            184
+          ]
+        },
+        {
+          "raw_entry": "Serpents-tongue (herb.) Langue de ſerpent.",
+          "headword_as_printed": "Serpents-tongue",
+          "headword_normalised": "Serpents-tongue",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Langue de ſerpent.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            195
+          ]
+        },
+        {
+          "raw_entry": "A Servant. Servant, ſerviteur, valet, miniſtre, ſerf.",
+          "headword_as_printed": "Servant",
+          "headword_normalised": "Servant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Servant, ſerviteur, valet, miniſtre, ſerf.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            219
+          ]
+        },
+        {
+          "raw_entry": "A maid, or woman ſervant. Servante, chambriere.",
+          "headword_as_printed": "ſervant",
+          "headword_normalised": "servant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Servant",
+          "target_gloss": "Servante, chambriere.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            234
+          ]
+        },
+        {
+          "raw_entry": "A houſhold ſervent. Domeſtic, habitué.",
+          "headword_as_printed": "ſervent",
+          "headword_normalised": "servent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Servant",
+          "target_gloss": "Domeſtic, habitué.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            249
+          ]
+        },
+        {
+          "raw_entry": "A little ſervant. Miniſtreau.",
+          "headword_as_printed": "ſervant",
+          "headword_normalised": "servant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Servant",
+          "target_gloss": "Miniſtreau.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            255
+          ]
+        },
+        {
+          "raw_entry": "To ſerve. Servir, miniſtrer.",
+          "headword_as_printed": "ſerve",
+          "headword_normalised": "serve",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Servir, miniſtrer.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            266
+          ]
+        },
+        {
+          "raw_entry": "To ſerve the time. S'accommoder au temps.",
+          "headword_as_printed": "ſerve",
+          "headword_normalised": "serve",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſerve",
+          "target_gloss": "S'accommoder au temps.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            275
+          ]
+        },
+        {
+          "raw_entry": "Served. Servi, miniſtré.",
+          "headword_as_printed": "Served",
+          "headword_normalised": "Served",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Servi, miniſtré.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Service. Service, miniſtre.",
+          "headword_as_printed": "Service",
+          "headword_normalised": "Service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Service, miniſtre.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            291
+          ]
+        },
+        {
+          "raw_entry": "The firſt ſervice (or courſe) at table. Le ſert.",
+          "headword_as_printed": "ſervice",
+          "headword_normalised": "service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Service",
+          "target_gloss": "Le ſert.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            302
+          ]
+        },
+        {
+          "raw_entry": "To ſay ſervice (in the Church.) Officier.",
+          "headword_as_printed": "ſervice",
+          "headword_normalised": "service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Service",
+          "target_gloss": "Officier.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Church Service.. Lyturgie.",
+          "headword_as_printed": "Service",
+          "headword_normalised": "Service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Service",
+          "target_gloss": "Lyturgie.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            317
+          ]
+        },
+        {
+          "raw_entry": "A ſervice (at Tennis.) Grebonde.",
+          "headword_as_printed": "ſervice",
+          "headword_normalised": "service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Service",
+          "target_gloss": "Grebonde.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            326
+          ]
+        },
+        {
+          "raw_entry": "The Service (berry, or apple.) Corme.",
+          "headword_as_printed": "Service",
+          "headword_normalised": "Service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corme.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            336
+          ]
+        },
+        {
+          "raw_entry": "The Service tree. Cormier.",
+          "headword_as_printed": "Service",
+          "headword_normalised": "Service",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Service",
+          "target_gloss": "Cormier.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            343
+          ]
+        },
+        {
+          "raw_entry": "Serviceable. Serviable, officieux, obſequieux, aimemaiſtre.",
+          "headword_as_printed": "Serviceable",
+          "headword_normalised": "Serviceable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serviable, officieux, obſequieux, aimemaiſtre.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            370
+          ]
+        },
+        {
+          "raw_entry": "Serviceably. Serviablement.",
+          "headword_as_printed": "Serviceably",
+          "headword_normalised": "Serviceably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serviablement.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Servile. Vilein, vilain, villain.",
+          "headword_as_printed": "Servile",
+          "headword_normalised": "Servile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vilein, vilain, villain.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            380
+          ]
+        },
+        {
+          "raw_entry": "A ſervile-tenure. Villenage.",
+          "headword_as_printed": "ſervile-tenure",
+          "headword_normalised": "servile-tenure",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Servile",
+          "target_gloss": "Villenage.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Serving. Servant.",
+          "headword_as_printed": "Serving",
+          "headword_normalised": "Serving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Servant.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            398
+          ]
+        },
+        {
+          "raw_entry": "A Serving-man, or ſervitour. Serviteur, valet, ſervant, miniſtre, ſerf.",
+          "headword_as_printed": "Serving-man",
+          "headword_normalised": "Serving-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Serviteur, valet, ſervant, miniſtre, ſerf.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Servitude. Servitude, ſubjection. Voyez Bondage, Slavery.",
+          "headword_as_printed": "Servitude",
+          "headword_normalised": "Servitude",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Servitude, ſubjection. Voyez Bondage, Slavery.",
+          "cross_references": [
+            "Bondage",
+            "Slavery"
+          ],
+          "y_span": [
+            421,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Seſelie, ſeſelios (or hart-wort.) Seſel, ſeſeli, ſiler.",
+          "headword_as_printed": "Seſelie, ſeſelios",
+          "headword_normalised": "Seselie, seselios",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seſel, ſeſeli, ſiler.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Seſelie of Ethiopia. Seſeli Ethiopique, cachebugade.",
+          "headword_as_printed": "Seſelie",
+          "headword_normalised": "Seselie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Seſelie",
+          "target_gloss": "Seſeli Ethiopique, cachebugade.",
+          "cross_references": [],
+          "y_span": [
+            446,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Seſſions. Les aſſiſes.",
+          "headword_as_printed": "Seſſions",
+          "headword_normalised": "Sessions",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Les aſſiſes.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            478
+          ]
+        },
+        {
+          "raw_entry": "A ſeſſions hall (or houſe.) Palais, ou cour de Juſtice pour les criminels.",
+          "headword_as_printed": "ſeſſions",
+          "headword_normalised": "sessions",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Seſſions",
+          "target_gloss": "Palais, ou cour de Juſtice pour les criminels.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            506
+          ]
+        },
+        {
+          "raw_entry": "The firſt Seſſion of Parliament. L'ouverture des Eſtats.",
+          "headword_as_printed": "Seſſion",
+          "headword_normalised": "Session",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Seſſions",
+          "target_gloss": "L'ouverture des Eſtats.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            512
+          ]
+        },
+        {
+          "raw_entry": "To ſet. Mettre, ſtationner; auſſi, planter, ſemer.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mettre, ſtationner; auſſi, planter, ſemer.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            529
+          ]
+        },
+        {
+          "raw_entry": "Set. Mis, ſtationné; planté, ſemé.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mis, ſtationné; planté, ſemé.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            548
+          ]
+        },
+        {
+          "raw_entry": "To ſet aſide. Remouvoir.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Remouvoir.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            558
+          ]
+        },
+        {
+          "raw_entry": "To ſet again. Remettre.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Remettre.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Set againſt. Oppoſite.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Oppoſite.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            646
+          ]
+        },
+        {
+          "raw_entry": "To ſet faſt. Statuer.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Statuer.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "To ſet a bone (or put it in joynt again.) Remboiſter un os.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Remboiſter un os.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "To ſet by. Eſtimer.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Eſtimer.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Set much by. Eſtimé beaucoup.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Eſtimé beaucoup.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "To ſet nothing by, or ſet at naught. Contemner, meſpriſer.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Contemner, meſpriſer.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Set naught by, ſet at naught. Meſpriſé, contemné.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Meſpriſé, contemné.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "To ſet down in writing. Mettre par eſcrit.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Mettre par eſcrit.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            657
+          ]
+        },
+        {
+          "raw_entry": "To ſet a dog at, or upon. Atteyner un chien ſur.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Atteyner un chien ſur.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            673
+          ]
+        },
+        {
+          "raw_entry": "To ſet on foot. Mettre ſur les rangs.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Mettre ſur les rangs.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            695
+          ]
+        },
+        {
+          "raw_entry": "To ſet on foot again, or ſet up again. Reſtituer, remettre, relever.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Reſtituer, remettre, relever.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Set up again. Remis, relevé, reſtitué.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Remis, relevé, reſtitué.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            753
+          ]
+        },
+        {
+          "raw_entry": "To ſet forth, or ſet out. Garber, orner, ajolier, mettre à point, mangonner.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Garber, orner, ajolier, mettre à point, mangonner.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            753
+          ]
+        },
+        {
+          "raw_entry": "To ſet himſelf out. S'amignonner.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "S'amignonner.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            753
+          ]
+        },
+        {
+          "raw_entry": "Set out finely. Orne, ajolié.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Orne, ajolié.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            753
+          ]
+        },
+        {
+          "raw_entry": "But if I ſet to it. Mais ſi je m'y mets.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Mais ſi je m'y mets.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            753
+          ]
+        },
+        {
+          "raw_entry": "A ſet (by Mummers) at dice. Mommon.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Mommon.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            762
+          ]
+        },
+        {
+          "raw_entry": "Thin ſet. Cler ſemé.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Cler ſemé.",
+          "cross_references": [],
+          "y_span": [
+            758,
+            770
+          ]
+        },
+        {
+          "raw_entry": "To ſet (or work with) bone. Oſſailler.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Oſſailler.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            781
+          ]
+        },
+        {
+          "raw_entry": "To ſet right. Attinter.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Attinter.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            789
+          ]
+        },
+        {
+          "raw_entry": "At ſun ſet. Au ſoleil couché.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Au ſoleil couché.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            797
+          ]
+        },
+        {
+          "raw_entry": "To ſet at ſixes and ſevens. Coucher tout à bander & à racler.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Coucher tout à bander & à racler.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            814
+          ]
+        },
+        {
+          "raw_entry": "To ſet a ruffe. Godronner une fraiſe, goderonner.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Godronner une fraiſe, goderonner.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Set (as a ruffe.) Goderonne, godronné.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Goderonne, godronné.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            843
+          ]
+        },
+        {
+          "raw_entry": "The ſet, or the ſetting of a ruff. Goderon.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Goderon.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Set on (as an egge.) Oeuvé.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Oeuvé.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            861
+          ]
+        },
+        {
+          "raw_entry": "To ſet upon. Aſſaillir, aggreſſer, attaquer.",
+          "headword_as_printed": "ſet",
+          "headword_normalised": "set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſet",
+          "target_gloss": "Aſſaillir, aggreſſer, attaquer.",
+          "cross_references": [],
+          "y_span": [
+            858,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Set upon. Aſſailli, aggreſſé, attaque.",
+          "headword_as_printed": "Set",
+          "headword_normalised": "Set",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Set",
+          "target_gloss": "Aſſailli, aggreſſé, attaque.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            879
+          ]
+        },
+        {
+          "raw_entry": "A Setter. Planteur, ſemeur.",
+          "headword_as_printed": "Setter",
+          "headword_normalised": "Setter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Planteur, ſemeur.",
+          "cross_references": [],
+          "y_span": [
+            876,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n763/mode/1up",
+    "width": 6297,
+    "height": 10384,
+    "deskew_deg": -0.36,
+    "frame": {
+      "x_left": 620,
+      "x_div1": 2340,
+      "x_div2": 3996,
+      "x_right": 5668,
+      "y_frame_top": 956,
+      "y_header_bot": 1204,
+      "y_frame_bot": 9288
+    },
+    "vision_col_lines": [
+      85,
+      84,
+      84
+    ]
+  }
+}

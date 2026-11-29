@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "Cotgrave & Sherwood 1673: A French and English Dictionary — Digitised Bilingual Corpus and Offline Explorer"
+message: "If you use this corpus, SQLite database, Excel workbook, or offline browser application in research, please cite it using the metadata below."
+type: dataset
+version: "1.0.0"
+date-released: "2026-11-30"
+authors:
+  - family-names: "Haberlah"
+    given-names: "David"
+repository-code: "https://github.com/haberlah/cotgrave-sherwood-1673"
+url: "https://github.com/haberlah/cotgrave-sherwood-1673"
+license: "MIT"
+keywords:
+  - "Randle Cotgrave"
+  - "Robert Sherwood"
+  - "James Howell"
+  - "1673"
+  - "Early Modern French"
+  - "Early Modern English"
+  - "historical dictionary"
+  - "lexicography"
+  - "digital humanities"
+  - "blackletter"
+  - "SQLite FTS5"
+abstract: >-
+  Complete machine-readable diplomatic transcription and offline explorer of the
+  1673 London edition of Randle Cotgrave and Robert Sherwood's A French and
+  English Dictionary (edited by James Howell), covering all 815 leaves and
+  104,481 entries across both the French-to-English and English-to-French parts,
+  with cross-column and cross-page continuations stitched, internal
+  cross-references resolved, and leaf-level provenance linked to the primary
+  800 PPI microfilm scans on the Internet Archive.
+references:
+  - type: book
+    title: "A French and English Dictionary, Composed by Mr. Randle Cotgrave: With Another in English and French"
+    authors:
+      - family-names: "Cotgrave"
+        given-names: "Randle"
+      - family-names: "Sherwood"
+        given-names: "Robert"
+    editors:
+      - family-names: "Howell"
+        given-names: "James"
+    year: 1673
+    publisher:
+      name: "Printed for Anthony Dolle, and are to be sold by Thomas Williams"
+      city: "London"
+    url: "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673"

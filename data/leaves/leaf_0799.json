@@ -1,0 +1,3129 @@
+{
+  "leaf_num": 799,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "WAF",
+    "WAK",
+    "WAN"
+  ],
+  "signature": null,
+  "catchword": "ſoing",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "WAF",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Uſage. Uſage, uſement, uſance, uz, guiſe, traictement, accouſtumance.",
+          "headword_as_printed": "Uſage",
+          "headword_normalised": "Usage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſage, uſement, uſance, uz, guiſe, traictement, accouſtumance.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            132
+          ]
+        },
+        {
+          "raw_entry": "An uſance. Uſance.",
+          "headword_as_printed": "uſance",
+          "headword_normalised": "usance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſance.",
+          "cross_references": [],
+          "y_span": [
+            129,
+            139
+          ]
+        },
+        {
+          "raw_entry": "Uſe. Uſage, couſtume, uſance, uſement, habitude, habit, habituation, uſure; auſſi, guiſe, maniere, mode, obſervance.",
+          "headword_as_printed": "Uſe",
+          "headword_normalised": "Use",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſage, couſtume, uſance, uſement, habitude, habit, habituation, uſure; auſſi, guiſe, maniere, mode, obſervance.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            168
+          ]
+        },
+        {
+          "raw_entry": "The uſe of a thing. L'uſufruict.",
+          "headword_as_printed": "uſe",
+          "headword_normalised": "use",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Uſe",
+          "target_gloss": "L'uſufruict.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            175
+          ]
+        },
+        {
+          "raw_entry": "To uſe. Uſer, habituer, uſiter, accouſtumer, accoutumer, traicter, manier, occuper.",
+          "headword_as_printed": "uſe",
+          "headword_normalised": "use",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſer, habituer, uſiter, accouſtumer, accoutumer, traicter, manier, occuper.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            203
+          ]
+        },
+        {
+          "raw_entry": "To uſe a woman. Accommoder une femme.",
+          "headword_as_printed": "uſe",
+          "headword_normalised": "use",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "uſe",
+          "target_gloss": "Accommoder une femme.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            210
+          ]
+        },
+        {
+          "raw_entry": "To be, or grow out of uſe. Deſaccouſtumer.",
+          "headword_as_printed": "uſe",
+          "headword_normalised": "use",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Uſe",
+          "target_gloss": "Deſaccouſtumer.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Out of uſe. Deſaccouſtumé.",
+          "headword_as_printed": "uſe",
+          "headword_normalised": "use",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Uſe",
+          "target_gloss": "Deſaccouſtumé.",
+          "cross_references": [],
+          "y_span": [
+            218,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Uſe mony. Intereſt, uſage, uſure.",
+          "headword_as_printed": "Uſe mony",
+          "headword_normalised": "Use mony",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intereſt, uſage, uſure.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Uſed. Uſé, uſité, accouſtumé, accoutumé, habitué, manie.",
+          "headword_as_printed": "Uſed",
+          "headword_normalised": "Used",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſé, uſité, accouſtumé, accoutumé, habitué, manie.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            255
+          ]
+        },
+        {
+          "raw_entry": "A uſing. Uſement, maniement, occupation.",
+          "headword_as_printed": "uſing",
+          "headword_normalised": "using",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſement, maniement, occupation.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            265
+          ]
+        },
+        {
+          "raw_entry": "An uſher of a ſchool. Soubſmaiſtre, ſoubmaiſtre, ſoumaiſtre, un ſecond maiſtre.",
+          "headword_as_printed": "uſher",
+          "headword_normalised": "usher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Soubſmaiſtre, ſoubmaiſtre, ſoumaiſtre, un ſecond maiſtre.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            283
+          ]
+        },
+        {
+          "raw_entry": "An uſher. Huiſſier.",
+          "headword_as_printed": "uſher",
+          "headword_normalised": "usher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Huiſſier.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            291
+          ]
+        },
+        {
+          "raw_entry": "The office of an uſher. Huiſſerie.",
+          "headword_as_printed": "uſher",
+          "headword_normalised": "usher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "uſher",
+          "target_gloss": "Huiſſerie.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            300
+          ]
+        },
+        {
+          "raw_entry": "An uſing. Uſement.",
+          "headword_as_printed": "uſing",
+          "headword_normalised": "using",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſement.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Uſual. Uſité, vulgaire.",
+          "headword_as_printed": "Uſual",
+          "headword_normalised": "Usual",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſité, vulgaire.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Uſually. Ordinairement.",
+          "headword_as_printed": "Uſually",
+          "headword_normalised": "Usually",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ordinairement.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Uſurious (taken, or given for intereſt.) Uſuraire.",
+          "headword_as_printed": "Uſurious",
+          "headword_normalised": "Usurious",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſuraire.",
+          "cross_references": [],
+          "y_span": [
+            334,
+            344
+          ]
+        },
+        {
+          "raw_entry": "To uſurp. Uſurper, occuper.",
+          "headword_as_printed": "uſurp",
+          "headword_normalised": "usurp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſurper, occuper.",
+          "cross_references": [],
+          "y_span": [
+            341,
+            355
+          ]
+        },
+        {
+          "raw_entry": "To uſurp anothers right. Enjamber ſur les marches d'autruy:",
+          "headword_as_printed": "uſurp",
+          "headword_normalised": "usurp",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "uſurp",
+          "target_gloss": "Enjamber ſur les marches d'autruy:",
+          "cross_references": [],
+          "y_span": [
+            360,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Uſurpation. Uſurpation, occupation.",
+          "headword_as_printed": "Uſurpation",
+          "headword_normalised": "Usurpation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſurpation, occupation.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Uſurped. Uſurpé, occupé.",
+          "headword_as_printed": "Uſurped",
+          "headword_normalised": "Usurped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſurpé, occupé.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            398
+          ]
+        },
+        {
+          "raw_entry": "An uſurpatrix. Uſurpatrice.",
+          "headword_as_printed": "uſurpatrix",
+          "headword_normalised": "usurpatrix",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſurpatrice.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            398
+          ]
+        },
+        {
+          "raw_entry": "An uſurper. Uſurpateur, intruz.",
+          "headword_as_printed": "uſurper",
+          "headword_normalised": "usurper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uſurpateur, intruz.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            407
+          ]
+        },
+        {
+          "raw_entry": "An utenſil (or uſeful implement.) Utenſile.",
+          "headword_as_printed": "utenſil",
+          "headword_normalised": "utensil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Utenſile.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Furniſht with utenſils. Utenſilé.",
+          "headword_as_printed": "utenſils",
+          "headword_normalised": "utensils",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "utenſil",
+          "target_gloss": "Utenſilé.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Utilitie. Utilité, commodité. Voyez Profit.",
+          "headword_as_printed": "Utilitie",
+          "headword_normalised": "Utilitie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Utilité, commodité. Voyez Profit.",
+          "cross_references": [
+            "Profit"
+          ],
+          "y_span": [
+            431,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Utmoſt. Superficiel, exterieux.",
+          "headword_as_printed": "Utmoſt",
+          "headword_normalised": "Utmost",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Superficiel, exterieux.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            461
+          ]
+        },
+        {
+          "raw_entry": "To utter. Proferer, relater, reveler.",
+          "headword_as_printed": "utter",
+          "headword_normalised": "utter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Proferer, relater, reveler.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            469
+          ]
+        },
+        {
+          "raw_entry": "To utter his mind. Opiner.",
+          "headword_as_printed": "utter",
+          "headword_normalised": "utter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "utter",
+          "target_gloss": "Opiner.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            478
+          ]
+        },
+        {
+          "raw_entry": "To utter ware (by retail.) Debiter (ou, vendre) la marchandiſe.",
+          "headword_as_printed": "utter",
+          "headword_normalised": "utter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "utter",
+          "target_gloss": "Debiter (ou, vendre) la marchandiſe.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Utterance of ware. Vente de marchandiſe.",
+          "headword_as_printed": "Utterance",
+          "headword_normalised": "Utterance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vente de marchandiſe.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Uttered. Proferé, revelé; auſſi, debité, vendu.",
+          "headword_as_printed": "Uttered",
+          "headword_normalised": "Uttered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Proferé, revelé; auſſi, debité, vendu.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            532
+          ]
+        },
+        {
+          "raw_entry": "An uttering of wares. Debitement.",
+          "headword_as_printed": "uttering",
+          "headword_normalised": "uttering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Debitement.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Utterly. Totalement, du tout, tout à fait.",
+          "headword_as_printed": "Utterly",
+          "headword_normalised": "Utterly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Totalement, du tout, tout à fait.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            550
+          ]
+        },
+        {
+          "raw_entry": "The uttermoſt. L'extremité.",
+          "headword_as_printed": "uttermoſt",
+          "headword_normalised": "uttermost",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "L'extremité.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Uttermoſt. Extreme.",
+          "headword_as_printed": "Uttermoſt",
+          "headword_normalised": "Uttermost",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Extreme.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Vulgar. Vulgaire.",
+          "headword_as_printed": "Vulgar",
+          "headword_normalised": "Vulgar",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vulgaire.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            593
+          ]
+        },
+        {
+          "raw_entry": "The vulgar. Le vulgaire, le menu peuple.",
+          "headword_as_printed": "vulgar",
+          "headword_normalised": "vulgar",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vulgar",
+          "target_gloss": "Le vulgaire, le menu peuple.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Vulgarly. Vulgairement.",
+          "headword_as_printed": "Vulgarly",
+          "headword_normalised": "Vulgarly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vulgairement.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Vulnerarie. Vulneraire.",
+          "headword_as_printed": "Vulnerarie",
+          "headword_normalised": "Vulnerarie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vulneraire.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            603
+          ]
+        },
+        {
+          "raw_entry": "A vultour Vaultour, vautour.",
+          "headword_as_printed": "vultour",
+          "headword_normalised": "vultour",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaultour, vautour.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            613
+          ]
+        },
+        {
+          "raw_entry": "The Uvula. Uvule, garatte, garguette, l'aluette.",
+          "headword_as_printed": "Uvula",
+          "headword_normalised": "Uvula",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Uvule, garatte, garguette, l'aluette.",
+          "cross_references": [],
+          "y_span": [
+            609,
+            629
+          ]
+        },
+        {
+          "raw_entry": "THe waddles, or wattles (that hang on either ſide the throat) of ſome hogs. Goitrons.",
+          "headword_as_printed": "waddles, or wattles",
+          "headword_normalised": "waddles, or wattles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goitrons.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            709
+          ]
+        },
+        {
+          "raw_entry": "The waddles (or ſtones) of cocks. Marioles.",
+          "headword_as_printed": "waddles",
+          "headword_normalised": "waddles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Marioles.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            718
+          ]
+        },
+        {
+          "raw_entry": "To wade. Gayer, guéer, guayer, paſſer à gué.",
+          "headword_as_printed": "wade",
+          "headword_normalised": "wade",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gayer, guéer, guayer, paſſer à gué.",
+          "cross_references": [],
+          "y_span": [
+            714,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Wadeable. Gayable, guéäble.",
+          "headword_as_printed": "Wadeable",
+          "headword_normalised": "Wadeable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gayable, guéäble.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Waded. Guée.",
+          "headword_as_printed": "Waded",
+          "headword_normalised": "Waded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Guée.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            753
+          ]
+        },
+        {
+          "raw_entry": "To wadle like a duck. Caneter.",
+          "headword_as_printed": "wadle",
+          "headword_normalised": "wadle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caneter.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            761
+          ]
+        },
+        {
+          "raw_entry": "A wafer. Oublie, gauffre, goffre.",
+          "headword_as_printed": "wafer",
+          "headword_normalised": "wafer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oublie, gauffre, goffre.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            772
+          ]
+        },
+        {
+          "raw_entry": "A wafer-basket. Corbeille oublieuſe.",
+          "headword_as_printed": "wafer-basket",
+          "headword_normalised": "wafer-basket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corbeille oublieuſe.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            780
+          ]
+        },
+        {
+          "raw_entry": "A wafer maker. Oublieur, oublayeur, oublieux.",
+          "headword_as_printed": "wafer maker",
+          "headword_normalised": "wafer maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oublieur, oublayeur, oublieux.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            796
+          ]
+        },
+        {
+          "raw_entry": "The making of wafers. Oublayerie.",
+          "headword_as_printed": "wafers",
+          "headword_normalised": "wafers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wafer",
+          "target_gloss": "Oublayerie.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            806
+          ]
+        },
+        {
+          "raw_entry": "A waft (or ſmell.) Odeur, odorement.",
+          "headword_as_printed": "waft",
+          "headword_normalised": "waft",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odeur, odorement.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            823
+          ]
+        },
+        {
+          "raw_entry": "To waft (or ſmell.) Odorer.",
+          "headword_as_printed": "waft",
+          "headword_normalised": "waft",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odorer.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Wafted. Odoré.",
+          "headword_as_printed": "Wafted",
+          "headword_normalised": "Wafted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odoré.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            859
+          ]
+        },
+        {
+          "raw_entry": "Waftie, or waſted. Vapide.",
+          "headword_as_printed": "Waftie, or waſted",
+          "headword_normalised": "Waftie, or wasted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vapide.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            859
+          ]
+        },
+        {
+          "raw_entry": "A wafting (or ſmelling.) Odorement, odoration.",
+          "headword_as_printed": "wafting",
+          "headword_normalised": "wafting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Odorement, odoration.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            859
+          ]
+        },
+        {
+          "raw_entry": "To waft over. Tranſporter par eau.",
+          "headword_as_printed": "waft",
+          "headword_normalised": "waft",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tranſporter par eau.",
+          "cross_references": [],
+          "y_span": [
+            857,
+            869
+          ]
+        },
+        {
+          "raw_entry": "Wafters (or paſſage barks.) Barques de nauleage.",
+          "headword_as_printed": "Wafters",
+          "headword_normalised": "Wafters",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Barques de nauleage.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            886
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "WAK",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To wage, or lay a wager; to wage (or hire for reward.) Salarier, ſalariſer, ſtipendier.",
+          "headword_as_printed": "wage",
+          "headword_normalised": "wage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Salarier, ſalariſer, ſtipendier.",
+          "cross_references": [],
+          "y_span": [
+            127,
+            146
+          ]
+        },
+        {
+          "raw_entry": "To wage warre. Guerroyer.",
+          "headword_as_printed": "To wage warre",
+          "headword_normalised": "To wage warre",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wage",
+          "target_gloss": "Guerroyer.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            157
+          ]
+        },
+        {
+          "raw_entry": "To wage law. Reſtipuler.",
+          "headword_as_printed": "To wage law",
+          "headword_normalised": "To wage law",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wage",
+          "target_gloss": "Reſtipuler.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Waged. Gagé, ſalarié, ſtipendié.",
+          "headword_as_printed": "Waged",
+          "headword_normalised": "Waged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gagé, ſalarié, ſtipendié.",
+          "cross_references": [],
+          "y_span": [
+            163,
+            174
+          ]
+        },
+        {
+          "raw_entry": "A wager. Gageure, miſaille.",
+          "headword_as_printed": "wager",
+          "headword_normalised": "wager",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gageure, miſaille.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            184
+          ]
+        },
+        {
+          "raw_entry": "To lay a wager. Gager, mettre.",
+          "headword_as_printed": "To lay a wager",
+          "headword_normalised": "To lay a wager",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wager",
+          "target_gloss": "Gager, mettre.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Wages. Gages, ſalaire.",
+          "headword_as_printed": "Wages",
+          "headword_normalised": "Wages",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gages, ſalaire.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            202
+          ]
+        },
+        {
+          "raw_entry": "A mariners wages. Singlage.",
+          "headword_as_printed": "A mariners wages",
+          "headword_normalised": "A mariners wages",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wages",
+          "target_gloss": "Singlage.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            210
+          ]
+        },
+        {
+          "raw_entry": "A ſouldiers wages. Solde.",
+          "headword_as_printed": "A ſouldiers wages",
+          "headword_normalised": "A souldiers wages",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wages",
+          "target_gloss": "Solde.",
+          "cross_references": [],
+          "y_span": [
+            207,
+            219
+          ]
+        },
+        {
+          "raw_entry": "To wagge. Branſler, hocher, ocher, boſcher, tremeiller, bavoler, baritonner, vaciller, mouvoir.",
+          "headword_as_printed": "wagge",
+          "headword_normalised": "wagge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Branſler, hocher, ocher, boſcher, tremeiller, bavoler, baritonner, vaciller, mouvoir.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            246
+          ]
+        },
+        {
+          "raw_entry": "To wag the legs in ſitting. Gamboyer.",
+          "headword_as_printed": "To wag the legs in ſitting",
+          "headword_normalised": "To wag the legs in sitting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wagge",
+          "target_gloss": "Gamboyer.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            255
+          ]
+        },
+        {
+          "raw_entry": "A wag, or wag-halter. Goinfre, goimpre, ſagoin, baboin, ſagouin, fripon de college.",
+          "headword_as_printed": "wag, or wag-halter",
+          "headword_normalised": "wag, or wag-halter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goinfre, goimpre, ſagoin, baboin, ſagouin, fripon de college.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            272
+          ]
+        },
+        {
+          "raw_entry": "A mad wag. Gaultier.",
+          "headword_as_printed": "A mad wag",
+          "headword_normalised": "A mad wag",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wag, or wag-halter",
+          "target_gloss": "Gaultier.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            281
+          ]
+        },
+        {
+          "raw_entry": "To wag the tail. Naqueter de la queuë.",
+          "headword_as_printed": "To wag the tail",
+          "headword_normalised": "To wag the tail",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wagge",
+          "target_gloss": "Naqueter de la queuë.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Let the world wag. Vogue la galere.",
+          "headword_as_printed": "Let the world wag",
+          "headword_normalised": "Let the world wag",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wagge",
+          "target_gloss": "Vogue la galere.",
+          "cross_references": [],
+          "y_span": [
+            287,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Wagged. Hoché, branſlé, oché, vacillé, meu.",
+          "headword_as_printed": "Wagged",
+          "headword_normalised": "Wagged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hoché, branſlé, oché, vacillé, meu.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            309
+          ]
+        },
+        {
+          "raw_entry": "A wagging. Branſlement, hochement, vacillation, mobilité.",
+          "headword_as_printed": "wagging",
+          "headword_normalised": "wagging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Branſlement, hochement, vacillation, mobilité.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            326
+          ]
+        },
+        {
+          "raw_entry": "Wagging. Baritonnant.",
+          "headword_as_printed": "Wagging",
+          "headword_normalised": "Wagging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Baritonnant.",
+          "cross_references": [],
+          "y_span": [
+            323,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Waggiſh. Safre.",
+          "headword_as_printed": "Waggiſh",
+          "headword_normalised": "Waggish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Safre.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            344
+          ]
+        },
+        {
+          "raw_entry": "To waggle. Ocher.",
+          "headword_as_printed": "waggle",
+          "headword_normalised": "waggle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ocher.",
+          "cross_references": [],
+          "y_span": [
+            341,
+            352
+          ]
+        },
+        {
+          "raw_entry": "To waggle up and down (or go wig-wag.) Triballer.",
+          "headword_as_printed": "To waggle up and down (or go wig-wag.)",
+          "headword_normalised": "To waggle up and down (or go wig-wag.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "waggle",
+          "target_gloss": "Triballer.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            369
+          ]
+        },
+        {
+          "raw_entry": "Waggled. Oché, triballé.",
+          "headword_as_printed": "Waggled",
+          "headword_normalised": "Waggled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oché, triballé.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            379
+          ]
+        },
+        {
+          "raw_entry": "A Wagon, or Waggon. Char, chariot, vehicule.",
+          "headword_as_printed": "Wagon, or Waggon",
+          "headword_normalised": "Wagon, or Waggon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Char, chariot, vehicule.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            397
+          ]
+        },
+        {
+          "raw_entry": "To carry by waggon. Voiturer.",
+          "headword_as_printed": "To carry by waggon",
+          "headword_normalised": "To carry by waggon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wagon, or Waggon",
+          "target_gloss": "Voiturer.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            410
+          ]
+        },
+        {
+          "raw_entry": "Waggonage. Chariotage.",
+          "headword_as_printed": "Waggonage",
+          "headword_normalised": "Waggonage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chariotage.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            415
+          ]
+        },
+        {
+          "raw_entry": "A Waggoner. Chartier, roulier, rollier, voiturier.",
+          "headword_as_printed": "Waggoner",
+          "headword_normalised": "Waggoner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chartier, roulier, rollier, voiturier.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            432
+          ]
+        },
+        {
+          "raw_entry": "A water-wagtail. Hoche-queuë, lavendiere, bergeronnette, guigne queuë, bette mare, motacille, mumer.",
+          "headword_as_printed": "water-wagtail",
+          "headword_normalised": "water-wagtail",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hoche-queuë, lavendiere, bergeronnette, guigne queuë, bette mare, motacille, mumer.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            468
+          ]
+        },
+        {
+          "raw_entry": "The yellow-water wagtail. Hauſſe-queuë.",
+          "headword_as_printed": "The yellow-water wagtail",
+          "headword_normalised": "The yellow-water wagtail",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "water-wagtail",
+          "target_gloss": "Hauſſe-queuë.",
+          "cross_references": [],
+          "y_span": [
+            465,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Waie and waight. Voyez Way and weight.",
+          "headword_as_printed": "Waie and waight",
+          "headword_normalised": "Waie and waight",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Way and weight.",
+          "cross_references": [
+            "Way",
+            "weight"
+          ],
+          "y_span": [
+            465,
+            485
+          ]
+        },
+        {
+          "raw_entry": "Waifes (and ſtrayes.) Choſes gueſves, biens vacans, vuvayes.",
+          "headword_as_printed": "Waifes",
+          "headword_normalised": "Waifes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Choſes gueſves, biens vacans, vuvayes.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            504
+          ]
+        },
+        {
+          "raw_entry": "To wail. Lamenter.",
+          "headword_as_printed": "wail",
+          "headword_normalised": "wail",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lamenter.",
+          "cross_references": [],
+          "y_span": [
+            502,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Wailed. Lamenté.",
+          "headword_as_printed": "Wailed",
+          "headword_normalised": "Wailed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lamenté.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            520
+          ]
+        },
+        {
+          "raw_entry": "A wailing. Lamentation.",
+          "headword_as_printed": "wailing",
+          "headword_normalised": "wailing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lamentation.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Wailful. Lamentable.",
+          "headword_as_printed": "Wailful",
+          "headword_normalised": "Wailful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lamentable.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            538
+          ]
+        },
+        {
+          "raw_entry": "A wain. Char, charette, vehicule.",
+          "headword_as_printed": "wain",
+          "headword_normalised": "wain",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Char, charette, vehicule.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            548
+          ]
+        },
+        {
+          "raw_entry": "To carry by wain. Charier, voiturer.",
+          "headword_as_printed": "To carry by wain",
+          "headword_normalised": "To carry by wain",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wain",
+          "target_gloss": "Charier, voiturer.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            559
+          ]
+        },
+        {
+          "raw_entry": "A wain-man. Roulier, rollier, voiturier.",
+          "headword_as_printed": "wain-man",
+          "headword_normalised": "wain-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roulier, rollier, voiturier.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            567
+          ]
+        },
+        {
+          "raw_entry": "Charles wain. Le chariot.",
+          "headword_as_printed": "Charles wain",
+          "headword_normalised": "Charles wain",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wain",
+          "target_gloss": "Le chariot.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            575
+          ]
+        },
+        {
+          "raw_entry": "Wainſcot. Lambris.",
+          "headword_as_printed": "Wainſcot",
+          "headword_normalised": "Wainscot",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lambris.",
+          "cross_references": [],
+          "y_span": [
+            572,
+            585
+          ]
+        },
+        {
+          "raw_entry": "To wainſcot. Lambriſſer, embruncher.",
+          "headword_as_printed": "wainſcot",
+          "headword_normalised": "wainscot",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lambriſſer, embruncher.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            593
+          ]
+        },
+        {
+          "raw_entry": "Antick ingraving or carving in wainſcot. Manequinage, mannequinage.",
+          "headword_as_printed": "Antick ingraving or carving in wainſcot",
+          "headword_normalised": "Antick ingraving or carving in wainscot",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wainſcot",
+          "target_gloss": "Manequinage, mannequinage.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Wainſcotted. Lambriſſé, embrunché.",
+          "headword_as_printed": "Wainſcotted",
+          "headword_normalised": "Wainscotted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lambriſſé, embrunché.",
+          "cross_references": [],
+          "y_span": [
+            609,
+            620
+          ]
+        },
+        {
+          "raw_entry": "Wainſcoting. Menuiſſerie.",
+          "headword_as_printed": "Wainſcoting",
+          "headword_normalised": "Wainscoting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Menuiſſerie.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            631
+          ]
+        },
+        {
+          "raw_entry": "To wait for. Attendre.",
+          "headword_as_printed": "wait",
+          "headword_normalised": "wait",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attendre.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            637
+          ]
+        },
+        {
+          "raw_entry": "To wait on. Attendre, ſervir.",
+          "headword_as_printed": "To wait on",
+          "headword_normalised": "To wait on",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wait",
+          "target_gloss": "Attendre, ſervir.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            648
+          ]
+        },
+        {
+          "raw_entry": "To lie in wait. Guetter, aguetter.",
+          "headword_as_printed": "To lie in wait",
+          "headword_normalised": "To lie in wait",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wait",
+          "target_gloss": "Guetter, aguetter.",
+          "cross_references": [],
+          "y_span": [
+            644,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Lien, or laien in wait for. Aguetté.",
+          "headword_as_printed": "Lien, or laien in wait for",
+          "headword_normalised": "Lien, or laien in wait for",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wait",
+          "target_gloss": "Aguetté.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            664
+          ]
+        },
+        {
+          "raw_entry": "A lying in wait. Aguet.",
+          "headword_as_printed": "A lying in wait",
+          "headword_normalised": "A lying in wait",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wait",
+          "target_gloss": "Aguet.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Waited for. Attendu.",
+          "headword_as_printed": "Waited",
+          "headword_normalised": "Waited",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attendu.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            681
+          ]
+        },
+        {
+          "raw_entry": "Waited on. Attendu, ſervi.",
+          "headword_as_printed": "Waited on",
+          "headword_normalised": "Waited on",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Waited",
+          "target_gloss": "Attendu, ſervi.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Waiting for, or on. Attendant.",
+          "headword_as_printed": "Waiting",
+          "headword_normalised": "Waiting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attendant.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            701
+          ]
+        },
+        {
+          "raw_entry": "A waiting on, or for. Attenduë.",
+          "headword_as_printed": "waiting",
+          "headword_normalised": "waiting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attenduë.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            710
+          ]
+        },
+        {
+          "raw_entry": "A waiting woman. Damoiſelle ſervante.",
+          "headword_as_printed": "waiting woman",
+          "headword_normalised": "waiting woman",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Damoiſelle ſervante.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            718
+          ]
+        },
+        {
+          "raw_entry": "The waits. Les haultbois.",
+          "headword_as_printed": "waits",
+          "headword_normalised": "waits",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Les haultbois.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            726
+          ]
+        },
+        {
+          "raw_entry": "To waive. Gueſver.",
+          "headword_as_printed": "waive",
+          "headword_normalised": "waive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gueſver.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Waived. Gueſvé.",
+          "headword_as_printed": "Waived",
+          "headword_normalised": "Waived",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gueſvé.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            744
+          ]
+        },
+        {
+          "raw_entry": "A waiving. Gueſvement.",
+          "headword_as_printed": "waiving",
+          "headword_normalised": "waiving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gueſvement.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Waives. Choſes gueſves, ou gayves.",
+          "headword_as_printed": "Waives",
+          "headword_normalised": "Waives",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Choſes gueſves, ou gayves.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            762
+          ]
+        },
+        {
+          "raw_entry": "Waiward. Proterve, hargneux, rebours, divers.",
+          "headword_as_printed": "Waiward",
+          "headword_normalised": "Waiward",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Proterve, hargneux, rebours, divers.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            779
+          ]
+        },
+        {
+          "raw_entry": "A waiward perſon. Grimauld.",
+          "headword_as_printed": "A waiward perſon",
+          "headword_normalised": "A waiward person",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Waiward",
+          "target_gloss": "Grimauld.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Waiwardly. Protervement, ombrageuſement.",
+          "headword_as_printed": "Waiwardly",
+          "headword_normalised": "Waiwardly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Protervement, ombrageuſement.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Waiwardneſſe. Moroſité, protervie. Voyez Froward, frowardneſſe.",
+          "headword_as_printed": "Waiwardneſſe",
+          "headword_normalised": "Waiwardnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moroſité, protervie. Voyez Froward, frowardneſſe.",
+          "cross_references": [
+            "Froward",
+            "frowardneſſe"
+          ],
+          "y_span": [
+            803,
+            825
+          ]
+        },
+        {
+          "raw_entry": "To wake. Eſveiller, reſveiller, veiller.",
+          "headword_as_printed": "wake",
+          "headword_normalised": "wake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſveiller, reſveiller, veiller.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Wake. Veille.",
+          "headword_as_printed": "Wake",
+          "headword_normalised": "Wake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veille.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Waked. Veillé, eſveillé, reſveillé.",
+          "headword_as_printed": "Waked",
+          "headword_normalised": "Waked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veillé, eſveillé, reſveillé.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Wakeful. Veillant, vigilant.",
+          "headword_as_printed": "Wakeful",
+          "headword_normalised": "Wakeful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veillant, vigilant.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Wakefully. Vigillamment.",
+          "headword_as_printed": "Wakefully",
+          "headword_normalised": "Wakefully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vigillamment.",
+          "cross_references": [],
+          "y_span": [
+            857,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Wakefulneſſe. Vigilance.",
+          "headword_as_printed": "Wakefulneſſe",
+          "headword_normalised": "Wakefulnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vigilance.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            877
+          ]
+        },
+        {
+          "raw_entry": "A waking. Veillement.",
+          "headword_as_printed": "waking",
+          "headword_normalised": "waking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veillement.",
+          "cross_references": [],
+          "y_span": [
+            875,
+            887
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "WAN",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Waking. Veillant.",
+          "headword_as_printed": "Waking",
+          "headword_normalised": "Waking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veillant.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            128
+          ]
+        },
+        {
+          "raw_entry": "A waker. Eſveilleur, reſveilleur.",
+          "headword_as_printed": "waker",
+          "headword_normalised": "waker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſveilleur, reſveilleur.",
+          "cross_references": [],
+          "y_span": [
+            126,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Wake-robin. Jarrus, pied de veau.",
+          "headword_as_printed": "Wake-robin",
+          "headword_normalised": "Wake-robin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jarrus, pied de veau.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Wakes. Veilles, feſtes ruraux, ou du village.",
+          "headword_as_printed": "Wakes",
+          "headword_normalised": "Wakes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veilles, feſtes ruraux, ou du village.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            164
+          ]
+        },
+        {
+          "raw_entry": "Wales. La principaulté de Galles, une partie de la grand Bretaigne, habitée par les deſcendans des anciens Bretons.",
+          "headword_as_printed": "Wales",
+          "headword_normalised": "Wales",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La principaulté de Galles, une partie de la grand Bretaigne, habitée par les deſcendans des anciens Bretons.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            190
+          ]
+        },
+        {
+          "raw_entry": "To walk. Se pourmener, promener, marcher.",
+          "headword_as_printed": "walk",
+          "headword_normalised": "walk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se pourmener, promener, marcher.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            208
+          ]
+        },
+        {
+          "raw_entry": "A walk. Pourmenoir, marcher.",
+          "headword_as_printed": "walk",
+          "headword_normalised": "walk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourmenoir, marcher.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            218
+          ]
+        },
+        {
+          "raw_entry": "To walk the ſtreets (anights.) Roder les rues.",
+          "headword_as_printed": "walk",
+          "headword_normalised": "walk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "walk",
+          "target_gloss": "Roder les rues.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Walked. Pourmené, marché.",
+          "headword_as_printed": "Walked",
+          "headword_normalised": "Walked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourmené, marché.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            245
+          ]
+        },
+        {
+          "raw_entry": "A walker. Pourmeneur.",
+          "headword_as_printed": "walker",
+          "headword_normalised": "walker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourmeneur.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            254
+          ]
+        },
+        {
+          "raw_entry": "A woman walker. Pourmeneuſe.",
+          "headword_as_printed": "walker",
+          "headword_normalised": "walker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "walker",
+          "target_gloss": "Pourmeneuſe.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            263
+          ]
+        },
+        {
+          "raw_entry": "A walking. Pourmenement, promenement, pourmenade, pourmenée, marchement, marchure.",
+          "headword_as_printed": "walking",
+          "headword_normalised": "walking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pourmenement, promenement, pourmenade, pourmenée, marchement, marchure.",
+          "cross_references": [],
+          "y_span": [
+            259,
+            289
+          ]
+        },
+        {
+          "raw_entry": "A wall. Mur, muraille, paroy.",
+          "headword_as_printed": "wall",
+          "headword_normalised": "wall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mur, muraille, paroy.",
+          "cross_references": [],
+          "y_span": [
+            287,
+            299
+          ]
+        },
+        {
+          "raw_entry": "To wall, or compaſſe with high walls. Murail, hault-murer.",
+          "headword_as_printed": "wall",
+          "headword_normalised": "wall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Murail, hault-murer.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            315
+          ]
+        },
+        {
+          "raw_entry": "The wall of a houſe. La paroy.",
+          "headword_as_printed": "wall",
+          "headword_normalised": "wall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wall",
+          "target_gloss": "La paroy.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            325
+          ]
+        },
+        {
+          "raw_entry": "A dry wall made of lime and morter. Moulon, moullon.",
+          "headword_as_printed": "wall",
+          "headword_normalised": "wall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wall",
+          "target_gloss": "Moulon, moullon.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Walled. Muré, muraillé.",
+          "headword_as_printed": "Walled",
+          "headword_normalised": "Walled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Muré, muraillé.",
+          "cross_references": [],
+          "y_span": [
+            340,
+            352
+          ]
+        },
+        {
+          "raw_entry": "High walled. Hault-muré.",
+          "headword_as_printed": "walled",
+          "headword_normalised": "walled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Walled",
+          "target_gloss": "Hault-muré.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            361
+          ]
+        },
+        {
+          "raw_entry": "A wall-flower. Viole jaulne, violette jaulne.",
+          "headword_as_printed": "wall-flower",
+          "headword_normalised": "wall-flower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Viole jaulne, violette jaulne.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            370
+          ]
+        },
+        {
+          "raw_entry": "The wall-pecker. Pic jaulne, Pic de muraille, ternier, Pic d'Auvergne.",
+          "headword_as_printed": "wall-pecker",
+          "headword_normalised": "wall-pecker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pic jaulne, Pic de muraille, ternier, Pic d'Auvergne.",
+          "cross_references": [],
+          "y_span": [
+            373,
+            397
+          ]
+        },
+        {
+          "raw_entry": "A wallet. Beſace, macault, magault, biſſac, valiſe.",
+          "headword_as_printed": "wallet",
+          "headword_normalised": "wallet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beſace, macault, magault, biſſac, valiſe.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            413
+          ]
+        },
+        {
+          "raw_entry": "A beggars wallet. Sac à bribes, beſace,",
+          "headword_as_printed": "wallet",
+          "headword_normalised": "wallet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wallet",
+          "target_gloss": "Sac à bribes, beſace,",
+          "cross_references": [],
+          "y_span": [
+            409,
+            425
+          ]
+        },
+        {
+          "raw_entry": "A leathern wallet. Anforge.",
+          "headword_as_printed": "wallet",
+          "headword_normalised": "wallet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wallet",
+          "target_gloss": "Anforge.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            432
+          ]
+        },
+        {
+          "raw_entry": "The wallet-bearer (among beggers.) Beſacier.",
+          "headword_as_printed": "wallet-bearer",
+          "headword_normalised": "wallet-bearer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beſacier.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            449
+          ]
+        },
+        {
+          "raw_entry": "A wall-lowſe. Punaiſe.",
+          "headword_as_printed": "wall-lowſe",
+          "headword_normalised": "wall-lowse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Punaiſe.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            458
+          ]
+        },
+        {
+          "raw_entry": "A wall-nut. Noix, noix royal, noix juglande, noix perſique.",
+          "headword_as_printed": "wall-nut",
+          "headword_normalised": "wall-nut",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Noix, noix royal, noix juglande, noix perſique.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            477
+          ]
+        },
+        {
+          "raw_entry": "A walnut tree. Noyer.",
+          "headword_as_printed": "walnut",
+          "headword_normalised": "walnut",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wall-nut",
+          "target_gloss": "Noyer.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            485
+          ]
+        },
+        {
+          "raw_entry": "A grove, or orchard of walnut trees. Noyeraye.",
+          "headword_as_printed": "walnut",
+          "headword_normalised": "walnut",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wall-nut",
+          "target_gloss": "Noyeraye.",
+          "cross_references": [],
+          "y_span": [
+            483,
+            502
+          ]
+        },
+        {
+          "raw_entry": "To wallow. Veautrer, tantouiller.",
+          "headword_as_printed": "wallow",
+          "headword_normalised": "wallow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veautrer, tantouiller.",
+          "cross_references": [],
+          "y_span": [
+            500,
+            512
+          ]
+        },
+        {
+          "raw_entry": "A puddle where ſwine wallow. Veautroir.",
+          "headword_as_printed": "wallow",
+          "headword_normalised": "wallow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wallow",
+          "target_gloss": "Veautroir.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            557
+          ]
+        },
+        {
+          "raw_entry": "To wallow like a ſeething pot, Barboter.",
+          "headword_as_printed": "wallow",
+          "headword_normalised": "wallow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wallow",
+          "target_gloss": "Barboter.",
+          "cross_references": [],
+          "y_span": [
+            570,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Wallowed. Veautré.",
+          "headword_as_printed": "Wallowed",
+          "headword_normalised": "Wallowed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veautré.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            592
+          ]
+        },
+        {
+          "raw_entry": "A wallower. Veautreur.",
+          "headword_as_printed": "wallower",
+          "headword_normalised": "wallower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veautreur.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            592
+          ]
+        },
+        {
+          "raw_entry": "A wallowing. Veautrement.",
+          "headword_as_printed": "wallowing",
+          "headword_normalised": "wallowing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veautrement.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Wallowing. Veautrant.",
+          "headword_as_printed": "Wallowing",
+          "headword_normalised": "Wallowing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veautrant.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            602
+          ]
+        },
+        {
+          "raw_entry": "The wallowing of a ſeething pot. Barbot.",
+          "headword_as_printed": "wallowing",
+          "headword_normalised": "wallowing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wallowing",
+          "target_gloss": "Barbot.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Wallowiſh Inſipide.",
+          "headword_as_printed": "Wallowiſh",
+          "headword_normalised": "Wallowish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inſipide.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Wallowiſhneſſe. Inſipidité.",
+          "headword_as_printed": "Wallowiſhneſſe",
+          "headword_normalised": "Wallowishnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inſipidité.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Wall-rue. Sauve-vie.",
+          "headword_as_printed": "Wall-rue",
+          "headword_normalised": "Wall-rue",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sauve-vie.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Wall-wort. Hieble, hyeble, yeble.",
+          "headword_as_printed": "Wall-wort",
+          "headword_normalised": "Wall-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hieble, hyeble, yeble.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            620
+          ]
+        },
+        {
+          "raw_entry": "To wamble (as a queaſie ſtomach.) Allecter.",
+          "headword_as_printed": "wamble",
+          "headword_normalised": "wamble",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Allecter.",
+          "cross_references": [],
+          "y_span": [
+            615,
+            636
+          ]
+        },
+        {
+          "raw_entry": "A wand. Verge, gaule.",
+          "headword_as_printed": "wand",
+          "headword_normalised": "wand",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verge, gaule.",
+          "cross_references": [],
+          "y_span": [
+            634,
+            647
+          ]
+        },
+        {
+          "raw_entry": "A holly wand, or riding wand. Houſſine.",
+          "headword_as_printed": "wand",
+          "headword_normalised": "wand",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wand",
+          "target_gloss": "Houſſine.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            656
+          ]
+        },
+        {
+          "raw_entry": "To wander up and down. Vaguer, errer, forcheminer, vaucrer, roder, vagabonder.",
+          "headword_as_printed": "wander",
+          "headword_normalised": "wander",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaguer, errer, forcheminer, vaucrer, roder, vagabonder.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Wandered. Vagué, forcheminé, rodé, erré.",
+          "headword_as_printed": "Wandered",
+          "headword_normalised": "Wandered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vagué, forcheminé, rodé, erré.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            684
+          ]
+        },
+        {
+          "raw_entry": "A wanderer. Vagabond, rodeur, gaſtepave.",
+          "headword_as_printed": "wanderer",
+          "headword_normalised": "wanderer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vagabond, rodeur, gaſtepave.",
+          "cross_references": [],
+          "y_span": [
+            677,
+            698
+          ]
+        },
+        {
+          "raw_entry": "A wandering. Erreur.",
+          "headword_as_printed": "wandering",
+          "headword_normalised": "wandering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Erreur.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Wandering. Vague.",
+          "headword_as_printed": "Wandering",
+          "headword_normalised": "Wandering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vague.",
+          "cross_references": [],
+          "y_span": [
+            705,
+            717
+          ]
+        },
+        {
+          "raw_entry": "A wandering huſwife. Villotiere.",
+          "headword_as_printed": "wandering",
+          "headword_normalised": "wandering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wandering",
+          "target_gloss": "Villotiere.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            726
+          ]
+        },
+        {
+          "raw_entry": "The wane of the Moon. Decours de la lune.",
+          "headword_as_printed": "wane",
+          "headword_normalised": "wane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Decours de la lune.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            745
+          ]
+        },
+        {
+          "raw_entry": "In the wane. Manque.",
+          "headword_as_printed": "wane",
+          "headword_normalised": "wane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "wane",
+          "target_gloss": "Manque.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            755
+          ]
+        },
+        {
+          "raw_entry": "A waning. Manquement.",
+          "headword_as_printed": "waning",
+          "headword_normalised": "waning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Manquement.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Wan. Bleſme, terni, bleffard, paſle, blaime.",
+          "headword_as_printed": "Wan",
+          "headword_normalised": "Wan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bleſme, terni, bleffard, paſle, blaime.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Somewhat wan. Blaffaſtre, bleſmet.",
+          "headword_as_printed": "wan",
+          "headword_normalised": "wan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wan",
+          "target_gloss": "Blaffaſtre, bleſmet.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            772
+          ]
+        },
+        {
+          "raw_entry": "To wax wan. Se paſlir, bleſmer, blaimir, ſe-ternir.",
+          "headword_as_printed": "wan",
+          "headword_normalised": "wan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wan",
+          "target_gloss": "Se paſlir, bleſmer, blaimir, ſe-ternir.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Grown wan. Bleſmi, meurtri.",
+          "headword_as_printed": "wan",
+          "headword_normalised": "wan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wan",
+          "target_gloss": "Bleſmi, meurtri.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            798
+          ]
+        },
+        {
+          "raw_entry": "The wan mark of bearing. Meurtriſſeure.",
+          "headword_as_printed": "wan",
+          "headword_normalised": "wan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wan",
+          "target_gloss": "Meurtriſſeure.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            814
+          ]
+        },
+        {
+          "raw_entry": "A looking, or waxing wan. Bleſmiſſement, blemiſſeure.",
+          "headword_as_printed": "wan",
+          "headword_normalised": "wan",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Wan",
+          "target_gloss": "Bleſmiſſement, blemiſſeure.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            832
+          ]
+        },
+        {
+          "raw_entry": "Wanly. Paſlement.",
+          "headword_as_printed": "Wanly",
+          "headword_normalised": "Wanly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſlement.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Wanneſſe. Paſleur, blaimeur, terniſſure, bleſmiſſement, bleſmiſſeure.",
+          "headword_as_printed": "Wanneſſe",
+          "headword_normalised": "Wannesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſleur, blaimeur, terniſſure, bleſmiſſement, bleſmiſſeure.",
+          "cross_references": [],
+          "y_span": [
+            839,
+            860
+          ]
+        },
+        {
+          "raw_entry": "To want, or be in want. Souffreter, manquer.",
+          "headword_as_printed": "want",
+          "headword_normalised": "want",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Souffreter, manquer.",
+          "cross_references": [],
+          "y_span": [
+            858,
+            869
+          ]
+        },
+        {
+          "raw_entry": "Want. Diſette, neceſſité, faulte, penurie, be-",
+          "headword_as_printed": "Want",
+          "headword_normalised": "Want",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſette, neceſſité, faulte, penurie, be-",
+          "cross_references": [],
+          "y_span": [
+            864,
+            895
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n799/mode/1up",
+    "width": 6290,
+    "height": 10320,
+    "deskew_deg": -0.01,
+    "frame": {
+      "x_left": 684,
+      "x_div1": 2344,
+      "x_div2": 4004,
+      "x_right": 5680,
+      "y_frame_top": 912,
+      "y_header_bot": 1168,
+      "y_frame_bot": 9232
+    },
+    "vision_col_lines": [
+      81,
+      86,
+      84
+    ]
+  }
+}

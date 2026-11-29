@@ -1,0 +1,1803 @@
+{
+  "leaf_num": 98,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BRA",
+    "BRA",
+    "BRA"
+  ],
+  "signature": "L 2",
+  "catchword": "Argen",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BRA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Bramé : m. ée : f. Brayed, roared, yelled, cryed out with a harſh voice.",
+          "headword_as_printed": "Bramé",
+          "headword_normalised": "Bramé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brayed, roared, yelled, cryed out with a harſh voice.",
+          "cross_references": [],
+          "y_span": [
+            129,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Bramer. To bray, roar, yell, or cry out with a harſh voice.",
+          "headword_as_printed": "Bramer",
+          "headword_normalised": "Bramer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bray, roar, yell, or cry out with a harſh voice.",
+          "cross_references": [],
+          "y_span": [
+            148,
+            168
+          ]
+        },
+        {
+          "raw_entry": "Bran : m. The bran of wheat ; alſo, as Bren; a turd.",
+          "headword_as_printed": "Bran",
+          "headword_normalised": "Bran",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bran of wheat ; alſo, as Bren; a turd.",
+          "cross_references": [
+            "Bren"
+          ],
+          "y_span": [
+            165,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Bran de Iudas. Freckles in the face.",
+          "headword_as_printed": "Bran de Iudas",
+          "headword_normalised": "Bran de Iudas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bran",
+          "target_gloss": "Freckles in the face.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Faire de l'Aſne pour avoir du bran. To play the fool, or make an Aſs of himſelf, in hope of gain, or victuals.",
+          "headword_as_printed": "Faire de l'Aſne pour avoir du bran",
+          "headword_normalised": "Faire de l'Asne pour avoir du bran",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bran",
+          "target_gloss": "To play the fool, or make an Aſs of himſelf, in hope of gain, or victuals.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Farine du Diable n'eſt que bran ; Prov. Look Farine.",
+          "headword_as_printed": "Farine du Diable n'eſt que bran",
+          "headword_normalised": "Farine du Diable n'est que bran",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bran",
+          "target_gloss": "Look Farine.",
+          "cross_references": [
+            "Farine"
+          ],
+          "y_span": [
+            227,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Touſiours truye ſonge bran ; Prov. The filthy glutton ſtill dreams of his belly.",
+          "headword_as_printed": "Touſiours truye ſonge bran",
+          "headword_normalised": "Tousiours truye songe bran",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bran",
+          "target_gloss": "The filthy glutton ſtill dreams of his belly.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Truye aime mieux bran que Roſes ; Prov. The Sow loves draff better than delicacies.",
+          "headword_as_printed": "Truye aime mieux bran que Roſes",
+          "headword_normalised": "Truye aime mieux bran que Roses",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bran",
+          "target_gloss": "The Sow loves draff better than delicacies.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Bran. bœuf bran. A kind of unreclaimable wild Ox, in Provence, and Languedoc.",
+          "headword_as_printed": "Bran",
+          "headword_normalised": "Bran",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "bœuf bran. A kind of unreclaimable wild Ox, in Provence, and Languedoc.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Branc d'acier : m. A curtelaſs, or courtelax.",
+          "headword_as_printed": "Branc d'acier",
+          "headword_normalised": "Branc d'acier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A curtelaſs, or courtelax.",
+          "cross_references": [],
+          "y_span": [
+            287,
+            306
+          ]
+        },
+        {
+          "raw_entry": "Brancal : m. The ſides of a waggon, the ſhafts of a litter, the two beams, or poles, whoſe fore-part makes the Thill ; alſo, a horſe-litter , or cloſe litter ; and (generally) any ſuch thing that hath arms, or outbearing ſide-beams, and is to be carried by , or between two ; alſo, as Brancar.",
+          "headword_as_printed": "Brancal",
+          "headword_normalised": "Brancal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſides of a waggon, the ſhafts of a litter, the two beams, or poles, whoſe fore-part makes the Thill ; alſo, a horſe-litter , or cloſe litter ; and (generally) any ſuch thing that hath arms, or outbearing ſide-beams, and is to be carried by , or between two ; alſo, as Brancar.",
+          "cross_references": [
+            "Brancar"
+          ],
+          "y_span": [
+            303,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Brancar: as Brancal ; Alſo, a branch of Coral ; alſo, the croſs-bar of a hilt.",
+          "headword_as_printed": "Brancar",
+          "headword_normalised": "Brancar",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Brancal ; Alſo, a branch of Coral ; alſo, the croſs-bar of a hilt.",
+          "cross_references": [
+            "Brancal"
+          ],
+          "y_span": [
+            364,
+            385
+          ]
+        },
+        {
+          "raw_entry": "Brancas : m. as Brancal.",
+          "headword_as_printed": "Brancas",
+          "headword_normalised": "Brancas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Brancal.",
+          "cross_references": [
+            "Brancal"
+          ],
+          "y_span": [
+            382,
+            390
+          ]
+        },
+        {
+          "raw_entry": "† Brance. Bearded red wheat.",
+          "headword_as_printed": "Brance",
+          "headword_normalised": "Brance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bearded red wheat.",
+          "cross_references": [],
+          "y_span": [
+            389,
+            400
+          ]
+        },
+        {
+          "raw_entry": "Branchage : m. Branchineſs ; thickneſs, or ſtore of branches; alſo, branches, boughs ; alſo, linage, or the branch of a Pettigree, &c. as Branche.",
+          "headword_as_printed": "Branchage",
+          "headword_normalised": "Branchage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Branchineſs ; thickneſs, or ſtore of branches; alſo, branches, boughs ; alſo, linage, or the branch of a Pettigree, &c. as Branche.",
+          "cross_references": [
+            "Branche"
+          ],
+          "y_span": [
+            397,
+            419
+          ]
+        },
+        {
+          "raw_entry": "Branchages : as Branchieres.",
+          "headword_as_printed": "Branchages",
+          "headword_normalised": "Branchages",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Branchieres.",
+          "cross_references": [
+            "Branchieres"
+          ],
+          "y_span": [
+            415,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Branche : f. The branch, or bough of a tree ; alſo, the gill of a fiſh ; alſo, the cheek of a bit ; alſo, a collateral degree, or ſide of kindred, linage ; or, a branch, or line of a Pettigree.",
+          "headword_as_printed": "Branche",
+          "headword_normalised": "Branche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The branch, or bough of a tree ; alſo, the gill of a fiſh ; alſo, the cheek of a bit ; alſo, a collateral degree, or ſide of kindred, linage ; or, a branch, or line of a Pettigree.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Branche d'augiues. Look Augive.",
+          "headword_as_printed": "Branche d'augiues",
+          "headword_normalised": "Branche d'augiues",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branche",
+          "target_gloss": "Look Augive.",
+          "cross_references": [
+            "Augive"
+          ],
+          "y_span": [
+            474,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Branche hircine ; as, Branche urſine.",
+          "headword_as_printed": "Branche hircine",
+          "headword_normalised": "Branche hircine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branche",
+          "target_gloss": "as, Branche urſine.",
+          "cross_references": [
+            "Branche urſine"
+          ],
+          "y_span": [
+            483,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Branche urſine. Branck-urſin, bears-foot, bears-claw, bears-breech (an herb.)",
+          "headword_as_printed": "Branche urſine",
+          "headword_normalised": "Branche ursine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branche",
+          "target_gloss": "Branck-urſin, bears-foot, bears-claw, bears-breech (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            491,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Droict de branche de Cyprés. Look Cyprés.",
+          "headword_as_printed": "Droict de branche de Cyprés",
+          "headword_normalised": "Droict de branche de Cyprés",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branche",
+          "target_gloss": "Look Cyprés.",
+          "cross_references": [
+            "Cyprés"
+          ],
+          "y_span": [
+            511,
+            520
+          ]
+        },
+        {
+          "raw_entry": "Il ſe tient ſeulement à l'eſtoc ſans s'amuſer aux branches. He holds him only to the ſubſtance, without reſpecting circumſtances.",
+          "headword_as_printed": "Il ſe tient ſeulement à l'eſtoc ſans s'amuſer aux branches",
+          "headword_normalised": "Il se tient seulement à l'estoc sans s'amuser aux branches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branche",
+          "target_gloss": "He holds him only to the ſubſtance, without reſpecting circumſtances.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            547
+          ]
+        },
+        {
+          "raw_entry": "Vole bas de peur des branches. Fly low, or be ſtopt by the branches ; bear a low ſail, or be run under water ; a middle, or moderate courſe is little ſubject unto envious croſſings.",
+          "headword_as_printed": "Vole bas de peur des branches",
+          "headword_normalised": "Vole bas de peur des branches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branche",
+          "target_gloss": "Fly low, or be ſtopt by the branches ; bear a low ſail, or be run under water ; a middle, or moderate courſe is little ſubject unto envious croſſings.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Brancheage : m. as Branchage.",
+          "headword_as_printed": "Brancheage",
+          "headword_normalised": "Brancheage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Branchage.",
+          "cross_references": [
+            "Branchage"
+          ],
+          "y_span": [
+            580,
+            590
+          ]
+        },
+        {
+          "raw_entry": "Brancher. To ſit upon a branch ; to light upon a bough ; to take a tree ; to take ſtand in a tree, as a hawk ; to pearch, as a Pheſant.",
+          "headword_as_printed": "Brancher",
+          "headword_normalised": "Brancher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſit upon a branch ; to light upon a bough ; to take a tree ; to take ſtand in a tree, as a hawk ; to pearch, as a Pheſant.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Brancher un larron. To twitch a thief up at a bough, to hang him up at a tree.",
+          "headword_as_printed": "Brancher un larron",
+          "headword_normalised": "Brancher un larron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Brancher",
+          "target_gloss": "To twitch a thief up at a bough, to hang him up at a tree.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Tant que tige faict ſouche elle ne branche jamais. As long as there are any heirs of an elder Prince of the blood, the younger cannot inherit the Crown.",
+          "headword_as_printed": "Tant que tige faict ſouche elle ne branche jamais",
+          "headword_normalised": "Tant que tige faict souche elle ne branche jamais",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Brancher",
+          "target_gloss": "As long as there are any heirs of an elder Prince of the blood, the younger cannot inherit the Crown.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            702
+          ]
+        },
+        {
+          "raw_entry": "Branchet. Eſpervier branchet. A brancher, or young hawk , newly come out of the neſt.",
+          "headword_as_printed": "Branchet",
+          "headword_normalised": "Branchet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpervier branchet. A brancher, or young hawk , newly come out of the neſt.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Branchette : f. A little branch.",
+          "headword_as_printed": "Branchette",
+          "headword_normalised": "Branchette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little branch.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Branchier : m. ere : f. Haunting, or living among branches ; pearching, or ſitting on boughs ; alſo, of, or belonging to a branch, or bough.",
+          "headword_as_printed": "Branchier",
+          "headword_normalised": "Branchier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Haunting, or living among branches ; pearching, or ſitting on boughs ; alſo, of, or belonging to a branch, or bough.",
+          "cross_references": [],
+          "y_span": [
+            753,
+            772
+          ]
+        },
+        {
+          "raw_entry": "Eſpervier branchier. A brancher, or young hawk, newly come out of the neſt.",
+          "headword_as_printed": "Eſpervier branchier",
+          "headword_normalised": "Espervier branchier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branchier",
+          "target_gloss": "A brancher, or young hawk, newly come out of the neſt.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            780
+          ]
+        },
+        {
+          "raw_entry": "Branchiere : f. A Paſſage-toll, or through-toll; ſo called, becauſe the little log that's a ſign thereof (as in Billette) hangs on the branch of ſome tree or other.",
+          "headword_as_printed": "Branchiere",
+          "headword_normalised": "Branchiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Paſſage-toll, or through-toll; ſo called, becauſe the little log that's a ſign thereof (as in Billette) hangs on the branch of ſome tree or other.",
+          "cross_references": [
+            "Billette"
+          ],
+          "y_span": [
+            779,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Branchieres. The out-places, or parts of the high-way, wherein the ſaid logs, or billets, have been a long time hung up.",
+          "headword_as_printed": "Branchieres",
+          "headword_normalised": "Branchieres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The out-places, or parts of the high-way, wherein the ſaid logs, or billets, have been a long time hung up.",
+          "cross_references": [],
+          "y_span": [
+            804,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Branchillon. A little branch.",
+          "headword_as_printed": "Branchillon",
+          "headword_normalised": "Branchillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little branch.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Branchu : m. uë : f. Branchy, branched, full of branches, or boughs.",
+          "headword_as_printed": "Branchu",
+          "headword_normalised": "Branchu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Branchy, branched, full of branches, or boughs.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Branchuë : f. A kind of ſmall red Cray-fiſh, which bred without a ſhell of its own, ſeizes on ſome other, and there it continues, getting at length a reſemblance of the fiſh it belonged unto.",
+          "headword_as_printed": "Branchuë",
+          "headword_normalised": "Branchuë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of ſmall red Cray-fiſh, which bred without a ſhell of its own, ſeizes on ſome other, and there it continues, getting at length a reſemblance of the fiſh it belonged unto.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "BRA",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Branchure : f. A branch.",
+          "headword_as_printed": "Branchure",
+          "headword_normalised": "Branchure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A branch.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            140
+          ]
+        },
+        {
+          "raw_entry": "† Brand : as Branc.",
+          "headword_as_printed": "Brand",
+          "headword_normalised": "Brand",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Branc.",
+          "cross_references": [
+            "Branc"
+          ],
+          "y_span": [
+            139,
+            149
+          ]
+        },
+        {
+          "raw_entry": "Brandes : f. Healthy grounds.",
+          "headword_as_printed": "Brandes",
+          "headword_normalised": "Brandes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Healthy grounds.",
+          "cross_references": [],
+          "y_span": [
+            148,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Brandif : m. iue : f. Brandiſhing, ſhaking, flouriſhing ; luſty, lively, ſtirring.",
+          "headword_as_printed": "Brandif",
+          "headword_normalised": "Brandif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brandiſhing, ſhaking, flouriſhing ; luſty, lively, ſtirring.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Il mangea un gigot de mouton tout brandif, viz. wholly, or all whole.",
+          "headword_as_printed": "Il mangea un gigot de mouton tout brandif, viz.",
+          "headword_normalised": "Il mangea un gigot de mouton tout brandif, viz.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Brandif",
+          "target_gloss": "wholly, or all whole.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Brandillé : m. ée : f. Brandled, tottered, wagged, ſhaken, ſwong, ſwagged ; alſo, gliſtened, or flaſhed.",
+          "headword_as_printed": "Brandillé",
+          "headword_normalised": "Brandillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brandled, tottered, wagged, ſhaken, ſwong, ſwagged ; alſo, gliſtened, or flaſhed.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Brandillement : m. A ſwinging, wagging, ſwagging, ſhaking, tottering up and down ; alſo, a gliſtening, or flaſhing.",
+          "headword_as_printed": "Brandillement",
+          "headword_normalised": "Brandillement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſwinging, wagging, ſwagging, ſhaking, tottering up and down ; alſo, a gliſtening, or flaſhing.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Brandiller. To brandle, wag, ſhake, ſwing, totter ; alſo, to gliſten, or flaſh.",
+          "headword_as_printed": "Brandiller",
+          "headword_normalised": "Brandiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To brandle, wag, ſhake, ſwing, totter ; alſo, to gliſten, or flaſh.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            263
+          ]
+        },
+        {
+          "raw_entry": "Brandilloir : m. A ſwing.",
+          "headword_as_printed": "Brandilloir",
+          "headword_normalised": "Brandilloir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſwing.",
+          "cross_references": [],
+          "y_span": [
+            260,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Brandilloire : f. The ſame.",
+          "headword_as_printed": "Brandilloire",
+          "headword_normalised": "Brandilloire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            279
+          ]
+        },
+        {
+          "raw_entry": "Brandir. To caſt, or hurl with great force, or violence ; to make a thing ſhake, or quaver, by the force it is caſt with ; alſo, to brandiſh ; to ſhine, or gliſter with a gentle ſhaking, or ſoft moving.",
+          "headword_as_printed": "Brandir",
+          "headword_normalised": "Brandir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To caſt, or hurl with great force, or violence ; to make a thing ſhake, or quaver, by the force it is caſt with ; alſo, to brandiſh ; to ſhine, or gliſter with a gentle ſhaking, or ſoft moving.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Brandon : m. A torch, firebrand, great creſſet, lanthorn, or light ſet up ; alſo, the buſh of a Tavern, or Ale-houſe ; alſo, a ſtaff topped with ſtraw, and pitched down by a Landlord into his tenants ground, in ſign of an arreſt, or ſeiſure for ſervices omitted, or his rent unpaid.",
+          "headword_as_printed": "Brandon",
+          "headword_normalised": "Brandon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A torch, firebrand, great creſſet, lanthorn, or light ſet up ; alſo, the buſh of a Tavern, or Ale-houſe ; alſo, a ſtaff topped with ſtraw, and pitched down by a Landlord into his tenants ground, in ſign of an arreſt, or ſeiſure for ſervices omitted, or his rent unpaid.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Brandon doré. The Sun.",
+          "headword_as_printed": "Brandon doré",
+          "headword_normalised": "Brandon doré",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Brandon",
+          "target_gloss": "The Sun.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Brandonné : m. ée : f. Stuck down, as a ſtaff of ſtraw, on land, in ſign of an arreſt, or ſeiſure ; or ſeized, as land by that ceremony.",
+          "headword_as_printed": "Brandonné",
+          "headword_normalised": "Brandonné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Stuck down, as a ſtaff of ſtraw, on land, in ſign of an arreſt, or ſeiſure ; or ſeized, as land by that ceremony.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            410
+          ]
+        },
+        {
+          "raw_entry": "Brandonner. To ſeize land by pitching down into it a ſtaff topped with ſtraw ; as before in Brandon.",
+          "headword_as_printed": "Brandonner",
+          "headword_normalised": "Brandonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſeize land by pitching down into it a ſtaff topped with ſtraw ; as before in Brandon.",
+          "cross_references": [
+            "Brandon"
+          ],
+          "y_span": [
+            407,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Brane. bœuf brane. A kind of wild and-unreclaimable Ox in the Country of Languedoc, and Provence ; fit only for the Shambles.",
+          "headword_as_printed": "Brane. bœuf brane",
+          "headword_normalised": "Brane. bœuf brane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of wild and-unreclaimable Ox in the Country of Languedoc, and Provence ; fit only for the Shambles.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Branglage : m. A kind of toll, or tax.",
+          "headword_as_printed": "Branglage",
+          "headword_normalised": "Branglage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of toll, or tax.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            469
+          ]
+        },
+        {
+          "raw_entry": "Branler. See Branſler.",
+          "headword_as_printed": "Branler",
+          "headword_normalised": "Branler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Branſler.",
+          "cross_references": [
+            "Branſler"
+          ],
+          "y_span": [
+            467,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Branquer : as Brancar ; Alſo, the edge of the deck of a ſhip.",
+          "headword_as_printed": "Branquer",
+          "headword_normalised": "Branquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Brancar ; Alſo, the edge of the deck of a ſhip.",
+          "cross_references": [
+            "Brancar"
+          ],
+          "y_span": [
+            474,
+            496
+          ]
+        },
+        {
+          "raw_entry": "Branque urſine. Brank urſin, bears-breech, bears-foot, bears-claw (an herb.)",
+          "headword_as_printed": "Branque urſine",
+          "headword_normalised": "Branque ursine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brank urſin, bears-breech, bears-foot, bears-claw (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            492,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Branque urſine ſauvage. Wild Acanthus, wild bears-breech.",
+          "headword_as_printed": "Branque urſine ſauvage",
+          "headword_normalised": "Branque ursine sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branque urſine",
+          "target_gloss": "Wild Acanthus, wild bears-breech.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            529
+          ]
+        },
+        {
+          "raw_entry": "Branquetté : m. ée : f. Rifled, ranſacked ; oppreſſed.",
+          "headword_as_printed": "Branquetté",
+          "headword_normalised": "Branquetté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rifled, ranſacked ; oppreſſed.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            547
+          ]
+        },
+        {
+          "raw_entry": "Branqueter : as Branſquetter.",
+          "headword_as_printed": "Branqueter",
+          "headword_normalised": "Branqueter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Branſquetter.",
+          "cross_references": [
+            "Branſquetter"
+          ],
+          "y_span": [
+            545,
+            555
+          ]
+        },
+        {
+          "raw_entry": "Branque-urſine. Brank-urſin, bears-breech (an herb.)",
+          "headword_as_printed": "Branque-urſine",
+          "headword_normalised": "Branque-ursine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brank-urſin, bears-breech (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            554,
+            573
+          ]
+        },
+        {
+          "raw_entry": "Branſeat : m. Spoyl, ravage, ranſacking ; oppreſſion, extream wrong.",
+          "headword_as_printed": "Branſeat",
+          "headword_normalised": "Branseat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spoyl, ravage, ranſacking ; oppreſſion, extream wrong.",
+          "cross_references": [],
+          "y_span": [
+            572,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Branſlant : m. ante : f. Brandling; ſhaking; ſwinging ; tottering ; ſhogging ; wagging ; reeling, ſtaggering ; wavering.",
+          "headword_as_printed": "Branſlant",
+          "headword_normalised": "Branslant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brandling; ſhaking; ſwinging ; tottering ; ſhogging ; wagging ; reeling, ſtaggering ; wavering.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Chariot branſlant. Look Chariot.",
+          "headword_as_printed": "Chariot branſlant",
+          "headword_normalised": "Chariot branslant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſlant",
+          "target_gloss": "Look Chariot.",
+          "cross_references": [
+            "Chariot"
+          ],
+          "y_span": [
+            615,
+            625
+          ]
+        },
+        {
+          "raw_entry": "Branſle : m. A totter, ſwing, or ſwindge ; a ſhake, ſhog, or ſhock ; a ſtirring, an uncertain and inconſtant motion ; alſo, a brandling, &c. as in Branſlement ; alſo, a brawl, or dance, wherein many (men and women) holding by the hands ſometimes in a ring, and other-whiles at length, move all together.",
+          "headword_as_printed": "Branſle",
+          "headword_normalised": "Bransle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A totter, ſwing, or ſwindge ; a ſhake, ſhog, or ſhock ; a ſtirring, an uncertain and inconſtant motion ; alſo, a brandling, &c. as in Branſlement ; alſo, a brawl, or dance, wherein many (men and women) holding by the hands ſometimes in a ring, and other-whiles at length, move all together.",
+          "cross_references": [
+            "Branſlement"
+          ],
+          "y_span": [
+            623,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Le branſle contrainct. The ſhaking of the ſheets.",
+          "headword_as_printed": "Le branſle contrainct",
+          "headword_normalised": "Le bransle contrainct",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſle",
+          "target_gloss": "The ſhaking of the ſheets.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            703
+          ]
+        },
+        {
+          "raw_entry": "Le branſle de la corde. A ſwing in a halter ; or, the rope-ſwing (which few men take with a good will.)",
+          "headword_as_printed": "Le branſle de la corde",
+          "headword_normalised": "Le bransle de la corde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſle",
+          "target_gloss": "A ſwing in a halter ; or, the rope-ſwing (which few men take with a good will.)",
+          "cross_references": [],
+          "y_span": [
+            701,
+            729
+          ]
+        },
+        {
+          "raw_entry": "Aller de grand branſle. To move apace, to go very faſt.",
+          "headword_as_printed": "Aller de grand branſle",
+          "headword_normalised": "Aller de grand bransle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſle",
+          "target_gloss": "To move apace, to go very faſt.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Il eſt en branſle ſi. 'Tis doubtful, or uncertain whether yea or no ; the matter hangs in ſuſpence, or is yet in the ballance.",
+          "headword_as_printed": "Il eſt en branſle ſi",
+          "headword_normalised": "Il est en bransle si",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſle",
+          "target_gloss": "'Tis doubtful, or uncertain whether yea or no ; the matter hangs in ſuſpence, or is yet in the ballance.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            772
+          ]
+        },
+        {
+          "raw_entry": "Sonner les cloches en branſle. To ring out the bells.",
+          "headword_as_printed": "Sonner les cloches en branſle",
+          "headword_normalised": "Sonner les cloches en bransle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſle",
+          "target_gloss": "To ring out the bells.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Branſlé : m. ée : f. Brandled ; tottered, ſhaked, ſwung ; ſhogged, wagged ; reeled, ſtaggered ; waved, wavered ; often ſtirred, or moved from ſide to ſide ; alſo, trembled, quaked.",
+          "headword_as_printed": "Branſlé",
+          "headword_normalised": "Branslé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brandled ; tottered, ſhaked, ſwung ; ſhogged, wagged ; reeled, ſtaggered ; waved, wavered ; often ſtirred, or moved from ſide to ſide ; alſo, trembled, quaked.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Branſlement : m. A Brandling, tottering ; ſhaking, ſwinging ; ſhogging, wagging ; reeling, ſtaggering ; wavering ; often, and uncertain moving from ſide to ſide ; alſo, a trembling.",
+          "headword_as_printed": "Branſlement",
+          "headword_normalised": "Branslement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Brandling, tottering ; ſhaking, ſwinging ; ſhogging, wagging ; reeling, ſtaggering ; wavering ; often, and uncertain moving from ſide to ſide ; alſo, a trembling.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            869
+          ]
+        },
+        {
+          "raw_entry": "Branſlement des dents. Looſeneß of the teeth.",
+          "headword_as_printed": "Branſlement des dents",
+          "headword_normalised": "Branslement des dents",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſlement",
+          "target_gloss": "Looſeneß of the teeth.",
+          "cross_references": [],
+          "y_span": [
+            865,
+            876
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "BRA",
+      "printed_line_count": 73,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Branſler. To brandle; totter; ſhake, ſwing; ſhog, wag, reel, ſtagger; wave, waver; nod often, ſtirre apace, move uncertainly, or inconſtantly, from ſide to ſide; alſo, to tremble, or quake.",
+          "headword_as_printed": "Branſler",
+          "headword_normalised": "Bransler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To brandle; totter; ſhake, ſwing; ſhog, wag, reel, ſtagger; wave, waver; nod often, ſtirre apace, move uncertainly, or inconſtantly, from ſide to ſide; alſo, to tremble, or quake.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Branſler au manche. To be looſe in the ſleeve, or helft; to ſtagger, waver, ſhake, or flinch, upon a trial; to want courage, or grow faint-hearted, in a time, or at the point of execution; reſolution to fail a man when he hath moſt need of it.",
+          "headword_as_printed": "Branſler au manche",
+          "headword_normalised": "Bransler au manche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſler",
+          "target_gloss": "To be looſe in the ſleeve, or helft; to ſtagger, waver, ſhake, or flinch, upon a trial; to want courage, or grow faint-hearted, in a time, or at the point of execution; reſolution to fail a man when he hath moſt need of it.",
+          "cross_references": [],
+          "y_span": [
+            169,
+            226
+          ]
+        },
+        {
+          "raw_entry": "Branſler la pique. To frig, to wriggle it.",
+          "headword_as_printed": "Branſler la pique",
+          "headword_normalised": "Bransler la pique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſler",
+          "target_gloss": "To frig, to wriggle it.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Branſler la teſte. To ſhake the head, in ſign of contempt, ſcorn, mockery, or diſcontentment.",
+          "headword_as_printed": "Branſler la teſte",
+          "headword_normalised": "Bransler la teste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſler",
+          "target_gloss": "To ſhake the head, in ſign of contempt, ſcorn, mockery, or diſcontentment.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            261
+          ]
+        },
+        {
+          "raw_entry": "La teſte luy branſle. Said of one that is much afraid; and of one whoſe head by drinking is become too heavy for his body.",
+          "headword_as_printed": "La teſte luy branſle",
+          "headword_normalised": "La teste luy bransle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſler",
+          "target_gloss": "Said of one that is much afraid; and of one whoſe head by drinking is become too heavy for his body.",
+          "cross_references": [],
+          "y_span": [
+            259,
+            289
+          ]
+        },
+        {
+          "raw_entry": "L'Armée branſle. The army begins to give or to loſe ground; begins to totter, or to fall into diſorder.",
+          "headword_as_printed": "L'Armée branſle",
+          "headword_normalised": "L'Armée bransle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſler",
+          "target_gloss": "The army begins to give or to loſe ground; begins to totter, or to fall into diſorder.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Branſloire : com. Any thing that ſhakes, ſhogs, or ſwings a man up and down; any thing that makes him reel, totter, or ſtagger; alſo, a brandling, &c. as in Branſlement; and hence;",
+          "headword_as_printed": "Branſloire",
+          "headword_normalised": "Bransloire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Any thing that ſhakes, ſhogs, or ſwings a man up and down; any thing that makes him reel, totter, or ſtagger; alſo, a brandling, &c. as in Branſlement; and hence;",
+          "cross_references": [
+            "Branſlement"
+          ],
+          "y_span": [
+            311,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Branſloire d'enfants. A faſhion of tottering uſed by ſchool boyes, upon one form laid (with the feet upwards) over-croſs another.",
+          "headword_as_printed": "Branſloire d'enfants",
+          "headword_normalised": "Bransloire d'enfants",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Branſloire",
+          "target_gloss": "A faſhion of tottering uſed by ſchool boyes, upon one form laid (with the feet upwards) over-croſs another.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Branſquetter. To rifle, ravage, ranſack; to ſpoyl, or take in a town by violence; to oppreſs, wrong, or grate upon extreamly.",
+          "headword_as_printed": "Branſquetter",
+          "headword_normalised": "Bransquetter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rifle, ravage, ranſack; to ſpoyl, or take in a town by violence; to oppreſs, wrong, or grate upon extreamly.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            413
+          ]
+        },
+        {
+          "raw_entry": "Braque : m. A kind of ſhort-tailed ſetting-dog, ordinarily ſpotted, or patly-coloured.",
+          "headword_as_printed": "Braque",
+          "headword_normalised": "Braque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of ſhort-tailed ſetting-dog, ordinarily ſpotted, or patly-coloured.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Braqué. Bent, levelled, or planted, as Artillery, againſt a place; alſo, braked, as hempe.",
+          "headword_as_printed": "Braqué",
+          "headword_normalised": "Braqué",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bent, levelled, or planted, as Artillery, againſt a place; alſo, braked, as hempe.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Braquemar. ou Braquemard. A wood-knife, hangar, whineyard.",
+          "headword_as_printed": "Braquemar. ou Braquemard",
+          "headword_normalised": "Braquemar. ou Braquemard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wood-knife, hangar, whineyard.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Braquer (l'artillerie) contre. To level; bend; or plant artillery againſt.",
+          "headword_as_printed": "Braquer (l'artillerie) contre",
+          "headword_normalised": "Braquer (l'artillerie) contre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To level; bend; or plant artillery againſt.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Braquer du chambre. To brake hemp.",
+          "headword_as_printed": "Braquer du chambre",
+          "headword_normalised": "Braquer du chambre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Braquer (l'artillerie) contre",
+          "target_gloss": "To brake hemp.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Braquer un chariot. To turn, ſet, or bend a chariot on the right or left hand.",
+          "headword_as_printed": "Braquer un chariot",
+          "headword_normalised": "Braquer un chariot",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Braquer (l'artillerie) contre",
+          "target_gloss": "To turn, ſet, or bend a chariot on the right or left hand.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Bras : m. An arm of the body, of a river, of the ſea; alſo, the fore-leg of a horſe.",
+          "headword_as_printed": "Bras",
+          "headword_normalised": "Bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An arm of the body, of a river, of the ſea; alſo, the fore-leg of a horſe.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            556
+          ]
+        },
+        {
+          "raw_entry": "Bras (plural.) The two ſmall ropes that paſs through the end of the Boltſprit-yard, and ſerve to hale in the ſail, our mariners name them, Clulings.",
+          "headword_as_printed": "Bras (plural.)",
+          "headword_normalised": "Bras (plural.)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "The two ſmall ropes that paſs through the end of the Boltſprit-yard, and ſerve to hale in the ſail, our mariners name them, Clulings.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Bras de l'antenne. The tyes, the tackling that holds and ſtayes the ſail-yard.",
+          "headword_as_printed": "Bras de l'antenne",
+          "headword_normalised": "Bras de l'antenne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "The tyes, the tackling that holds and ſtayes the ſail-yard.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Le bras ſeculier. Secular-authority, lay-juriſdiction; civil magiſtracy, or the civil magiſtrate.",
+          "headword_as_printed": "Le bras ſeculier",
+          "headword_normalised": "Le bras seculier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Secular-authority, lay-juriſdiction; civil magiſtracy, or the civil magiſtrate.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            701
+          ]
+        },
+        {
+          "raw_entry": "Les bras d'un Scorpion. The cleyes, or claws of a Scorpion, &c.",
+          "headword_as_printed": "Les bras d'un Scorpion",
+          "headword_normalised": "Les bras d'un Scorpion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "The cleyes, or claws of a Scorpion, &c.",
+          "cross_references": [],
+          "y_span": [
+            700,
+            715
+          ]
+        },
+        {
+          "raw_entry": "Chaire à bras. A chair with elbows.",
+          "headword_as_printed": "Chaire à bras",
+          "headword_normalised": "Chaire à bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "A chair with elbows.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Grand bras. The whole arm and hand.",
+          "headword_as_printed": "Grand bras",
+          "headword_normalised": "Grand bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "The whole arm and hand.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Homme de bras. An artificer, labourer, handicrafts man; one that gets his living by the labour of his hands.",
+          "headword_as_printed": "Homme de bras",
+          "headword_normalised": "Homme de bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "An artificer, labourer, handicrafts man; one that gets his living by the labour of his hands.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Petit bras. The upper part of the arm, from the elbow to the ſhoulders.",
+          "headword_as_printed": "Petit bras",
+          "headword_normalised": "Petit bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "The upper part of the arm, from the elbow to the ſhoulders.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Vallet à bras. Look Vallet.",
+          "headword_as_printed": "Vallet à bras",
+          "headword_normalised": "Vallet à bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Look Vallet.",
+          "cross_references": [
+            "Vallet"
+          ],
+          "y_span": [
+            709,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Bras à bras. Arm in arm; lovingly, or equally together.",
+          "headword_as_printed": "Bras à bras",
+          "headword_normalised": "Bras à bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Arm in arm; lovingly, or equally together.",
+          "cross_references": [],
+          "y_span": [
+            717,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Les bras croiſez. Idly, lazily, ſloathfully, negligently, careleſly.",
+          "headword_as_printed": "Les bras croiſez",
+          "headword_normalised": "Les bras croisez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Idly, lazily, ſloathfully, negligently, careleſly.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Bras deſſus & Bras deſſous. Freely, affectionately, with ſtrict, or earneſt imbracements, moſt familiarly.",
+          "headword_as_printed": "Bras deſſus & Bras deſſous",
+          "headword_normalised": "Bras dessus & Bras dessous",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Freely, affectionately, with ſtrict, or earneſt imbracements, moſt familiarly.",
+          "cross_references": [],
+          "y_span": [
+            744,
+            763
+          ]
+        },
+        {
+          "raw_entry": "A tour de bras. Throughly, fully, ſoundly; with main ſtrength, or confident authority.",
+          "headword_as_printed": "A tour de bras",
+          "headword_normalised": "A tour de bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Throughly, fully, ſoundly; with main ſtrength, or confident authority.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            773
+          ]
+        },
+        {
+          "raw_entry": "Se laiſſer aller ſous les bras d'autruy. To rely upon another.",
+          "headword_as_printed": "Se laiſſer aller ſous les bras d'autruy",
+          "headword_normalised": "Se laisser aller sous les bras d'autruy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "To rely upon another.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Canonize gros comme le bras. Canonized as ſure as a club, (Ironically.)",
+          "headword_as_printed": "Canonize gros comme le bras",
+          "headword_normalised": "Canonize gros comme le bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Canonized as ſure as a club, (Ironically.)",
+          "cross_references": [],
+          "y_span": [
+            778,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Il jette la pierre, & cache le bras. He does the moſt miſchief, and would be leaſt ſeen in it.",
+          "headword_as_printed": "Il jette la pierre, & cache le bras",
+          "headword_normalised": "Il jette la pierre, & cache le bras",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "He does the moſt miſchief, and would be leaſt ſeen in it.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Bras à la poictrine, jambe en geſine; Prov. Thoſe parts being hurt, muſt have reſt; the one in a ſcarfe, the other in bed, or on a ſtool.",
+          "headword_as_printed": "Bras à la poictrine, jambe en geſine",
+          "headword_normalised": "Bras à la poictrine, jambe en gesine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Prov. Thoſe parts being hurt, muſt have reſt; the one in a ſcarfe, the other in bed, or on a ſtool.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            849
+          ]
+        },
+        {
+          "raw_entry": "A l'or le feu fort, au fort bras la luicte; Prov. The worth of gold is tryed by fire, the ſtrength of an arm by wreſtling.",
+          "headword_as_printed": "A l'or le feu fort, au fort bras la luicte",
+          "headword_normalised": "A l'or le feu fort, au fort bras la luicte",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bras",
+          "target_gloss": "Prov. The worth of gold is tryed by fire, the ſtrength of an arm by wreſtling.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            876
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n98/mode/1up",
+    "width": 6201,
+    "height": 10368,
+    "deskew_deg": -0.56,
+    "frame": {
+      "x_left": 460,
+      "x_div1": 2116,
+      "x_div2": 3772,
+      "x_right": 5436,
+      "y_frame_top": 1036,
+      "y_header_bot": 1292,
+      "y_frame_bot": 9164
+    },
+    "vision_col_lines": [
+      83,
+      83,
+      74
+    ]
+  }
+}

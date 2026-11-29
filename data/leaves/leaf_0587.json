@@ -1,0 +1,1998 @@
+{
+  "leaf_num": 587,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "VAR",
+    "VAU",
+    "VEA"
+  ],
+  "signature": null,
+  "catchword": "Veautreur",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "VAR",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "† Vanoyer. To vaniſh, diſappear, come to nought; alſo, to be vain, or play vain parts.",
+          "headword_as_printed": "Vanoyer",
+          "headword_normalised": "Vanoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vaniſh, diſappear, come to nought; alſo, to be vain, or play vain parts.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            139
+          ]
+        },
+        {
+          "raw_entry": "Vantance : f. A vaunt, brag, boaſt, or, as Vanterie.",
+          "headword_as_printed": "Vantance",
+          "headword_normalised": "Vantance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vaunt, brag, boaſt, or, as Vanterie.",
+          "cross_references": [
+            "Vanterie"
+          ],
+          "y_span": [
+            136,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Se Vanter. To vaunt, brag, boaſt, glory, crack.",
+          "headword_as_printed": "Se Vanter",
+          "headword_normalised": "Se Vanter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vaunt, brag, boaſt, glory, crack.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Tel a neceſſité qui ne s'en vante pas; Prov. Neceſſity doth pinch them moſt, who of their wants do ſhame to boaſt.",
+          "headword_as_printed": "Tel a neceſſité qui ne s'en vante pas",
+          "headword_normalised": "Tel a necessité qui ne s'en vante pas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Se Vanter",
+          "target_gloss": "Neceſſity doth pinch them moſt, who of their wants do ſhame to boaſt.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Vanterie : f. A vaunting, bragging, boaſting, oſtentation, cracking, glorying.",
+          "headword_as_printed": "Vanterie",
+          "headword_normalised": "Vanterie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vaunting, bragging, boaſting, oſtentation, cracking, glorying.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            256
+          ]
+        },
+        {
+          "raw_entry": "Vanterolles, as Venterolles.",
+          "headword_as_printed": "Vanterolles",
+          "headword_normalised": "Vanterolles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Venterolles.",
+          "cross_references": [
+            "Venterolles"
+          ],
+          "y_span": [
+            271,
+            284
+          ]
+        },
+        {
+          "raw_entry": "Vanteur : m. A vaunter, bragger, cracker, boaſter.",
+          "headword_as_printed": "Vanteur",
+          "headword_normalised": "Vanteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vaunter, bragger, cracker, boaſter.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            293
+          ]
+        },
+        {
+          "raw_entry": "De grands vanteurs petis faiſeurs; Prov. Great boaſters ſmall roaſters; the faireſt chimnies yield out the leaſt ſmoak.",
+          "headword_as_printed": "De grands vanteurs petis faiſeurs",
+          "headword_normalised": "De grands vanteurs petis faiseurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vanteur",
+          "target_gloss": "Great boaſters ſmall roaſters; the faireſt chimnies yield out the leaſt ſmoak.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Vanteux : m. euſe : f. Vaunting, cracking, bragging, boaſting, full of oſtentation.",
+          "headword_as_printed": "Vanteux",
+          "headword_normalised": "Vanteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaunting, cracking, bragging, boaſting, full of oſtentation.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Vapeur : f. A vapour, fume, exhalation, hot breath, ſteaming, reeking.",
+          "headword_as_printed": "Vapeur",
+          "headword_normalised": "Vapeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vapour, fume, exhalation, hot breath, ſteaming, reeking.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            310
+          ]
+        },
+        {
+          "raw_entry": "† Vapide: com. Waſty, or waſted; that ſends up an ill fume, that yields a ſtinking vapour.",
+          "headword_as_printed": "Vapide",
+          "headword_normalised": "Vapide",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Waſty, or waſted; that ſends up an ill fume, that yields a ſtinking vapour.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Vaquane : f. The vacancy of a Benefice.",
+          "headword_as_printed": "Vaquane",
+          "headword_normalised": "Vaquane",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The vacancy of a Benefice.",
+          "cross_references": [],
+          "y_span": [
+            325,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Vaquant, as Vacant.",
+          "headword_as_printed": "Vaquant",
+          "headword_normalised": "Vaquant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vacant.",
+          "cross_references": [
+            "Vacant"
+          ],
+          "y_span": [
+            335,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Vaquer. To be at leiſure, ceaſe frrom labour; deſiſt from working; alſo, to attend, apply, beſtow time on, give the mind, or bend his ſtudy, unto; alſo, to be vacant, empty, void, without.",
+          "headword_as_printed": "Vaquer",
+          "headword_normalised": "Vaquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To be at leiſure, ceaſe frrom labour; deſiſt from working; alſo, to attend, apply, beſtow time on, give the mind, or bend his ſtudy, unto; alſo, to be vacant, empty, void, without.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Var, as Bar.",
+          "headword_as_printed": "Var",
+          "headword_normalised": "Var",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bar.",
+          "cross_references": [
+            "Bar"
+          ],
+          "y_span": [
+            379,
+            390
+          ]
+        },
+        {
+          "raw_entry": "† Varandé : m. ée : f Well dried, and ſeaſoned, as a Herring that's ready to be barrelled.",
+          "headword_as_printed": "Varandé",
+          "headword_normalised": "Varandé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Well dried, and ſeaſoned, as a Herring that's ready to be barrelled.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            408
+          ]
+        },
+        {
+          "raw_entry": "† Varander. To dry, and ſeaſon Herrings for the barrel.",
+          "headword_as_printed": "Varander",
+          "headword_normalised": "Varander",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To dry, and ſeaſon Herrings for the barrel.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Varangues : f. The ribs, or floor-timbers, of a ſhip.",
+          "headword_as_printed": "Varangues",
+          "headword_normalised": "Varangues",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ribs, or floor-timbers, of a ſhip.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Varaville : f. The name of a green ſweet apple, which is faſhioned like an egg.",
+          "headword_as_printed": "Varaville",
+          "headword_normalised": "Varaville",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a green ſweet apple, which is faſhioned like an egg.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Varech : m. A ſea-wreck, or wreck; all that is caſt a land by chance, or tempeſt; or that comes ſo near the land, that a man on horſeback may reach it with his lance.",
+          "headword_as_printed": "Varech",
+          "headword_normalised": "Varech",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſea-wreck, or wreck; all that is caſt a land by chance, or tempeſt; or that comes ſo near the land, that a man on horſeback may reach it with his lance.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            495
+          ]
+        },
+        {
+          "raw_entry": "† Varene: f. A flat valley; or, a plain between two hills.",
+          "headword_as_printed": "Varene",
+          "headword_normalised": "Varene",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flat valley; or, a plain between two hills.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Varengues, as Varangues.",
+          "headword_as_printed": "Varengues",
+          "headword_normalised": "Varengues",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Varangues.",
+          "cross_references": [
+            "Varangues"
+          ],
+          "y_span": [
+            513,
+            523
+          ]
+        },
+        {
+          "raw_entry": "† Varenne : f. A reddiſh earth, whereof the moulds of Founders, and ovens of Potters be ordinarily made; and hence,",
+          "headword_as_printed": "Varenne",
+          "headword_normalised": "Varenne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A reddiſh earth, whereof the moulds of Founders, and ovens of Potters be ordinarily made; and hence,",
+          "cross_references": [],
+          "y_span": [
+            521,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Varennes. Lean, and dry grounds, fit only to bear Oats, and Rye.",
+          "headword_as_printed": "Varennes",
+          "headword_normalised": "Varennes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Varenne",
+          "target_gloss": "Lean, and dry grounds, fit only to bear Oats, and Rye.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Varenneux : m. euſe : f. Steril, dry, lean.",
+          "headword_as_printed": "Varenneux",
+          "headword_normalised": "Varenneux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Steril, dry, lean.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Vareſque, as Varech.",
+          "headword_as_printed": "Vareſque",
+          "headword_normalised": "Varesque",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Varech.",
+          "cross_references": [
+            "Varech"
+          ],
+          "y_span": [
+            584,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Variable : com. Variable, changeable, mutable, wavering, fickle, inconſtant, flitting.",
+          "headword_as_printed": "Variable",
+          "headword_normalised": "Variable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Variable, changeable, mutable, wavering, fickle, inconſtant, flitting.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            614
+          ]
+        },
+        {
+          "raw_entry": "Variation : f. A variation, change, mutation, differing from that it hath been.",
+          "headword_as_printed": "Variation",
+          "headword_normalised": "Variation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A variation, change, mutation, differing from that it hath been.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Varice : m. A crooked vein ſwelling with corrupt bloud in the temples, belly, or legs.",
+          "headword_as_printed": "Varice",
+          "headword_normalised": "Varice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A crooked vein ſwelling with corrupt bloud in the temples, belly, or legs.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            667
+          ]
+        },
+        {
+          "raw_entry": "Varicqueux : m. euſe : f. The veins of whoſe temples, &c. be ſwollen with corrupt bloud; alſo, ſtradling, ſtridling, going wide aſunder.",
+          "headword_as_printed": "Varicqueux",
+          "headword_normalised": "Varicqueux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The veins of whoſe temples, &c. be ſwollen with corrupt bloud; alſo, ſtradling, ſtridling, going wide aſunder.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Varier. To vary, change, alter, diſguiſe; to ſquare, differ, diſagree, write, or ſpeak diverſly; to diverſifie; to make of ſeveral faſhions or colours.",
+          "headword_as_printed": "Varier",
+          "headword_normalised": "Varier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vary, change, alter, diſguiſe; to ſquare, differ, diſagree, write, or ſpeak diverſly; to diverſifie; to make of ſeveral faſhions or colours.",
+          "cross_references": [],
+          "y_span": [
+            681,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Varier en la teſte. To wag, or waggle with the head; to have a giddy head.",
+          "headword_as_printed": "Varier en la teſte",
+          "headword_normalised": "Varier en la teste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Varier",
+          "target_gloss": "To wag, or waggle with the head; to have a giddy head.",
+          "cross_references": [],
+          "y_span": [
+            717,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Il varie. He holds not ſteadily; his hand ſhakes, quavers, or wavers.",
+          "headword_as_printed": "Il varie",
+          "headword_normalised": "Il varie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Varier",
+          "target_gloss": "He holds not ſteadily; his hand ſhakes, quavers, or wavers.",
+          "cross_references": [],
+          "y_span": [
+            753,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Varieté : f. Variety, change, choice, diverſity; fickleneſs, inconſtancy, mutability.",
+          "headword_as_printed": "Varieté",
+          "headword_normalised": "Varieté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Variety, change, choice, diverſity; fickleneſs, inconſtancy, mutability.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            775
+          ]
+        },
+        {
+          "raw_entry": "† Varig : m. Flag, Sword-graſs, Corn-flag.",
+          "headword_as_printed": "Varig",
+          "headword_normalised": "Varig",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flag, Sword-graſs, Corn-flag.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Varin: m. A wooden Engine conſiſting of two vices, and a skrue, and ſerving to lift up great pieces of timber, or of Artillery.",
+          "headword_as_printed": "Varin",
+          "headword_normalised": "Varin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wooden Engine conſiſting of two vices, and a skrue, and ſerving to lift up great pieces of timber, or of Artillery.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Varinet . m. A little Varin.",
+          "headword_as_printed": "Varinet",
+          "headword_normalised": "Varinet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Varin.",
+          "cross_references": [
+            "Varin"
+          ],
+          "y_span": [
+            824,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Varioles : f. The ſmall Pox.",
+          "headword_as_printed": "Varioles",
+          "headword_normalised": "Varioles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſmall Pox.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Variqueux, as Varicqueux.",
+          "headword_as_printed": "Variqueux",
+          "headword_normalised": "Variqueux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Varicqueux.",
+          "cross_references": [
+            "Varicqueux"
+          ],
+          "y_span": [
+            834,
+            845
+          ]
+        },
+        {
+          "raw_entry": "† Varlet : m. A Groom, &c. as Valet; alſo, a yonker, ſtripling, youth; as in the Proverb;",
+          "headword_as_printed": "Varlet",
+          "headword_normalised": "Varlet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Groom, &c. as Valet; alſo, a yonker, ſtripling, youth; as in the Proverb;",
+          "cross_references": [
+            "Valet"
+          ],
+          "y_span": [
+            843,
+            863
+          ]
+        },
+        {
+          "raw_entry": "Autant ſe priſe beau varlet que belle fille; Pro. The ſmirking youth as much himſelf eſteems, as doth the Nymph who beauty faireſt ſeems.",
+          "headword_as_printed": "Autant ſe priſe beau varlet que belle fille",
+          "headword_normalised": "Autant se prise beau varlet que belle fille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Pro.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Varlet",
+          "target_gloss": "The ſmirking youth as much himſelf eſteems, as doth the Nymph who beauty faireſt ſeems.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            890
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "VAU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Varletaille, as Valetaille.",
+          "headword_as_printed": "Varletaille",
+          "headword_normalised": "Varletaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Valetaille.",
+          "cross_references": [
+            "Valetaille"
+          ],
+          "y_span": [
+            115,
+            127
+          ]
+        },
+        {
+          "raw_entry": "Varleter, & Varleton, as Valeter, & Vale-ton.",
+          "headword_as_printed": "Varleter, & Varleton",
+          "headword_normalised": "Varleter, & Varleton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Valeter, & Valeton.",
+          "cross_references": [
+            "Valeter",
+            "Valeton"
+          ],
+          "y_span": [
+            124,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Varre. A certain long Italian meaſure.",
+          "headword_as_printed": "Varre",
+          "headword_normalised": "Varre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain long Italian meaſure.",
+          "cross_references": [],
+          "y_span": [
+            141,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Vaſche. Look Vache.",
+          "headword_as_printed": "Vaſche",
+          "headword_normalised": "Vasche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Vache.",
+          "cross_references": [
+            "Vache"
+          ],
+          "y_span": [
+            151,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Vaſe : m. A veſſel.",
+          "headword_as_printed": "Vaſe",
+          "headword_normalised": "Vase",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A veſſel.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Vaſe : f. as Vaze ; mud, or owze.",
+          "headword_as_printed": "Vaſe",
+          "headword_normalised": "Vase",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vaze ; mud, or owze.",
+          "cross_references": [
+            "Vaze"
+          ],
+          "y_span": [
+            169,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Vaſois : m. A ſhore, or place oft overflowed with water, and thereby full of owze, or mud.",
+          "headword_as_printed": "Vaſois",
+          "headword_normalised": "Vasois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhore, or place oft overflowed with water, and thereby full of owze, or mud.",
+          "cross_references": [],
+          "y_span": [
+            178,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Vaſquine : f. A Kirtle, or Petticoat ; alſo, a Spaniſh vardingales.",
+          "headword_as_printed": "Vaſquine",
+          "headword_normalised": "Vasquine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Kirtle, or Petticoat ; alſo, a Spaniſh vardingales.",
+          "cross_references": [],
+          "y_span": [
+            196,
+            218
+          ]
+        },
+        {
+          "raw_entry": "† Vaſquinier : m. A maker of Kertles, Petticoats, or Spaniſh vardingale.",
+          "headword_as_printed": "Vaſquinier",
+          "headword_normalised": "Vasquinier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maker of Kertles, Petticoats, or Spaniſh vardingale.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Vaſſal : m. A vaſſal, ſubject, tenant ; properly ſuch a one as holds his land of another by Knights ſervice, or by homage and fealty ; and is thereby tied to attend his Lord in perſon to the war, or to ſend one with him in his ſtead, or to allow him money for the hiring of one ; all at his own charge : ( And therefore in the ancient Romans, Vaſſal is taken for the contrary to Souldoyer ; ( who received pay ) as alſo for any Gentleman whatſoever ;) Alſo, a ſlave, or bondman.",
+          "headword_as_printed": "Vaſſal",
+          "headword_normalised": "Vassal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vaſſal, ſubject, tenant ; properly ſuch a one as holds his land of another by Knights ſervice, or by homage and fealty ; and is thereby tied to attend his Lord in perſon to the war, or to ſend one with him in his ſtead, or to allow him money for the hiring of one ; all at his own charge : ( And therefore in the ancient Romans, Vaſſal is taken for the contrary to Souldoyer ; ( who received pay ) as alſo for any Gentleman whatſoever ;) Alſo, a ſlave, or bondman.",
+          "cross_references": [
+            "Souldoyer"
+          ],
+          "y_span": [
+            232,
+            331
+          ]
+        },
+        {
+          "raw_entry": "Un Seigneur de beurre ( de feurre ; ou de paille ) combat ( vainc, ou mange ) bien un vaſſal d'acier. A Proverb expreſſing the great advantage a Lord hath of his ſubject, or tenant.",
+          "headword_as_printed": "Un Seigneur de beurre ( de feurre ; ou de paille ) combat ( vainc, ou mange ) bien un vaſſal d'acier",
+          "headword_normalised": "Un Seigneur de beurre ( de feurre ; ou de paille ) combat ( vainc, ou mange ) bien un vassal d'acier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vaſſal",
+          "target_gloss": "A Proverb expreſſing the great advantage a Lord hath of his ſubject, or tenant.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Tant que le vaſſal dort, le Seigneur veille. A Lord having entred into his vaſſals land for want of homage, or due ſervices, may lawfully enjoy it, and the whole fruits of it, untill he have received his due.",
+          "headword_as_printed": "Tant que le vaſſal dort, le Seigneur veille",
+          "headword_normalised": "Tant que le vassal dort, le Seigneur veille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vaſſal",
+          "target_gloss": "A Lord having entred into his vaſſals land for want of homage, or due ſervices, may lawfully enjoy it, and the whole fruits of it, untill he have received his due.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Tant que le Seigneur dort, le vaſſal veille. Look Seigneur.",
+          "headword_as_printed": "Tant que le Seigneur dort, le vaſſal veille",
+          "headword_normalised": "Tant que le Seigneur dort, le vassal veille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vaſſal",
+          "target_gloss": "Look Seigneur.",
+          "cross_references": [
+            "Seigneur"
+          ],
+          "y_span": [
+            418,
+            439
+          ]
+        },
+        {
+          "raw_entry": "† Vaſſaudie : f. as Vaſſelage.",
+          "headword_as_printed": "Vaſſaudie",
+          "headword_normalised": "Vassaudie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vaſſelage.",
+          "cross_references": [
+            "Vaſſelage"
+          ],
+          "y_span": [
+            517,
+            529
+          ]
+        },
+        {
+          "raw_entry": "† Vaſſauſie : f. The right which a Soveraign, or Landlord pretendeth to have over his vaſſal, or tenant.",
+          "headword_as_printed": "Vaſſauſie",
+          "headword_normalised": "Vassausie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The right which a Soveraign, or Landlord pretendeth to have over his vaſſal, or tenant.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Vaſſelage : m. Vaſſalage, or ſubjection ; the duty, or eſtate of a vaſſal : ( in the ancient Romans 'tis uſed for valour, and a valiant or worthy deed.)",
+          "headword_as_printed": "Vaſſelage",
+          "headword_normalised": "Vasselage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaſſalage, or ſubjection ; the duty, or eſtate of a vaſſal : ( in the ancient Romans 'tis uſed for valour, and a valiant or worthy deed.)",
+          "cross_references": [],
+          "y_span": [
+            527,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Vaſſelage actif. Fealty.",
+          "headword_as_printed": "Vaſſelage actif",
+          "headword_normalised": "Vasselage actif",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vaſſelage",
+          "target_gloss": "Fealty.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            539
+          ]
+        },
+        {
+          "raw_entry": "† Vaſſeur : m. as Vaſſal ; or a villain.",
+          "headword_as_printed": "Vaſſeur",
+          "headword_normalised": "Vasseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vaſſal ; or a villain.",
+          "cross_references": [
+            "Vaſſal"
+          ],
+          "y_span": [
+            527,
+            539
+          ]
+        },
+        {
+          "raw_entry": "† Vaſtadour : m. A Pioner, or digger ; alſo, a mender of high-ways.",
+          "headword_as_printed": "Vaſtadour",
+          "headword_normalised": "Vastadour",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pioner, or digger ; alſo, a mender of high-ways.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            546
+          ]
+        },
+        {
+          "raw_entry": "Vaſtation : m. A waſting, ſpoiling, ranſacking, deſtroying.",
+          "headword_as_printed": "Vaſtation",
+          "headword_normalised": "Vastation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A waſting, ſpoiling, ranſacking, deſtroying.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Vaſte : com. Vaſte, huge, wide, broad, large, burly, ſpacious ; alſo, deſolate, deſart, uninhabited, wild.",
+          "headword_as_printed": "Vaſte",
+          "headword_normalised": "Vaste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaſte, huge, wide, broad, large, burly, ſpacious ; alſo, deſolate, deſart, uninhabited, wild.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            591
+          ]
+        },
+        {
+          "raw_entry": "Muſcle vaſte. One of the four muſcles whereby the thigh is bent.",
+          "headword_as_printed": "Muſcle vaſte",
+          "headword_normalised": "Muscle vaste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vaſte",
+          "target_gloss": "One of the four muſcles whereby the thigh is bent.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            609
+          ]
+        },
+        {
+          "raw_entry": "† Vaſtibouſier : m. A lusk, lubber, loggerhead, lozel, hoiden, lobcock.",
+          "headword_as_printed": "Vaſtibouſier",
+          "headword_normalised": "Vastibousier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lusk, lubber, loggerhead, lozel, hoiden, lobcock.",
+          "cross_references": [],
+          "y_span": [
+            605,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Vaſtines : f. Waſte grounds ; as deſarts, rocks, ſands, &c. ( an old word. )",
+          "headword_as_printed": "Vaſtines",
+          "headword_normalised": "Vastines",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Waſte grounds ; as deſarts, rocks, ſands, &c. ( an old word. )",
+          "cross_references": [],
+          "y_span": [
+            623,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Vaticinateur : m. A Prophet, Southſayer, Diviner, foreteller of things to come.",
+          "headword_as_printed": "Vaticinateur",
+          "headword_normalised": "Vaticinateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Prophet, Southſayer, Diviner, foreteller of things to come.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            664
+          ]
+        },
+        {
+          "raw_entry": "Vaticination : f. A prophecying, divining, foretelling, ſouthſaying.",
+          "headword_as_printed": "Vaticination",
+          "headword_normalised": "Vaticination",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A prophecying, divining, foretelling, ſouthſaying.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            682
+          ]
+        },
+        {
+          "raw_entry": "† Vaticiner. To propheſie, divine, ſoothſay it, conjecture at, fortel of, things to come.",
+          "headword_as_printed": "Vaticiner",
+          "headword_normalised": "Vaticiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To propheſie, divine, ſoothſay it, conjecture at, fortel of, things to come.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Vatton : m. The latch of a door ; alſo, a leaver.",
+          "headword_as_printed": "Vatton",
+          "headword_normalised": "Vatton",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The latch of a door ; alſo, a leaver.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            716
+          ]
+        },
+        {
+          "raw_entry": "Vau : m. A vale, or valley. See Val.",
+          "headword_as_printed": "Vau",
+          "headword_normalised": "Vau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vale, or valley. See Val.",
+          "cross_references": [
+            "Val"
+          ],
+          "y_span": [
+            715,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Vavaſſeur : m. A Valvaſor, or Vavaſour ; a Lord that held of ſome Duke, Marqueſs, or Earl ; ( and at leaſt among us ) was in degree inferiour to a Baron ; a Meſne, or a Meſne Lord ; or as Arriere vaſſal ; alſo, a villain.",
+          "headword_as_printed": "Vavaſſeur",
+          "headword_normalised": "Vavasseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Valvaſor, or Vavaſour ; a Lord that held of ſome Duke, Marqueſs, or Earl ; ( and at leaſt among us ) was in degree inferiour to a Baron ; a Meſne, or a Meſne Lord ; or as Arriere vaſſal ; alſo, a villain.",
+          "cross_references": [
+            "Arriere vaſſal"
+          ],
+          "y_span": [
+            723,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Vavaſſoire : f. A Valvaſſerie ; the eſtate, land, or territory of a Vavaſſor, Meſne Lord, Arrierevaſſal ; or villain.",
+          "headword_as_printed": "Vavaſſoire",
+          "headword_normalised": "Vavassoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Valvaſſerie ; the eſtate, land, or territory of a Vavaſſor, Meſne Lord, Arrierevaſſal ; or villain.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Vavaſſourie : f. The ſame.",
+          "headword_as_printed": "Vavaſſourie",
+          "headword_normalised": "Vavassourie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Vauche. The herb called Periwinkle.",
+          "headword_as_printed": "Vauche",
+          "headword_normalised": "Vauche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb called Periwinkle.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            816
+          ]
+        },
+        {
+          "raw_entry": "† Vaucrer. To range, rome, vagary, wander, idle it up and doown.",
+          "headword_as_printed": "Vaucrer",
+          "headword_normalised": "Vaucrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To range, rome, vagary, wander, idle it up and doown.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            834
+          ]
+        },
+        {
+          "raw_entry": "† Vaucrer. A ſhip, to float, or wave up and down, to hold an uncertain courſe at ſea, to ſail whither wind and tide will carry it.",
+          "headword_as_printed": "Vaucrer",
+          "headword_normalised": "Vaucrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhip, to float, or wave up and down, to hold an uncertain courſe at ſea, to ſail whither wind and tide will carry it.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Vauderoute. s'en fuïr a vaud. To flie amain; or to run headlong along.",
+          "headword_as_printed": "Vauderoute",
+          "headword_normalised": "Vauderoute",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "s'en fuïr a vaud. To flie amain; or to run headlong along.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "VEA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Mettre à vauderoute. To put wholly, or utterly to flight.",
+          "headword_as_printed": "Mettre à vauderoute",
+          "headword_normalised": "Mettre à vauderoute",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vauderoute",
+          "target_gloss": "To put wholly, or utterly to flight.",
+          "cross_references": [],
+          "y_span": [
+            111,
+            135
+          ]
+        },
+        {
+          "raw_entry": "Vaudeville : f. A country ballad, or ſong; a Roundelay, or Virelay, ſo termed of Vaudevire, a Norman Town; wherein Olivier Baſſel, the firſt inventer of them, lived; alſo, a vulgar proverb; a country or common ſaying.",
+          "headword_as_printed": "Vaudeville",
+          "headword_normalised": "Vaudeville",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A country ballad, or ſong; a Roundelay, or Virelay, ſo termed of Vaudevire, a Norman Town; wherein Olivier Baſſel, the firſt inventer of them, lived; alſo, a vulgar proverb; a country or common ſaying.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            180
+          ]
+        },
+        {
+          "raw_entry": "Vaudre. A kind of veſſel for Rheniſh wine.",
+          "headword_as_printed": "Vaudre",
+          "headword_normalised": "Vaudre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of veſſel for Rheniſh wine.",
+          "cross_references": [],
+          "y_span": [
+            176,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Vauldeville. See Vaudeville.",
+          "headword_as_printed": "Vauldeville",
+          "headword_normalised": "Vauldeville",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Vaudeville.",
+          "cross_references": [
+            "Vaudeville"
+          ],
+          "y_span": [
+            195,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Vauldrée : f. A maulkin.",
+          "headword_as_printed": "Vauldrée",
+          "headword_normalised": "Vauldrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maulkin.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Vaulneant : m. A good-for-nought, a rake-hell, raſcal, ſcoundrel, retchleſs, or idle companion.",
+          "headword_as_printed": "Vaulneant",
+          "headword_normalised": "Vaulneant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A good-for-nought, a rake-hell, raſcal, ſcoundrel, retchleſs, or idle companion.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            240
+          ]
+        },
+        {
+          "raw_entry": "Vaultour : m. A Vulture, Geire, Gripe, or Grape; (a ravenous bird,)",
+          "headword_as_printed": "Vaultour",
+          "headword_normalised": "Vaultour",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Vulture, Geire, Gripe, or Grape; (a ravenous bird,)",
+          "cross_references": [],
+          "y_span": [
+            239,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Cataplaſme de chair de voultour avec les vifs. A plaſter of warm guts.",
+          "headword_as_printed": "Cataplaſme de chair de voultour avec les vifs",
+          "headword_normalised": "Cataplasme de chair de voultour avec les vifs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vaultour",
+          "target_gloss": "A plaſter of warm guts.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Vaultrait : m. as Vaultre.",
+          "headword_as_printed": "Vaultrait",
+          "headword_normalised": "Vaultrait",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vaultre.",
+          "cross_references": [
+            "Vaultre"
+          ],
+          "y_span": [
+            275,
+            286
+          ]
+        },
+        {
+          "raw_entry": "† Vaultre : m. A mungrel between a hound, and a maſtiffe; or of a ſize between the Allan and great country cur; fit for the chaſe, or hunting of wild Bears, and Boars.",
+          "headword_as_printed": "Vaultre",
+          "headword_normalised": "Vaultre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mungrel between a hound, and a maſtiffe; or of a ſize between the Allan and great country cur; fit for the chaſe, or hunting of wild Bears, and Boars.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            323
+          ]
+        },
+        {
+          "raw_entry": "† Vaultrer. To hunt with a Vaultre; alſo, to wallow, as a ſwine; Norm. as Veautrer.",
+          "headword_as_printed": "Vaultrer",
+          "headword_normalised": "Vaultrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To hunt with a Vaultre; alſo, to wallow, as a ſwine; Norm. as Veautrer.",
+          "cross_references": [
+            "Vaultre",
+            "Veautrer"
+          ],
+          "y_span": [
+            318,
+            341
+          ]
+        },
+        {
+          "raw_entry": "† Vaultrey : m. A kennel or hunt of Vaultres.",
+          "headword_as_printed": "Vaultrey",
+          "headword_normalised": "Vaultrey",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kennel or hunt of Vaultres.",
+          "cross_references": [
+            "Vaultre"
+          ],
+          "y_span": [
+            338,
+            357
+          ]
+        },
+        {
+          "raw_entry": "† Vaultroy : m. A wild Boar; or more properly, as Vaultre; or, a lime hound for the wild Boar.",
+          "headword_as_printed": "Vaultroy",
+          "headword_normalised": "Vaultroy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wild Boar; or more properly, as Vaultre; or, a lime hound for the wild Boar.",
+          "cross_references": [
+            "Vaultre"
+          ],
+          "y_span": [
+            356,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Vautour, as Vaultour.",
+          "headword_as_printed": "Vautour",
+          "headword_normalised": "Vautour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vaultour.",
+          "cross_references": [
+            "Vaultour"
+          ],
+          "y_span": [
+            383,
+            395
+          ]
+        },
+        {
+          "raw_entry": "† Vayer : m. & Vayrie, as Voyer, & Voyerie.",
+          "headword_as_printed": "Vayer",
+          "headword_normalised": "Vayer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "& Vayrie, as Voyer, & Voyerie.",
+          "cross_references": [
+            "Voyer",
+            "Voyerie"
+          ],
+          "y_span": [
+            390,
+            411
+          ]
+        },
+        {
+          "raw_entry": "Vaze : m. A veſſel.",
+          "headword_as_printed": "Vaze",
+          "headword_normalised": "Vaze",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A veſſel.",
+          "cross_references": [],
+          "y_span": [
+            410,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Vaze : f. Owze, mud, ſoft dirt in the bottom of water.",
+          "headword_as_printed": "Vaze",
+          "headword_normalised": "Vaze",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Owze, mud, ſoft dirt in the bottom of water.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            438
+          ]
+        },
+        {
+          "raw_entry": "Ubiquité : f. An ubiquity; a being in every place, or every where.",
+          "headword_as_printed": "Ubiquité",
+          "headword_normalised": "Ubiquité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An ubiquity; a being in every place, or every where.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            457
+          ]
+        },
+        {
+          "raw_entry": "† Ubir. To rear; to make thrive, or grow, by good uſage, or good fare.",
+          "headword_as_printed": "Ubir",
+          "headword_normalised": "Ubir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rear; to make thrive, or grow, by good uſage, or good fare.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            475
+          ]
+        },
+        {
+          "raw_entry": "† Uce : f. as Sourcil.",
+          "headword_as_printed": "Uce",
+          "headword_normalised": "Uce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Sourcil.",
+          "cross_references": [
+            "Sourcil"
+          ],
+          "y_span": [
+            472,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Veau : m. A calf, or Veal; alſo, a lozel, hoidon, dunce, jobbernol, doddipole; alſo, a baulk untilled between two lands or furrows.",
+          "headword_as_printed": "Veau",
+          "headword_normalised": "Veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A calf, or Veal; alſo, a lozel, hoidon, dunce, jobbernol, doddipole; alſo, a baulk untilled between two lands or furrows.",
+          "cross_references": [],
+          "y_span": [
+            481,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Veau de diſme. A notable ſot, or blockhead, a notorious lobcock.",
+          "headword_as_printed": "Veau de diſme",
+          "headword_normalised": "Veau de disme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "A notable ſot, or blockhead, a notorious lobcock.",
+          "cross_references": [],
+          "y_span": [
+            514,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Veau marin, ou de mer. The Seal, or ſea-Calf.",
+          "headword_as_printed": "Veau marin, ou de mer",
+          "headword_normalised": "Veau marin, ou de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "The Seal, or ſea-Calf.",
+          "cross_references": [],
+          "y_span": [
+            534,
+            546
+          ]
+        },
+        {
+          "raw_entry": "Fievre de veau. Trembling upon fulneſs, or, an indiſpoſition upon ſurfeiting.",
+          "headword_as_printed": "Fievre de veau",
+          "headword_normalised": "Fievre de veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "Trembling upon fulneſs, or, an indiſpoſition upon ſurfeiting.",
+          "cross_references": [],
+          "y_span": [
+            552,
+            575
+          ]
+        },
+        {
+          "raw_entry": "Pied de veau. Calves foot, Ramp, Aaron, wake-Robin, Starchwort, Prieſts Pint.",
+          "headword_as_printed": "Pied de veau",
+          "headword_normalised": "Pied de veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "Calves foot, Ramp, Aaron, wake-Robin, Starchwort, Prieſts Pint.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            590
+          ]
+        },
+        {
+          "raw_entry": "Teſte de veau. Calves-ſnowt, Snap-dragon, Lions-ſnap.",
+          "headword_as_printed": "Teſte de veau",
+          "headword_normalised": "Teste de veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "Calves-ſnowt, Snap-dragon, Lions-ſnap.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Faire, ou trouſſer le pied de veau. To make an untowardly, or clowniſh leg; or clowniſhly to lift up the leg in dancing, &c.",
+          "headword_as_printed": "Faire, ou trouſſer le pied de veau",
+          "headword_normalised": "Faire, ou trousser le pied de veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "To make an untowardly, or clowniſh leg; or clowniſhly to lift up the leg in dancing, &c.",
+          "cross_references": [],
+          "y_span": [
+            604,
+            642
+          ]
+        },
+        {
+          "raw_entry": "C'eſt une vache de Barbarie qui ne recognoiſt que ſon propre veau. Look Vache.",
+          "headword_as_printed": "C'eſt une vache de Barbarie qui ne recognoiſt que ſon propre veau",
+          "headword_normalised": "C'est une vache de Barbarie qui ne recognoist que son propre veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "Look Vache.",
+          "cross_references": [
+            "Vache"
+          ],
+          "y_span": [
+            640,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Cette queuë n'eſt pas de ce veau. This effect proceeds not from that cauſe; or, this is no part of, or dependent on, that thing.",
+          "headword_as_printed": "Cette queuë n'eſt pas de ce veau",
+          "headword_normalised": "Cette queuë n'est pas de ce veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "This effect proceeds not from that cauſe; or, this is no part of, or dependent on, that thing.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Il luy a fait manger des pois verds au veau. He hath cheated him finely, he hath ſo fetched him over that he cannot perceive it.",
+          "headword_as_printed": "Il luy a fait manger des pois verds au veau",
+          "headword_normalised": "Il luy a fait manger des pois verds au veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "He hath cheated him finely, he hath ſo fetched him over that he cannot perceive it.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            706
+          ]
+        },
+        {
+          "raw_entry": "Tu n'as non plus d'arreſt qu'un jeune veau. Thou art as wanton, giddy, or unſtaid, as a milch calf.",
+          "headword_as_printed": "Tu n'as non plus d'arreſt qu'un jeune veau",
+          "headword_normalised": "Tu n'as non plus d'arrest qu'un jeune veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "Thou art as wanton, giddy, or unſtaid, as a milch calf.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Veau mal cuict, & poulets cruds font les cimitieres boſſus; Prov. Young meat raw dreſt make Churchyards grow hulch-backt.",
+          "headword_as_printed": "Veau mal cuict, & poulets cruds font les cimitieres boſſus",
+          "headword_normalised": "Veau mal cuict, & poulets cruds font les cimitieres bossus",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "Young meat raw dreſt make Churchyards grow hulch-backt.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Auſſi toſt meurt vache comme veau; Prov. As ſoon the young, as the old, goes to the pot.",
+          "headword_as_printed": "Auſſi toſt meurt vache comme veau",
+          "headword_normalised": "Aussi tost meurt vache comme veau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "As ſoon the young, as the old, goes to the pot.",
+          "cross_references": [],
+          "y_span": [
+            758,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Il eſt vien veau qui veau taiile; Prov. See Tailler.",
+          "headword_as_printed": "Il eſt vien veau qui veau taiile",
+          "headword_normalised": "Il est vien veau qui veau taiile",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "See Tailler.",
+          "cross_references": [
+            "Tailler"
+          ],
+          "y_span": [
+            786,
+            795
+          ]
+        },
+        {
+          "raw_entry": "Le loup emporte le veau du povre; Prov. The Wolf makes his feaſt of the poor mans beaſt.",
+          "headword_as_printed": "Le loup emporte le veau du povre",
+          "headword_normalised": "Le loup emporte le veau du povre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veau",
+          "target_gloss": "The Wolf makes his feaſt of the poor mans beaſt.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            815
+          ]
+        },
+        {
+          "raw_entry": "† Veaurre : f. The fleece of a Ram.",
+          "headword_as_printed": "Veaurre",
+          "headword_normalised": "Veaurre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The fleece of a Ram.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Veautrant. Wallowing.",
+          "headword_as_printed": "Veautrant",
+          "headword_normalised": "Veautrant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wallowing.",
+          "cross_references": [],
+          "y_span": [
+            822,
+            832
+          ]
+        },
+        {
+          "raw_entry": "Veautrement : m. A wallowing, tumbling, rowling up and down in the mire.",
+          "headword_as_printed": "Veautrement",
+          "headword_normalised": "Veautrement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wallowing, tumbling, rowling up and down in the mire.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            851
+          ]
+        },
+        {
+          "raw_entry": "se Veautrer en la bouë. To wallow, tumble, rowl, turn (lying) up and down in the mire.",
+          "headword_as_printed": "se Veautrer en la bouë",
+          "headword_normalised": "se Veautrer en la bouë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wallow, tumble, rowl, turn (lying) up and down in the mire.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            870
+          ]
+        },
+        {
+          "raw_entry": "L'eſprit ſe veautre. The mind revolves, caſts about, or is diligently imployed.",
+          "headword_as_printed": "L'eſprit ſe veautre",
+          "headword_normalised": "L'esprit se veautre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "se Veautrer en la bouë",
+          "target_gloss": "The mind revolves, caſts about, or is diligently imployed.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            878
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n587/mode/1up",
+    "width": 6201,
+    "height": 10400,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 740,
+      "x_div1": 2444,
+      "x_div2": 4128,
+      "x_right": 5824,
+      "y_frame_top": 900,
+      "y_header_bot": 1156,
+      "y_frame_bot": 9332
+    },
+    "vision_col_lines": [
+      84,
+      86,
+      84
+    ]
+  }
+}

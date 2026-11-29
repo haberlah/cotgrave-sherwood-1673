@@ -1,0 +1,1981 @@
+{
+  "leaf_num": 208,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "DOC",
+    "DOD",
+    "DOL"
+  ],
+  "signature": "B b",
+  "catchword": "eſt",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "DOC",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Divinité : f. Divinity, Godhead.",
+          "headword_as_printed": "Divinité",
+          "headword_normalised": "Divinité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divinity, Godhead.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            131
+          ]
+        },
+        {
+          "raw_entry": "Divis : as Diviſé : Or deviſed ; paſſed, or granted by deviſe.",
+          "headword_as_printed": "Divis",
+          "headword_normalised": "Divis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Diviſé : Or deviſed ; paſſed, or granted by deviſe.",
+          "cross_references": [
+            "Diviſé"
+          ],
+          "y_span": [
+            126,
+            147
+          ]
+        },
+        {
+          "raw_entry": "Dot, & mariage divis. The dowry, or portion given, or appointed out for, a daughter by her father, or mother.",
+          "headword_as_printed": "Dot, & mariage divis",
+          "headword_normalised": "Dot, & mariage divis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Divis",
+          "target_gloss": "The dowry, or portion given, or appointed out for, a daughter by her father, or mother.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Doüaire divis. The joynture, or dower accorded, aſſigned, and laid out at the time of the contract.",
+          "headword_as_printed": "Doüaire divis",
+          "headword_normalised": "Doüaire divis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Divis",
+          "target_gloss": "The joynture, or dower accorded, aſſigned, and laid out at the time of the contract.",
+          "cross_references": [],
+          "y_span": [
+            170,
+            198
+          ]
+        },
+        {
+          "raw_entry": "Diviſé. Divided, parted, ſeparated, disjoyned, ſundered, diſtinguiſhed.",
+          "headword_as_printed": "Diviſé",
+          "headword_normalised": "Divisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divided, parted, ſeparated, disjoyned, ſundered, diſtinguiſhed.",
+          "cross_references": [],
+          "y_span": [
+            196,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Doüaire diviſé : as Doüaire devis.",
+          "headword_as_printed": "Doüaire diviſé",
+          "headword_normalised": "Doüaire divisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Diviſé",
+          "target_gloss": "as Doüaire devis.",
+          "cross_references": [
+            "Doüaire devis"
+          ],
+          "y_span": [
+            213,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Diviſément. Dividedly, or diviſively ; ſeparately, diſtinctly, ſeverally.",
+          "headword_as_printed": "Diviſément",
+          "headword_normalised": "Divisément",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dividedly, or diviſively ; ſeparately, diſtinctly, ſeverally.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            243
+          ]
+        },
+        {
+          "raw_entry": "Diviſer. To divide, part, ſunder, diſtinguiſh, disjoyn, ſeparate ; ſort into ſeveral parcels, cut out into equal portions.",
+          "headword_as_printed": "Diviſer",
+          "headword_normalised": "Diviser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To divide, part, ſunder, diſtinguiſh, disjoyn, ſeparate ; ſort into ſeveral parcels, cut out into equal portions.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            267
+          ]
+        },
+        {
+          "raw_entry": "Diviſible : com. Diviſible, dividable.",
+          "headword_as_printed": "Diviſible",
+          "headword_normalised": "Divisible",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diviſible, dividable.",
+          "cross_references": [],
+          "y_span": [
+            264,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Diviſion : f. A diviſion, partition, ſeparation, diſtribution, diſpoſing of a thing into ſundry members, parcels, or portions.",
+          "headword_as_printed": "Diviſion",
+          "headword_normalised": "Division",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A diviſion, partition, ſeparation, diſtribution, diſpoſing of a thing into ſundry members, parcels, or portions.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Divorce : m. A divorce ; a ſeparation, ſundering, parting of man and wife ; the diſſolution of marriage ; alſo, trouble, croſſes, overthwarting.",
+          "headword_as_printed": "Divorce",
+          "headword_normalised": "Divorce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A divorce ; a ſeparation, ſundering, parting of man and wife ; the diſſolution of marriage ; alſo, trouble, croſſes, overthwarting.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Diuretique : com. Which hath the power, or property to make one piſs.",
+          "headword_as_printed": "Diuretique",
+          "headword_normalised": "Diuretique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Which hath the power, or property to make one piſs.",
+          "cross_references": [],
+          "y_span": [
+            324,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Diurne : com. Diurnal, daily, done by day, belonging to the day.",
+          "headword_as_printed": "Diurne",
+          "headword_normalised": "Diurne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diurnal, daily, done by day, belonging to the day.",
+          "cross_references": [],
+          "y_span": [
+            341,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Diuturne : com. Long-laſting, of long continuance.",
+          "headword_as_printed": "Diuturne",
+          "headword_normalised": "Diuturne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Long-laſting, of long continuance.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Divulgateur. A divulger, publiſher, proclaimer.",
+          "headword_as_printed": "Divulgateur",
+          "headword_normalised": "Divulgateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A divulger, publiſher, proclaimer.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Divulgué : m. ée : f. Divulged, publiſhed, proclaimed, talked, or known all the world over.",
+          "headword_as_printed": "Divulgué",
+          "headword_normalised": "Divulgué",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divulged, publiſhed, proclaimed, talked, or known all the world over.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Divulguer. To divulge, publiſh; make common, ſpread abroad in the world.",
+          "headword_as_printed": "Divulguer",
+          "headword_normalised": "Divulguer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To divulge, publiſh; make common, ſpread abroad in the world.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Divulſion : f. A divulſion, or pulling up ; alſo, a cutting, ſection, or diviſion.",
+          "headword_as_printed": "Divulſion",
+          "headword_normalised": "Divulsion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A divulſion, or pulling up ; alſo, a cutting, ſection, or diviſion.",
+          "cross_references": [],
+          "y_span": [
+            445,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Dix. Ten.",
+          "headword_as_printed": "Dix",
+          "headword_normalised": "Dix",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ten.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Dixain. See Dizain.",
+          "headword_as_printed": "Dixain",
+          "headword_normalised": "Dixain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Dizain.",
+          "cross_references": [
+            "Dizain"
+          ],
+          "y_span": [
+            463,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Dixaine : f. A Ward in a City, comprehending ten Pariſhes, Conſtableſhips, or Tribes ; alſo, a half-thrave of corn, conſiſting of ten ſheaves.",
+          "headword_as_printed": "Dixaine",
+          "headword_normalised": "Dixaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Ward in a City, comprehending ten Pariſhes, Conſtableſhips, or Tribes ; alſo, a half-thrave of corn, conſiſting of ten ſheaves.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Dixenier. An Officer, an Overſeer, next in authority unto the Quartenier, in a Dixaine, or Ward ; and ſomewhat reſembling our Aldermans Deputy ; but that every Quartenier hath divers of theſe under him.",
+          "headword_as_printed": "Dixenier",
+          "headword_normalised": "Dixenier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Officer, an Overſeer, next in authority unto the Quartenier, in a Dixaine, or Ward ; and ſomewhat reſembling our Aldermans Deputy ; but that every Quartenier hath divers of theſe under him.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            544
+          ]
+        },
+        {
+          "raw_entry": "Dixhuict. Eighteen ; alſo, a Lapwing, or Black-Plover ; (ſo tearmed becauſe her ordinary cry ſounds not unlike this word.)",
+          "headword_as_printed": "Dixhuict",
+          "headword_normalised": "Dixhuict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eighteen ; alſo, a Lapwing, or Black-Plover ; (ſo tearmed becauſe her ordinary cry ſounds not unlike this word.)",
+          "cross_references": [],
+          "y_span": [
+            541,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Dixhuitieſme. The eighteenth.",
+          "headword_as_printed": "Dixhuitieſme",
+          "headword_normalised": "Dixhuitiesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The eighteenth.",
+          "cross_references": [],
+          "y_span": [
+            568,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Dixieſme. The tenth.",
+          "headword_as_printed": "Dixieſme",
+          "headword_normalised": "Dixiesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The tenth.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            588
+          ]
+        },
+        {
+          "raw_entry": "Droict de dixieſme denier. The tenth penny, or penny-worth of all Mines, Minerals, Metals, and other ſubſtances gotten within the ground, throughout France, due unto the King ; alſo, the Admirals ſhare, or part (being a tenth) of all ſhipwracks, prizes, conqueſts, &c. made at Sea.",
+          "headword_as_printed": "Droict de dixieſme denier",
+          "headword_normalised": "Droict de dixiesme denier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dixieſme",
+          "target_gloss": "The tenth penny, or penny-worth of all Mines, Minerals, Metals, and other ſubſtances gotten within the ground, throughout France, due unto the King ; alſo, the Admirals ſhare, or part (being a tenth) of all ſhipwracks, prizes, conqueſts, &c. made at Sea.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Dixme, &, Dixmer : as Diſme, &, Diſmer.",
+          "headword_as_printed": "Dixme, &, Dixmer",
+          "headword_normalised": "Dixme, &, Dixmer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Diſme, &, Diſmer.",
+          "cross_references": [
+            "Diſme",
+            "Diſmer"
+          ],
+          "y_span": [
+            644,
+            660
+          ]
+        },
+        {
+          "raw_entry": "Dixneuf. Nineteen.",
+          "headword_as_printed": "Dixneuf",
+          "headword_normalised": "Dixneuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nineteen.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Dixneufieſme. The Nineteenth.",
+          "headword_as_printed": "Dixneufieſme",
+          "headword_normalised": "Dixneufiesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Nineteenth.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Dixſept. Seventeen.",
+          "headword_as_printed": "Dixſept",
+          "headword_normalised": "Dixsept",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seventeen.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            693
+          ]
+        },
+        {
+          "raw_entry": "Dizain : m. A tenth ; alſo, a Ditty of ten Stanzoes, or Stanzo of ten verſes ; alſo, a pair of beads containing ten pieces (or courſes;) alſo, a (French) Penny.",
+          "headword_as_printed": "Dizain",
+          "headword_normalised": "Dizain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tenth ; alſo, a Ditty of ten Stanzoes, or Stanzo of ten verſes ; alſo, a pair of beads containing ten pieces (or courſes;) alſo, a (French) Penny.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Dizain : m. ine : f. Of, or belonging to, ten ; ten, or containing juſt ten.",
+          "headword_as_printed": "Dizain",
+          "headword_normalised": "Dizain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to, ten ; ten, or containing juſt ten.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Dizaine : f. A tenth ; ten whole parts ; the number of ten.",
+          "headword_as_printed": "Dizaine",
+          "headword_normalised": "Dizaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tenth ; ten whole parts ; the number of ten.",
+          "cross_references": [],
+          "y_span": [
+            740,
+            760
+          ]
+        },
+        {
+          "raw_entry": "Dizeaux : as Diſeaux.",
+          "headword_as_printed": "Dizeaux",
+          "headword_normalised": "Dizeaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Diſeaux.",
+          "cross_references": [
+            "Diſeaux"
+          ],
+          "y_span": [
+            756,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Döanne : as Doüane.",
+          "headword_as_printed": "Döanne",
+          "headword_normalised": "Döanne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Doüane.",
+          "cross_references": [
+            "Doüane"
+          ],
+          "y_span": [
+            765,
+            778
+          ]
+        },
+        {
+          "raw_entry": "† Dobbe : f. A Tub.",
+          "headword_as_printed": "Dobbe",
+          "headword_normalised": "Dobbe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Tub.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Dobé : m. ée : f. Beaten, lammed, bethwacked.",
+          "headword_as_printed": "Dobé",
+          "headword_normalised": "Dobé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beaten, lammed, bethwacked.",
+          "cross_references": [],
+          "y_span": [
+            783,
+            803
+          ]
+        },
+        {
+          "raw_entry": "Dober. To beat, ſwindge, lam, bethwack, to canvaſs throughly.",
+          "headword_as_printed": "Dober",
+          "headword_normalised": "Dober",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To beat, ſwindge, lam, bethwack, to canvaſs throughly.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Docile : com. Docible, teachable, tractable, apt to learn, quickly taught, eaſily inſtructed, ſoon conceiving.",
+          "headword_as_printed": "Docile",
+          "headword_normalised": "Docile",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Docible, teachable, tractable, apt to learn, quickly taught, eaſily inſtructed, ſoon conceiving.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Dociliſé : m. ée : f. Made docible, teachable; tractable.",
+          "headword_as_printed": "Dociliſé",
+          "headword_normalised": "Docilisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Made docible, teachable; tractable.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            864
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "DOD",
+      "printed_line_count": 77,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Dociliter. To docilize, to make docible, tractable, teachable.",
+          "headword_as_printed": "Dociliter",
+          "headword_normalised": "Dociliter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To docilize, to make docible, tractable, teachable.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            139
+          ]
+        },
+        {
+          "raw_entry": "Docilité : f. Docility, aptneſs to learn, quickneſs of apprehenſion.",
+          "headword_as_printed": "Docilité",
+          "headword_normalised": "Docilité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Docility, aptneſs to learn, quickneſs of apprehenſion.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            168
+          ]
+        },
+        {
+          "raw_entry": "Docte : com. Learned, skilful, cunning, throughly inſtructed.",
+          "headword_as_printed": "Docte",
+          "headword_normalised": "Docte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Learned, skilful, cunning, throughly inſtructed.",
+          "cross_references": [],
+          "y_span": [
+            170,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Doctement. Learnedly, skilfully, cunningly, Clerk-like.",
+          "headword_as_printed": "Doctement",
+          "headword_normalised": "Doctement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Learnedly, skilfully, cunningly, Clerk-like.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            227
+          ]
+        },
+        {
+          "raw_entry": "Docteur : m. A Doctor.",
+          "headword_as_printed": "Docteur",
+          "headword_normalised": "Docteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Doctor.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            249
+          ]
+        },
+        {
+          "raw_entry": "Docteur de Quandoque. A Dunſical Doctor.",
+          "headword_as_printed": "Docteur de Quandoque",
+          "headword_normalised": "Docteur de Quandoque",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Docteur",
+          "target_gloss": "A Dunſical Doctor.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            268
+          ]
+        },
+        {
+          "raw_entry": "Docteur en gaye ſcience. A Doctor of Rie ; (in Tholouſe they ſometimes uſe to make a merry companion proceed Doctor with this title.) ¶ Rab.",
+          "headword_as_printed": "Docteur en gaye ſcience",
+          "headword_normalised": "Docteur en gaye science",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Docteur",
+          "target_gloss": "A Doctor of Rie ; (in Tholouſe they ſometimes uſe to make a merry companion proceed Doctor with this title.) ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Doctoral : m. ale : f. Doctoral ; of, or belonging to, a Doctor.",
+          "headword_as_printed": "Doctoral",
+          "headword_normalised": "Doctoral",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Doctoral ; of, or belonging to, a Doctor.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Doctorande : f. The ſolemnity, or time of proceeding Doctor in any Art ; Doctors commencement.",
+          "headword_as_printed": "Doctorande",
+          "headword_normalised": "Doctorande",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſolemnity, or time of proceeding Doctor in any Art ; Doctors commencement.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Doctorat : m. A Doctorſhip ; the degree of a Doctor.",
+          "headword_as_printed": "Doctorat",
+          "headword_normalised": "Doctorat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Doctorſhip ; the degree of a Doctor.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            346
+          ]
+        },
+        {
+          "raw_entry": "† Doctorie : f. The degree of a Doctor ; a Doctorſhip.",
+          "headword_as_printed": "Doctorie",
+          "headword_normalised": "Doctorie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The degree of a Doctor ; a Doctorſhip.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Doctrinable : com. Docible, teachable, apt to learn, fit to be taught.",
+          "headword_as_printed": "Doctrinable",
+          "headword_normalised": "Doctrinable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Docible, teachable, apt to learn, fit to be taught.",
+          "cross_references": [],
+          "y_span": [
+            343,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Doctrinal. The pattern of learning.",
+          "headword_as_printed": "Doctrinal",
+          "headword_normalised": "Doctrinal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pattern of learning.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Doctrine : f. Learning, doctrine, ſchollarſhip, ſcience, Clerkeſhip ; skill in, knowledge of, good letters.",
+          "headword_as_printed": "Doctrine",
+          "headword_normalised": "Doctrine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Learning, doctrine, ſchollarſhip, ſcience, Clerkeſhip ; skill in, knowledge of, good letters.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Doctrine du Palais. Civility, courteſie, good manners, courtly behaviour, faſhion, carriage.",
+          "headword_as_printed": "Doctrine du Palais",
+          "headword_normalised": "Doctrine du Palais",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doctrine",
+          "target_gloss": "Civility, courteſie, good manners, courtly behaviour, faſhion, carriage.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Document : m. A document, precept ; inſtruction, admonition ; experiment, example.",
+          "headword_as_printed": "Document",
+          "headword_normalised": "Document",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A document, precept ; inſtruction, admonition ; experiment, example.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Dodacaëdre. A Geometrical body, or figure, of twelve faces.",
+          "headword_as_printed": "Dodacaëdre",
+          "headword_normalised": "Dodacaëdre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Geometrical body, or figure, of twelve faces.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            432
+          ]
+        },
+        {
+          "raw_entry": "Dodechedron. A twelve-cornered proportion, or figure.",
+          "headword_as_printed": "Dodechedron",
+          "headword_normalised": "Dodechedron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A twelve-cornered proportion, or figure.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            452
+          ]
+        },
+        {
+          "raw_entry": "Dodeliné : m. ée : f. Rocked ; alſo, fondly nodding, unſteadily carried ; alſo, dandled, lolled, lulled, fedled.",
+          "headword_as_printed": "Dodeliné",
+          "headword_normalised": "Dodeliné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rocked ; alſo, fondly nodding, unſteadily carried ; alſo, dandled, lolled, lulled, fedled.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Dodelinement : m. A rocking ; alſo, a fooliſh nodding, unſteady wagging (as of the head) up and down ; alſo, a dandling, lolling, or lulling of.",
+          "headword_as_printed": "Dodelinement",
+          "headword_normalised": "Dodelinement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rocking ; alſo, a fooliſh nodding, unſteady wagging (as of the head) up and down ; alſo, a dandling, lolling, or lulling of.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Dodeliner. To rock, or jog up and down ; alſo, to dandle, to loll, or lull ; to fedle, cocker, hug fondly, make a wanton of.",
+          "headword_as_printed": "Dodeliner",
+          "headword_normalised": "Dodeliner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rock, or jog up and down ; alſo, to dandle, to loll, or lull ; to fedle, cocker, hug fondly, make a wanton of.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            540
+          ]
+        },
+        {
+          "raw_entry": "Dodeliner de la teſte. To nod often, or wag the head much ; to carry the head unſteadily, or like a boat in a ſtorm.",
+          "headword_as_printed": "Dodeliner de la teſte",
+          "headword_normalised": "Dodeliner de la teste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dodeliner",
+          "target_gloss": "To nod often, or wag the head much ; to carry the head unſteadily, or like a boat in a ſtorm.",
+          "cross_references": [],
+          "y_span": [
+            534,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Dodelineur. The rocker of a cradle ; or, as Dodelineux.",
+          "headword_as_printed": "Dodelineur",
+          "headword_normalised": "Dodelineur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The rocker of a cradle ; or, as Dodelineux.",
+          "cross_references": [
+            "Dodelineux"
+          ],
+          "y_span": [
+            560,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Dodelineux : m. A rocker ; alſo, one that nods much, or wags his head very often ; alſo, a fond, fantaſtical, or giddy-headed noddy ; one whoſe head, and humours are moſt unſteady ; alſo, a fawning, or flattering companion.",
+          "headword_as_printed": "Dodelineux",
+          "headword_normalised": "Dodelineux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rocker ; alſo, one that nods much, or wags his head very often ; alſo, a fond, fantaſtical, or giddy-headed noddy ; one whoſe head, and humours are moſt unſteady ; alſo, a fawning, or flattering companion.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Dodelineux : m. euſe : f. Much nodding, often wagging the head ; alſo, toyiſh, fond, fantaſtical , humorous , unſteady-headed , giddy-brain'd.",
+          "headword_as_printed": "Dodelineux",
+          "headword_normalised": "Dodelineux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Much nodding, often wagging the head ; alſo, toyiſh, fond, fantaſtical , humorous , unſteady-headed , giddy-brain'd.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            656
+          ]
+        },
+        {
+          "raw_entry": "Dodentral : See Dodrental.",
+          "headword_as_printed": "Dodentral",
+          "headword_normalised": "Dodentral",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Dodrental.",
+          "cross_references": [
+            "Dodrental"
+          ],
+          "y_span": [
+            655,
+            666
+          ]
+        },
+        {
+          "raw_entry": "Dodine : f. A fond, or giddy wag of the head ; or, as Dodelinement.",
+          "headword_as_printed": "Dodine",
+          "headword_normalised": "Dodine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fond, or giddy wag of the head ; or, as Dodelinement.",
+          "cross_references": [
+            "Dodelinement"
+          ],
+          "y_span": [
+            664,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Canars à la dodine. Served in with (French) onion ſawce.",
+          "headword_as_printed": "Canars à la dodine",
+          "headword_normalised": "Canars à la dodine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dodine",
+          "target_gloss": "Served in with (French) onion ſawce.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            701
+          ]
+        },
+        {
+          "raw_entry": "Dodiner. To rock ; ſhake, ſhog, wag up and down ; or, as Dodeliner.",
+          "headword_as_printed": "Dodiner",
+          "headword_normalised": "Dodiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rock ; ſhake, ſhog, wag up and down ; or, as Dodeliner.",
+          "cross_references": [
+            "Dodeliner"
+          ],
+          "y_span": [
+            699,
+            720
+          ]
+        },
+        {
+          "raw_entry": "Dodineux : as Dodelineux.",
+          "headword_as_printed": "Dodineux",
+          "headword_normalised": "Dodineux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Dodelineux.",
+          "cross_references": [
+            "Dodelineux"
+          ],
+          "y_span": [
+            715,
+            727
+          ]
+        },
+        {
+          "raw_entry": "Dodo. A word wherewith Nurſes rock, or lull their ſucklings aſleep.",
+          "headword_as_printed": "Dodo",
+          "headword_normalised": "Dodo",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A word wherewith Nurſes rock, or lull their ſucklings aſleep.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Apres bu dodo , Prov. After ſwink ſleep.",
+          "headword_as_printed": "Apres bu dodo",
+          "headword_normalised": "Apres bu dodo",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dodo",
+          "target_gloss": "After ſwink ſleep.",
+          "cross_references": [],
+          "y_span": [
+            742,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Dodrental : m. ale : f. Nine ounces heavy ; nine inches, or a full ſpan, long.",
+          "headword_as_printed": "Dodrental",
+          "headword_normalised": "Dodrental",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nine ounces heavy ; nine inches, or a full ſpan, long.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            772
+          ]
+        },
+        {
+          "raw_entry": "Dodu : m. A fat chops, or chuff.",
+          "headword_as_printed": "Dodu",
+          "headword_normalised": "Dodu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fat chops, or chuff.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            781
+          ]
+        },
+        {
+          "raw_entry": "Dodu : m. ue : f. Fat, plump, chuffie, round-cheeked, full-bodied.",
+          "headword_as_printed": "Dodu",
+          "headword_normalised": "Dodu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fat, plump, chuffie, round-cheeked, full-bodied.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            797
+          ]
+        },
+        {
+          "raw_entry": "† Doët : m. A brook, or ſpring.",
+          "headword_as_printed": "Doët",
+          "headword_normalised": "Doët",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A brook, or ſpring.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Dogguin : m. A filthy great old cur.",
+          "headword_as_printed": "Dogguin",
+          "headword_normalised": "Dogguin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A filthy great old cur.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Dogmatiſer. To teach ſtrange Doctrine, to breed a Sect, or broach new opinions ; or to teach more by authority than by reaſon.",
+          "headword_as_printed": "Dogmatiſer",
+          "headword_normalised": "Dogmatiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To teach ſtrange Doctrine, to breed a Sect, or broach new opinions ; or to teach more by authority than by reaſon.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Dogmatiſme : m. The teaching, or preaching of new Doctrine, the producing of a new Sect.",
+          "headword_as_printed": "Dogmatiſme",
+          "headword_normalised": "Dogmatisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The teaching, or preaching of new Doctrine, the producing of a new Sect.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            869
+          ]
+        },
+        {
+          "raw_entry": "Dogmatiſte : m. A forger of new Sects, or",
+          "headword_as_printed": "Dogmatiſte",
+          "headword_normalised": "Dogmatiste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A forger of new Sects, or",
+          "cross_references": [],
+          "y_span": [
+            855,
+            869
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "DOL",
+      "printed_line_count": 73,
+      "leading_continuation_text": "Opinions ; one that makes, or would try, concluſions ; a proud teacher.",
+      "entries": [
+        {
+          "raw_entry": "Dogue : m. A Maſtiff, or great dog.",
+          "headword_as_printed": "Dogue",
+          "headword_normalised": "Dogue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Maſtiff, or great dog.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Doigt : m. A finger ; alſo, a fingers breadth ; or, the ſixteenth part of a foot, in meaſuring.",
+          "headword_as_printed": "Doigt",
+          "headword_normalised": "Doigt",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A finger ; alſo, a fingers breadth ; or, the ſixteenth part of a foot, in meaſuring.",
+          "cross_references": [],
+          "y_span": [
+            148,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Les cinq doigts noſtre Dame. Five-leaved graß.",
+          "headword_as_printed": "Les cinq doigts noſtre Dame.",
+          "headword_normalised": "Les cinq doigts nostre Dame.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "Five-leaved graß.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Se donner du doigt dans l'œil ſe penſans ſigner ſe donnent du doigt dans l'œil. Thinking to croß, they ſcratch themſelves : (appliable to ignorant, or heedleß coxcombs.)",
+          "headword_as_printed": "Se donner du doigt dans l'œil ſe penſans ſigner ſe donnent du doigt dans l'œil.",
+          "headword_normalised": "Se donner du doigt dans l'œil se pensans signer se donnent du doigt dans l'œil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "Thinking to croß, they ſcratch themſelves : (appliable to ignorant, or heedleß coxcombs.)",
+          "cross_references": [],
+          "y_span": [
+            190,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Mettre le doigt deſſus. Tu as mis le doigt deſſus. Thou haſt hit it, or gheſſed aright (from them that lay their hand on their ſmut.",
+          "headword_as_printed": "Mettre le doigt deſſus. Tu as mis le doigt deſſus.",
+          "headword_normalised": "Mettre le doigt dessus. Tu as mis le doigt dessus.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "Thou haſt hit it, or gheſſed aright (from them that lay their hand on their ſmut.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Mettre le doigt entre le bois, & l'eſcorce. To love medling, to be of a buſie humour ; or, ſaucily to intermeddle with, or take too much notice of, the buſineſſes that are, or differences that may be, between two near friends ; alſo, to breed quarrels, make debate, or ſet diviſion, between them.",
+          "headword_as_printed": "Mettre le doigt entre le bois, & l'eſcorce.",
+          "headword_normalised": "Mettre le doigt entre le bois, & l'escorce.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "To love medling, to be of a buſie humour ; or, ſaucily to intermeddle with, or take too much notice of, the buſineſſes that are, or differences that may be, between two near friends ; alſo, to breed quarrels, make debate, or ſet diviſion, between them.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            327
+          ]
+        },
+        {
+          "raw_entry": "J'en mettray le doigt au feu. I am moſt aſſured of it ; I dare anſwer for it, or pawn my head on it ; I know it is moſt true.",
+          "headword_as_printed": "J'en mettray le doigt au feu.",
+          "headword_normalised": "J'en mettray le doigt au feu.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "I am moſt aſſured of it ; I dare anſwer for it, or pawn my head on it ; I know it is moſt true.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Monſtrer au doigt. To ſhew manifeſtly, point out evidently, lead one (as it were) by the hand unto a thing.",
+          "headword_as_printed": "Monſtrer au doigt.",
+          "headword_normalised": "Monstrer au doigt.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "To ſhew manifeſtly, point out evidently, lead one (as it were) by the hand unto a thing.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            357
+          ]
+        },
+        {
+          "raw_entry": "Mordre les doigts. To chafe, or fret inwardly at a thing which is paſt help, or out of his power to alter.",
+          "headword_as_printed": "Mordre les doigts.",
+          "headword_normalised": "Mordre les doigts.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "To chafe, or fret inwardly at a thing which is paſt help, or out of his power to alter.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Servy au doigt, & à l'œil. Served at a beck.",
+          "headword_as_printed": "Servy au doigt, & à l'œil.",
+          "headword_normalised": "Servy au doigt, & à l'œil.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "Served at a beck.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            396
+          ]
+        },
+        {
+          "raw_entry": "Toucher du bout des doigts. To run lightly, or ſleightly over ; only to glance at.",
+          "headword_as_printed": "Toucher du bout des doigts.",
+          "headword_normalised": "Toucher du bout des doigts.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "To run lightly, or ſleightly over ; only to glance at.",
+          "cross_references": [],
+          "y_span": [
+            388,
+            414
+          ]
+        },
+        {
+          "raw_entry": "Les Alemans ont l'eſprit aux doigts ; Prov. The Germans are excellent Artificers ; or, have nimbler fingers than heads.",
+          "headword_as_printed": "Les Alemans ont l'eſprit aux doigts ; Prov.",
+          "headword_normalised": "Les Alemans ont l'esprit aux doigts ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "The Germans are excellent Artificers ; or, have nimbler fingers than heads.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            438
+          ]
+        },
+        {
+          "raw_entry": "L'herbe qu'on cognoiſt on la doit lier à ſon doigt ; Prov. Look Herbe.",
+          "headword_as_printed": "L'herbe qu'on cognoiſt on la doit lier à ſon doigt ; Prov.",
+          "headword_normalised": "L'herbe qu'on cognoist on la doit lier à son doigt ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "Look Herbe.",
+          "cross_references": [
+            "Herbe"
+          ],
+          "y_span": [
+            433,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Qui a beſoing de feu lecerche avec le doigt ; Prov. Let him that needeth fire, take pains to find it.",
+          "headword_as_printed": "Qui a beſoing de feu lecerche avec le doigt ; Prov.",
+          "headword_normalised": "Qui a besoing de feu lecerche avec le doigt ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "Let him that needeth fire, take pains to find it.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Qui remue les pierres ſes doigts caſſe ; Prov. He that removeth ſtones, cruſheth his fingers ; harſh things are ſeldom ſtirred without harm.",
+          "headword_as_printed": "Qui remue les pierres ſes doigts caſſe ; Prov.",
+          "headword_normalised": "Qui remue les pierres ses doigts casse ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "He that removeth ſtones, cruſheth his fingers ; harſh things are ſeldom ſtirred without harm.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            527
+          ]
+        },
+        {
+          "raw_entry": "Vn meſme couteau me coupe le pain, & le doigt ; Prov. (Appliable unto any thing that does both good and ill offices.)",
+          "headword_as_printed": "Vn meſme couteau me coupe le pain, & le doigt ; Prov.",
+          "headword_normalised": "Vn mesme couteau me coupe le pain, & le doigt ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doigt",
+          "target_gloss": "(Appliable unto any thing that does both good and ill offices.)",
+          "cross_references": [],
+          "y_span": [
+            521,
+            543
+          ]
+        },
+        {
+          "raw_entry": "Doigtier : m. A thimble, or finger-ſtall ; alſo, as Digital.",
+          "headword_as_printed": "Doigtier",
+          "headword_normalised": "Doigtier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thimble, or finger-ſtall ; alſo, as Digital.",
+          "cross_references": [
+            "Digital"
+          ],
+          "y_span": [
+            540,
+            558
+          ]
+        },
+        {
+          "raw_entry": "† Doil : m. A pipe-ſtaff ; and, (leß properly) any veſſel, or cask of a (reaſonable) big ſize.",
+          "headword_as_printed": "Doil",
+          "headword_normalised": "Doil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pipe-ſtaff ; and, (leß properly) any veſſel, or cask of a (reaſonable) big ſize.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Doile. The ſame ; or, as Douille.",
+          "headword_as_printed": "Doile",
+          "headword_normalised": "Doile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame ; or, as Douille.",
+          "cross_references": [
+            "Douille"
+          ],
+          "y_span": [
+            574,
+            586
+          ]
+        },
+        {
+          "raw_entry": "Panneau de doile. A cant pane, or piece.",
+          "headword_as_printed": "Panneau de doile.",
+          "headword_normalised": "Panneau de doile.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doile",
+          "target_gloss": "A cant pane, or piece.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Doille : as Douille.",
+          "headword_as_printed": "Doille",
+          "headword_normalised": "Doille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Douille.",
+          "cross_references": [
+            "Douille"
+          ],
+          "y_span": [
+            586,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Doire : for Doüaire ; A dower, or dowry.",
+          "headword_as_printed": "Doire",
+          "headword_normalised": "Doire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "for Doüaire ; A dower, or dowry.",
+          "cross_references": [
+            "Doüaire"
+          ],
+          "y_span": [
+            599,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Doïſil : m. A faucet.",
+          "headword_as_printed": "Doïſil",
+          "headword_normalised": "Doïsil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A faucet.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            630
+          ]
+        },
+        {
+          "raw_entry": "Dol : m. The name of a City in Burgondy.",
+          "headword_as_printed": "Dol",
+          "headword_normalised": "Dol",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a City in Burgondy.",
+          "cross_references": [],
+          "y_span": [
+            611,
+            630
+          ]
+        },
+        {
+          "raw_entry": "Fiebvre de Dol. The French-pox.",
+          "headword_as_printed": "Fiebvre de Dol.",
+          "headword_normalised": "Fiebvre de Dol.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Dol",
+          "target_gloss": "The French-pox.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Dol : m. Deceit, fraud, guil, craft, trompery, treachery, falſhood, wilineß.",
+          "headword_as_printed": "Dol",
+          "headword_normalised": "Dol",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deceit, fraud, guil, craft, trompery, treachery, falſhood, wilineß.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Dolé : m. ée : f. Squared, planed, hewed ſmooth, wrought, or made plain with an ax, or addis.",
+          "headword_as_printed": "Dolé",
+          "headword_normalised": "Dolé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Squared, planed, hewed ſmooth, wrought, or made plain with an ax, or addis.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Doleance : f. A wailing, lamentation, moaning, complaining, waymenting.",
+          "headword_as_printed": "Doleance",
+          "headword_normalised": "Doleance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wailing, lamentation, moaning, complaining, waymenting.",
+          "cross_references": [],
+          "y_span": [
+            677,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Dolent. Sorrowful, heavy, grieving ; painful, aking, ſmarting ; wretched, wailful, miſerable, woful.",
+          "headword_as_printed": "Dolent",
+          "headword_normalised": "Dolent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sorrowful, heavy, grieving ; painful, aking, ſmarting ; wretched, wailful, miſerable, woful.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Dolentement. Mournfully, heavily, ſorrowfully, wofully, grievouſly, wailfully.",
+          "headword_as_printed": "Dolentement",
+          "headword_normalised": "Dolentement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mournfully, heavily, ſorrowfully, wofully, grievouſly, wailfully.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Doler (du bois.) To chip, to ſquare, to plane, to hew ſmooth, to make plain with an ax, or addis.",
+          "headword_as_printed": "Doler (du bois.)",
+          "headword_normalised": "Doler (du bois.)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To chip, to ſquare, to plane, to hew ſmooth, to make plain with an ax, or addis.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Doleur : f. Grief, ſorrow, anguiſh, woe, ſadneß, teen, heavineß, ache, pain, ſmart, ſoreneß ; a throw, throbbing, wringing.",
+          "headword_as_printed": "Doleur",
+          "headword_normalised": "Doleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grief, ſorrow, anguiſh, woe, ſadneß, teen, heavineß, ache, pain, ſmart, ſoreneß ; a throw, throbbing, wringing.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            794
+          ]
+        },
+        {
+          "raw_entry": "† Doleux : m. euſe : f. Wily, deceitful, ſubtil, guilful, fraudulent ; falſe, treacherous.",
+          "headword_as_printed": "Doleux",
+          "headword_normalised": "Doleux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wily, deceitful, ſubtil, guilful, fraudulent ; falſe, treacherous.",
+          "cross_references": [],
+          "y_span": [
+            788,
+            812
+          ]
+        },
+        {
+          "raw_entry": "Doliman : as Dolyman.",
+          "headword_as_printed": "Doliman",
+          "headword_normalised": "Doliman",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Dolyman.",
+          "cross_references": [
+            "Dolyman"
+          ],
+          "y_span": [
+            806,
+            819
+          ]
+        },
+        {
+          "raw_entry": "Doloir. To grieve, ſorrow ; moan, throb ; to ake, warch, pain, ſmart.",
+          "headword_as_printed": "Doloir",
+          "headword_normalised": "Doloir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To grieve, ſorrow ; moan, throb ; to ake, warch, pain, ſmart.",
+          "cross_references": [],
+          "y_span": [
+            815,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Bien eſcorche à qui ne deult ; Prov. No matter though they flayed be who feel no pain in flaying.",
+          "headword_as_printed": "Bien eſcorche à qui ne deult ; Prov.",
+          "headword_normalised": "Bien escorche à qui ne deult ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doloir",
+          "target_gloss": "No matter though they flayed be who feel no pain in flaying.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            861
+          ]
+        },
+        {
+          "raw_entry": "Femme ſe plaind, femme ſe deult, femme",
+          "headword_as_printed": "Femme ſe plaind, femme ſe deult, femme",
+          "headword_normalised": "Femme se plaind, femme se deult, femme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Doloir",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            858,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Dogmatiſte",
+      "headword_normalised": "Dogmatiste",
+      "merged_raw_entry": "Dogmatiſte : m. A forger of new Sects, or Opinions ; one that makes, or would try, concluſions ; a proud teacher.",
+      "merged_target_gloss": "A forger of new Sects, or Opinions ; one that makes, or would try, concluſions ; a proud teacher."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n208/mode/1up",
+    "width": 6121,
+    "height": 10336,
+    "deskew_deg": -1.0,
+    "frame": {
+      "x_left": 324,
+      "x_div1": 1960,
+      "x_div2": 3624,
+      "x_right": 5260,
+      "y_frame_top": 924,
+      "y_header_bot": 1180,
+      "y_frame_bot": 9048
+    },
+    "vision_col_lines": [
+      82,
+      77,
+      73
+    ]
+  }
+}

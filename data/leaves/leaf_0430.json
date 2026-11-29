@@ -1,0 +1,2207 @@
+{
+  "leaf_num": 430,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "OS",
+    "OSP",
+    "OUB"
+  ],
+  "signature": null,
+  "catchword": "Oubliette",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "OS",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Os coronal. The forehead bone.",
+          "headword_as_printed": "Os coronal.",
+          "headword_normalised": "Os coronal.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The forehead bone.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Os du coulde. The under and leſs bone of the cubit.",
+          "headword_as_printed": "Os du coulde.",
+          "headword_normalised": "Os du coulde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The under and leſs bone of the cubit.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            147
+          ]
+        },
+        {
+          "raw_entry": "Os couloir du nez. The head-bone, or inner bone of the noſe.",
+          "headword_as_printed": "Os couloir du nez.",
+          "headword_normalised": "Os couloir du nez.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The head-bone, or inner bone of the noſe.",
+          "cross_references": [],
+          "y_span": [
+            142,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Os cribleux, as Os Etmoïde.",
+          "headword_as_printed": "Os cribleux,",
+          "headword_normalised": "Os cribleux,",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "as Os Etmoïde.",
+          "cross_references": [
+            "Os Etmoïde"
+          ],
+          "y_span": [
+            161,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Os cuneiforme. The Cuneal, or fundamental bone of the head.",
+          "headword_as_printed": "Os cuneiforme.",
+          "headword_normalised": "Os cuneiforme.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The Cuneal, or fundamental bone of the head.",
+          "cross_references": [],
+          "y_span": [
+            169,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Os cyboïde. One of the bones of the inſtup.",
+          "headword_as_printed": "Os cyboïde.",
+          "headword_normalised": "Os cyboïde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "One of the bones of the inſtup.",
+          "cross_references": [],
+          "y_span": [
+            187,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Os Eſhonté, as Os frontal.",
+          "headword_as_printed": "Os Eſhonté,",
+          "headword_normalised": "Os Eshonté,",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "as Os frontal.",
+          "cross_references": [
+            "Os frontal"
+          ],
+          "y_span": [
+            197,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Os de l'eſperon. The leſs of the two ſhank bones.",
+          "headword_as_printed": "Os de l'eſperon.",
+          "headword_normalised": "Os de l'esperon.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The leſs of the two ſhank bones.",
+          "cross_references": [],
+          "y_span": [
+            205,
+            220
+          ]
+        },
+        {
+          "raw_entry": "Os Etmoïde. A bone full of little holes, and ſeated between the forehead bone, and the top of the noſe.",
+          "headword_as_printed": "Os Etmoïde.",
+          "headword_normalised": "Os Etmoïde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "A bone full of little holes, and ſeated between the forehead bone, and the top of the noſe.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            255
+          ]
+        },
+        {
+          "raw_entry": "Os de la feſſe. The hip-bone, or huckle-bone.",
+          "headword_as_printed": "Os de la feſſe.",
+          "headword_normalised": "Os de la fesse.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The hip-bone, or huckle-bone.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Os frontal. The forehead bone.",
+          "headword_as_printed": "Os frontal.",
+          "headword_normalised": "Os frontal.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The forehead bone.",
+          "cross_references": [],
+          "y_span": [
+            260,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Os furculaires. The points of the ſhoulder-bones forepart, meeting a little below the neck.",
+          "headword_as_printed": "Os furculaires.",
+          "headword_normalised": "Os furculaires.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The points of the ſhoulder-bones forepart, meeting a little below the neck.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Os de la greue. The ſhin-bone, or bigger bone of the leg.",
+          "headword_as_printed": "Os de la greue.",
+          "headword_normalised": "Os de la greue.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The ſhin-bone, or bigger bone of the leg.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Os de la hanche. The third part of Os Ilium ; it ſelf conſiſting alſo of three parts.",
+          "headword_as_printed": "Os de la hanche.",
+          "headword_normalised": "Os de la hanche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The third part of Os Ilium ; it ſelf conſiſting alſo of three parts.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            326
+          ]
+        },
+        {
+          "raw_entry": "Os hyoïde. A bone in the root of the tongue, faſhioned like a Greek Ypſilon.",
+          "headword_as_printed": "Os hyoïde.",
+          "headword_normalised": "Os hyoïde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "A bone in the root of the tongue, faſhioned like a Greek Ypſilon.",
+          "cross_references": [],
+          "y_span": [
+            321,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Os de la jambe, as Os de la Greue.",
+          "headword_as_printed": "Os de la jambe,",
+          "headword_normalised": "Os de la jambe,",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "as Os de la Greue.",
+          "cross_references": [
+            "Os de la Greue"
+          ],
+          "y_span": [
+            339,
+            355
+          ]
+        },
+        {
+          "raw_entry": "Os des Iles. Is joyned to the tranſverſe proceſſes of the ſacred bone ; and divided by Anatomiſts into three parts ; the firſt whereof (being the higheſt, and broadeſt) retains this name, the other two are called otherwiſe.",
+          "headword_as_printed": "Os des Iles.",
+          "headword_normalised": "Os des Iles.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "Is joyned to the tranſverſe proceſſes of the ſacred bone ; and divided by Anatomiſts into three parts ; the firſt whereof (being the higheſt, and broadeſt) retains this name, the other two are called otherwiſe.",
+          "cross_references": [],
+          "y_span": [
+            348,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Os jougal, as Os conjugal.",
+          "headword_as_printed": "Os jougal,",
+          "headword_normalised": "Os jougal,",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "as Os conjugal.",
+          "cross_references": [
+            "Os conjugal"
+          ],
+          "y_span": [
+            393,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Os maxillaires. The upper jaw bones ; thoſe whereinto the teeth are ſet ; in men there is but two of them diſcerned, in beaſts four.",
+          "headword_as_printed": "Os maxillaires.",
+          "headword_normalised": "Os maxillaires.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The upper jaw bones ; thoſe whereinto the teeth are ſet ; in men there is but two of them diſcerned, in beaſts four.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Os naviculaire. The ſecond bone of the inſtup; termed thus becauſe it is faſhioned ſomewhat like a boat,",
+          "headword_as_printed": "Os naviculaire.",
+          "headword_normalised": "Os naviculaire.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The ſecond bone of the inſtup; termed thus becauſe it is faſhioned ſomewhat like a boat,",
+          "cross_references": [],
+          "y_span": [
+            429,
+            453
+          ]
+        },
+        {
+          "raw_entry": "Os occipital. The noddle bone ; of an Oval form, and ſeated in the hinder part of the head.",
+          "headword_as_printed": "Os occipital.",
+          "headword_normalised": "Os occipital.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The noddle bone ; of an Oval form, and ſeated in the hinder part of the head.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Os de l'orbite. The whole cheek-bone confining on the bottom, and outſide of the eye ; or the bone which incloſes the eye.",
+          "headword_as_printed": "Os de l'orbite.",
+          "headword_normalised": "Os de l'orbite.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The whole cheek-bone confining on the bottom, and outſide of the eye ; or the bone which incloſes the eye.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Os parietal. A certain bone in the upper and forepart of the skull, near to the Coronal future.",
+          "headword_as_printed": "Os parietal.",
+          "headword_normalised": "Os parietal.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "A certain bone in the upper and forepart of the skull, near to the Coronal future.",
+          "cross_references": [],
+          "y_span": [
+            502,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Os du penillier, ou du penil, as Os barré.",
+          "headword_as_printed": "Os du penillier, ou du penil,",
+          "headword_normalised": "Os du penillier, ou du penil,",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "as Os barré.",
+          "cross_references": [
+            "Os barré"
+          ],
+          "y_span": [
+            528,
+            540
+          ]
+        },
+        {
+          "raw_entry": "Os petreux, ou pierreux. The bone of the temples.",
+          "headword_as_printed": "Os petreux, ou pierreux.",
+          "headword_normalised": "Os petreux, ou pierreux.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The bone of the temples.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Os de la pommette. The cheek-bone.",
+          "headword_as_printed": "Os de la pommette.",
+          "headword_normalised": "Os de la pommette.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The cheek-bone.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Os de la pouppe de la teſte. The forehead-bone.",
+          "headword_as_printed": "Os de la pouppe de la teſte.",
+          "headword_normalised": "Os de la pouppe de la teste.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The forehead-bone.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Os du Rayon. The upper and bigger of the two bones of the cubit.",
+          "headword_as_printed": "Os du Rayon.",
+          "headword_normalised": "Os du Rayon.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The upper and bigger of the two bones of the cubit.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Os ſacré. The great bone whereupon the ridge-bone reſteth.",
+          "headword_as_printed": "Os ſacré.",
+          "headword_normalised": "Os sacré.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The great bone whereupon the ridge-bone reſteth.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Os ſans nom. A certain great bone, which contains three others, viz. Os des Iles, Barré, & de la hanche ; alſo, the three bones whereby the three great toes are ſuſtained.",
+          "headword_as_printed": "Os ſans nom.",
+          "headword_normalised": "Os sans nom.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "A certain great bone, which contains three others, viz. Os des Iles, Barré, & de la hanche ; alſo, the three bones whereby the three great toes are ſuſtained.",
+          "cross_references": [
+            "Os des Iles",
+            "Barré",
+            "de la hanche"
+          ],
+          "y_span": [
+            618,
+            656
+          ]
+        },
+        {
+          "raw_entry": "Os ſcaphoïde. The skiff-bone ; or as Os naviculaire.",
+          "headword_as_printed": "Os ſcaphoïde.",
+          "headword_normalised": "Os scaphoïde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The skiff-bone ; or as Os naviculaire.",
+          "cross_references": [
+            "Os naviculaire"
+          ],
+          "y_span": [
+            649,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Os de ſeiche. A certain marrowy, and ſpungy bone in the back of the Cuttle fiſh, uſed by Phyſicians and Goldſmiths, for cleanſing and drying purpoſes.",
+          "headword_as_printed": "Os de ſeiche.",
+          "headword_normalised": "Os de seiche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "A certain marrowy, and ſpungy bone in the back of the Cuttle fiſh, uſed by Phyſicians and Goldſmiths, for cleanſing and drying purpoſes.",
+          "cross_references": [],
+          "y_span": [
+            672,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Os du ſens commun. The forehead-bone.",
+          "headword_as_printed": "Os du ſens commun.",
+          "headword_normalised": "Os du sens commun.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The forehead-bone.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Os ſeſamoïdes. Certain little flat bones, wherewith the joynts of the fingers, and toes are filled, ſetled, and ſtrengthened ; their number is uncertain, and their name they have of the oyly grain Seſame, the which they ſomewhat reſemble.",
+          "headword_as_printed": "Os ſeſamoïdes.",
+          "headword_normalised": "Os sesamoïdes.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "Certain little flat bones, wherewith the joynts of the fingers, and toes are filled, ſetled, and ſtrengthened ; their number is uncertain, and their name they have of the oyly grain Seſame, the which they ſomewhat reſemble.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Os de la ſouſgreve. The leſs bone of the leg.",
+          "headword_as_printed": "Os de la ſouſgreve.",
+          "headword_normalised": "Os de la sousgreve.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The leſs bone of the leg.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            781
+          ]
+        },
+        {
+          "raw_entry": "Os ſphenoïde. The fundamental, or cuneal bone of the head.",
+          "headword_as_printed": "Os ſphenoïde.",
+          "headword_normalised": "Os sphenoïde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The fundamental, or cuneal bone of the head.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Os ſpongieux. The ſpungy bone ; ſeated in the bottom of the forehead-bone, hard above the noſe ; and full of holes like a ſpunge.",
+          "headword_as_printed": "Os ſpongieux.",
+          "headword_normalised": "Os spongieux.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The ſpungy bone ; ſeated in the bottom of the forehead-bone, hard above the noſe ; and full of holes like a ſpunge.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Os de la temple, ou temporal. The bone of the temples; a round bone in the ſide of the head.",
+          "headword_as_printed": "Os de la temple, ou temporal.",
+          "headword_normalised": "Os de la temple, ou temporal.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The bone of the temples; a round bone in the ſide of the head.",
+          "cross_references": [],
+          "y_span": [
+            823,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Os zigoma. The end, or outward part of the cheek-bone towards the ear ; called thus at Paris.",
+          "headword_as_printed": "Os zigoma.",
+          "headword_normalised": "Os zigoma.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The end, or outward part of the cheek-bone towards the ear ; called thus at Paris.",
+          "cross_references": [],
+          "y_span": [
+            841,
+            862
+          ]
+        },
+        {
+          "raw_entry": "À un autre chien avec cet os. Allure ſome other with that bait ; intice another with that pleaſure treaſure, offer.",
+          "headword_as_printed": "À un autre chien avec cet os.",
+          "headword_normalised": "À un autre chien avec cet os.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "Allure ſome other with that bait ; intice another with that pleaſure treaſure, offer.",
+          "cross_references": [],
+          "y_span": [
+            857,
+            889
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "OSP",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Perdre la chair pour les os. To loſe the fleſh for the bones ; to leave eſſential for moſt idle things.",
+          "headword_as_printed": "Perdre la chair pour les os.",
+          "headword_normalised": "Perdre la chair pour les os.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "To loſe the fleſh for the bones ; to leave eſſential for moſt idle things.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            143
+          ]
+        },
+        {
+          "raw_entry": "A bon chien bon os ; Prov. Look Chien.",
+          "headword_as_printed": "A bon chien bon os ;",
+          "headword_normalised": "A bon chien bon os ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "Look Chien.",
+          "cross_references": [
+            "Chien"
+          ],
+          "y_span": [
+            140,
+            155
+          ]
+        },
+        {
+          "raw_entry": "A un bon chien n'eſcheut onques un bon os ; Prov. The honeſter a man is, the leſs is his preferment ; the worſe his luck.",
+          "headword_as_printed": "A un bon chien n'eſcheut onques un bon os ;",
+          "headword_normalised": "A un bon chien n'escheut onques un bon os ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The honeſter a man is, the leſs is his preferment ; the worſe his luck.",
+          "cross_references": [],
+          "y_span": [
+            149,
+            180
+          ]
+        },
+        {
+          "raw_entry": "Deux chiens ne s'accordent point à un os ; Prov. Two dogs and a bone, agree not in one.",
+          "headword_as_printed": "Deux chiens ne s'accordent point à un os ;",
+          "headword_normalised": "Deux chiens ne s'accordent point à un os ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "Two dogs and a bone, agree not in one.",
+          "cross_references": [],
+          "y_span": [
+            178,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Qui a mangé le lard ronge l'os ; Prov. Let him that hath eaten the beſt, feed on the worſt ; or, he that hath fondly waſted his beſt fleſh, will be fain, at length, to pick the bones.",
+          "headword_as_printed": "Qui a mangé le lard ronge l'os ;",
+          "headword_normalised": "Qui a mangé le lard ronge l'os ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "Let him that hath eaten the beſt, feed on the worſt ; or, he that hath fondly waſted his beſt fleſh, will be fain, at length, to pick the bones.",
+          "cross_references": [],
+          "y_span": [
+            196,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Souvent à mauvais chien tombe un bon os en gueule ; Prov. The verieſt knave hath oftentimes beſt luck.",
+          "headword_as_printed": "Souvent à mauvais chien tombe un bon os en gueule ;",
+          "headword_normalised": "Souvent à mauvais chien tombe un bon os en gueule ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Os",
+          "target_gloss": "The verieſt knave hath oftentimes beſt luck.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Oſche, & Oſcher. Look Oche, & Ocher.",
+          "headword_as_printed": "Oſche, & Oſcher.",
+          "headword_normalised": "Osche, & Oscher.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Oche, & Ocher.",
+          "cross_references": [
+            "Oche",
+            "Ocher"
+          ],
+          "y_span": [
+            258,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Oſcines : com. Singing birds ; thoſe eſpecially which preſage ought by their ſinging. ¶ Rab.",
+          "headword_as_printed": "Oſcines",
+          "headword_normalised": "Oscines",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Singing birds ; thoſe eſpecially which preſage ought by their ſinging. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            266,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Oſcitation : f. A gaping, yawning, ſloath, idleneſs ; negligence, retchleſneſs.",
+          "headword_as_printed": "Oſcitation",
+          "headword_normalised": "Oscitation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A gaping, yawning, ſloath, idleneſs ; negligence, retchleſneſs.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            325
+          ]
+        },
+        {
+          "raw_entry": "Oſé : m. ée. f. Dared ; preſumed, adventured.",
+          "headword_as_printed": "Oſé",
+          "headword_normalised": "Osé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée. f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dared ; preſumed, adventured.",
+          "cross_references": [],
+          "y_span": [
+            321,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Oſer. To dare, preſume, adventure ; have the heart, or be ſo bold as to do a thing.",
+          "headword_as_printed": "Oſer.",
+          "headword_normalised": "Oser.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To dare, preſume, adventure ; have the heart, or be ſo bold as to do a thing.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            349
+          ]
+        },
+        {
+          "raw_entry": "Oſeraye : f. A grove, or ground of Oziers.",
+          "headword_as_printed": "Oſeraye",
+          "headword_normalised": "Oseraye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A grove, or ground of Oziers.",
+          "cross_references": [],
+          "y_span": [
+            348,
+            358
+          ]
+        },
+        {
+          "raw_entry": "Oſereux : m. euſe : f. Full of, made with Oziers.",
+          "headword_as_printed": "Oſereux",
+          "headword_normalised": "Osereux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of, made with Oziers.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Oſeur : m. A hater, loather, deteſter.",
+          "headword_as_printed": "Oſeur",
+          "headword_normalised": "Oseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hater, loather, deteſter.",
+          "cross_references": [],
+          "y_span": [
+            373,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Oſier : m. The ozier, red withy, water Willow tree ; alſo, Wicker ; alſo, a basket of Wicker ; alſo, a rod or twig of Ozier, or of any other ſuch pliant wood.",
+          "headword_as_printed": "Oſier",
+          "headword_normalised": "Osier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ozier, red withy, water Willow tree ; alſo, Wicker ; alſo, a basket of Wicker ; alſo, a rod or twig of Ozier, or of any other ſuch pliant wood.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            422
+          ]
+        },
+        {
+          "raw_entry": "Franc Oſier. The ſmall withy, twig Withy, Ozier Withy, Spert.",
+          "headword_as_printed": "Franc Oſier.",
+          "headword_normalised": "Franc Osier.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſier",
+          "target_gloss": "The ſmall withy, twig Withy, Ozier Withy, Spert.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Oſiereux : m. euſe : f. as Oſereux.",
+          "headword_as_printed": "Oſiereux",
+          "headword_normalised": "Osiereux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Oſereux.",
+          "cross_references": [
+            "Oſereux"
+          ],
+          "y_span": [
+            437,
+            448
+          ]
+        },
+        {
+          "raw_entry": "Oſmonde : m. Oſmund, Oſmund the water man, Oſmund Royal, Water Fearn, St. Chriſtophers herb.",
+          "headword_as_printed": "Oſmonde",
+          "headword_normalised": "Osmonde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oſmund, Oſmund the water man, Oſmund Royal, Water Fearn, St. Chriſtophers herb.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Oſmonde Royal. The ſame.",
+          "headword_as_printed": "Oſmonde Royal.",
+          "headword_normalised": "Osmonde Royal.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſmonde",
+          "target_gloss": "The ſame.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            485
+          ]
+        },
+        {
+          "raw_entry": "Oſſailler. To ſet, or work, with bone.",
+          "headword_as_printed": "Oſſailler.",
+          "headword_normalised": "Ossailler.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſet, or work, with bone.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Oſſaillerie : f. Bone work ; bone-ſtuff ; alſo, a working with bone.",
+          "headword_as_printed": "Oſſaillerie",
+          "headword_normalised": "Ossaillerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bone work ; bone-ſtuff ; alſo, a working with bone.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Oſſas : m. A great thick bone.",
+          "headword_as_printed": "Oſſas",
+          "headword_normalised": "Ossas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A great thick bone.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Oſſé : m. ée : f. Bony, made of bone.",
+          "headword_as_printed": "Oſſé",
+          "headword_normalised": "Ossé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bony, made of bone.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Oſſec, as Loſſec.",
+          "headword_as_printed": "Oſſec",
+          "headword_normalised": "Ossec",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Loſſec.",
+          "cross_references": [
+            "Loſſec"
+          ],
+          "y_span": [
+            529,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Oſſelet : m. A little bone.",
+          "headword_as_printed": "Oſſelet",
+          "headword_normalised": "Osselet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little bone.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            546
+          ]
+        },
+        {
+          "raw_entry": "Oſſelets. The game termed Cockal, or Huckle-bones.",
+          "headword_as_printed": "Oſſelets.",
+          "headword_normalised": "Osselets.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The game termed Cockal, or Huckle-bones.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Batre le tambour à coups d'oſſelets. To play at dice, or huckle-bones on a Drums head.",
+          "headword_as_printed": "Batre le tambour à coups d'oſſelets.",
+          "headword_normalised": "Batre le tambour à coups d'osselets.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſſelets",
+          "target_gloss": "To play at dice, or huckle-bones on a Drums head.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Oſſemens : m. Bones ; alſo, the ſtones of Apricocks, Peaches, Dates, &c.",
+          "headword_as_printed": "Oſſemens",
+          "headword_normalised": "Ossemens",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bones ; alſo, the ſtones of Apricocks, Peaches, Dates, &c.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Oſſet, as Oſſelet.",
+          "headword_as_printed": "Oſſet",
+          "headword_normalised": "Osset",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Oſſelet.",
+          "cross_references": [
+            "Oſſelet"
+          ],
+          "y_span": [
+            598,
+            611
+          ]
+        },
+        {
+          "raw_entry": "Oſſu : m. uë : f. Bony, big-boned, full of bones.",
+          "headword_as_printed": "Oſſu",
+          "headword_normalised": "Ossu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bony, big-boned, full of bones.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Oſt : m. An Hoſt, or Army.",
+          "headword_as_printed": "Oſt",
+          "headword_normalised": "Ost",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Hoſt, or Army.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Oſt banni. as Ban & Arriereban.",
+          "headword_as_printed": "Oſt banni.",
+          "headword_normalised": "Ost banni.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſt",
+          "target_gloss": "as Ban & Arriereban.",
+          "cross_references": [
+            "Ban",
+            "Arriereban"
+          ],
+          "y_span": [
+            635,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Aide de l'oſt. The aſſiſtance a vaſſal is bound to yield unto his Lord, either by providing him of men, or furniſhing him with mony when he goes to the Wars.",
+          "headword_as_printed": "Aide de l'oſt.",
+          "headword_normalised": "Aide de l'ost.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſt",
+          "target_gloss": "The aſſiſtance a vaſſal is bound to yield unto his Lord, either by providing him of men, or furniſhing him with mony when he goes to the Wars.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            681
+          ]
+        },
+        {
+          "raw_entry": "Service de l'oſt. Is (eſpecially) the vaſſals perſonal attendance on his Lord unto the Wars.",
+          "headword_as_printed": "Service de l'oſt.",
+          "headword_normalised": "Service de l'ost.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſt",
+          "target_gloss": "Is (eſpecially) the vaſſals perſonal attendance on his Lord unto the Wars.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Les Vivres ſuivent l'oſt ; Look Vivres.",
+          "headword_as_printed": "Les Vivres ſuivent l'oſt ;",
+          "headword_normalised": "Les Vivres suivent l'ost ;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſt",
+          "target_gloss": "Look Vivres.",
+          "cross_references": [
+            "Vivres"
+          ],
+          "y_span": [
+            696,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Oſtade : f. The ſtuff Worſted, or Wooſted.",
+          "headword_as_printed": "Oſtade",
+          "headword_normalised": "Ostade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſtuff Worſted, or Wooſted.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            718
+          ]
+        },
+        {
+          "raw_entry": "A demy oſtade. Cut in panes, &c. like a Spaniſh leather Jerkin ; (a Gaſcon phraſe.)",
+          "headword_as_printed": "A demy oſtade.",
+          "headword_normalised": "A demy ostade.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſtade",
+          "target_gloss": "Cut in panes, &c. like a Spaniſh leather Jerkin ; (a Gaſcon phraſe.)",
+          "cross_references": [],
+          "y_span": [
+            715,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Oſtadine : f. Sattin of Cypres.",
+          "headword_as_printed": "Oſtadine",
+          "headword_normalised": "Ostadine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sattin of Cypres.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Oſtage : m. An hoſtage, or pledge ; a ſurety, or gage. Look Hoſtage.",
+          "headword_as_printed": "Oſtage",
+          "headword_normalised": "Ostage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An hoſtage, or pledge ; a ſurety, or gage. Look Hoſtage.",
+          "cross_references": [
+            "Hoſtage"
+          ],
+          "y_span": [
+            742,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Oſtager. One that is delivered in hoſtage.",
+          "headword_as_printed": "Oſtager.",
+          "headword_normalised": "Ostager.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One that is delivered in hoſtage.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            781
+          ]
+        },
+        {
+          "raw_entry": "Oſtager : m. To take in pledge, or for a pledge ; to receive as an hoſtage.",
+          "headword_as_printed": "Oſtager",
+          "headword_normalised": "Ostager",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To take in pledge, or for a pledge ; to receive as an hoſtage.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Oſtarde : f. A Buſtard.",
+          "headword_as_printed": "Oſtarde",
+          "headword_normalised": "Ostarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Buſtard.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Oſté : m. ée : f. Taken, or carried away, removed, withdrawn,",
+          "headword_as_printed": "Oſté",
+          "headword_normalised": "Osté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Taken, or carried away, removed, withdrawn,",
+          "cross_references": [],
+          "y_span": [
+            805,
+            824
+          ]
+        },
+        {
+          "raw_entry": "Oſtel, as Hoſtel.",
+          "headword_as_printed": "Oſtel",
+          "headword_normalised": "Ostel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Hoſtel.",
+          "cross_references": [
+            "Hoſtel"
+          ],
+          "y_span": [
+            824,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Oſtement : m. A removing, or taking away.",
+          "headword_as_printed": "Oſtement",
+          "headword_normalised": "Ostement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A removing, or taking away.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            842
+          ]
+        },
+        {
+          "raw_entry": "Oſtenſeur : m. The Index, or hand of an Aſtrolabe.",
+          "headword_as_printed": "Oſtenſeur",
+          "headword_normalised": "Ostenseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Index, or hand of an Aſtrolabe.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Oſtenſion : f. A ſhewing.",
+          "headword_as_printed": "Oſtenſion",
+          "headword_normalised": "Ostension",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhewing.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            863
+          ]
+        },
+        {
+          "raw_entry": "Oſtentateur : m. An oſtentator, boaſter, bragger, vaunter.",
+          "headword_as_printed": "Oſtentateur",
+          "headword_normalised": "Ostentateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An oſtentator, boaſter, bragger, vaunter.",
+          "cross_references": [],
+          "y_span": [
+            859,
+            879
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "OUB",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Oſtentation : f. Oſtentation, bragging, boaſting, vaunting, cracking.",
+          "headword_as_printed": "Oſtentation",
+          "headword_normalised": "Ostentation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oſtentation, bragging, boaſting, vaunting, cracking.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            137
+          ]
+        },
+        {
+          "raw_entry": "Oſtentatrice : f. An oſtentatrix, braggardeſs, boaſting woman.",
+          "headword_as_printed": "Oſtentatrice",
+          "headword_normalised": "Ostentatrice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An oſtentatrix, braggardeſs, boaſting woman.",
+          "cross_references": [],
+          "y_span": [
+            133,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Oſter. To remove, withdraw, pull, take, or carry away ; to put off ; bereave, or deprive of ; to lay, or get aſide ; to diſcharge or deliver ; drive, or expell from.",
+          "headword_as_printed": "Oſter",
+          "headword_normalised": "Oster",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To remove, withdraw, pull, take, or carry away ; to put off ; bereave, or deprive of ; to lay, or get aſide ; to diſcharge or deliver ; drive, or expell from.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            189
+          ]
+        },
+        {
+          "raw_entry": "Oſtez vous de là. Beware of that, no more of that if you love me ; alſo, get you hence, let's ſee your back.",
+          "headword_as_printed": "Oſtez vous de là",
+          "headword_normalised": "Ostez vous de là",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oſter",
+          "target_gloss": "Beware of that, no more of that if you love me ; alſo, get you hence, let's ſee your back.",
+          "cross_references": [],
+          "y_span": [
+            186,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Oſte-vent : m. A Porch, or Portal contrived ; a piece of cloath hung, or ſet up before a door, to keep off the wind , &c. alſo, a Pent-houſe.",
+          "headword_as_printed": "Oſte-vent",
+          "headword_normalised": "Oste-vent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Porch, or Portal contrived ; a piece of cloath hung, or ſet up before a door, to keep off the wind , &c. alſo, a Pent-houſe.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            253
+          ]
+        },
+        {
+          "raw_entry": "† Oſtiere : f. A Spittle , or Hoſpital ; whence, Un gueux de l'oſtiere. A rogue, vagabond, or Spittle begger.",
+          "headword_as_printed": "Oſtiere",
+          "headword_normalised": "Ostiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Spittle , or Hoſpital ; whence, Un gueux de l'oſtiere. A rogue, vagabond, or Spittle begger.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Oſtize. A rent Hen, &c. paid, or delivered in lieu of a dwelling houſe.",
+          "headword_as_printed": "Oſtize",
+          "headword_normalised": "Ostize",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rent Hen, &c. paid, or delivered in lieu of a dwelling houſe.",
+          "cross_references": [],
+          "y_span": [
+            276,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Oſtraciſme: m. Ten years baniſhment, wherewith the Athenian State allayed the immoderate power of their great men.",
+          "headword_as_printed": "Oſtraciſme",
+          "headword_normalised": "Ostracisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ten years baniſhment, wherewith the Athenian State allayed the immoderate power of their great men.",
+          "cross_references": [],
+          "y_span": [
+            294,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Oſtruce : f. An Oſtridge.",
+          "headword_as_printed": "Oſtruce",
+          "headword_normalised": "Ostruce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Oſtridge.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            333
+          ]
+        },
+        {
+          "raw_entry": "Otarde : f. A Buſtard.",
+          "headword_as_printed": "Otarde",
+          "headword_normalised": "Otarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Buſtard.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            341
+          ]
+        },
+        {
+          "raw_entry": "Otardeau : m. A young Buſtard.",
+          "headword_as_printed": "Otardeau",
+          "headword_normalised": "Otardeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A young Buſtard.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Otruche : f. Maſterwort, falſe Pellitory of Spain.",
+          "headword_as_printed": "Otruche",
+          "headword_normalised": "Otruche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maſterwort, falſe Pellitory of Spain.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            366
+          ]
+        },
+        {
+          "raw_entry": "Ottelles. Ottels, or Oets (in Blazon.)",
+          "headword_as_printed": "Ottelles",
+          "headword_normalised": "Ottelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ottels, or Oets (in Blazon.)",
+          "cross_references": [],
+          "y_span": [
+            363,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Ottroy. Look Octroy.",
+          "headword_as_printed": "Ottroy",
+          "headword_normalised": "Ottroy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Octroy.",
+          "cross_references": [
+            "Octroy"
+          ],
+          "y_span": [
+            374,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Où. (accented, an Adverb) Where, whither, in what place ; alſo, whereas.",
+          "headword_as_printed": "Où",
+          "headword_normalised": "Où",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(accented, an Adverb) Where, whither, in what place ; alſo, whereas.",
+          "cross_references": [],
+          "y_span": [
+            382,
+            409
+          ]
+        },
+        {
+          "raw_entry": "D'où. Whence ; of , or from what place ; alſo, whereof, as in this Proverb.",
+          "headword_as_printed": "D'où",
+          "headword_normalised": "D'où",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Où",
+          "target_gloss": "Whence ; of , or from what place ; alſo, whereof, as in this Proverb.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            422
+          ]
+        },
+        {
+          "raw_entry": "Non d' où tu es, mais d'où tu pais. Reſpect not whence thou comeſt, but whereof thou liveſt.",
+          "headword_as_printed": "Non d' où tu es, mais d'où tu pais",
+          "headword_normalised": "Non d' où tu es, mais d'où tu pais",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Où",
+          "target_gloss": "Reſpect not whence thou comeſt, but whereof thou liveſt.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Ou. (without accent, a disjunctive) Or, or elſe, either.",
+          "headword_as_printed": "Ou",
+          "headword_normalised": "Ou",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(without accent, a disjunctive) Or, or elſe, either.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            457
+          ]
+        },
+        {
+          "raw_entry": "Ou. In ſome old Authors is uſed inſtead of Au.",
+          "headword_as_printed": "Ou",
+          "headword_normalised": "Ou",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "In ſome old Authors is uſed inſtead of Au.",
+          "cross_references": [
+            "Au"
+          ],
+          "y_span": [
+            455,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Oüaille : f. A ſheep.",
+          "headword_as_printed": "Oüaille",
+          "headword_normalised": "Oüaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſheep.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            485
+          ]
+        },
+        {
+          "raw_entry": "Oüaine : f. A ſheath. ¶ Pic.",
+          "headword_as_printed": "Oüaine",
+          "headword_normalised": "Oüaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſheath. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            483,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Oüaire : m. A great leather bottel, or budget like a bottel, for oyl, or drink, to be kept, or carried in ; ('tis commonly made of a Goats skin, and the hairy ſide ſometimes turned inward.)",
+          "headword_as_printed": "Oüaire",
+          "headword_normalised": "Oüaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A great leather bottel, or budget like a bottel, for oyl, or drink, to be kept, or carried in ; ('tis commonly made of a Goats skin, and the hairy ſide ſometimes turned inward.)",
+          "cross_references": [],
+          "y_span": [
+            491,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Oval : m. ale : f. Oval, ſhaped like an egg.",
+          "headword_as_printed": "Oval",
+          "headword_normalised": "Oval",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oval, ſhaped like an egg.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Ovale : f. An oval ; an egg-like ſhape, or form ; a piece of work faſhioned like an egg.",
+          "headword_as_printed": "Ovale",
+          "headword_normalised": "Ovale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An oval ; an egg-like ſhape, or form ; a piece of work faſhioned like an egg.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Oüan : m. A glove. ¶ Pic.",
+          "headword_as_printed": "Oüan",
+          "headword_normalised": "Oüan",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A glove. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Oüan. The laſt year ; (an old word)",
+          "headword_as_printed": "Oüan",
+          "headword_normalised": "Oüan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The laſt year ; (an old word)",
+          "cross_references": [],
+          "y_span": [
+            571,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Oüoarir, as Guarir. ¶ Pic.",
+          "headword_as_printed": "Oüoarir",
+          "headword_normalised": "Oüoarir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Guarir. ¶ Pic.",
+          "cross_references": [
+            "Guarir"
+          ],
+          "y_span": [
+            581,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Ovation : f. A ſmall triumph granted to a Commander , that had gotten a bloodleſs victory.",
+          "headword_as_printed": "Ovation",
+          "headword_normalised": "Ovation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſmall triumph granted to a Commander , that had gotten a bloodleſs victory.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Oüazon, as Glazon. ¶ Pic.",
+          "headword_as_printed": "Oüazon",
+          "headword_normalised": "Oüazon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Glazon. ¶ Pic.",
+          "cross_references": [
+            "Glazon"
+          ],
+          "y_span": [
+            616,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Oubier : m. The ſap, white, or ſofteſt part of wood, ſubject to worm-eating.",
+          "headword_as_printed": "Oubier",
+          "headword_normalised": "Oubier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſap, white, or ſofteſt part of wood, ſubject to worm-eating.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Oublayerie : f. The making of Wafers.",
+          "headword_as_printed": "Oublayerie",
+          "headword_normalised": "Oublayerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The making of Wafers.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            656
+          ]
+        },
+        {
+          "raw_entry": "Oublayeur : m. A Wafer-maker.",
+          "headword_as_printed": "Oublayeur",
+          "headword_normalised": "Oublayeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Wafer-maker.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            664
+          ]
+        },
+        {
+          "raw_entry": "Oubli : m. Oblivion, forgetfulneſs.",
+          "headword_as_printed": "Oubli",
+          "headword_normalised": "Oubli",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oblivion, forgetfulneſs.",
+          "cross_references": [],
+          "y_span": [
+            661,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Oubliages. Certain annual rents due unto ſome particular Canons of Noſtre Dame de Gracay en Berri.",
+          "headword_as_printed": "Oubliages",
+          "headword_normalised": "Oubliages",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Certain annual rents due unto ſome particular Canons of Noſtre Dame de Gracay en Berri.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Oubliance : f. Oblivion, forgetfulneſs.",
+          "headword_as_printed": "Oubliance",
+          "headword_normalised": "Oubliance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oblivion, forgetfulneſs.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Oubliant. Oblivious ; forgetful ; alſo, forgetting.",
+          "headword_as_printed": "Oubliant",
+          "headword_normalised": "Oubliant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oblivious ; forgetful ; alſo, forgetting.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Oublie : f. A Wafer-cake ; ſuch a one eſpecially as is ſweetned only with honey ; alſo, the thin paſte that ſerves for the bottom of Tarts, and March-panes.",
+          "headword_as_printed": "Oublie",
+          "headword_normalised": "Oublie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Wafer-cake ; ſuch a one eſpecially as is ſweetned only with honey ; alſo, the thin paſte that ſerves for the bottom of Tarts, and March-panes.",
+          "cross_references": [],
+          "y_span": [
+            774,
+            790
+          ]
+        },
+        {
+          "raw_entry": "Droict d'oublie. Is in ſome places, a rent Capon having a Douzain, or Sol, in his mouth.",
+          "headword_as_printed": "Droict d'oublie",
+          "headword_normalised": "Droict d'oublie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oublie",
+          "target_gloss": "Is in ſome places, a rent Capon having a Douzain, or Sol, in his mouth.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Oublié : m. ée : f. Forgotten, out of mind, out of memory.",
+          "headword_as_printed": "Oublié",
+          "headword_normalised": "Oublié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Forgotten, out of mind, out of memory.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Oublier. To forget, put out of mind, blot out of memory ; to fail in memory, or in the remembrance of.",
+          "headword_as_printed": "Oublier",
+          "headword_normalised": "Oublier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To forget, put out of mind, blot out of memory ; to fail in memory, or in the remembrance of.",
+          "cross_references": [],
+          "y_span": [
+            822,
+            832
+          ]
+        },
+        {
+          "raw_entry": "Oublier Dieu parmy tous les Saincts. Look Sainct.",
+          "headword_as_printed": "Oublier Dieu parmy tous les Saincts",
+          "headword_normalised": "Oublier Dieu parmy tous les Saincts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oublier",
+          "target_gloss": "Look Sainct.",
+          "cross_references": [
+            "Sainct"
+          ],
+          "y_span": [
+            831,
+            840
+          ]
+        },
+        {
+          "raw_entry": "Il eſt bien fol qui s'oublie ; Prov. He that forgets himſelf is a very gooſe.",
+          "headword_as_printed": "Il eſt bien fol qui s'oublie",
+          "headword_normalised": "Il est bien fol qui s'oublie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oublier",
+          "target_gloss": "Prov. He that forgets himſelf is a very gooſe.",
+          "cross_references": [],
+          "y_span": [
+            839,
+            861
+          ]
+        },
+        {
+          "raw_entry": "Qui bien aime tard oublie ; Prov. He that loves heartily forgets not eaſily, true love is long a forgetting.",
+          "headword_as_printed": "Qui bien aime tard oublie",
+          "headword_normalised": "Qui bien aime tard oublie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Oublier",
+          "target_gloss": "Prov. He that loves heartily forgets not eaſily, true love is long a forgetting.",
+          "cross_references": [],
+          "y_span": [
+            857,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n430/mode/1up",
+    "width": 6177,
+    "height": 10384,
+    "deskew_deg": -0.09,
+    "frame": {
+      "x_left": 276,
+      "x_div1": 1944,
+      "x_div2": 3632,
+      "x_right": 5332,
+      "y_frame_top": 892,
+      "y_header_bot": 1156,
+      "y_frame_bot": 9312
+    },
+    "vision_col_lines": [
+      82,
+      85,
+      87
+    ]
+  }
+}

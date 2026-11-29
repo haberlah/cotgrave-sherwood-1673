@@ -1,0 +1,1874 @@
+{
+  "leaf_num": 489,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "QUI",
+    "QUO",
+    "RAB"
+  ],
+  "signature": null,
+  "catchword": "Ioüer",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "QUI",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Quinſon : m. A Spinke, or Chaffinch.",
+          "headword_as_printed": "Quinſon",
+          "headword_normalised": "Quinson",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Spinke, or Chaffinch.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            122
+          ]
+        },
+        {
+          "raw_entry": "Quint : m. A fifth, or fifth part; alſo, as le quint denier.",
+          "headword_as_printed": "Quint",
+          "headword_normalised": "Quint",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fifth, or fifth part; alſo, as le quint denier.",
+          "cross_references": [
+            "le quint denier"
+          ],
+          "y_span": [
+            119,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Quint datif. The portion of an inheritance whereof only a man may diſpoſe, by gift, will, or otherwiſe.",
+          "headword_as_printed": "Quint datif.",
+          "headword_normalised": "Quint datif.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "The portion of an inheritance whereof only a man may diſpoſe, by gift, will, or otherwiſe.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            164
+          ]
+        },
+        {
+          "raw_entry": "Quint naturel & couſtumier. The portion of younger brethren; being (within the County of Ponthieu, and in other places) a fifth part of all the Land their Father died ſeiſed of, equally divided among them; yet ſo, as when any of them dies, his part is to revert unto the four parts enjoyed by the eldeſt.",
+          "headword_as_printed": "Quint naturel & couſtumier.",
+          "headword_normalised": "Quint naturel & coustumier.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "The portion of younger brethren; being (within the County of Ponthieu, and in other places) a fifth part of all the Land their Father died ſeiſed of, equally divided among them; yet ſo, as when any of them dies, his part is to revert unto the four parts enjoyed by the eldeſt.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            227
+          ]
+        },
+        {
+          "raw_entry": "Quint, & requint. Look Requint.",
+          "headword_as_printed": "Quint, & requint.",
+          "headword_normalised": "Quint, & requint.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "Look Requint.",
+          "cross_references": [
+            "Requint"
+          ],
+          "y_span": [
+            225,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Quint viager, ou heredital. Whereof a man may diſpoſe as of his own inheritance (by the cuſtoms of Amiens;) or the portion of an inheritance Feodal belonging to a younger brother (by the cuſtoms of Peronne.)",
+          "headword_as_printed": "Quint viager, ou heredital.",
+          "headword_normalised": "Quint viager, ou heredital.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "Whereof a man may diſpoſe as of his own inheritance (by the cuſtoms of Amiens;) or the portion of an inheritance Feodal belonging to a younger brother (by the cuſtoms of Peronne.)",
+          "cross_references": [],
+          "y_span": [
+            233,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Quint de vivre naturel, as Quint naturel, & couſtumier.",
+          "headword_as_printed": "Quint de vivre naturel",
+          "headword_normalised": "Quint de vivre naturel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "as Quint naturel, & couſtumier.",
+          "cross_references": [
+            "Quint naturel, & couſtumier"
+          ],
+          "y_span": [
+            278,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Droict de quint, as le quint denier.",
+          "headword_as_printed": "Droict de quint",
+          "headword_normalised": "Droict de quint",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "as le quint denier.",
+          "cross_references": [
+            "le quint denier"
+          ],
+          "y_span": [
+            295,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Quint : m. quinte : f. The fifth.",
+          "headword_as_printed": "Quint",
+          "headword_normalised": "Quint",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. quinte : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The fifth.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Le quint denier. The fifth peny, or part of the price of land that's ſold; payed unto the Lord of the ſoyle by the ſeller in ſome places, in others by the buyer, and in ſome others equally by both.",
+          "headword_as_printed": "Le quint denier.",
+          "headword_normalised": "Le quint denier.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quint",
+          "target_gloss": "The fifth peny, or part of the price of land that's ſold; payed unto the Lord of the ſoyle by the ſeller in ſome places, in others by the buyer, and in ſome others equally by both.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Quintage : m. A fifth part, or the laying out of the fifth part of the inheritance for younger brethren.",
+          "headword_as_printed": "Quintage",
+          "headword_normalised": "Quintage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fifth part, or the laying out of the fifth part of the inheritance for younger brethren.",
+          "cross_references": [],
+          "y_span": [
+            440,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Quintain : m. French Laun; or, as Quintin.",
+          "headword_as_printed": "Quintain",
+          "headword_normalised": "Quintain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "French Laun; or, as Quintin.",
+          "cross_references": [
+            "Quintin"
+          ],
+          "y_span": [
+            468,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Quintaine : f. A Quintane (or Whintane) for Country youths to run at.",
+          "headword_as_printed": "Quintaine",
+          "headword_normalised": "Quintaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Quintane (or Whintane) for Country youths to run at.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Les Quintaines, & ban de non vendre vin en detail. as Droict de ban à vin.",
+          "headword_as_printed": "Les Quintaines, & ban de non vendre vin en detail.",
+          "headword_normalised": "Les Quintaines, & ban de non vendre vin en detail.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quintaine",
+          "target_gloss": "as Droict de ban à vin.",
+          "cross_references": [
+            "Droict de ban à vin"
+          ],
+          "y_span": [
+            485,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Quintal : m. A Quintal, or hundred weight.",
+          "headword_as_printed": "Quintal",
+          "headword_normalised": "Quintal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Quintal, or hundred weight.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Quinte : f. as Quint; A fifth part; alſo, a fifth (or the proportion of five) in Muſick, &c. alſo, a fantaſtical humour or vein; a fooliſh giddineſs of the brain",
+          "headword_as_printed": "Quinte",
+          "headword_normalised": "Quinte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Quint; A fifth part; alſo, a fifth (or the proportion of five) in Muſick, &c. alſo, a fantaſtical humour or vein; a fooliſh giddineſs of the brain",
+          "cross_references": [
+            "Quint"
+          ],
+          "y_span": [
+            511,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Les quintes d'Angers. The Territory, Liberty, Circuit, or extent of a country, wherein the Provoſt, or ordinary Judge, hath Juriſdiction.",
+          "headword_as_printed": "Les quintes d'Angers.",
+          "headword_normalised": "Les quintes d'Angers.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinte",
+          "target_gloss": "The Territory, Liberty, Circuit, or extent of a country, wherein the Provoſt, or ordinary Judge, hath Juriſdiction.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Il a ſa quinte. He is now in the humour, or in his moods; he hath odd conceits, at this time, in his brain.",
+          "headword_as_printed": "Il a ſa quinte.",
+          "headword_normalised": "Il a sa quinte.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinte",
+          "target_gloss": "He is now in the humour, or in his moods; he hath odd conceits, at this time, in his brain.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Il eſt en quinte de faire cela. He is in the vain, or a toy hath taken him in the head, to do that ſame; he is fooliſhly affected, or humoured unto it.",
+          "headword_as_printed": "Il eſt en quinte de faire cela.",
+          "headword_normalised": "Il est en quinte de faire cela.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinte",
+          "target_gloss": "He is in the vain, or a toy hath taken him in the head, to do that ſame; he is fooliſhly affected, or humoured unto it.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            566
+          ]
+        },
+        {
+          "raw_entry": "† Quintefueille : f. Cinkefoyle, Five-leaved graſs.",
+          "headword_as_printed": "Quintefueille",
+          "headword_normalised": "Quintefueille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cinkefoyle, Five-leaved graſs.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            586
+          ]
+        },
+        {
+          "raw_entry": "Quintement : m. A laying, or taking, out a fifth part.",
+          "headword_as_printed": "Quintement",
+          "headword_normalised": "Quintement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A laying, or taking, out a fifth part.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Quintement. Fifthly.",
+          "headword_as_printed": "Quintement",
+          "headword_normalised": "Quintement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fifthly.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Quinter. To lay, or take out a fifth part; alſo, as Pancher; to lean, or hang ato ſide.",
+          "headword_as_printed": "Quinter",
+          "headword_normalised": "Quinter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To lay, or take out a fifth part; alſo, as Pancher; to lean, or hang ato ſide.",
+          "cross_references": [
+            "Pancher"
+          ],
+          "y_span": [
+            609,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Quinter les fiefs. To divide a fifth part of them among younger brethren.",
+          "headword_as_printed": "Quinter les fiefs.",
+          "headword_normalised": "Quinter les fiefs.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinter",
+          "target_gloss": "To divide a fifth part of them among younger brethren.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Quinter ſes heritages. To diſpoſe of a fifth part thereof.",
+          "headword_as_printed": "Quinter ſes heritages.",
+          "headword_normalised": "Quinter ses heritages.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinter",
+          "target_gloss": "To diſpoſe of a fifth part thereof.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Quinteſſence : f. A Quinteſſence; the vertue, force, or ſpirit of a thing, extracted.",
+          "headword_as_printed": "Quinteſſence",
+          "headword_normalised": "Quintessence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Quinteſſence; the vertue, force, or ſpirit of a thing, extracted.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Quinteſſencé : m. ée : f. Exceedingly refined, or purified.",
+          "headword_as_printed": "Quinteſſencé",
+          "headword_normalised": "Quintessencé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Exceedingly refined, or purified.",
+          "cross_references": [],
+          "y_span": [
+            744,
+            755
+          ]
+        },
+        {
+          "raw_entry": "Quinteſſencer. To extract the quinteſſence, vertue, or ſpirit, out of a thing; to refine, or purifie exceedingly.",
+          "headword_as_printed": "Quinteſſencer",
+          "headword_normalised": "Quintessencer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To extract the quinteſſence, vertue, or ſpirit, out of a thing; to refine, or purifie exceedingly.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            783
+          ]
+        },
+        {
+          "raw_entry": "Quinteſſencieux : m. euſe : f. All quinteſſence, full of ſpirit, exactly fine.",
+          "headword_as_printed": "Quinteſſencieux",
+          "headword_normalised": "Quintessencieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "All quinteſſence, full of ſpirit, exactly fine.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Quinteſſentier, as Quinteſſencer.",
+          "headword_as_printed": "Quinteſſentier",
+          "headword_normalised": "Quintessentier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Quinteſſencer.",
+          "cross_references": [
+            "Quinteſſencer"
+          ],
+          "y_span": [
+            789,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Quintenx : m. euſe : f. Humorous, fantaſtical, toyiſh; capricious; moody, waſpiſh; hair-brain'd, giddy headed.",
+          "headword_as_printed": "Quintenx",
+          "headword_normalised": "Quintenx",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Humorous, fantaſtical, toyiſh; capricious; moody, waſpiſh; hair-brain'd, giddy headed.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Quintin : m. A courſe kind of Laune.",
+          "headword_as_printed": "Quintin",
+          "headword_normalised": "Quintin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A courſe kind of Laune.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Quintil : m. A raſh Judge, a haſty cenſurer, of other mens writings.",
+          "headword_as_printed": "Quintil",
+          "headword_normalised": "Quintil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A raſh Judge, a haſty cenſurer, of other mens writings.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            810
+          ]
+        },
+        {
+          "raw_entry": "† Quinuneve. En ordre quin. In Checker-form, or Checker-wiſe.",
+          "headword_as_printed": "Quinuneve",
+          "headword_normalised": "Quinuneve",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "En ordre quin. In Checker-form, or Checker-wiſe.",
+          "cross_references": [],
+          "y_span": [
+            807,
+            828
+          ]
+        },
+        {
+          "raw_entry": "Quinzaine. A term, or delay of fifteen whole days together, granted in ſome caſes, by the Judges.",
+          "headword_as_printed": "Quinzaine",
+          "headword_normalised": "Quinzaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A term, or delay of fifteen whole days together, granted in ſome caſes, by the Judges.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Sauf quinzaine. With reſervation of the 15 days reſpit, or term which he hath gotten.",
+          "headword_as_printed": "Sauf quinzaine.",
+          "headword_normalised": "Sauf quinzaine.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinzaine",
+          "target_gloss": "With reſervation of the 15 days reſpit, or term which he hath gotten.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Quinze : f. Fiftten.",
+          "headword_as_printed": "Quinze",
+          "headword_normalised": "Quinze",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiftten.",
+          "cross_references": [],
+          "y_span": [
+            869,
+            881
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "QUO",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Quinze-vingts de Paris. An Hoſpital where-in three hundred blind people are relieved with bread, lodging, and about iv d. a day; beſides a priviledge to beg at certain Chuch doors.",
+          "headword_as_printed": "Quinze-vingts de Paris",
+          "headword_normalised": "Quinze-vingts de Paris",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quinze",
+          "target_gloss": "An Hoſpital where-in three hundred blind people are relieved with bread, lodging, and about iv d. a day; beſides a priviledge to beg at certain Chuch doors.",
+          "cross_references": [],
+          "y_span": [
+            109,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Quinzieſme. le q. The fifteenth.",
+          "headword_as_printed": "Quinzieſme",
+          "headword_normalised": "Quinziesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "le q. The fifteenth.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            155
+          ]
+        },
+        {
+          "raw_entry": "Quiquenelle, as Quinquenelle.",
+          "headword_as_printed": "Quiquenelle",
+          "headword_normalised": "Quiquenelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Quinquenelle.",
+          "cross_references": [
+            "Quinquenelle"
+          ],
+          "y_span": [
+            153,
+            164
+          ]
+        },
+        {
+          "raw_entry": "† Quis : m. iſe : f. Sought, looked, ſearched for ; demanded, asked, enquired, after ; fetched, gotten.",
+          "headword_as_printed": "Quis",
+          "headword_normalised": "Quis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sought, looked, ſearched for ; demanded, asked, enquired, after ; fetched, gotten.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            190
+          ]
+        },
+        {
+          "raw_entry": "Quitance : f. An Acquittance, releaſe, diſ-charge.",
+          "headword_as_printed": "Quitance",
+          "headword_normalised": "Quitance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Acquittance, releaſe, diſ-charge.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            207
+          ]
+        },
+        {
+          "raw_entry": "Quite : com. Diſcharged, quit, freed, relea-ſed, forgiven, abſolved, ſet clear aboord.",
+          "headword_as_printed": "Quite",
+          "headword_normalised": "Quite",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſcharged, quit, freed, relea-ſed, forgiven, abſolved, ſet clear aboord.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            227
+          ]
+        },
+        {
+          "raw_entry": "Ioüer à quite, ou à double. To play double or quit, win the mare, or loſe the haulter.",
+          "headword_as_printed": "Ioüer à quite, ou à double",
+          "headword_normalised": "Ioüer à quite, ou à double",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quite",
+          "target_gloss": "To play double or quit, win the mare, or loſe the haulter.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Il n'eſt pas quite qui doibt de reſte ; Prov. He is not quit that oweth ought.",
+          "headword_as_printed": "Il n'eſt pas quite qui doibt de reſte",
+          "headword_normalised": "Il n'est pas quite qui doibt de reste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quite",
+          "target_gloss": "He is not quit that oweth ought.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Quité : m. ée : f. Quitted, forſaken, for-gone, remitted, releaſed, yielded up, given over.",
+          "headword_as_printed": "Quité",
+          "headword_normalised": "Quité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quitted, forſaken, for-gone, remitted, releaſed, yielded up, given over.",
+          "cross_references": [],
+          "y_span": [
+            259,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Quitement. Freely, quietly, peaceably, with-out let, hindrance, impeachment, or diſturbance.",
+          "headword_as_printed": "Quitement",
+          "headword_normalised": "Quitement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Freely, quietly, peaceably, with-out let, hindrance, impeachment, or diſturbance.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Quiter. To quit, forgo, renounce, yield up, abandon, give over ; to void, withdraw, or part from ; to remit, releaſe, diſcharge, acquit, pardon, forgive, abſolve, diſpence with.",
+          "headword_as_printed": "Quiter",
+          "headword_normalised": "Quiter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To quit, forgo, renounce, yield up, abandon, give over ; to void, withdraw, or part from ; to remit, releaſe, diſcharge, acquit, pardon, forgive, abſolve, diſpence with.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            334
+          ]
+        },
+        {
+          "raw_entry": "Quiter un boeuf pour prendre un oeuf. To leave an oxe for the love of an egg.",
+          "headword_as_printed": "Quiter un boeuf pour prendre un oeuf",
+          "headword_normalised": "Quiter un boeuf pour prendre un oeuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quiter",
+          "target_gloss": "To leave an oxe for the love of an egg.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            352
+          ]
+        },
+        {
+          "raw_entry": "Quiter la ceincture. Look Ceincture.",
+          "headword_as_printed": "Quiter la ceincture",
+          "headword_normalised": "Quiter la ceincture",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quiter",
+          "target_gloss": "Look Ceincture.",
+          "cross_references": [
+            "Ceincture"
+          ],
+          "y_span": [
+            350,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Quiter les cendres. To ſtir abroad ; or to quit his idle, baſe, and unworthy courſes.",
+          "headword_as_printed": "Quiter les cendres",
+          "headword_normalised": "Quiter les cendres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quiter",
+          "target_gloss": "To ſtir abroad ; or to quit his idle, baſe, and unworthy courſes.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Qui Dieu quite eſt bien heureux ; Prov. Hap-py is he whom God abſolves.",
+          "headword_as_printed": "Qui Dieu quite eſt bien heureux",
+          "headword_normalised": "Qui Dieu quite est bien heureux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quiter",
+          "target_gloss": "Hap-py is he whom God abſolves.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Quiterne : f. A Gittern.",
+          "headword_as_printed": "Quiterne",
+          "headword_normalised": "Quiterne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Gittern.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Quiteur : m. A quitter, acquitter, freer, diſ-charger ; one that gives an acquittance, or Qui-etus eſt.",
+          "headword_as_printed": "Quiteur",
+          "headword_normalised": "Quiteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A quitter, acquitter, freer, diſ-charger ; one that gives an acquittance, or Qui-etus eſt.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            459
+          ]
+        },
+        {
+          "raw_entry": "Quitté, & quitter. as Quité, & Qui-ter.",
+          "headword_as_printed": "Quitté, & quitter",
+          "headword_normalised": "Quitté, & quitter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Quité, & Qui-ter.",
+          "cross_references": [
+            "Quité",
+            "Quiter"
+          ],
+          "y_span": [
+            457,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Quitteur, as Quiteur.",
+          "headword_as_printed": "Quitteur",
+          "headword_normalised": "Quitteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Quiteur.",
+          "cross_references": [
+            "Quiteur"
+          ],
+          "y_span": [
+            457,
+            470
+          ]
+        },
+        {
+          "raw_entry": "† Quittus : m. An Acquittance, or Quietus eſt.",
+          "headword_as_printed": "Quittus",
+          "headword_normalised": "Quittus",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Acquittance, or Quietus eſt.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Qulocul : m. A dilling, or ſwillpough ; the laſt or youngeſt child one hath.",
+          "headword_as_printed": "Qulocul",
+          "headword_normalised": "Qulocul",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dilling, or ſwillpough ; the laſt or youngeſt child one hath.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Quocas : m. Shaled nuts. ¶ Rab.",
+          "headword_as_printed": "Quocas",
+          "headword_normalised": "Quocas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Shaled nuts. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            493,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Quocquetier : m. A Huckſter.",
+          "headword_as_printed": "Quocquetier",
+          "headword_normalised": "Quocquetier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Huckſter.",
+          "cross_references": [],
+          "y_span": [
+            502,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Quolibet : m. A quirke, or quiddity ; alſo, a jeaſt, or by-word.",
+          "headword_as_printed": "Quolibet",
+          "headword_normalised": "Quolibet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A quirke, or quiddity ; alſo, a jeaſt, or by-word.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Un vieux quolibet. A moath-eaten adage, a Proverb ; and old ſaid-ſaw.",
+          "headword_as_printed": "Un vieux quolibet",
+          "headword_normalised": "Un vieux quolibet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quolibet",
+          "target_gloss": "A moath-eaten adage, a Proverb ; and old ſaid-ſaw.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            549
+          ]
+        },
+        {
+          "raw_entry": "Quoquar : m. ( A childiſh term for ) an egg.",
+          "headword_as_printed": "Quoquar",
+          "headword_normalised": "Quoquar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "( A childiſh term for ) an egg.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            567
+          ]
+        },
+        {
+          "raw_entry": "Quoquelicoq : m. Corn-roſe, wild Poppy, red Poppy.",
+          "headword_as_printed": "Quoquelicoq",
+          "headword_normalised": "Quoquelicoq",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corn-roſe, wild Poppy, red Poppy.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Quoquemart : m. A Cauldron, or Chafer, to heat water, &c. in.",
+          "headword_as_printed": "Quoquemart",
+          "headword_normalised": "Quoquemart",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cauldron, or Chafer, to heat water, &c. in.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Quote : f. A quote, or quoting ; a mark, or note, upon an article.",
+          "headword_as_printed": "Quote",
+          "headword_normalised": "Quote",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A quote, or quoting ; a mark, or note, upon an article.",
+          "cross_references": [],
+          "y_span": [
+            600,
+            621
+          ]
+        },
+        {
+          "raw_entry": "La quote des tailles. The ſeſſing, or aſſeſſing of taxes.",
+          "headword_as_printed": "La quote des tailles",
+          "headword_normalised": "La quote des tailles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quote",
+          "target_gloss": "The ſeſſing, or aſſeſſing of taxes.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            656
+          ]
+        },
+        {
+          "raw_entry": "Quote. la quote partie. The ſeveral portion, or ſhare, belonging, or falling, to every one.",
+          "headword_as_printed": "Quote. la quote partie",
+          "headword_normalised": "Quote. la quote partie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſeveral portion, or ſhare, belonging, or falling, to every one.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Quoté : m. ée : f. Quoted, marked, noted in the margent ; alſo, taxed, aſſeſſed, rated.",
+          "headword_as_printed": "Quoté",
+          "headword_normalised": "Quoté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quoted, marked, noted in the margent ; alſo, taxed, aſſeſſed, rated.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Quoter. To quote, or mark in the margent, to note by the way ; alſo, to ſeſs, aſſeſs, taxe, rate.",
+          "headword_as_printed": "Quoter",
+          "headword_normalised": "Quoter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To quote, or mark in the margent, to note by the way ; alſo, to ſeſs, aſſeſs, taxe, rate.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Quotidien : m. enne : f. Daily, returning day by day, hapning every day, ordinary, continu-al, uſual.",
+          "headword_as_printed": "Quotidien",
+          "headword_normalised": "Quotidien",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. enne : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Daily, returning day by day, hapning every day, ordinary, continu-al, uſual.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            728
+          ]
+        },
+        {
+          "raw_entry": "Quotiens. Totiens, quotiens. Eftſons, very often ; at pleaſure, or often as he pleaſeth.",
+          "headword_as_printed": "Quotiens. Totiens, quotiens",
+          "headword_normalised": "Quotiens. Totiens, quotiens",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eftſons, very often ; at pleaſure, or often as he pleaſeth.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Quotient : m. The part, or portion, which, in the diviſion of a thing among many, falls unto every ones ſhare.",
+          "headword_as_printed": "Quotient",
+          "headword_normalised": "Quotient",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The part, or portion, which, in the diviſion of a thing among many, falls unto every ones ſhare.",
+          "cross_references": [],
+          "y_span": [
+            742,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Quotizé : m. ée : f. Taxed, ſeſſed, aſſeſſed, rated.",
+          "headword_as_printed": "Quotizé",
+          "headword_normalised": "Quotizé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Taxed, ſeſſed, aſſeſſed, rated.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            789
+          ]
+        },
+        {
+          "raw_entry": "Quotizer. To ſeſs, aſſeſs, tax, rate.",
+          "headword_as_printed": "Quotizer",
+          "headword_normalised": "Quotizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſeſs, aſſeſs, tax, rate.",
+          "cross_references": [],
+          "y_span": [
+            788,
+            799
+          ]
+        },
+        {
+          "raw_entry": "† Quottité : f. An even aſſeſsment, a rate, or totquot impoſed ; the laying on every one his ſhare.",
+          "headword_as_printed": "Quottité",
+          "headword_normalised": "Quottité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An even aſſeſsment, a rate, or totquot impoſed ; the laying on every one his ſhare.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            826
+          ]
+        },
+        {
+          "raw_entry": "† Quoüat : m. An underling, writling, ſtarve-ling.",
+          "headword_as_printed": "Quoüat",
+          "headword_normalised": "Quoüat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An underling, writling, ſtarve-ling.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            845
+          ]
+        },
+        {
+          "raw_entry": "† Quoüé : m. ée : f. Tailed, having a tail.",
+          "headword_as_printed": "Quoüé",
+          "headword_normalised": "Quoüé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tailed, having a tail.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Froument quoüé. Foxtail, tailed wheat.",
+          "headword_as_printed": "Froument quoüé",
+          "headword_normalised": "Froument quoüé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quoüé",
+          "target_gloss": "Foxtail, tailed wheat.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Quoy : m. ye : f. Quiet, ſtill, peaceable, reſt-ful, eaſe-affecting, huſht, calm.",
+          "headword_as_printed": "Quoy",
+          "headword_normalised": "Quoy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ye : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quiet, ſtill, peaceable, reſt-ful, eaſe-affecting, huſht, calm.",
+          "cross_references": [],
+          "y_span": [
+            859,
+            880
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "RAB",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Il n'y a pire eau que la quoye ; Prov. Silent, muſing, or dreaming ſpirits are (for the moſt part) more dangerous, or of a worſe compoſition than others.",
+          "headword_as_printed": "Il n'y a pire eau que la quoye",
+          "headword_normalised": "Il n'y a pire eau que la quoye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quoy",
+          "target_gloss": "Silent, muſing, or dreaming ſpirits are (for the moſt part) more dangerous, or of a worſe compoſition than others.",
+          "cross_references": [],
+          "y_span": [
+            106,
+            145
+          ]
+        },
+        {
+          "raw_entry": "Quoy. (Iterrogative) What? why? how? what ſay you? what would you? how ſay you to this? what would you think of it, or do with it?",
+          "headword_as_printed": "Quoy",
+          "headword_normalised": "Quoy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Iterrogative) What? why? how? what ſay you? what would you? how ſay you to this? what would you think of it, or do with it?",
+          "cross_references": [],
+          "y_span": [
+            143,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Quoy que. Whatſoever, howſoever; notwithſtanding, albeit, although, that.",
+          "headword_as_printed": "Quoy que",
+          "headword_normalised": "Quoy que",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quoy",
+          "target_gloss": "Whatſoever, howſoever; notwithſtanding, albeit, although, that.",
+          "cross_references": [],
+          "y_span": [
+            169,
+            191
+          ]
+        },
+        {
+          "raw_entry": "A quoy faire? To what purpoſe? for what cauſe? what to do?",
+          "headword_as_printed": "A quoy faire?",
+          "headword_normalised": "A quoy faire?",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quoy",
+          "target_gloss": "To what purpoſe? for what cauſe? what to do?",
+          "cross_references": [],
+          "y_span": [
+            187,
+            207
+          ]
+        },
+        {
+          "raw_entry": "De quoy. Look Dequoy.",
+          "headword_as_printed": "De quoy",
+          "headword_normalised": "De quoy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quoy",
+          "target_gloss": "Look Dequoy.",
+          "cross_references": [
+            "Dequoy"
+          ],
+          "y_span": [
+            206,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Avoir de quoy, or (better) Dequoy. To be rich, have ſomewhat to take unto, have wherewithal; I'aye eu de quoy, mais. I have been able to live; the time was when I could have ſhewed my head among the beſt of them, or held it as high as another; but.",
+          "headword_as_printed": "Avoir de quoy, or (better) Dequoy",
+          "headword_normalised": "Avoir de quoy, or (better) Dequoy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Quoy",
+          "target_gloss": "To be rich, have ſomewhat to take unto, have wherewithal; I'aye eu de quoy, mais. I have been able to live; the time was when I could have ſhewed my head among the beſt of them, or held it as high as another; but.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Quoyement. Quietly, ſtilly ſilently, calmly, peaceably.",
+          "headword_as_printed": "Quoyement",
+          "headword_normalised": "Quoyement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quietly, ſtilly ſilently, calmly, peaceably.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            289
+          ]
+        },
+        {
+          "raw_entry": "† Quoyeté : f. Stilneſs, quietneſs, reſt, calmneſs; ſobriety; ſilence; peaceableneſs.",
+          "headword_as_printed": "Quoyeté",
+          "headword_normalised": "Quoyeté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Stilneſs, quietneſs, reſt, calmneſs; ſobriety; ſilence; peaceableneſs.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            341
+          ]
+        },
+        {
+          "raw_entry": "RAbais : m. An abatement, deduction; defalcation, diminution, extenuation; an exoneration, remiſſion, diſcharge; a giving back of; alſo, a fall in price; or a poor rate, or low price, whereto a thing is come.",
+          "headword_as_printed": "RAbais",
+          "headword_normalised": "Rabais",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An abatement, deduction; defalcation, diminution, extenuation; an exoneration, remiſſion, diſcharge; a giving back of; alſo, a fall in price; or a poor rate, or low price, whereto a thing is come.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Rabaiſſant. Abating, abaſing; dejecting, taking down, pulling under.",
+          "headword_as_printed": "Rabaiſſant",
+          "headword_normalised": "Rabaissant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abating, abaſing; dejecting, taking down, pulling under.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Se rabaiſſant bien bas. Very humbly, lowly, dejectly, much diſadvowing his own worth.",
+          "headword_as_printed": "Se rabaiſſant bien bas",
+          "headword_normalised": "Se rabaissant bien bas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabaiſſant",
+          "target_gloss": "Very humbly, lowly, dejectly, much diſadvowing his own worth.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Rabaiſſé : m. ée : f. Abated, abaſed, taken down, pulled under, brought lower.",
+          "headword_as_printed": "Rabaiſſé",
+          "headword_normalised": "Rabaissé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abated, abaſed, taken down, pulled under, brought lower.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Cela luy a bien rabaiſſé le menton. That thing hath humbled him, or plucked him down exceedingly.",
+          "headword_as_printed": "Cela luy a bien rabaiſſé le menton",
+          "headword_normalised": "Cela luy a bien rabaissé le menton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabaiſſé",
+          "target_gloss": "That thing hath humbled him, or plucked him down exceedingly.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Rabaiſſement : m. An abating, diminiſhing, abaſing, dejecting.",
+          "headword_as_printed": "Rabaiſſement",
+          "headword_normalised": "Rabaissement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An abating, diminiſhing, abaſing, dejecting.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Rabaiſſer. To abate, abaſe, deject, pull down, hold under, take a hole lower.",
+          "headword_as_printed": "Rabaiſſer",
+          "headword_normalised": "Rabaisser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To abate, abaſe, deject, pull down, hold under, take a hole lower.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Rabaiſſeur : m. An abater; an abaſer.",
+          "headword_as_printed": "Rabaiſſeur",
+          "headword_normalised": "Rabaisseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An abater; an abaſer.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Raballe : f. A certain root, of whoſe juyce, (mixed with other ſimples) a pretty ſauce is made.",
+          "headword_as_printed": "Raballe",
+          "headword_normalised": "Raballe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain root, of whoſe juyce, (mixed with other ſimples) a pretty ſauce is made.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            547
+          ]
+        },
+        {
+          "raw_entry": "† Rabalter. To rumble, rattle, or make a terrible noiſe, as (they ſay) ſpirits do in ſome unfortunate, or unfrequented houſes.",
+          "headword_as_printed": "Rabalter",
+          "headword_normalised": "Rabalter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rumble, rattle, or make a terrible noiſe, as (they ſay) ſpirits do in ſome unfortunate, or unfrequented houſes.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Rabans : m. Rope-yards; the ropes, or treble cords, whereby the ſails of a ſhip are tied unto the yards,",
+          "headword_as_printed": "Rabans",
+          "headword_normalised": "Rabans",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rope-yards; the ropes, or treble cords, whereby the ſails of a ſhip are tied unto the yards,",
+          "cross_references": [],
+          "y_span": [
+            573,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Rabaniſte : m. A dunce; or one that ſtudies, or is cunning in, the works of the Rabbies.",
+          "headword_as_printed": "Rabaniſte",
+          "headword_normalised": "Rabaniste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dunce; or one that ſtudies, or is cunning in, the works of the Rabbies.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Rabaſchement : m. A rumbling, or a terrible ratling; ſuch as (ſome ſay) is made by Hobgoblings in ſome unfortunate, or unfrequented houſes.",
+          "headword_as_printed": "Rabaſchement",
+          "headword_normalised": "Rabaschement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rumbling, or a terrible ratling; ſuch as (ſome ſay) is made by Hobgoblings in ſome unfortunate, or unfrequented houſes.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            663
+          ]
+        },
+        {
+          "raw_entry": "Rabaſcher, & Rabaſter, as Rabalter.",
+          "headword_as_printed": "Rabaſcher, & Rabaſter",
+          "headword_normalised": "Rabascher, & Rabaster",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Rabalter.",
+          "cross_references": [
+            "Rabalter"
+          ],
+          "y_span": [
+            661,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Rabat : m. as Rabais; alſo, a beater, the ſtaff wherewith plaiſterers beat their morter; alſo, a Rebatoe for a womans ruff; alſo, a falling band; alſo, the retrive in hawking; alſo, the houſe, or penthouſe of a Tennis Court.",
+          "headword_as_printed": "Rabat",
+          "headword_normalised": "Rabat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Rabais; alſo, a beater, the ſtaff wherewith plaiſterers beat their morter; alſo, a Rebatoe for a womans ruff; alſo, a falling band; alſo, the retrive in hawking; alſo, the houſe, or penthouſe of a Tennis Court.",
+          "cross_references": [
+            "Rabais"
+          ],
+          "y_span": [
+            671,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Un rabat de bride. A job, or check which a horſe gives himſelf with his bridle.",
+          "headword_as_printed": "Un rabat de bride",
+          "headword_normalised": "Un rabat de bride",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabat",
+          "target_gloss": "A job, or check which a horſe gives himſelf with his bridle.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Le rabat des couvertures des maiſons. The eaves, or eavings; the bottom of the roof.",
+          "headword_as_printed": "Le rabat des couvertures des maiſons",
+          "headword_normalised": "Le rabat des couvertures des maisons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabat",
+          "target_gloss": "The eaves, or eavings; the bottom of the roof.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            763
+          ]
+        },
+        {
+          "raw_entry": "Rabat des manteau. The Cape of a Cloak.",
+          "headword_as_printed": "Rabat des manteau",
+          "headword_normalised": "Rabat des manteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabat",
+          "target_gloss": "The Cape of a Cloak.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            783
+          ]
+        },
+        {
+          "raw_entry": "Rabat joye : m. A bringer of ill tidings, a teller of ill news (after the receit of good ones.)",
+          "headword_as_printed": "Rabat joye",
+          "headword_normalised": "Rabat joye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bringer of ill tidings, a teller of ill news (after the receit of good ones.)",
+          "cross_references": [],
+          "y_span": [
+            778,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Rabatre. To abate, deduct, defaulk, diminiſh, leſſen, extenuate; remit, bate, give, or draw back; alſo, a horſe to rebate his curvet.",
+          "headword_as_printed": "Rabatre",
+          "headword_normalised": "Rabatre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To abate, deduct, defaulk, diminiſh, leſſen, extenuate; remit, bate, give, or draw back; alſo, a horſe to rebate his curvet.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Rabatre l'attenduë, ou congé. C'eſt le faire revoquer par comparition ſubſequente faicte en temps, & lieu.",
+          "headword_as_printed": "Rabatre l'attenduë, ou congé",
+          "headword_normalised": "Rabatre l'attenduë, ou congé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabatre",
+          "target_gloss": "C'eſt le faire revoquer par comparition ſubſequente faicte en temps, & lieu.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Rabatre un congé, ou defaut, To recall, or diſannul them, to make them void.",
+          "headword_as_printed": "Rabatre un congé, ou defaut",
+          "headword_normalised": "Rabatre un congé, ou defaut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Rabatre",
+          "target_gloss": "To recall, or diſannul them, to make them void.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            883
+          ]
+        },
+        {
+          "raw_entry": "Rabatu : m. uë : f. Rebated, bated, abated, deducted, defaulcated, diminiſhed; given, taken, or drawn back.",
+          "headword_as_printed": "Rabatu",
+          "headword_normalised": "Rabatu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rebated, bated, abated, deducted, defaulcated, diminiſhed; given, taken, or drawn back.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n489/mode/1up",
+    "width": 6169,
+    "height": 10337,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 804,
+      "x_div1": 2496,
+      "x_div2": 4172,
+      "x_right": 5828,
+      "y_frame_top": 836,
+      "y_header_bot": 1080,
+      "y_frame_bot": 9180
+    },
+    "vision_col_lines": [
+      86,
+      86,
+      79
+    ]
+  }
+}

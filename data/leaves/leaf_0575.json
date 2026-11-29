@@ -1,0 +1,1857 @@
+{
+  "leaf_num": 575,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "TOU",
+    "TOU",
+    "TRA"
+  ],
+  "signature": null,
+  "catchword": "Trece:",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "TOU",
+      "printed_line_count": 86,
+      "leading_continuation_text": "a giddineſs, or dizzineſs; a ſwimming of the head.",
+      "entries": [
+        {
+          "raw_entry": "† Tourneployer. To turn, wind, bend, or bow which way ſoever one would have it.",
+          "headword_as_printed": "Tourneployer",
+          "headword_normalised": "Tourneployer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To turn, wind, bend, or bow which way ſoever one would have it.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            157
+          ]
+        },
+        {
+          "raw_entry": "Tourner. To turn; convert, alter, change; exchange, give in exchange, or to boot; alſo, to tranſlate; alſo, to round or make round; alſo, to make ſowre; alſo, to return; alſo, to bow, bend, or incline.",
+          "headword_as_printed": "Tourner",
+          "headword_normalised": "Tourner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To turn; convert, alter, change; exchange, give in exchange, or to boot; alſo, to tranſlate; alſo, to round or make round; alſo, to make ſowre; alſo, to return; alſo, to bow, bend, or incline.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Tourner la charruë contre les boeufs. To ſet the cart before the horſe (we ſay;) to do a thing prepoſterouſly; alſo, to alter ones talk, or anſwer from the purpoſe, thereby to ſtop, or ſuppreſs an argument handled before.",
+          "headword_as_printed": "Tourner la charruë contre les boeufs",
+          "headword_normalised": "Tourner la charruë contre les boeufs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "To ſet the cart before the horſe (we ſay;) to do a thing prepoſterouſly; alſo, to alter ones talk, or anſwer from the purpoſe, thereby to ſtop, or ſuppreſs an argument handled before.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Tourner court. See Court.",
+          "headword_as_printed": "Tourner court",
+          "headword_normalised": "Tourner court",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "See Court.",
+          "cross_references": [
+            "Court"
+          ],
+          "y_span": [
+            245,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Tourner fueillet. To change a cuſtom, alter a wont; or, (as we ſay) turn over a new leaf.",
+          "headword_as_printed": "Tourner fueillet",
+          "headword_normalised": "Tourner fueillet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "To change a cuſtom, alter a wont; or, (as we ſay) turn over a new leaf.",
+          "cross_references": [],
+          "y_span": [
+            253,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Tourner ſa jaquette. To turn his coat; viz. break his faith and oath; or quit his Religion, opinion, or Prince, and follow another, or a contrary one, for what reſpect ſoever.",
+          "headword_as_printed": "Tourner ſa jaquette",
+          "headword_normalised": "Tourner sa jaquette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "To turn his coat; viz. break his faith and oath; or quit his Religion, opinion, or Prince, and follow another, or a contrary one, for what reſpect ſoever.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Tourner les truyes au foin. To anſwer from the matter, or as if he knew not what demand was made.",
+          "headword_as_printed": "Tourner les truyes au foin",
+          "headword_normalised": "Tourner les truyes au foin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "To anſwer from the matter, or as if he knew not what demand was made.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            333
+          ]
+        },
+        {
+          "raw_entry": "C'eſt la Maiſtreſſe rouë qui tourne le moulin. See Moulin.",
+          "headword_as_printed": "C'eſt la Maiſtreſſe rouë qui tourne le moulin",
+          "headword_normalised": "C'est la Maistresse rouë qui tourne le moulin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "See Moulin.",
+          "cross_references": [
+            "Moulin"
+          ],
+          "y_span": [
+            342,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Il nous reſte quelqu'autre moulin à tourner. There's yet a further matter to be handled, looked unto, done.",
+          "headword_as_printed": "Il nous reſte quelqu'autre moulin à tourner",
+          "headword_normalised": "Il nous reste quelqu'autre moulin à tourner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "There's yet a further matter to be handled, looked unto, done.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Bon charron tourne en petit lieu; Prov. A skilful Coach-man turns in a ſmall room. Look Charron.",
+          "headword_as_printed": "Bon charron tourne en petit lieu",
+          "headword_normalised": "Bon charron tourne en petit lieu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourner",
+          "target_gloss": "A skilful Coach-man turns in a ſmall room. Look Charron.",
+          "cross_references": [
+            "Charron"
+          ],
+          "y_span": [
+            376,
+            405
+          ]
+        },
+        {
+          "raw_entry": "† Tournerie: f. A turning; alſo, Turners work, or Turners ware.",
+          "headword_as_printed": "Tournerie",
+          "headword_normalised": "Tournerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A turning; alſo, Turners work, or Turners ware.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Tournerot: m. A turn-roaſt, or turn-ſpit.",
+          "headword_as_printed": "Tournerot",
+          "headword_normalised": "Tournerot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A turn-roaſt, or turn-ſpit.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Tournes en eſchange, ou partage de biens: as Soulte.",
+          "headword_as_printed": "Tournes en eſchange, ou partage de biens",
+          "headword_normalised": "Tournes en eschange, ou partage de biens",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Soulte.",
+          "cross_references": [
+            "Soulte"
+          ],
+          "y_span": [
+            491,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Tourne-ſoleil: m. Turn-ſole, Heliotropium.",
+          "headword_as_printed": "Tourne-ſoleil",
+          "headword_normalised": "Tourne-soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Turn-ſole, Heliotropium.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            538
+          ]
+        },
+        {
+          "raw_entry": "Tournet: m. A ſmall turning rundle, or ring, in the mouth of a bit, &c.",
+          "headword_as_printed": "Tournet",
+          "headword_normalised": "Tournet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſmall turning rundle, or ring, in the mouth of a bit, &c.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            549
+          ]
+        },
+        {
+          "raw_entry": "Tournette: f. A Rice, or Yarwingle to wind yarn on.",
+          "headword_as_printed": "Tournette",
+          "headword_normalised": "Tournette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Rice, or Yarwingle to wind yarn on.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            557
+          ]
+        },
+        {
+          "raw_entry": "Tourne-vent: m. A faſhion of Penthouſe, or portal ſet before a door, for the keeping of wind out of a room; alſo, a horſe, or moveable lover, of metal, on the top of a chimney, or houſe.",
+          "headword_as_printed": "Tourne-vent",
+          "headword_normalised": "Tourne-vent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A faſhion of Penthouſe, or portal ſet before a door, for the keeping of wind out of a room; alſo, a horſe, or moveable lover, of metal, on the top of a chimney, or houſe.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Tournevirer. To whirl, or whur about.",
+          "headword_as_printed": "Tournevirer",
+          "headword_normalised": "Tournevirer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To whirl, or whur about.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Tourneure: f. A turning; alſo, any thing that turns, or makes a thing ſowre; as leaven doth bread, runnet milk, &c.",
+          "headword_as_printed": "Tourneure",
+          "headword_normalised": "Tourneure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A turning; alſo, any thing that turns, or makes a thing ſowre; as leaven doth bread, runnet milk, &c.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Tourniquet: m. The pin of a Vielle; that which the Vielleur turns with his hand as he plays.",
+          "headword_as_printed": "Tourniquet",
+          "headword_normalised": "Tourniquet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pin of a Vielle; that which the Vielleur turns with his hand as he plays.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Tournoir: m. A turn, turning-wheel, or Turners wheel, called a Lathe, or Lare; alſo, the vice, or winch of a preſs.",
+          "headword_as_printed": "Tournoir",
+          "headword_normalised": "Tournoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A turn, turning-wheel, or Turners wheel, called a Lathe, or Lare; alſo, the vice, or winch of a preſs.",
+          "cross_references": [],
+          "y_span": [
+            662,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Tournois: m. A French peny; the tenth part of a peny ſterl. which rate it holds in all other words (as the Sol, or Livre) whereunto it is joyned.",
+          "headword_as_printed": "Tournois",
+          "headword_normalised": "Tournois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A French peny; the tenth part of a peny ſterl. which rate it holds in all other words (as the Sol, or Livre) whereunto it is joyned.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            707
+          ]
+        },
+        {
+          "raw_entry": "Tournoy: m. A Turney, or Turnament; alſo, as Tournoir.",
+          "headword_as_printed": "Tournoy",
+          "headword_normalised": "Tournoy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Turney, or Turnament; alſo, as Tournoir.",
+          "cross_references": [
+            "Tournoir"
+          ],
+          "y_span": [
+            706,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Tournoyant. Rowling, wheeling, turning round, fetching a compaſs, uſing an uncertain courſe.",
+          "headword_as_printed": "Tournoyant",
+          "headword_normalised": "Tournoyant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rowling, wheeling, turning round, fetching a compaſs, uſing an uncertain courſe.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Tournoyement: m. A rowling, wheeling, turning, fetching a compaſs, going about; a ſtaggering courſe, uncertain gate, reeling, dizzineſs, giddineſs; alſo, an environing, or incompaſſing; alſo, a uſing of circumſtances; alſo, a turneying.",
+          "headword_as_printed": "Tournoyement",
+          "headword_normalised": "Tournoyement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rowling, wheeling, turning, fetching a compaſs, going about; a ſtaggering courſe, uncertain gate, reeling, dizzineſs, giddineſs; alſo, an environing, or incompaſſing; alſo, a uſing of circumſtances; alſo, a turneying.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Tournoyer. To rowl, wheel, turn round, fetch a compaſs, go about; alſo, to reel, ſtagger, make indentures, uſe an uncertain courſe; alſo, to environ, incircle, incompaſs; alſo, to uſe ſhifts, or circumſtances, without coming at all to the point; alſo, to go about, or ſpie on every ſide, the means of prevailing with, or attempting on, a thing; alſo, to turney, juſt, or fight in a Turney.",
+          "headword_as_printed": "Tournoyer",
+          "headword_normalised": "Tournoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To rowl, wheel, turn round, fetch a compaſs, go about; alſo, to reel, ſtagger, make indentures, uſe an uncertain courſe; alſo, to environ, incircle, incompaſs; alſo, to uſe ſhifts, or circumſtances, without coming at all to the point; alſo, to go about, or ſpie on every ſide, the means of prevailing with, or attempting on, a thing; alſo, to turney, juſt, or fight in a Turney.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            839
+          ]
+        },
+        {
+          "raw_entry": "Tournure, as Tourneure.",
+          "headword_as_printed": "Tournure",
+          "headword_normalised": "Tournure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Tourneure.",
+          "cross_references": [
+            "Tourneure"
+          ],
+          "y_span": [
+            838,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Tourrelé: m. ée: f. Towery, tower-like, begirt or incompaſſed with Towers.",
+          "headword_as_printed": "Tourrelé",
+          "headword_normalised": "Tourrelé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Towery, tower-like, begirt or incompaſſed with Towers.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Tourrier: m. The keeper of a Tower; a Goaler of Priſoners which be in a Tower.",
+          "headword_as_printed": "Tourrier",
+          "headword_normalised": "Tourrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The keeper of a Tower; a Goaler of Priſoners which be in a Tower.",
+          "cross_references": [],
+          "y_span": [
+            863,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "TOU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Tourriere: f. The Nun which attends on the Tour, or turning box in the wall of a Nunnery.",
+          "headword_as_printed": "Tourriere",
+          "headword_normalised": "Tourriere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Nun which attends on the Tour, or turning box in the wall of a Nunnery.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            145
+          ]
+        },
+        {
+          "raw_entry": "Tourrion: m. A ſmall Turret (leſs then the Tournelle, and commonly made off the wall by juttying, whereas Tournelle is ever bolt upright.)",
+          "headword_as_printed": "Tourrion",
+          "headword_normalised": "Tourrion",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſmall Turret (leſs then the Tournelle, and commonly made off the wall by juttying, whereas Tournelle is ever bolt upright.)",
+          "cross_references": [],
+          "y_span": [
+            144,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Tourte: f. A Turtle Dove; alſo, a great loaf of houſhold or brown bread (called ſo in Lionnois, and Dauphiné;) alſo, the made diſh which we call a Florentine; alſo, a trundle head of a Mill.",
+          "headword_as_printed": "Tourte",
+          "headword_normalised": "Tourte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Turtle Dove; alſo, a great loaf of houſhold or brown bread (called ſo in Lionnois, and Dauphiné;) alſo, the made diſh which we call a Florentine; alſo, a trundle head of a Mill.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            226
+          ]
+        },
+        {
+          "raw_entry": "Tourteau: m. A cake (made commonly in haſte, and of leſs compaſs then the Gaſteau;) alſo, a little loaf of houſhold, or brown bread; alſo, a Pancake; alſo, a wreath of pitched cord for a Creſſet; alſo, the Crab-fiſh termed a Pungar.",
+          "headword_as_printed": "Tourteau",
+          "headword_normalised": "Tourteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cake (made commonly in haſte, and of leſs compaſs then the Gaſteau;) alſo, a little loaf of houſhold, or brown bread; alſo, a Pancake; alſo, a wreath of pitched cord for a Creſſet; alſo, the Crab-fiſh termed a Pungar.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            280
+          ]
+        },
+        {
+          "raw_entry": "'A celuy qui a ſa paſte au four on doit donner de ſon tourteau; Prov. Be not a niggard unto him that's able to requite thee.",
+          "headword_as_printed": "'A celuy qui a ſa paſte au four on doit donner de ſon tourteau",
+          "headword_normalised": "'A celuy qui a sa paste au four on doit donner de son tourteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tourteau",
+          "target_gloss": "Be not a niggard unto him that's able to requite thee.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            307
+          ]
+        },
+        {
+          "raw_entry": "Tourtelle: f. See Tortelle.",
+          "headword_as_printed": "Tourtelle",
+          "headword_normalised": "Tourtelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Tortelle.",
+          "cross_references": [
+            "Tortelle"
+          ],
+          "y_span": [
+            304,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Tourterelle: f. A Turtle, or Turtle Dove.",
+          "headword_as_printed": "Tourterelle",
+          "headword_normalised": "Tourterelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Turtle, or Turtle Dove.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            325
+          ]
+        },
+        {
+          "raw_entry": "Tourtillon: m. A very little loaf of houſhold bread; or a ſmall Tourteau.",
+          "headword_as_printed": "Tourtillon",
+          "headword_normalised": "Tourtillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A very little loaf of houſhold bread; or a ſmall Tourteau.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Tourtoire: f. A hunting-pole; alſo, an Iron tool (with a wooden handle) wherewith a Cooper notches, and draws on, the principal hoops of cask.",
+          "headword_as_printed": "Tourtoire",
+          "headword_normalised": "Tourtoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hunting-pole; alſo, an Iron tool (with a wooden handle) wherewith a Cooper notches, and draws on, the principal hoops of cask.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Tourtourain: m. The nature of the Turtle.",
+          "headword_as_printed": "Tourtourain",
+          "headword_normalised": "Tourtourain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The nature of the Turtle.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Touſé: m. ée: f. Shorn, clipped, powled, cut, notted, pared round.",
+          "headword_as_printed": "Touſé",
+          "headword_normalised": "Tousé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Shorn, clipped, powled, cut, notted, pared round.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Touſer. To ſheer, &c. as Tondre.",
+          "headword_as_printed": "Touſer",
+          "headword_normalised": "Touser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſheer, &c. as Tondre.",
+          "cross_references": [
+            "Tondre"
+          ],
+          "y_span": [
+            402,
+            415
+          ]
+        },
+        {
+          "raw_entry": "Tousjours. Always, ever, ſtill, perpetually, continually, for ever and ever, evermore.",
+          "headword_as_printed": "Tousjours",
+          "headword_normalised": "Tousjours",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Always, ever, ſtill, perpetually, continually, for ever and ever, evermore.",
+          "cross_references": [],
+          "y_span": [
+            411,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Nous avons trois tousjours. Howſoever, or as hard as the world goes, yet we have three.",
+          "headword_as_printed": "Nous avons trois tousjours",
+          "headword_normalised": "Nous avons trois tousjours",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tousjours",
+          "target_gloss": "Howſoever, or as hard as the world goes, yet we have three.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Touſſaincts. la T. All-Saints day, All-hallow day.",
+          "headword_as_printed": "Touſſaincts",
+          "headword_normalised": "Toussaincts",
+          "headword_typeface": "roman",
+          "pos_or_gender": "la T.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "All-Saints day, All-hallow day.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Touſſant. Coughing.",
+          "headword_as_printed": "Touſſant",
+          "headword_normalised": "Toussant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coughing.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Touſſer, as Touſſir.",
+          "headword_as_printed": "Touſſer",
+          "headword_normalised": "Tousser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Touſſir.",
+          "cross_references": [
+            "Touſſir"
+          ],
+          "y_span": [
+            473,
+            484
+          ]
+        },
+        {
+          "raw_entry": "Touſſeur: m. A cougher.",
+          "headword_as_printed": "Touſſeur",
+          "headword_normalised": "Tousseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cougher.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            493
+          ]
+        },
+        {
+          "raw_entry": "Touſſir. To cough.",
+          "headword_as_printed": "Touſſir",
+          "headword_normalised": "Toussir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cough.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Touſtade. Alezan touſt. A burnt ſorrel; a dark-red colour like wood ſcorched, or metal burnt in the fire.",
+          "headword_as_printed": "Touſtade",
+          "headword_normalised": "Toustade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Alezan touſt. A burnt ſorrel; a dark-red colour like wood ſcorched, or metal burnt in the fire.",
+          "cross_references": [],
+          "y_span": [
+            500,
+            528
+          ]
+        },
+        {
+          "raw_entry": "† Tout: m. (Subſtantively) an all, a total or whole ſum; any, or every thing.",
+          "headword_as_printed": "Tout",
+          "headword_normalised": "Tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Subſtantively) an all, a total or whole ſum; any, or every thing.",
+          "cross_references": [],
+          "y_span": [
+            525,
+            547
+          ]
+        },
+        {
+          "raw_entry": "C'eſt mon tout. 'Tis all, 'tis the only, or chiefeſt thing I rely on.",
+          "headword_as_printed": "C'eſt mon tout",
+          "headword_normalised": "C'est mon tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "'Tis all, 'tis the only, or chiefeſt thing I rely on.",
+          "cross_references": [],
+          "y_span": [
+            543,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Qui tout convoite tout perd; Prov. He that covets loſes every thing.",
+          "headword_as_printed": "Qui tout convoite tout perd",
+          "headword_normalised": "Qui tout convoite tout perd",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "He that covets loſes every thing.",
+          "cross_references": [],
+          "y_span": [
+            561,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Qui tout me donne tout me nie; Prov. He that gives me, denies me, all I demand; a thing that's eaſily granted, is in effect denied.",
+          "headword_as_printed": "Qui tout me donne tout me nie",
+          "headword_normalised": "Qui tout me donne tout me nie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "He that gives me, denies me, all I demand; a thing that's eaſily granted, is in effect denied.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Qui de tout ſi taiſt de tout a paix; Prov. Look Paix.",
+          "headword_as_printed": "Qui de tout ſi taiſt de tout a paix",
+          "headword_normalised": "Qui de tout si taist de tout a paix",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Look Paix.",
+          "cross_references": [
+            "Paix"
+          ],
+          "y_span": [
+            607,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Tout: m. toute: f. All, the whole; whatſoever, every jot or whit.",
+          "headword_as_printed": "Tout",
+          "headword_normalised": "Tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. toute: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "All, the whole; whatſoever, every jot or whit.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Toutes & quantes fois. As often as.",
+          "headword_as_printed": "Toutes & quantes fois",
+          "headword_normalised": "Toutes & quantes fois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "As often as.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            653
+          ]
+        },
+        {
+          "raw_entry": "'A tout le poil; whence: Né à tout le poil. See under Poil.",
+          "headword_as_printed": "'A tout le poil",
+          "headword_normalised": "'A tout le poil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "whence: Né à tout le poil. See under Poil.",
+          "cross_references": [
+            "Poil"
+          ],
+          "y_span": [
+            651,
+            670
+          ]
+        },
+        {
+          "raw_entry": "De tout point. Quite and clean.",
+          "headword_as_printed": "De tout point",
+          "headword_normalised": "De tout point",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Quite and clean.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Une ſcience requiert tout ſon homme; Pro. One Art well learnt takes up a mans whole time.",
+          "headword_as_printed": "Une ſcience requiert tout ſon homme",
+          "headword_normalised": "Une science requiert tout son homme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Pro.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "One Art well learnt takes up a mans whole time.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Tout. (Adverb.) whence, Tout ainſi; Even as, even like, as it were, as much as, to as great effect or purpoſe as, none otherwiſe then.",
+          "headword_as_printed": "Tout",
+          "headword_normalised": "Tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": "(Adverb.)",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "whence, Tout ainſi; Even as, even like, as it were, as much as, to as great effect or purpoſe as, none otherwiſe then.",
+          "cross_references": [],
+          "y_span": [
+            696,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Tout autant, as Tout ainſi.",
+          "headword_as_printed": "Tout autant",
+          "headword_normalised": "Tout autant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "as Tout ainſi.",
+          "cross_references": [
+            "Tout ainſi"
+          ],
+          "y_span": [
+            722,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Tout beau. Soft and fair, not too faſt, enough I ſay.",
+          "headword_as_printed": "Tout beau",
+          "headword_normalised": "Tout beau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Soft and fair, not too faſt, enough I ſay.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            744
+          ]
+        },
+        {
+          "raw_entry": "Tout à coup. Suddenly, at once, at one blow.",
+          "headword_as_printed": "Tout à coup",
+          "headword_normalised": "Tout à coup",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Suddenly, at once, at one blow.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Tout à faict. Wholly, throughly, altogether, utterly, indeed, quite and clean.",
+          "headword_as_printed": "Tout à faict",
+          "headword_normalised": "Tout à faict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Wholly, throughly, altogether, utterly, indeed, quite and clean.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Tout a l'heure. At the very inſtant.",
+          "headword_as_printed": "Tout a l'heure",
+          "headword_normalised": "Tout a l'heure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "At the very inſtant.",
+          "cross_references": [],
+          "y_span": [
+            776,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Tout fin. Hard by, near hand, even very now; whence, Tout fin à Noel. Very near Chriſtmaſs; &, Tout fin mere nu; All diſcovered, all over naked, or (as we ſay) ſtark belly-naked.",
+          "headword_as_printed": "Tout fin",
+          "headword_normalised": "Tout fin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Hard by, near hand, even very now; whence, Tout fin à Noel. Very near Chriſtmaſs; &, Tout fin mere nu; All diſcovered, all over naked, or (as we ſay) ſtark belly-naked.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Tout incontinent. Preſently, ſtreight-way, out of hand, by and by.",
+          "headword_as_printed": "Tout incontinent",
+          "headword_normalised": "Tout incontinent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Preſently, ſtreight-way, out of hand, by and by.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            840
+          ]
+        },
+        {
+          "raw_entry": "Tout maintenant. But even now.",
+          "headword_as_printed": "Tout maintenant",
+          "headword_normalised": "Tout maintenant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "But even now.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Tout outre. Throughout, through and through; wholly, in every reſpect.",
+          "headword_as_printed": "Tout outre",
+          "headword_normalised": "Tout outre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Throughout, through and through; wholly, in every reſpect.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Tout à point. Fitly, opportunely, ſeaſonably, in as good time as may be.",
+          "headword_as_printed": "Tout à point",
+          "headword_normalised": "Tout à point",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Fitly, opportunely, ſeaſonably, in as good time as may be.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "TRA",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Tout tant. All that ever : Sur tout tant ; Eſpecially, chiefly, all other occaſions laid apart.",
+          "headword_as_printed": "Tout tant",
+          "headword_normalised": "Tout tant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "All that ever : Sur tout tant ; Eſpecially, chiefly, all other occaſions laid apart.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Tout à traict ; &, Tout d'un meſme traict. Look under Traict.",
+          "headword_as_printed": "Tout à traict ; &, Tout d'un meſme traict",
+          "headword_normalised": "Tout à traict ; &, Tout d'un mesme traict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Look under Traict.",
+          "cross_references": [
+            "Traict"
+          ],
+          "y_span": [
+            132,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Tout vray. Moſt certain, moſt true.",
+          "headword_as_printed": "Tout vray",
+          "headword_normalised": "Tout vray",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Moſt certain, moſt true.",
+          "cross_references": [],
+          "y_span": [
+            151,
+            164
+          ]
+        },
+        {
+          "raw_entry": "À tout. With ; ſufficiently, wholly, throughly ; alſo, nevertheleſs, notwithſtanding.",
+          "headword_as_printed": "À tout",
+          "headword_normalised": "À tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "With ; ſufficiently, wholly, throughly ; alſo, nevertheleſs, notwithſtanding.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            182
+          ]
+        },
+        {
+          "raw_entry": "À tout jamais. For ever and ever.",
+          "headword_as_printed": "À tout jamais",
+          "headword_normalised": "À tout jamais",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "For ever and ever.",
+          "cross_references": [],
+          "y_span": [
+            177,
+            192
+          ]
+        },
+        {
+          "raw_entry": "À tout rompre. At the moſt, higheſt, or worſt; when all comes to all; come of it what come will.",
+          "headword_as_printed": "À tout rompre",
+          "headword_normalised": "À tout rompre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "At the moſt, higheſt, or worſt; when all comes to all; come of it what come will.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Du tout. Throughly, utterly, quite and clean, together.",
+          "headword_as_printed": "Du tout",
+          "headword_normalised": "Du tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Throughly, utterly, quite and clean, together.",
+          "cross_references": [],
+          "y_span": [
+            212,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Par tout. Throughout, in every place or thing, every where, every whither ; whence the Proverb, Qui par tout va par tout prend.",
+          "headword_as_printed": "Par tout",
+          "headword_normalised": "Par tout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Throughout, in every place or thing, every where, every whither ; whence the Proverb, Qui par tout va par tout prend.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Et fut tout beſoing à eux de ſe retirer. And it was beſt, moſt needful, or high time for them to retire.",
+          "headword_as_printed": "Et fut tout beſoing à eux de ſe retirer",
+          "headword_normalised": "Et fut tout besoing à eux de se retirer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "And it was beſt, moſt needful, or high time for them to retire.",
+          "cross_references": [],
+          "y_span": [
+            256,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Il eſt tout preſché qui n'a cure de bien faire ; Prov. Enough he is preacht unto that's careleſs of well doing ; or, too much he's preacht unto that means not to amend.",
+          "headword_as_printed": "Il eſt tout preſché qui n'a cure de bien faire",
+          "headword_normalised": "Il est tout presché qui n'a cure de bien faire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tout",
+          "target_gloss": "Enough he is preacht unto that's careleſs of well doing ; or, too much he's preacht unto that means not to amend.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Toute-bonne : f. The herb Clary, or Cleer-eye ; alſo, good Henry, or All-good.",
+          "headword_as_printed": "Toute-bonne",
+          "headword_normalised": "Toute-bonne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Clary, or Cleer-eye ; alſo, good Henry, or All-good.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Toute-bonne des jardins. Garden Clary.",
+          "headword_as_printed": "Toute-bonne des jardins",
+          "headword_normalised": "Toute-bonne des jardins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Toute-bonne",
+          "target_gloss": "Garden Clary.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            350
+          ]
+        },
+        {
+          "raw_entry": "Toute-bonne ſauvage. Wild Clary, Ocle Chriſti.",
+          "headword_as_printed": "Toute-bonne ſauvage",
+          "headword_normalised": "Toute-bonne sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Toute-bonne",
+          "target_gloss": "Wild Clary, Ocle Chriſti.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            367
+          ]
+        },
+        {
+          "raw_entry": "Toutesfois. Yet, but, albeit, although, howbeit, nevertheleſs, notwithſtanding.",
+          "headword_as_printed": "Toutesfois",
+          "headword_normalised": "Toutesfois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Yet, but, albeit, although, howbeit, nevertheleſs, notwithſtanding.",
+          "cross_references": [],
+          "y_span": [
+            365,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Toutesfois & quantes. As often.",
+          "headword_as_printed": "Toutesfois & quantes",
+          "headword_normalised": "Toutesfois & quantes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Toutesfois",
+          "target_gloss": "As often.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Toutesfois fut le pré tondu ; Prov. Maugre their ſtir yet was the medow mowed ; 'gainſt all our hopes, their wills, the buſineſs ended.",
+          "headword_as_printed": "Toutesfois fut le pré tondu",
+          "headword_normalised": "Toutesfois fut le pré tondu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Toutesfois",
+          "target_gloss": "Maugre their ſtir yet was the medow mowed ; 'gainſt all our hopes, their wills, the buſineſs ended.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Tout-feu. All-fire ; the name of a valley near Eſtampes , thus termed becauſe much infeſted by robbers.",
+          "headword_as_printed": "Tout-feu",
+          "headword_normalised": "Tout-feu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "All-fire ; the name of a valley near Eſtampes , thus termed becauſe much infeſted by robbers.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            448
+          ]
+        },
+        {
+          "raw_entry": "Touton : m. Part of a womans privities.",
+          "headword_as_printed": "Touton",
+          "headword_normalised": "Touton",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Part of a womans privities.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Tout-puiſſant. Almighty, all-able.",
+          "headword_as_printed": "Tout-puiſſant",
+          "headword_normalised": "Tout-puissant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Almighty, all-able.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Toux : f. A cough.",
+          "headword_as_printed": "Toux",
+          "headword_normalised": "Toux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cough.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Toux de regnard. The Foxes cough ; a rooted, or old-grown cough, which waits on a man to his Grave.",
+          "headword_as_printed": "Toux de regnard",
+          "headword_normalised": "Toux de regnard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Toux",
+          "target_gloss": "The Foxes cough ; a rooted, or old-grown cough, which waits on a man to his Grave.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            500
+          ]
+        },
+        {
+          "raw_entry": "† Touzelle : f. Fine Wheat, white Winter Wheat ; a kind of ſmooth Wheat , which hath an upright ſtalk, and a very white grain.",
+          "headword_as_printed": "Touzelle",
+          "headword_normalised": "Touzelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fine Wheat, white Winter Wheat ; a kind of ſmooth Wheat , which hath an upright ſtalk, and a very white grain.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            529
+          ]
+        },
+        {
+          "raw_entry": "Toxant : m. An alarm-bell, or the ringing thereof.",
+          "headword_as_printed": "Toxant",
+          "headword_normalised": "Toxant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An alarm-bell, or the ringing thereof.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            546
+          ]
+        },
+        {
+          "raw_entry": "Toy. Thee ; thou.",
+          "headword_as_printed": "Toy",
+          "headword_normalised": "Toy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thee ; thou.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            556
+          ]
+        },
+        {
+          "raw_entry": "Toye de plomb. A web of lead.",
+          "headword_as_printed": "Toye de plomb",
+          "headword_normalised": "Toye de plomb",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A web of lead.",
+          "cross_references": [],
+          "y_span": [
+            554,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Toymeſme. Thou thy ſelf, thy very ſelf.",
+          "headword_as_printed": "Toymeſme",
+          "headword_normalised": "Toymesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thou thy ſelf, thy very ſelf.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Tozelle, as Touzelle.",
+          "headword_as_printed": "Tozelle",
+          "headword_normalised": "Tozelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Touzelle.",
+          "cross_references": [
+            "Touzelle"
+          ],
+          "y_span": [
+            572,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Trabe d'un ancre : m. The beam, or ſtaff of an Anchor.",
+          "headword_as_printed": "Trabe d'un ancre",
+          "headword_normalised": "Trabe d'un ancre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The beam, or ſtaff of an Anchor.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            600
+          ]
+        },
+        {
+          "raw_entry": "† Trabée : f. A purple and imbroidered Caſſock, or Robe worn by Kings, or great perſonages, under their mantles of Eſtate.",
+          "headword_as_printed": "Trabée",
+          "headword_normalised": "Trabée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A purple and imbroidered Caſſock, or Robe worn by Kings, or great perſonages, under their mantles of Eſtate.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Trabucher. Look Trebucher.",
+          "headword_as_printed": "Trabucher",
+          "headword_normalised": "Trabucher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Trebucher.",
+          "cross_references": [
+            "Trebucher"
+          ],
+          "y_span": [
+            625,
+            634
+          ]
+        },
+        {
+          "raw_entry": "Trac : m. A track, tract, or trace ; a (frequent) footing, beaten way or path ; alſo , a trade, or courſe.",
+          "headword_as_printed": "Trac",
+          "headword_normalised": "Trac",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A track, tract, or trace ; a (frequent) footing, beaten way or path ; alſo , a trade, or courſe.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            663
+          ]
+        },
+        {
+          "raw_entry": "Trac de bataille. The train, proviſion, or followers of an Army.",
+          "headword_as_printed": "Trac de bataille",
+          "headword_normalised": "Trac de bataille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trac",
+          "target_gloss": "The train, proviſion, or followers of an Army.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Tout à trac. Plainly, roundly, frankly, flatly ; wholly, throughly, outright, altogether.",
+          "headword_as_printed": "Tout à trac",
+          "headword_normalised": "Tout à trac",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Trac",
+          "target_gloss": "Plainly, roundly, frankly, flatly ; wholly, throughly, outright, altogether.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Tracanard : m. See Traquenard.",
+          "headword_as_printed": "Tracanard",
+          "headword_normalised": "Tracanard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Traquenard.",
+          "cross_references": [
+            "Traquenard"
+          ],
+          "y_span": [
+            695,
+            706
+          ]
+        },
+        {
+          "raw_entry": "Tracas : m. Much trotting or hurrying up and down ; hence alſo, toil, trouble, turmoil.",
+          "headword_as_printed": "Tracas",
+          "headword_normalised": "Tracas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Much trotting or hurrying up and down ; hence alſo, toil, trouble, turmoil.",
+          "cross_references": [],
+          "y_span": [
+            703,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Tracaſſé : m. ée : f. Hurried, toſſed ; tugged, tewed , ſpoiled, overworn , or miſuſed, by much removing.",
+          "headword_as_printed": "Tracaſſé",
+          "headword_normalised": "Tracassé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hurried, toſſed ; tugged, tewed , ſpoiled, overworn , or miſuſed, by much removing.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Tracaſſer. To trot, range, roam, hurry much up and down ; to toil, moil, or labour (in going) like a horſe ; alſo, to tug, tew, ſpoil, miſuſe, make havock of.",
+          "headword_as_printed": "Tracaſſer",
+          "headword_normalised": "Tracasser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To trot, range, roam, hurry much up and down ; to toil, moil, or labour (in going) like a horſe ; alſo, to tug, tew, ſpoil, miſuſe, make havock of.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            786
+          ]
+        },
+        {
+          "raw_entry": "Tant travaille , & tracaſſe l'homme, qu'il ſe rompt, ou ſomme ; Prov. So long a man toils, that at length he tires.",
+          "headword_as_printed": "Tant travaille , & tracaſſe l'homme, qu'il ſe rompt, ou ſomme",
+          "headword_normalised": "Tant travaille , & tracasse l'homme, qu'il se rompt, ou somme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Tracaſſer",
+          "target_gloss": "So long a man toils, that at length he tires.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            814
+          ]
+        },
+        {
+          "raw_entry": "Tracaſſerie : f. A reſtleſs trotting, ranging, roaming, hurrying up and down ; a buſie , or needleſs travel, tugging, or toiling out of himſelf.",
+          "headword_as_printed": "Tracaſſerie",
+          "headword_normalised": "Tracasserie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A reſtleſs trotting, ranging, roaming, hurrying up and down ; a buſie , or needleſs travel, tugging, or toiling out of himſelf.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            842
+          ]
+        },
+        {
+          "raw_entry": "Tracaſſeur : m. A reſtleſs trotter, or hurrier up and down ; a fond buſie body ; one that toils or travels much to very little purpoſe.",
+          "headword_as_printed": "Tracaſſeur",
+          "headword_normalised": "Tracasseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A reſtleſs trotter, or hurrier up and down ; a fond buſie body ; one that toils or travels much to very little purpoſe.",
+          "cross_references": [],
+          "y_span": [
+            845,
+            874
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": false,
+    "catchword_ok": false,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n575/mode/1up",
+    "width": 6241,
+    "height": 10400,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 776,
+      "x_div1": 2512,
+      "x_div2": 4180,
+      "x_right": 5872,
+      "y_frame_top": 924,
+      "y_header_bot": 1172,
+      "y_frame_bot": 9268
+    },
+    "vision_col_lines": [
+      83,
+      85,
+      84
+    ]
+  }
+}

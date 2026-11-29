@@ -1,0 +1,2239 @@
+{
+  "leaf_num": 416,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "NEG",
+    "NER",
+    "NEU"
+  ],
+  "signature": "Fff",
+  "catchword": "Neu-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "NEG",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Neceſſitaire : com. Needy, neceſſitous ; or, as Neceſſaire.",
+          "headword_as_printed": "Neceſſitaire",
+          "headword_normalised": "Necessitaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Needy, neceſſitous ; or, as Neceſſaire.",
+          "cross_references": [
+            "Neceſſaire"
+          ],
+          "y_span": [
+            94,
+            109
+          ]
+        },
+        {
+          "raw_entry": "Neceſſité : f. Neceſſity, need ; a hard ſtrait, narrow pinch, great preſſure, urgent occaſion.",
+          "headword_as_printed": "Neceſſité",
+          "headword_normalised": "Necessité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neceſſity, need ; a hard ſtrait, narrow pinch, great preſſure, urgent occaſion.",
+          "cross_references": [],
+          "y_span": [
+            109,
+            137
+          ]
+        },
+        {
+          "raw_entry": "Les Neceſſités de nature. The eaſing, or purging of the body ; ſuch things as muſt needs be done.",
+          "headword_as_printed": "Les Neceſſités de nature.",
+          "headword_normalised": "Les Necessités de nature.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neceſſité",
+          "target_gloss": "The eaſing, or purging of the body ; ſuch things as muſt needs be done.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Chemiſe de neceſſité. A charmed shirt, which (as ſome imagine) preſerves men in battels, and eaſes women in their travel ; ſo termed, becauſe it is not to be uſed but in times of extreme neceſſity.",
+          "headword_as_printed": "Chemiſe de neceſſité.",
+          "headword_normalised": "Chemise de necessité.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neceſſité",
+          "target_gloss": "A charmed shirt, which (as ſome imagine) preſerves men in battels, and eaſes women in their travel ; ſo termed, becauſe it is not to be uſed but in times of extreme neceſſity.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Neceſſité eſt la moitié de raiſon ; Prov. We ſay, that neceſſity hath no law.",
+          "headword_as_printed": "Neceſſité eſt la moitié de raiſon ; Prov.",
+          "headword_normalised": "Necessité est la moitié de raison ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neceſſité",
+          "target_gloss": "We ſay, that neceſſity hath no law.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            233
+          ]
+        },
+        {
+          "raw_entry": "Neceſſité fait trotter les vieilles ; Prov. Need makes the old Wife trot (ſay we.)",
+          "headword_as_printed": "Neceſſité fait trotter les vieilles ; Prov.",
+          "headword_normalised": "Necessité fait trotter les vieilles ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neceſſité",
+          "target_gloss": "Need makes the old Wife trot (ſay we.)",
+          "cross_references": [],
+          "y_span": [
+            229,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Neceſſité rend magnanime le coüard, & le puſillanime ; Prov. Neceſſity adds metal to the meacock ; makes the coward grow couragious.",
+          "headword_as_printed": "Neceſſité rend magnanime le coüard, & le puſillanime ; Prov.",
+          "headword_normalised": "Necessité rend magnanime le coüard, & le pusillanime ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neceſſité",
+          "target_gloss": "Neceſſity adds metal to the meacock ; makes the coward grow couragious.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Tel a neceſſité que ne s'en vante pas ; Pro. Some are in greater want than they will vaunt of.",
+          "headword_as_printed": "Tel a neceſſité que ne s'en vante pas ; Pro.",
+          "headword_normalised": "Tel a necessité que ne s'en vante pas ; Pro.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Pro.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neceſſité",
+          "target_gloss": "Some are in greater want than they will vaunt of.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Neceſſité : m. ée : f. Urged, preſſed, inforced, compelled, by neceſſity.",
+          "headword_as_printed": "Neceſſité",
+          "headword_normalised": "Necessité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Urged, preſſed, inforced, compelled, by neceſſity.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            332
+          ]
+        },
+        {
+          "raw_entry": "Neceſſiter. To neceſſitate ; to urge, preſs, conſtrain, compel, force by neceſſity.",
+          "headword_as_printed": "Neceſſiter",
+          "headword_normalised": "Necessiter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To neceſſitate ; to urge, preſs, conſtrain, compel, force by neceſſity.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Neceſſiteux : m. euſe : f. Neceſſitous, needy, poor, indigent, beggarly, in want.",
+          "headword_as_printed": "Neceſſiteux",
+          "headword_normalised": "Necessiteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neceſſitous, needy, poor, indigent, beggarly, in want.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            362
+          ]
+        },
+        {
+          "raw_entry": "Nectar : m. Nectar ; the drink of the Gods.",
+          "headword_as_printed": "Nectar",
+          "headword_normalised": "Nectar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nectar ; the drink of the Gods.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Nectar : m. are : f. Of Nectar ; moſt ſweet as Nectar.",
+          "headword_as_printed": "Nectar",
+          "headword_normalised": "Nectar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. are : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of Nectar ; moſt ſweet as Nectar.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            396
+          ]
+        },
+        {
+          "raw_entry": "Nectarin : m. ine : f. Nectarine, of Nectar, divinely ſweet as Nectar.",
+          "headword_as_printed": "Nectarin",
+          "headword_normalised": "Nectarin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nectarine, of Nectar, divinely ſweet as Nectar.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Necyomance : f. Divination by conference with dead bodies raiſed.",
+          "headword_as_printed": "Necyomance",
+          "headword_normalised": "Necyomance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divination by conference with dead bodies raiſed.",
+          "cross_references": [],
+          "y_span": [
+            402,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Neéſle. Gros de Neéſle. A piece of coin that's worth about iij d. ſterl.",
+          "headword_as_printed": "Neéſle",
+          "headword_normalised": "Neésle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gros de Neéſle. A piece of coin that's worth about iij d. ſterl.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Nef : f. A ſhip, a ſail, a veſſel for the Sea ; alſo, the body of a Church.",
+          "headword_as_printed": "Nef",
+          "headword_normalised": "Nef",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhip, a ſail, a veſſel for the Sea ; alſo, the body of a Church.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Neffle : f. A Medler, or Open-arſe.",
+          "headword_as_printed": "Neffle",
+          "headword_normalised": "Neffle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Medler, or Open-arſe.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Nefflier : m. A Medler tree.",
+          "headword_as_printed": "Nefflier",
+          "headword_normalised": "Nefflier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Medler tree.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Negatif : m. Negative, inficiative, denying, ſaying nay.",
+          "headword_as_printed": "Negatif",
+          "headword_normalised": "Negatif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negative, inficiative, denying, ſaying nay.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Negation : f. A negation, denial, inficiation, denying, nay.",
+          "headword_as_printed": "Negation",
+          "headword_normalised": "Negation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A negation, denial, inficiation, denying, nay.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Negative : f. A negative, denial, nay.",
+          "headword_as_printed": "Negative",
+          "headword_normalised": "Negative",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A negative, denial, nay.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            534
+          ]
+        },
+        {
+          "raw_entry": "Negatoire : com. Negatory, inficiatory, negative, denying.",
+          "headword_as_printed": "Negatoire",
+          "headword_normalised": "Negatoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negatory, inficiatory, negative, denying.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Negligemment : f. Negligently, retchleſly, careleſly, heedleſly ; idlely, ſlothfully, ſleepily.",
+          "headword_as_printed": "Negligemment",
+          "headword_normalised": "Negligemment",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negligently, retchleſly, careleſly, heedleſly ; idlely, ſlothfully, ſleepily.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Tout eſt fait negligemment là ou l'un a l'autre s'attend ; Prov. While one another truſts the work is left undone ; (and ſo between two ſtools the tail goes to the ground.)",
+          "headword_as_printed": "Tout eſt fait negligemment là ou l'un a l'autre s'attend ; Prov.",
+          "headword_normalised": "Tout est fait negligemment là ou l'un a l'autre s'attend ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Negligemment",
+          "target_gloss": "While one another truſts the work is left undone ; (and ſo between two ſtools the tail goes to the ground.)",
+          "cross_references": [],
+          "y_span": [
+            555,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Negligence : f. Negligence, rechleſneſs ; careleſneſs, heedleſneſs ; neglect, ſloth, lazineſs, litherneſs, ſleepineſs, drowſineſs.",
+          "headword_as_printed": "Negligence",
+          "headword_normalised": "Negligence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negligence, rechleſneſs ; careleſneſs, heedleſneſs ; neglect, ſloth, lazineſs, litherneſs, ſleepineſs, drowſineſs.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Negligent : Negligent ; retchleſs, careleſs ; ſlack, remiſs, lazie, lither, idle, ſlothful ; drowſie, ſleepy.",
+          "headword_as_printed": "Negligent",
+          "headword_normalised": "Negligent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negligent ; retchleſs, careleſs ; ſlack, remiſs, lazie, lither, idle, ſlothful ; drowſie, ſleepy.",
+          "cross_references": [],
+          "y_span": [
+            647,
+            659
+          ]
+        },
+        {
+          "raw_entry": "Negliger. To neglect, deſpiſe, regard lightly, paſs over ſlightly, make ſmall account of, ſet little by ; alſo, to be negligent, retchleſs, careleſs ; heedleſs ; to ſlug it, to look ill unto.",
+          "headword_as_printed": "Negliger",
+          "headword_normalised": "Negliger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To neglect, deſpiſe, regard lightly, paſs over ſlightly, make ſmall account of, ſet little by ; alſo, to be negligent, retchleſs, careleſs ; heedleſs ; to ſlug it, to look ill unto.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Negoce : m. A buſineſs, affair ; charge, imployment, occupying, traffick dealing ; labour, trouble, cumber.",
+          "headword_as_printed": "Negoce",
+          "headword_normalised": "Negoce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A buſineſs, affair ; charge, imployment, occupying, traffick dealing ; labour, trouble, cumber.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Negociateur : m. A Negotiator ; trader, dealer ; factor, agent, ſolicitor ; follower, or manager of buſineſſes.",
+          "headword_as_printed": "Negociateur",
+          "headword_normalised": "Negociateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Negotiator ; trader, dealer ; factor, agent, ſolicitor ; follower, or manager of buſineſſes.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            747
+          ]
+        },
+        {
+          "raw_entry": "Negociation : f. Negociation, imployment, handling of affairs, managing of buſineſs ; traffick, dealing.",
+          "headword_as_printed": "Negociation",
+          "headword_normalised": "Negociation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negociation, imployment, handling of affairs, managing of buſineſs ; traffick, dealing.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Negocié : m. ée : f. Negociated ; handled, managed ; traded, or dealt in ; ſolicited, followed.",
+          "headword_as_printed": "Negocié",
+          "headword_normalised": "Negocié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Negociated ; handled, managed ; traded, or dealt in ; ſolicited, followed.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            819
+          ]
+        },
+        {
+          "raw_entry": "Negocier. To negociate ; manage buſineſſes, handle affairs, follow cauſes ; deal, traffick, trade in matters.",
+          "headword_as_printed": "Negocier",
+          "headword_normalised": "Negocier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To negociate ; manage buſineſſes, handle affairs, follow cauſes ; deal, traffick, trade in matters.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            839
+          ]
+        },
+        {
+          "raw_entry": "Negocieux : m. euſe : f. Buſie, occupied, ever in action, ever dealing, much imployed, full of buſineſs.",
+          "headword_as_printed": "Negocieux",
+          "headword_normalised": "Negocieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Buſie, occupied, ever in action, ever dealing, much imployed, full of buſineſs.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Negotiation, &c. as Negociation, &c.",
+          "headword_as_printed": "Negotiation",
+          "headword_normalised": "Negotiation",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "&c. as Negociation, &c.",
+          "cross_references": [
+            "Negociation"
+          ],
+          "y_span": [
+            844,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Negre : com. A Negro, a Moor.",
+          "headword_as_printed": "Negre",
+          "headword_normalised": "Negre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Negro, a Moor.",
+          "cross_references": [],
+          "y_span": [
+            853,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Negrier : m. A certain wild vine that yields a black grape.",
+          "headword_as_printed": "Negrier",
+          "headword_normalised": "Negrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain wild vine that yields a black grape.",
+          "cross_references": [],
+          "y_span": [
+            860,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "NER",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Negriez, as Negrier; Alſo the black grapes thereof.",
+          "headword_as_printed": "Negriez",
+          "headword_normalised": "Negriez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Negrier; Alſo the black grapes thereof.",
+          "cross_references": [
+            "Negrier"
+          ],
+          "y_span": [
+            93,
+            114
+          ]
+        },
+        {
+          "raw_entry": "Negroeil, as Nigroil.",
+          "headword_as_printed": "Negroeil",
+          "headword_normalised": "Negroeil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Nigroil.",
+          "cross_references": [
+            "Nigroil"
+          ],
+          "y_span": [
+            112,
+            123
+          ]
+        },
+        {
+          "raw_entry": "Neige : f. Snow.",
+          "headword_as_printed": "Neige",
+          "headword_normalised": "Neige",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Snow.",
+          "cross_references": [],
+          "y_span": [
+            122,
+            131
+          ]
+        },
+        {
+          "raw_entry": "Neiges d' antan. Things paſt, forgotten, or out of date long ago.",
+          "headword_as_printed": "Neiges d' antan",
+          "headword_normalised": "Neiges d' antan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neige",
+          "target_gloss": "Things paſt, forgotten, or out of date long ago.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            162
+          ]
+        },
+        {
+          "raw_entry": "Neige en roſmarin. The beſprinkling of a Roſemary branch with ſalt, or frothy cream.",
+          "headword_as_printed": "Neige en roſmarin",
+          "headword_normalised": "Neige en rosmarin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neige",
+          "target_gloss": "The beſprinkling of a Roſemary branch with ſalt, or frothy cream.",
+          "cross_references": [],
+          "y_span": [
+            202,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Queſtions de neige. Fooliſh queſtions, idle, and frivolous demands.",
+          "headword_as_printed": "Queſtions de neige",
+          "headword_normalised": "Questions de neige",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neige",
+          "target_gloss": "Fooliſh queſtions, idle, and frivolous demands.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Il a piſſé en beaucoup de neiges ; Prov. He hath outlived many a bitter Winter.",
+          "headword_as_printed": "Il a piſſé en beaucoup de neiges",
+          "headword_normalised": "Il a pissé en beaucoup de neiges",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neige",
+          "target_gloss": "He hath outlived many a bitter Winter.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Neiger. To ſnow.",
+          "headword_as_printed": "Neiger",
+          "headword_normalised": "Neiger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſnow.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Neigeux : m. euſe : f. Snowy, full of ſnow.",
+          "headword_as_printed": "Neigeux",
+          "headword_normalised": "Neigeux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Snowy, full of ſnow.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            232
+          ]
+        },
+        {
+          "raw_entry": "Neigre : com. Dusky, ſwart, blackiſh, of the colour of a Negro.",
+          "headword_as_printed": "Neigre",
+          "headword_normalised": "Neigre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dusky, ſwart, blackiſh, of the colour of a Negro.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Nele : f. Cockle (growing among Corn.)",
+          "headword_as_printed": "Nele",
+          "headword_normalised": "Nele",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cockle (growing among Corn.)",
+          "cross_references": [],
+          "y_span": [
+            238,
+            251
+          ]
+        },
+        {
+          "raw_entry": "Nelle. Seek Neéſle.",
+          "headword_as_printed": "Nelle",
+          "headword_normalised": "Nelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Neéſle.",
+          "cross_references": [
+            "Neéſle"
+          ],
+          "y_span": [
+            248,
+            257
+          ]
+        },
+        {
+          "raw_entry": "† Neller. To varniſh, enamel, or glaze with the ſtuff Nelleure.",
+          "headword_as_printed": "Neller",
+          "headword_normalised": "Neller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To varniſh, enamel, or glaze with the ſtuff Nelleure.",
+          "cross_references": [
+            "Nelleure"
+          ],
+          "y_span": [
+            254,
+            276
+          ]
+        },
+        {
+          "raw_entry": "† Nelleure : f. An enamel, varniſh, or glazing ; one part whereof is of fine ſilver, two of copper, and three of lead ; alſo, a varniſhing, or enamelling withal.",
+          "headword_as_printed": "Nelleure",
+          "headword_normalised": "Nelleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An enamel, varniſh, or glazing ; one part whereof is of fine ſilver, two of copper, and three of lead ; alſo, a varniſhing, or enamelling withal.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            311
+          ]
+        },
+        {
+          "raw_entry": "Nemorale : f. The wood Tortoiſe.",
+          "headword_as_printed": "Nemorale",
+          "headword_normalised": "Nemorale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The wood Tortoiſe.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Nendea. No indeed la , marry no forſooth ; (a womans oath, or negative.)",
+          "headword_as_printed": "Nendea",
+          "headword_normalised": "Nendea",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "No indeed la , marry no forſooth ; (a womans oath, or negative.)",
+          "cross_references": [],
+          "y_span": [
+            317,
+            340
+          ]
+        },
+        {
+          "raw_entry": "Neunphard, as Nenuphar.",
+          "headword_as_printed": "Neunphard",
+          "headword_normalised": "Neunphard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Nenuphar.",
+          "cross_references": [
+            "Nenuphar"
+          ],
+          "y_span": [
+            336,
+            348
+          ]
+        },
+        {
+          "raw_entry": "Nenuphar : m. Nenuphar ; the water Lilly, or water Roſe.",
+          "headword_as_printed": "Nenuphar",
+          "headword_normalised": "Nenuphar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nenuphar ; the water Lilly, or water Roſe.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Nenuphar blanc. The white water Lilly.",
+          "headword_as_printed": "Nenuphar blanc",
+          "headword_normalised": "Nenuphar blanc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nenuphar",
+          "target_gloss": "The white water Lilly.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Nenuphar iaulne. The yellow water Lilly, yellow water Roſe.",
+          "headword_as_printed": "Nenuphar iaulne",
+          "headword_normalised": "Nenuphar iaulne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nenuphar",
+          "target_gloss": "The yellow water Lilly, yellow water Roſe.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            392
+          ]
+        },
+        {
+          "raw_entry": "Nepheu. Look Neveu.",
+          "headword_as_printed": "Nepheu",
+          "headword_normalised": "Nepheu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Neveu.",
+          "cross_references": [
+            "Neveu"
+          ],
+          "y_span": [
+            391,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Nephretique paſſion. Pain in the reins, by gravel, or the ſtone.",
+          "headword_as_printed": "Nephretique paſſion",
+          "headword_normalised": "Nephretique passion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pain in the reins, by gravel, or the ſtone.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Nephritide. The ſame ; alſo, the ſtone, or gravel ſetled in the reins.",
+          "headword_as_printed": "Nephritide",
+          "headword_normalised": "Nephritide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame ; alſo, the ſtone, or gravel ſetled in the reins.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            442
+          ]
+        },
+        {
+          "raw_entry": "Nephrocartaticon, (inſtead of Nephrocatarticon) Phyſick that purgeth the reins. ¶ Rab.",
+          "headword_as_printed": "Nephrocartaticon",
+          "headword_normalised": "Nephrocartaticon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(inſtead of Nephrocatarticon) Phyſick that purgeth the reins. ¶ Rab.",
+          "cross_references": [
+            "Nephrocatarticon"
+          ],
+          "y_span": [
+            433,
+            459
+          ]
+        },
+        {
+          "raw_entry": "Neptunales: f. Neptunes feaſts, or holy-days.",
+          "headword_as_printed": "Neptunales",
+          "headword_normalised": "Neptunales",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neptunes feaſts, or holy-days.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            467
+          ]
+        },
+        {
+          "raw_entry": "Neptune : f Neptune. The God of the ſea.",
+          "headword_as_printed": "Neptune",
+          "headword_normalised": "Neptune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neptune. The God of the ſea.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Neptunien : m. enne : f. Of the ſeas nature, of the ſea.",
+          "headword_as_printed": "Neptunien",
+          "headword_normalised": "Neptunien",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. enne : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of the ſeas nature, of the ſea.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Neptunois : m. oiſe : f. as Neptunien.",
+          "headword_as_printed": "Neptunois",
+          "headword_normalised": "Neptunois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. oiſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Neptunien.",
+          "cross_references": [
+            "Neptunien"
+          ],
+          "y_span": [
+            489,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Neraut : m. A certain vine, whoſe wood and grapes are very black ; it is leſs hurt by froſts than any other, and yields a very deep red wine.",
+          "headword_as_printed": "Neraut",
+          "headword_normalised": "Neraut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain vine, whoſe wood and grapes are very black ; it is leſs hurt by froſts than any other, and yields a very deep red wine.",
+          "cross_references": [],
+          "y_span": [
+            500,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Nerée. (The name of a God of the ſea; hence alſo) the ſea.",
+          "headword_as_printed": "Nerée",
+          "headword_normalised": "Nerée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(The name of a God of the ſea; hence alſo) the ſea.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Neret, le ſol neret. Is about a quarter leſs than the Tournois, or, one part in ſix, more than half the Pariſien ; for 60 s. nerets, are worth 36 s. of Paris.",
+          "headword_as_printed": "Neret, le ſol neret",
+          "headword_normalised": "Neret, le sol neret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Is about a quarter leſs than the Tournois, or, one part in ſix, more than half the Pariſien ; for 60 s. nerets, are worth 36 s. of Paris.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Nerf : m. A Sinew ; (and thence , might, ſtrength, force, power ;) alſo, any band of iron wherewith a priſoner is fettered.",
+          "headword_as_printed": "Nerf",
+          "headword_normalised": "Nerf",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Sinew ; (and thence , might, ſtrength, force, power ;) alſo, any band of iron wherewith a priſoner is fettered.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Les nerfs. The knuckles that ſtick out on the back of a book.",
+          "headword_as_printed": "Les nerfs",
+          "headword_normalised": "Les nerfs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nerf",
+          "target_gloss": "The knuckles that ſtick out on the back of a book.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Nerf caverneux. A mans yard.",
+          "headword_as_printed": "Nerf caverneux",
+          "headword_normalised": "Nerf caverneux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nerf",
+          "target_gloss": "A mans yard.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            637
+          ]
+        },
+        {
+          "raw_entry": "Nerf de cerf. A Staggs pizzle.",
+          "headword_as_printed": "Nerf de cerf",
+          "headword_normalised": "Nerf de cerf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nerf",
+          "target_gloss": "A Staggs pizzle.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Nerf feru, (Is in a man) frenzy, or madneſs; (in a horſe) a ſinew ſprung in the knee, or ſome other joynt of the leg.",
+          "headword_as_printed": "Nerf feru",
+          "headword_normalised": "Nerf feru",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nerf",
+          "target_gloss": "(Is in a man) frenzy, or madneſs; (in a horſe) a ſinew ſprung in the knee, or ſome other joynt of the leg.",
+          "cross_references": [],
+          "y_span": [
+            644,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Nerion. The ſhrub Oleander, Roſe tree, Roſe Laurel, Roſe bay tree.",
+          "headword_as_printed": "Nerion",
+          "headword_normalised": "Nerion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſhrub Oleander, Roſe tree, Roſe Laurel, Roſe bay tree.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Nerite : f. A certain, little, round, and ſmooth ſhell-fiſh, and ſea-ſnail, very like the Periwinkle.",
+          "headword_as_printed": "Nerite",
+          "headword_normalised": "Nerite",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain, little, round, and ſmooth ſhell-fiſh, and ſea-ſnail, very like the Periwinkle.",
+          "cross_references": [],
+          "y_span": [
+            687,
+            711
+          ]
+        },
+        {
+          "raw_entry": "† Nerme. Nothing.",
+          "headword_as_printed": "Nerme",
+          "headword_normalised": "Nerme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nothing.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Nerprun. Buck-thorn, way-thorn, Rhein-berries, Laxative Ram.",
+          "headword_as_printed": "Nerprun",
+          "headword_normalised": "Nerprun",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Buck-thorn, way-thorn, Rhein-berries, Laxative Ram.",
+          "cross_references": [],
+          "y_span": [
+            713,
+            738
+          ]
+        },
+        {
+          "raw_entry": "Nerquois. Look Narquois.",
+          "headword_as_printed": "Nerquois",
+          "headword_normalised": "Nerquois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Narquois.",
+          "cross_references": [
+            "Narquois"
+          ],
+          "y_span": [
+            734,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Nerte : f. The Mirtle ſhrub.",
+          "headword_as_printed": "Nerte",
+          "headword_normalised": "Nerte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Mirtle ſhrub.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Oiſeau de nerte. The Mirtle Thruſh ; called ſo becauſe ſhe feeds on Mirtle-berries.",
+          "headword_as_printed": "Oiſeau de nerte",
+          "headword_normalised": "Oiseau de nerte",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nerte",
+          "target_gloss": "The Mirtle Thruſh ; called ſo becauſe ſhe feeds on Mirtle-berries.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Nerver. To tie with ſinews.",
+          "headword_as_printed": "Nerver",
+          "headword_normalised": "Nerver",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To tie with ſinews.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            781
+          ]
+        },
+        {
+          "raw_entry": "Nerveures : f. Strong , or ſinewy bands ; hence alſo, as Nervins ; alſo, welts ; alſo, carved ſtreaks in wood, or ſtone.",
+          "headword_as_printed": "Nerveures",
+          "headword_normalised": "Nerveures",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Strong , or ſinewy bands ; hence alſo, as Nervins ; alſo, welts ; alſo, carved ſtreaks in wood, or ſtone.",
+          "cross_references": [
+            "Nervins"
+          ],
+          "y_span": [
+            777,
+            809
+          ]
+        },
+        {
+          "raw_entry": "Nerveuſement. Strongly, ſtifly, forcibly.",
+          "headword_as_printed": "Nerveuſement",
+          "headword_normalised": "Nerveusement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Strongly, ſtifly, forcibly.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Nerveux : m. euſe f. Sinewy , full of ſinews ; alſo, ſtrong, ſtiff, pithy, forcible.",
+          "headword_as_printed": "Nerveux",
+          "headword_normalised": "Nerveux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sinewy , full of ſinews ; alſo, ſtrong, ſtiff, pithy, forcible.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            837
+          ]
+        },
+        {
+          "raw_entry": "Nervins : m. Bolt-ropes ; the cords wherewith a ſail is hemmed.",
+          "headword_as_printed": "Nervins",
+          "headword_normalised": "Nervins",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bolt-ropes ; the cords wherewith a ſail is hemmed.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Les nervins des bonnettes. The latchets wherewith bonnets be faſtened to a ſail.",
+          "headword_as_printed": "Les nervins des bonnettes",
+          "headword_normalised": "Les nervins des bonnettes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nervins",
+          "target_gloss": "The latchets wherewith bonnets be faſtened to a ſail.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "NEU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Nervoſité : f. Nervoſity , ſinewy ſtrength, fulneſs of ſinews.",
+          "headword_as_printed": "Nervoſité",
+          "headword_normalised": "Nervosité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nervoſity , ſinewy ſtrength, fulneſs of ſinews.",
+          "cross_references": [],
+          "y_span": [
+            92,
+            114
+          ]
+        },
+        {
+          "raw_entry": "Nervu : m. uë : f. as Nerveux.",
+          "headword_as_printed": "Nervu",
+          "headword_normalised": "Nervu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Nerveux.",
+          "cross_references": [
+            "Nerveux"
+          ],
+          "y_span": [
+            111,
+            123
+          ]
+        },
+        {
+          "raw_entry": "Nes. Look Nez.",
+          "headword_as_printed": "Nes",
+          "headword_normalised": "Nes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Nez.",
+          "cross_references": [
+            "Nez"
+          ],
+          "y_span": [
+            121,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Neſple : f. A Medler, or Open-arſe.",
+          "headword_as_printed": "Neſple",
+          "headword_normalised": "Nesple",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Medler, or Open-arſe.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Neſplier : m. A Medler tree.",
+          "headword_as_printed": "Neſplier",
+          "headword_normalised": "Nesplier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Medler tree.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Neſquin : m. A baſe fellow ; or as Meſquin.",
+          "headword_as_printed": "Neſquin",
+          "headword_normalised": "Nesquin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A baſe fellow ; or as Meſquin.",
+          "cross_references": [
+            "Meſquin"
+          ],
+          "y_span": [
+            147,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Neſſum. as Neſſun ; (an old word.)",
+          "headword_as_printed": "Neſſum",
+          "headword_normalised": "Nessum",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Neſſun ; (an old word.)",
+          "cross_references": [
+            "Neſſun"
+          ],
+          "y_span": [
+            154,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Neſſun. No one, no body, not any.",
+          "headword_as_printed": "Neſſun",
+          "headword_normalised": "Nessun",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "No one, no body, not any.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Net : m. nette : f. Neat, clean, pure, clear ; ſpotleſs, unſpotted ; poliſhed, ſmooth ; brisk, ſmug, fair.",
+          "headword_as_printed": "Net",
+          "headword_normalised": "Net",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. nette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neat, clean, pure, clear ; ſpotleſs, unſpotted ; poliſhed, ſmooth ; brisk, ſmug, fair.",
+          "cross_references": [],
+          "y_span": [
+            174,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Bien au net. Exactly, perfectly ; alſo, very neatly.",
+          "headword_as_printed": "Bien au net",
+          "headword_normalised": "Bien au net",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Net",
+          "target_gloss": "Exactly, perfectly ; alſo, very neatly.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            215
+          ]
+        },
+        {
+          "raw_entry": "Cela eſt au net. That is fairly written.",
+          "headword_as_printed": "Cela eſt au net",
+          "headword_normalised": "Cela est au net",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Net",
+          "target_gloss": "That is fairly written.",
+          "cross_references": [],
+          "y_span": [
+            210,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Mettre au net. To cleanſe, make neat, ſmooth or trim up ; alſo to clear, expound, expreſs, explain.",
+          "headword_as_printed": "Mettre au net",
+          "headword_normalised": "Mettre au net",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Net",
+          "target_gloss": "To cleanſe, make neat, ſmooth or trim up ; alſo to clear, expound, expreſs, explain.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Avoir le cœur net de. To be fully reſolved of, or ſatisfied in.",
+          "headword_as_printed": "Avoir le cœur net de",
+          "headword_normalised": "Avoir le cœur net de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Net",
+          "target_gloss": "To be fully reſolved of, or ſatisfied in.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Netieures. Look Nettieures.",
+          "headword_as_printed": "Netieures",
+          "headword_normalised": "Netieures",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Nettieures.",
+          "cross_references": [
+            "Nettieures"
+          ],
+          "y_span": [
+            254,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Netre dene, for Noſtre dame.",
+          "headword_as_printed": "Netre dene",
+          "headword_normalised": "Netre dene",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "for Noſtre dame.",
+          "cross_references": [
+            "Noſtre dame"
+          ],
+          "y_span": [
+            264,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Nettelet : m. ette : f. Pretty and neat ; minion, brisk, ſmug, trickſie, ſmirk.",
+          "headword_as_printed": "Nettelet",
+          "headword_normalised": "Nettelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pretty and neat ; minion, brisk, ſmug, trickſie, ſmirk.",
+          "cross_references": [],
+          "y_span": [
+            272,
+            294
+          ]
+        },
+        {
+          "raw_entry": "Nettement. Neatly, cleanly, purely, clearly; ſmoothly, ſmug.",
+          "headword_as_printed": "Nettement",
+          "headword_normalised": "Nettement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neatly, cleanly, purely, clearly; ſmoothly, ſmug.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            312
+          ]
+        },
+        {
+          "raw_entry": "Netteté : f. Neatneſs , cleanneſs , cleanlineſs, clearneſs ; purity, ſincerity, integrity, perfect honeſty.",
+          "headword_as_printed": "Netteté",
+          "headword_normalised": "Netteté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neatneſs , cleanneſs , cleanlineſs, clearneſs ; purity, ſincerity, integrity, perfect honeſty.",
+          "cross_references": [],
+          "y_span": [
+            307,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Nettier, as Nettoyer.",
+          "headword_as_printed": "Nettier",
+          "headword_normalised": "Nettier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Nettoyer.",
+          "cross_references": [
+            "Nettoyer"
+          ],
+          "y_span": [
+            336,
+            347
+          ]
+        },
+        {
+          "raw_entry": "† Nettieures : f. The ſweepings of a houſe ; any cleanſings.",
+          "headword_as_printed": "Nettieures",
+          "headword_normalised": "Nettieures",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſweepings of a houſe ; any cleanſings.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Nettiſſoir : m. A comb-bruſh.",
+          "headword_as_printed": "Nettiſſoir",
+          "headword_normalised": "Nettissoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A comb-bruſh.",
+          "cross_references": [],
+          "y_span": [
+            363,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Nettoyable: com. Cleanſible, or cleanſable.",
+          "headword_as_printed": "Nettoyable",
+          "headword_normalised": "Nettoyable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cleanſible, or cleanſable.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            385
+          ]
+        },
+        {
+          "raw_entry": "Nettoyé : m. ée : f. Cleanſed, wiped, ſcowred, purged ; cleared, ſmoothed, ſwept.",
+          "headword_as_printed": "Nettoyé",
+          "headword_normalised": "Nettoyé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cleanſed, wiped, ſcowred, purged ; cleared, ſmoothed, ſwept.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Nettoyer. To cleanſe, wipe, ſweep, ſcowre, purge ; rub the dirt, get the filth off ; to clear ; ſmooth, make even, or plain.",
+          "headword_as_printed": "Nettoyer",
+          "headword_normalised": "Nettoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cleanſe, wipe, ſweep, ſcowre, purge ; rub the dirt, get the filth off ; to clear ; ſmooth, make even, or plain.",
+          "cross_references": [],
+          "y_span": [
+            400,
+            430
+          ]
+        },
+        {
+          "raw_entry": "Nettoyer au balay. To ſweep ; to make clean work, leave naught behind, carry all aw y.",
+          "headword_as_printed": "Nettoyer au balay",
+          "headword_normalised": "Nettoyer au balay",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Nettoyer",
+          "target_gloss": "To ſweep ; to make clean work, leave naught behind, carry all aw y.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            447
+          ]
+        },
+        {
+          "raw_entry": "Nettoyeures, as Nettieures.",
+          "headword_as_printed": "Nettoyeures",
+          "headword_normalised": "Nettoyeures",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Nettieures.",
+          "cross_references": [
+            "Nettieures"
+          ],
+          "y_span": [
+            446,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Neuchu : m. uë : f. Knotty, knobby, rough, uneven.",
+          "headword_as_printed": "Neuchu",
+          "headword_normalised": "Neuchu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Knotty, knobby, rough, uneven.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Neud : m. A knot ; a knob, or hard bunch ; a joynt in ſtalks ; a knur, or knurle in trees ; alſo, the chief point, head, ſum, or clauſe of a matter ; the principal band, or hindge whereon it reſts, or hangs.",
+          "headword_as_printed": "Neud",
+          "headword_normalised": "Neud",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A knot ; a knob, or hard bunch ; a joynt in ſtalks ; a knur, or knurle in trees ; alſo, the chief point, head, ſum, or clauſe of a matter ; the principal band, or hindge whereon it reſts, or hangs.",
+          "cross_references": [],
+          "y_span": [
+            472,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Les neuds des doigts. The knuckles.",
+          "headword_as_printed": "Les neuds des doigts",
+          "headword_normalised": "Les neuds des doigts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neud",
+          "target_gloss": "The knuckles.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            529
+          ]
+        },
+        {
+          "raw_entry": "Neud de la gorge, as Larigau.",
+          "headword_as_printed": "Neud de la gorge",
+          "headword_normalised": "Neud de la gorge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neud",
+          "target_gloss": "as Larigau.",
+          "cross_references": [
+            "Larigau"
+          ],
+          "y_span": [
+            527,
+            538
+          ]
+        },
+        {
+          "raw_entry": "A dur, ou mauvais neud mauvais coing ; Prov. Said when a quarreling, troubleſom, or litigious fellow hath met with his match.",
+          "headword_as_printed": "A dur, ou mauvais neud mauvais coing",
+          "headword_normalised": "A dur, ou mauvais neud mauvais coing",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neud",
+          "target_gloss": "Said when a quarreling, troubleſom, or litigious fellow hath met with his match.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Neve : m. A mole, freckle, or other the like natural mark, or blemiſh on the body.",
+          "headword_as_printed": "Neve",
+          "headword_normalised": "Neve",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mole, freckle, or other the like natural mark, or blemiſh on the body.",
+          "cross_references": [],
+          "y_span": [
+            562,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Neuëment. Simply, abſolutely ; immediately, forthwith.",
+          "headword_as_printed": "Neuëment",
+          "headword_normalised": "Neuëment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Simply, abſolutely ; immediately, forthwith.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            600
+          ]
+        },
+        {
+          "raw_entry": "Neveu : m. A Nephew; the ſon of a brother, or ſiſter.",
+          "headword_as_printed": "Neveu",
+          "headword_normalised": "Neveu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Nephew; the ſon of a brother, or ſiſter.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Neuf : m. neufve : f. New, freſh ; uncouth, ſtrange, unknown, unuſed, unheard of before.",
+          "headword_as_printed": "Neuf",
+          "headword_normalised": "Neuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. neufve : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "New, freſh ; uncouth, ſtrange, unknown, unuſed, unheard of before.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            637
+          ]
+        },
+        {
+          "raw_entry": "Il eſt bien neuf. He is a very novice ; he is very ignorant, unexpert, raw ; he hath but ſmall experience in the world.",
+          "headword_as_printed": "Il eſt bien neuf",
+          "headword_normalised": "Il est bien neuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neuf",
+          "target_gloss": "He is a very novice ; he is very ignorant, unexpert, raw ; he hath but ſmall experience in the world.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Faire pieds neufs. A woman to be delivered of a child ; a horſe to caſt his hoofs.",
+          "headword_as_printed": "Faire pieds neufs",
+          "headword_normalised": "Faire pieds neufs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neuf",
+          "target_gloss": "A woman to be delivered of a child ; a horſe to caſt his hoofs.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            681
+          ]
+        },
+        {
+          "raw_entry": "Neuf. Nine (in number.)",
+          "headword_as_printed": "Neuf",
+          "headword_normalised": "Neuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nine (in number.)",
+          "cross_references": [],
+          "y_span": [
+            680,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Neufain : m. ine : f. Of nine ; for nine days.",
+          "headword_as_printed": "Neufain",
+          "headword_normalised": "Neufain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of nine ; for nine days.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            707
+          ]
+        },
+        {
+          "raw_entry": "Neufaine : f. A ninth ; a proportion, or the number, of nine ; alſo, a term, or the ſpace, of nine days ; alſo, a vow of nine days , or for the performance of a thing nine days together ; alſo, prayers made for a dead body the ninth day after his deceaſe.",
+          "headword_as_printed": "Neufaine",
+          "headword_normalised": "Neufaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ninth ; a proportion, or the number, of nine ; alſo, a term, or the ſpace, of nine days ; alſo, a vow of nine days , or for the performance of a thing nine days together ; alſo, prayers made for a dead body the ninth day after his deceaſe.",
+          "cross_references": [],
+          "y_span": [
+            704,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Neufieſme. The ninth.",
+          "headword_as_printed": "Neufieſme",
+          "headword_normalised": "Neufiesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ninth.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Droict de neufieſme. A ninth part of the clear yearly value of moſt of the Benefices in Bretaigne, exacted by the Pope.",
+          "headword_as_printed": "Droict de neufieſme",
+          "headword_normalised": "Droict de neufiesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neufieſme",
+          "target_gloss": "A ninth part of the clear yearly value of moſt of the Benefices in Bretaigne, exacted by the Pope.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            805
+          ]
+        },
+        {
+          "raw_entry": "Neufieſmement. Ninthly.",
+          "headword_as_printed": "Neufieſmement",
+          "headword_normalised": "Neufiesmement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ninthly.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Neufme, as Neume.",
+          "headword_as_printed": "Neufme",
+          "headword_normalised": "Neufme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Neume.",
+          "cross_references": [
+            "Neume"
+          ],
+          "y_span": [
+            800,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Neufvaine, as Neufaine ; whence,",
+          "headword_as_printed": "Neufvaine",
+          "headword_normalised": "Neufvaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Neufaine ; whence,",
+          "cross_references": [
+            "Neufaine"
+          ],
+          "y_span": [
+            813,
+            823
+          ]
+        },
+        {
+          "raw_entry": "La ſaincte neufvaine. The nine Muſes.",
+          "headword_as_printed": "La ſaincte neufvaine",
+          "headword_normalised": "La saincte neufvaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Neufvaine",
+          "target_gloss": "The nine Muſes.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Neume : m. A ſound, ſong, or cloſe of ſong after an Anthem , or the long holding of the laſt note of an Anthem, &c. uſed much in the Choires of Cathedral Churches.",
+          "headword_as_printed": "Neume",
+          "headword_normalised": "Neume",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſound, ſong, or cloſe of ſong after an Anthem , or the long holding of the laſt note of an Anthem, &c. uſed much in the Choires of Cathedral Churches.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            862
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n416/mode/1up",
+    "width": 6137,
+    "height": 10304,
+    "deskew_deg": 0.52,
+    "frame": {
+      "x_left": 324,
+      "x_div1": 1980,
+      "x_div2": 3652,
+      "x_right": 5332,
+      "y_frame_top": 668,
+      "y_header_bot": 928,
+      "y_frame_bot": 9100
+    },
+    "vision_col_lines": [
+      80,
+      85,
+      84
+    ]
+  }
+}

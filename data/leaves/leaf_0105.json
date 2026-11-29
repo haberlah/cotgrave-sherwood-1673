@@ -1,0 +1,2137 @@
+{
+  "leaf_num": 105,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BUT",
+    "CAA",
+    "CAB"
+  ],
+  "signature": null,
+  "catchword": "head-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BUT",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Burriere : f. A butter-wife; a wench that ſells, or eats much butter.",
+          "headword_as_printed": "Burriere",
+          "headword_normalised": "Burriere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A butter-wife; a wench that ſells, or eats much butter.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Burſault : m. Cane-withie, with the yellow-iſh bark.",
+          "headword_as_printed": "Burſault",
+          "headword_normalised": "Bursault",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cane-withie, with the yellow-iſh bark.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Buſard : m. A buzzard.",
+          "headword_as_printed": "Buſard",
+          "headword_normalised": "Busard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A buzzard.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            166
+          ]
+        },
+        {
+          "raw_entry": "Buſc : m. A busk; or, as Buc. Seek alſo for Buſq, and Buſte.",
+          "headword_as_printed": "Buſc",
+          "headword_normalised": "Busc",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A busk; or, as Buc. Seek alſo for Buſq, and Buſte.",
+          "cross_references": [
+            "Buc",
+            "Buſq",
+            "Buſte"
+          ],
+          "y_span": [
+            161,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Buſchailles : f. Small twigs, or ſprigs.",
+          "headword_as_printed": "Buſchailles",
+          "headword_normalised": "Buschailles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small twigs, or ſprigs.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Buſche : f. A logge, or back-ſtock; a great billet.",
+          "headword_as_printed": "Buſche",
+          "headword_normalised": "Busche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A logge, or back-ſtock; a great billet.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            208
+          ]
+        },
+        {
+          "raw_entry": "Droict de buſche. Look Droict.",
+          "headword_as_printed": "Droict de buſche",
+          "headword_normalised": "Droict de busche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſche",
+          "target_gloss": "Look Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            207,
+            218
+          ]
+        },
+        {
+          "raw_entry": "C'eſtoit vne buſche en ſon œil. That was a beam in his eye, a block in his way; a great impeachment to his plots; a hindrance to his pro-ceedings.",
+          "headword_as_printed": "C'eſtoit vne buſche en ſon œil",
+          "headword_normalised": "C'estoit vne busche en son œil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſche",
+          "target_gloss": "That was a beam in his eye, a block in his way; a great impeachment to his plots; a hindrance to his pro-ceedings.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Tortue buſche faict droit feu; Prov. A crook-ed logge makes a ſtraight fire.",
+          "headword_as_printed": "Tortue buſche faict droit feu",
+          "headword_normalised": "Tortue busche faict droit feu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſche",
+          "target_gloss": "A crook-ed logge makes a ſtraight fire.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Tout bois vaut buſches; Prov. Any wood is as good as a logge.",
+          "headword_as_printed": "Tout bois vaut buſches",
+          "headword_normalised": "Tout bois vaut busches",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſche",
+          "target_gloss": "Any wood is as good as a logge.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            288
+          ]
+        },
+        {
+          "raw_entry": "Verde buſche faict chaud feu; Prov. A green log makes a hot fire.",
+          "headword_as_printed": "Verde buſche faict chaud feu",
+          "headword_normalised": "Verde busche faict chaud feu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſche",
+          "target_gloss": "A green log makes a hot fire.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            306
+          ]
+        },
+        {
+          "raw_entry": "Buſcheron : as Bucheron.",
+          "headword_as_printed": "Buſcheron",
+          "headword_normalised": "Buscheron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bucheron.",
+          "cross_references": [
+            "Bucheron"
+          ],
+          "y_span": [
+            304,
+            312
+          ]
+        },
+        {
+          "raw_entry": "Buſchetter. To gather ſticks for the fire.",
+          "headword_as_printed": "Buſchetter",
+          "headword_normalised": "Buschetter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To gather ſticks for the fire.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Buſchettes : f. Small ſticks, oy ſprigs.",
+          "headword_as_printed": "Buſchettes",
+          "headword_normalised": "Buschettes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small ſticks, oy ſprigs.",
+          "cross_references": [],
+          "y_span": [
+            321,
+            332
+          ]
+        },
+        {
+          "raw_entry": "† Buſchilles : f. Little ſticks, twigs, or ſprigs.",
+          "headword_as_printed": "Buſchilles",
+          "headword_normalised": "Buschilles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Little ſticks, twigs, or ſprigs.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            341
+          ]
+        },
+        {
+          "raw_entry": "Buſchoier. To gather ſticks, get wood.",
+          "headword_as_printed": "Buſchoier",
+          "headword_normalised": "Buschoier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To gather ſticks, get wood.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            349
+          ]
+        },
+        {
+          "raw_entry": "Buſe : f. A hole; alſo, a Buzzard.",
+          "headword_as_printed": "Buſe",
+          "headword_normalised": "Buse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hole; alſo, a Buzzard.",
+          "cross_references": [],
+          "y_span": [
+            348,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Buſine : f. The pipe of a Ceſtern, or conduit; (See Buiſine;) alſo, a bag-pipe; or, as Buzine.",
+          "headword_as_printed": "Buſine",
+          "headword_normalised": "Busine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pipe of a Ceſtern, or conduit; (See Buiſine;) alſo, a bag-pipe; or, as Buzine.",
+          "cross_references": [
+            "Buiſine",
+            "Buzine"
+          ],
+          "y_span": [
+            355,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Buſq : as Buc.",
+          "headword_as_printed": "Buſq",
+          "headword_normalised": "Busq",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buc.",
+          "cross_references": [
+            "Buc"
+          ],
+          "y_span": [
+            374,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Au vieux buſq. After the old cut.",
+          "headword_as_printed": "Au vieux buſq",
+          "headword_normalised": "Au vieux busq",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſq",
+          "target_gloss": "After the old cut.",
+          "cross_references": [],
+          "y_span": [
+            382,
+            392
+          ]
+        },
+        {
+          "raw_entry": "Buſque : f. Fortune, chance, luck; or, as th'Italian Buſca; a ſhifting, filtching, prowling, catching by hook or crook; alſo, a busk, or buſte.",
+          "headword_as_printed": "Buſque",
+          "headword_normalised": "Busque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortune, chance, luck; or, as th'Italian Buſca; a ſhifting, filtching, prowling, catching by hook or crook; alſo, a busk, or buſte.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Buſquer. To ſhift, filtch; prowle, catch by hook or crook.",
+          "headword_as_printed": "Buſquer",
+          "headword_normalised": "Busquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſhift, filtch; prowle, catch by hook or crook.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            445
+          ]
+        },
+        {
+          "raw_entry": "Buſquer fortune. To go ſeek his fortune.",
+          "headword_as_printed": "Buſquer fortune",
+          "headword_normalised": "Busquer fortune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buſquer",
+          "target_gloss": "To go ſeek his fortune.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            455
+          ]
+        },
+        {
+          "raw_entry": "Buſſart : m. The veſſel called, otherwiſe, Poinſon. Look Poinſon.",
+          "headword_as_printed": "Buſſart",
+          "headword_normalised": "Bussart",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The veſſel called, otherwiſe, Poinſon. Look Poinſon.",
+          "cross_references": [
+            "Poinſon"
+          ],
+          "y_span": [
+            452,
+            471
+          ]
+        },
+        {
+          "raw_entry": "Buſſe de raiſins. A dry-fat, or great (and hogs-head-like) veſſel wherein Raiſons be put, or tranſported.",
+          "headword_as_printed": "Buſſe de raiſins",
+          "headword_normalised": "Busse de raisins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dry-fat, or great (and hogs-head-like) veſſel wherein Raiſons be put, or tranſported.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Buſt : as Buſc. or, as Buſte (in the firſt ſence.)",
+          "headword_as_printed": "Buſt",
+          "headword_normalised": "Bust",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buſc. or, as Buſte (in the firſt ſence.)",
+          "cross_references": [
+            "Buſc",
+            "Buſte"
+          ],
+          "y_span": [
+            495,
+            514
+          ]
+        },
+        {
+          "raw_entry": "† Buſtarin. A great lubber, thick druggel; cowardly lusk, daſtardly, ſlaberdegullian.",
+          "headword_as_printed": "Buſtarin",
+          "headword_normalised": "Bustarin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A great lubber, thick druggel; cowardly lusk, daſtardly, ſlaberdegullian.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Buſte : m. as Buc. Or, a buſt; the long, ſmall, (or ſharp-pointed) and hard quilted belly of a doublet; alſo, the whole bulk, or body of a man, from his face to his middle; alſo, a tomb, or ſepulchre.",
+          "headword_as_printed": "Buſte",
+          "headword_normalised": "Buste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buc. Or, a buſt; the long, ſmall, (or ſharp-pointed) and hard quilted belly of a doublet; alſo, the whole bulk, or body of a man, from his face to his middle; alſo, a tomb, or ſepulchre.",
+          "cross_references": [
+            "Buc"
+          ],
+          "y_span": [
+            529,
+            576
+          ]
+        },
+        {
+          "raw_entry": "† Buſtoſer : m. vngros b. A lusk; logger-head, lowt, ſlowch.",
+          "headword_as_printed": "Buſtoſer",
+          "headword_normalised": "Bustoser",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "vngros b. A lusk; logger-head, lowt, ſlowch.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            594
+          ]
+        },
+        {
+          "raw_entry": "† Buſtuaire : com. Burnt, as a dead body; or, craving, expecting, affecting, the ſacrifice of mens bodies. ¶ Rab.",
+          "headword_as_printed": "Buſtuaire",
+          "headword_normalised": "Bustuaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Burnt, as a dead body; or, craving, expecting, affecting, the ſacrifice of mens bodies. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            618
+          ]
+        },
+        {
+          "raw_entry": "But : m. A But, or mark, (and particularly, the prick that's in the midſt of the Carreau in a bowling alley) alſo, a ſcope, reach; purpoſe, end.",
+          "headword_as_printed": "But",
+          "headword_normalised": "But",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A But, or mark, (and particularly, the prick that's in the midſt of the Carreau in a bowling alley) alſo, a ſcope, reach; purpoſe, end.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            646
+          ]
+        },
+        {
+          "raw_entry": "But à but. Of equal eſtate, on like tearms, at even hands, without any odds at all.",
+          "headword_as_printed": "But à but",
+          "headword_normalised": "But à but",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "But",
+          "target_gloss": "Of equal eſtate, on like tearms, at even hands, without any odds at all.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            664
+          ]
+        },
+        {
+          "raw_entry": "Mais là ne faut faire but, & borne. But there we muſt not pauſe; that's no place to ſtop at, or ſettle in.",
+          "headword_as_printed": "Mais là ne faut faire but, & borne",
+          "headword_normalised": "Mais là ne faut faire but, & borne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "But",
+          "target_gloss": "But there we muſt not pauſe; that's no place to ſtop at, or ſettle in.",
+          "cross_references": [],
+          "y_span": [
+            661,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Buté : m. ée : f. Touched at, or by, the end of.",
+          "headword_as_printed": "Buté",
+          "headword_normalised": "Buté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Touched at, or by, the end of.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            743
+          ]
+        },
+        {
+          "raw_entry": "J'ay buté, à vne pierre. I have knockt, hit, ſtruck my foot againſt a ſtone.",
+          "headword_as_printed": "J'ay buté, à vne pierre",
+          "headword_normalised": "J'ay buté, à vne pierre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Buté",
+          "target_gloss": "I have knockt, hit, ſtruck my foot againſt a ſtone.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Buter. To touch at the end; to abut, or joyn unto, by the end; alſo, to put, or thruſt a-way.",
+          "headword_as_printed": "Buter",
+          "headword_normalised": "Buter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To touch at the end; to abut, or joyn unto, by the end; alſo, to put, or thruſt a-way.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Buteux. Of, or belonging to a but; full of buts.",
+          "headword_as_printed": "Buteux",
+          "headword_normalised": "Buteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to a but; full of buts.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            812
+          ]
+        },
+        {
+          "raw_entry": "Butin : m. A booty, prey; or ſpoyl taken.",
+          "headword_as_printed": "Butin",
+          "headword_normalised": "Butin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A booty, prey; or ſpoyl taken.",
+          "cross_references": [],
+          "y_span": [
+            808,
+            829
+          ]
+        },
+        {
+          "raw_entry": "Butinant. Boothaling, preying, making ſpoyl of.",
+          "headword_as_printed": "Butinant",
+          "headword_normalised": "Butinant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boothaling, preying, making ſpoyl of.",
+          "cross_references": [],
+          "y_span": [
+            826,
+            846
+          ]
+        },
+        {
+          "raw_entry": "Butinement. A boothaling, preying on, ma-king ſpoyl of.",
+          "headword_as_printed": "Butinement",
+          "headword_normalised": "Butinement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A boothaling, preying on, ma-king ſpoyl of.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Butiner. To prey, get booty, make ſpoyl of, to boothale, to live, or gain by pillage.",
+          "headword_as_printed": "Butiner",
+          "headword_normalised": "Butiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To prey, get booty, make ſpoyl of, to boothale, to live, or gain by pillage.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Butineur. A boothaler, preyer, pillager; one that lives of the ſpoyl.",
+          "headword_as_printed": "Butineur",
+          "headword_normalised": "Butineur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A boothaler, preyer, pillager; one that lives of the ſpoyl.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Butineux. Full of prey, ſpoyl, booty; or, as Butinant.",
+          "headword_as_printed": "Butineux",
+          "headword_normalised": "Butineux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of prey, ſpoyl, booty; or, as Butinant.",
+          "cross_references": [
+            "Butinant"
+          ],
+          "y_span": [
+            861,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Butoeſne : f. Herb Bettony.",
+          "headword_as_printed": "Butoeſne",
+          "headword_normalised": "Butoesne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herb Bettony.",
+          "cross_references": [],
+          "y_span": [
+            861,
+            872
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "CAA",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Butor : m. A Bittor, or dull fellow.",
+          "headword_as_printed": "Butor",
+          "headword_normalised": "Butor",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Bittor, or dull fellow.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            129
+          ]
+        },
+        {
+          "raw_entry": "Butte: f. A but, or mark to ſhoot at ; alſo, a place appointed in open market for the ſale of goods in execution.",
+          "headword_as_printed": "Butte",
+          "headword_normalised": "Butte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A but, or mark to ſhoot at ; alſo, a place appointed in open market for the ſale of goods in execution.",
+          "cross_references": [],
+          "y_span": [
+            127,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Mettre haut le blanc à la butte. To demand of one the reſolution of a matter which is above his capacity ; alſo, to ſet a high price on a thing that would be ſold.",
+          "headword_as_printed": "Mettre haut le blanc à la butte.",
+          "headword_normalised": "Mettre haut le blanc à la butte.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Butte",
+          "target_gloss": "To demand of one the reſolution of a matter which is above his capacity ; alſo, to ſet a high price on a thing that would be ſold.",
+          "cross_references": [],
+          "y_span": [
+            151,
+            188
+          ]
+        },
+        {
+          "raw_entry": "Buttet : m. as Hotte ; Saving that it is made of a courſer Ozier, called du Plomb , or Pilon, and th'Hotte of a finer wicker cloſe wrought.",
+          "headword_as_printed": "Buttet",
+          "headword_normalised": "Buttet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Hotte ; Saving that it is made of a courſer Ozier, called du Plomb , or Pilon, and th'Hotte of a finer wicker cloſe wrought.",
+          "cross_references": [
+            "Hotte"
+          ],
+          "y_span": [
+            187,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Buvable : com. Drinkable ; fit to be drunk of.",
+          "headword_as_printed": "Buvable",
+          "headword_normalised": "Buvable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Drinkable ; fit to be drunk of.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Buvage: m. as Bruvage.",
+          "headword_as_printed": "Buvage",
+          "headword_normalised": "Buvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bruvage.",
+          "cross_references": [
+            "Bruvage"
+          ],
+          "y_span": [
+            240,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Buveau : m. A kind of Squire, or Squire-like Inſtrument, having moveable, and compaſs, branches ; or, the one branch compaſs, and the other ſtraight ; ſome call it a Bevel.",
+          "headword_as_printed": "Buveau",
+          "headword_normalised": "Buveau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Squire, or Squire-like Inſtrument, having moveable, and compaſs, branches ; or, the one branch compaſs, and the other ſtraight ; ſome call it a Bevel.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Buvereau : m. A bibber, ſupper, or ſipper ; one that drinks little, and often.",
+          "headword_as_printed": "Buvereau",
+          "headword_normalised": "Buvereau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bibber, ſupper, or ſipper ; one that drinks little, and often.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Buverie : f. A drinking ; bibbing, ſipping, bowſing.",
+          "headword_as_printed": "Buverie",
+          "headword_normalised": "Buverie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A drinking ; bibbing, ſipping, bowſing.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            320
+          ]
+        },
+        {
+          "raw_entry": "Buveter. To bib, ſip, ſup ; drink but a little and often ; or but a little at once ; or, by little and little.",
+          "headword_as_printed": "Buveter",
+          "headword_normalised": "Buveter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bib, ſip, ſup ; drink but a little and often ; or but a little at once ; or, by little and little.",
+          "cross_references": [],
+          "y_span": [
+            318,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Buvetier : m. A certain Officer, that gathers money for the Judges Collations.",
+          "headword_as_printed": "Buvetier",
+          "headword_normalised": "Buvetier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain Officer, that gathers money for the Judges Collations.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            372
+          ]
+        },
+        {
+          "raw_entry": "Buvette : f. Small houſhold wine.",
+          "headword_as_printed": "Buvette",
+          "headword_normalised": "Buvette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small houſhold wine.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Buvettes. Sippings, tiplings ; and particularly the Judges drinkings, or Collations.",
+          "headword_as_printed": "Buvettes",
+          "headword_normalised": "Buvettes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sippings, tiplings ; and particularly the Judges drinkings, or Collations.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            398
+          ]
+        },
+        {
+          "raw_entry": "Buvetter : as Buveter.",
+          "headword_as_printed": "Buvetter",
+          "headword_normalised": "Buvetter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buveter.",
+          "cross_references": [
+            "Buveter"
+          ],
+          "y_span": [
+            396,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Buvotter. The ſame.",
+          "headword_as_printed": "Buvotter",
+          "headword_normalised": "Buvotter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [
+            "Buvetter",
+            "Buveter"
+          ],
+          "y_span": [
+            396,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Buxolle : m. The dial, or compaſs, whereby a ſhip is guided.",
+          "headword_as_printed": "Buxolle",
+          "headword_normalised": "Buxolle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The dial, or compaſs, whereby a ſhip is guided.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            424
+          ]
+        },
+        {
+          "raw_entry": "† Buydon : m. Such a cage,coup, or open baſket (of wicker) as Poulterers keep,and feed their chickens, or other fowl in.",
+          "headword_as_printed": "Buydon",
+          "headword_normalised": "Buydon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Such a cage,coup, or open baſket (of wicker) as Poulterers keep,and feed their chickens, or other fowl in.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Buye : as Buie. A water-pot, or pitcher.",
+          "headword_as_printed": "Buye",
+          "headword_normalised": "Buye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buie. A water-pot, or pitcher.",
+          "cross_references": [
+            "Buie"
+          ],
+          "y_span": [
+            457,
+            467
+          ]
+        },
+        {
+          "raw_entry": "Buyele : m. as Buxolle.",
+          "headword_as_printed": "Buyele",
+          "headword_normalised": "Buyele",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buxolle.",
+          "cross_references": [
+            "Buxolle"
+          ],
+          "y_span": [
+            466,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Buyer. A box-tree, or ſhrub.",
+          "headword_as_printed": "Buyer",
+          "headword_normalised": "Buyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A box-tree, or ſhrub.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Buyrette : f. as Burette.",
+          "headword_as_printed": "Buyrette",
+          "headword_normalised": "Buyrette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Burette.",
+          "cross_references": [
+            "Burette"
+          ],
+          "y_span": [
+            474,
+            485
+          ]
+        },
+        {
+          "raw_entry": "Buys : m. Box ; Look Bouïs.",
+          "headword_as_printed": "Buys",
+          "headword_normalised": "Buys",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Box ; Look Bouïs.",
+          "cross_references": [
+            "Bouïs"
+          ],
+          "y_span": [
+            484,
+            494
+          ]
+        },
+        {
+          "raw_entry": "† Buyſé : m. ée : f. Bored, full of holes into, that hath holes made into it.",
+          "headword_as_printed": "Buyſé",
+          "headword_normalised": "Buysé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bored, full of holes into, that hath holes made into it.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            510
+          ]
+        },
+        {
+          "raw_entry": "† Buyſer. To bore, pierce, make holes into, or make full of holes.",
+          "headword_as_printed": "Buyſer",
+          "headword_normalised": "Buyser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bore, pierce, make holes into, or make full of holes.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            528
+          ]
+        },
+        {
+          "raw_entry": "† Buyſine : as Buiſine.",
+          "headword_as_printed": "Buyſine",
+          "headword_normalised": "Buysine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Buiſine.",
+          "cross_references": [
+            "Buiſine"
+          ],
+          "y_span": [
+            526,
+            538
+          ]
+        },
+        {
+          "raw_entry": "† Buytronne : f. A furnace to melt, and fine, ſilver in.",
+          "headword_as_printed": "Buytronne",
+          "headword_normalised": "Buytronne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A furnace to melt, and fine, ſilver in.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Buyzart. Look Buiſart.",
+          "headword_as_printed": "Buyzart",
+          "headword_normalised": "Buyzart",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Buiſart.",
+          "cross_references": [
+            "Buiſart"
+          ],
+          "y_span": [
+            553,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Buzart. A buzzard, or bald-kite",
+          "headword_as_printed": "Buzart",
+          "headword_normalised": "Buzart",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A buzzard, or bald-kite",
+          "cross_references": [],
+          "y_span": [
+            562,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Buze. A Buzzard, or bald-kite ; alſo, as Buſe.",
+          "headword_as_printed": "Buze",
+          "headword_normalised": "Buze",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Buzzard, or bald-kite ; alſo, as Buſe.",
+          "cross_references": [
+            "Buſe"
+          ],
+          "y_span": [
+            571,
+            588
+          ]
+        },
+        {
+          "raw_entry": "Buzine : f. A bag-pipe ; or, a clowns trumpet ; a clowniſh inſtrument,made of pitched bark, and founding like a Trumpet. ¶ Gaſc. alſo, as Buſine.",
+          "headword_as_printed": "Buzine",
+          "headword_normalised": "Buzine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bag-pipe ; or, a clowns trumpet ; a clowniſh inſtrument,made of pitched bark, and founding like a Trumpet. ¶ Gaſc. alſo, as Buſine.",
+          "cross_references": [
+            "Buſine"
+          ],
+          "y_span": [
+            586,
+            622
+          ]
+        },
+        {
+          "raw_entry": "Byble: f. as Bible.",
+          "headword_as_printed": "Byble",
+          "headword_normalised": "Byble",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bible.",
+          "cross_references": [
+            "Bible"
+          ],
+          "y_span": [
+            621,
+            633
+          ]
+        },
+        {
+          "raw_entry": "Byrraſque: f. A turbulent, and high-going ſea, or horrible tempeſt at ſea ; as Birraſque.",
+          "headword_as_printed": "Byrraſque",
+          "headword_normalised": "Byrrasque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A turbulent, and high-going ſea, or horrible tempeſt at ſea ; as Birraſque.",
+          "cross_references": [
+            "Birraſque"
+          ],
+          "y_span": [
+            630,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Byrantin.A piece of coyn worth a double ducket, or thereabouts. Look Beſant, & Biſantin.",
+          "headword_as_printed": "Byrantin",
+          "headword_normalised": "Byrantin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A piece of coyn worth a double ducket, or thereabouts. Look Beſant, & Biſantin.",
+          "cross_references": [
+            "Beſant",
+            "Biſantin"
+          ],
+          "y_span": [
+            646,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Byze. The ſea-fiſh, Bonito ; vent de byze, a north wind, or a hurtful blaſt, and unpleaſant.",
+          "headword_as_printed": "Byze",
+          "headword_normalised": "Byze",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſea-fiſh, Bonito ; vent de byze, a north wind, or a hurtful blaſt, and unpleaſant.",
+          "cross_references": [],
+          "y_span": [
+            664,
+            712
+          ]
+        },
+        {
+          "raw_entry": "CA. Is ſometimes of an Adverb of place, and ſignifies, hither,to this place,this way; ſometimes an Interjection of calling, or commanding ; where one bids another come unto him; (and then ſignifies approach, draw neer, come hither ;) or to him ſomewhat ; (then ſignifying ; let's ſee there, give me that, reach hither ;) or to follow him ; (and then ſignifies follow hoe, come after, &c.) This Ca is pronounced as Sa.",
+          "headword_as_printed": "CA",
+          "headword_normalised": "CA",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Is ſometimes of an Adverb of place, and ſignifies, hither,to this place,this way; ſometimes an Interjection of calling, or commanding ; where one bids another come unto him; (and then ſignifies approach, draw neer, come hither ;) or to him ſomewhat ; (then ſignifying ; let's ſee there, give me that, reach hither ;) or to follow him ; (and then ſignifies follow hoe, come after, &c.) This Ca is pronounced as Sa.",
+          "cross_references": [],
+          "y_span": [
+            713,
+            800
+          ]
+        },
+        {
+          "raw_entry": "ça faiſons nos affaires. Courage, let us do our buſineſs.",
+          "headword_as_printed": "ça faiſons nos affaires.",
+          "headword_normalised": "ça faisons nos affaires.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "CA",
+          "target_gloss": "Courage, let us do our buſineſs.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            818
+          ]
+        },
+        {
+          "raw_entry": "ça en arriere. Formerly, in former times, heretofore.",
+          "headword_as_printed": "ça en arriere.",
+          "headword_normalised": "ça en arriere.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "CA",
+          "target_gloss": "Formerly, in former times, heretofore.",
+          "cross_references": [],
+          "y_span": [
+            815,
+            835
+          ]
+        },
+        {
+          "raw_entry": "ça & là. Diffuſedly, ſcatteringly, now here, now there, hither and thither ; in ſcattered troops, looſe companies.",
+          "headword_as_printed": "ça & là.",
+          "headword_normalised": "ça & là.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "CA",
+          "target_gloss": "Diffuſedly, ſcatteringly, now here, now there, hither and thither ; in ſcattered troops, looſe companies.",
+          "cross_references": [],
+          "y_span": [
+            834,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Caable : as Cable. A wind-fall.",
+          "headword_as_printed": "Caable",
+          "headword_normalised": "Caable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cable. A wind-fall.",
+          "cross_references": [
+            "Cable"
+          ],
+          "y_span": [
+            859,
+            870
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "CAB",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "†Cabab : m. The chucking, churring, or jouking of a Partridge.",
+          "headword_as_printed": "Cabab",
+          "headword_normalised": "Cabab",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The chucking, churring, or jouking of a Partridge.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            136
+          ]
+        },
+        {
+          "raw_entry": "†Cababezancé. Loaden with bags, and wallets ; alſo, commented on ; (a word coyned by Rab.)",
+          "headword_as_printed": "Cababezancé",
+          "headword_normalised": "Cababezancé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Loaden with bags, and wallets ; alſo, commented on ; (a word coyned by Rab.)",
+          "cross_references": [],
+          "y_span": [
+            132,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Cabaçet : m. as Cabaſſet.",
+          "headword_as_printed": "Cabaçet",
+          "headword_normalised": "Cabaçet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cabaſſet.",
+          "cross_references": [
+            "Cabaſſet"
+          ],
+          "y_span": [
+            160,
+            170
+          ]
+        },
+        {
+          "raw_entry": "Cabal : m. The money or merchandiſe which one takes of another, to yield him the half, or third, or fourth part of the gain that's made thereof.",
+          "headword_as_printed": "Cabal",
+          "headword_normalised": "Cabal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The money or merchandiſe which one takes of another, to yield him the half, or third, or fourth part of the gain that's made thereof.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            205
+          ]
+        },
+        {
+          "raw_entry": "Cabalanizer. To drink like a horſe, to ſwill, gull, quaff, tipple extreamly.",
+          "headword_as_printed": "Cabalanizer",
+          "headword_normalised": "Cabalanizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To drink like a horſe, to ſwill, gull, quaff, tipple extreamly.",
+          "cross_references": [],
+          "y_span": [
+            202,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Cabale : f. The jewels Cabal ; or, a hidden ſcience of divine myſteries, which the Rabbies affirm, was revealed, and delivered together, with the Law unto Moſes, and from him derived, by ſucceſſive relation, unto poſterity ; (yet is it, in truth, no better than a vain rabble of their own traditions ;) or, a crew of Rogues.",
+          "headword_as_printed": "Cabale",
+          "headword_normalised": "Cabale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The jewels Cabal ; or, a hidden ſcience of divine myſteries, which the Rabbies affirm, was revealed, and delivered together, with the Law unto Moſes, and from him derived, by ſucceſſive relation, unto poſterity ; (yet is it, in truth, no better than a vain rabble of their own traditions ;) or, a crew of Rogues.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Tenu ſecret comme Cabale. Concealed as a ſpecial myſterie.",
+          "headword_as_printed": "Tenu ſecret comme Cabale",
+          "headword_normalised": "Tenu secret comme Cabale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabale",
+          "target_gloss": "Concealed as a ſpecial myſterie.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Cabalin : m. ine : f. Of, or belonging to, a horſe.",
+          "headword_as_printed": "Cabalin",
+          "headword_normalised": "Cabalin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to, a horſe.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Ongle Cabaline. Seek Ongle.",
+          "headword_as_printed": "Ongle Cabaline",
+          "headword_normalised": "Ongle Cabaline",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabalin",
+          "target_gloss": "Seek Ongle.",
+          "cross_references": [
+            "Ongle"
+          ],
+          "y_span": [
+            318,
+            329
+          ]
+        },
+        {
+          "raw_entry": "Cabaliſte : m. A Cabaliſt ; a profeſſor, or underſtander of the Jewiſh traditions.",
+          "headword_as_printed": "Cabaliſte",
+          "headword_normalised": "Cabaliste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cabaliſt ; a profeſſor, or underſtander of the Jewiſh traditions.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Cabaliſtique : com. Cabaliſtical ; of, or belonging to the Jewiſh Cabal, or Jewiſh traditions.",
+          "headword_as_printed": "Cabaliſtique",
+          "headword_normalised": "Cabalistique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cabaliſtical ; of, or belonging to the Jewiſh Cabal, or Jewiſh traditions.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Caban : m. A gabardine, or cloak of felt.",
+          "headword_as_printed": "Caban",
+          "headword_normalised": "Caban",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A gabardine, or cloak of felt.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Cabane : f. A cote, or cottage ; alſo, a ſhed, or cabine, made of boughs.",
+          "headword_as_printed": "Cabane",
+          "headword_normalised": "Cabane",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cote, or cottage ; alſo, a ſhed, or cabine, made of boughs.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            399
+          ]
+        },
+        {
+          "raw_entry": "Cabaret : m. An Ale-houſe, a tipling, and victualling houſe, tent, or booth ; alſo, the herb Huewort, Foolefoot, Cabaret, Aſarabacca.",
+          "headword_as_printed": "Cabaret",
+          "headword_normalised": "Cabaret",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An Ale-houſe, a tipling, and victualling houſe, tent, or booth ; alſo, the herb Huewort, Foolefoot, Cabaret, Aſarabacca.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Suppoſt de cabaret. An Ale-knight, Ale-houſe haunter, lick-ſpigot, common tipler, ordinary drunkard.",
+          "headword_as_printed": "Suppoſt de cabaret",
+          "headword_normalised": "Suppost de cabaret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabaret",
+          "target_gloss": "An Ale-knight, Ale-houſe haunter, lick-ſpigot, common tipler, ordinary drunkard.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Cabaretter : m. A ſutler, common victualler, ale-houſe-keeper ; alſo, as Suppoſt de Cabaret.",
+          "headword_as_printed": "Cabaretter",
+          "headword_normalised": "Cabaretter",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſutler, common victualler, ale-houſe-keeper ; alſo, as Suppoſt de Cabaret.",
+          "cross_references": [
+            "Suppoſt de Cabaret"
+          ],
+          "y_span": [
+            448,
+            475
+          ]
+        },
+        {
+          "raw_entry": "Cabaretrer. To frequent ale-houſes.",
+          "headword_as_printed": "Cabaretrer",
+          "headword_normalised": "Cabaretrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To frequent ale-houſes.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            486
+          ]
+        },
+        {
+          "raw_entry": "Cabas : m. A frail (for raiſins, or figs.)",
+          "headword_as_printed": "Cabas",
+          "headword_normalised": "Cabas",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A frail (for raiſins, or figs.)",
+          "cross_references": [],
+          "y_span": [
+            482,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Vn vieil cabas. An old frail wherein figs, &c. have been ; alſo, an old, or decayed woman, that hath been a good fellow in her dayes.",
+          "headword_as_printed": "Vn vieil cabas",
+          "headword_normalised": "Vn vieil cabas",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabas",
+          "target_gloss": "An old frail wherein figs, &c. have been ; alſo, an old, or decayed woman, that hath been a good fellow in her dayes.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Cabaſſé : m. ée : f. Frailed ; put, or packed up in a fraile ; heaped, or hoorded up together, as in a frail.",
+          "headword_as_printed": "Cabaſſé",
+          "headword_normalised": "Cabassé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Frailed ; put, or packed up in a fraile ; heaped, or hoorded up together, as in a frail.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            545
+          ]
+        },
+        {
+          "raw_entry": "Cabaſſeau : as Cabaſeau.",
+          "headword_as_printed": "Cabaſſeau",
+          "headword_normalised": "Cabasseau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cabaſeau.",
+          "cross_references": [
+            "Cabaſeau"
+          ],
+          "y_span": [
+            543,
+            553
+          ]
+        },
+        {
+          "raw_entry": "Cabaſſer. To fill a frail with Raiſins, &c. to put, or pack up in a frail ; alſo, to heap, or hoord up together, as raiſins, &c. in a frail.",
+          "headword_as_printed": "Cabaſſer",
+          "headword_normalised": "Cabasser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To fill a frail with Raiſins, &c. to put, or pack up in a frail ; alſo, to heap, or hoord up together, as raiſins, &c. in a frail.",
+          "cross_references": [],
+          "y_span": [
+            551,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Cabaſſet : m. A ſleight helmet, or caſket.",
+          "headword_as_printed": "Cabaſſet",
+          "headword_normalised": "Cabasset",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſleight helmet, or caſket.",
+          "cross_references": [],
+          "y_span": [
+            579,
+            589
+          ]
+        },
+        {
+          "raw_entry": "Cabaſſet de papier. A long hood, or Miter, of paper.",
+          "headword_as_printed": "Cabaſſet de papier",
+          "headword_normalised": "Cabasset de papier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabaſſet",
+          "target_gloss": "A long hood, or Miter, of paper.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            606
+          ]
+        },
+        {
+          "raw_entry": "Cabaſſon : m. A certain little, toothleſs, and great headed fiſh.",
+          "headword_as_printed": "Cabaſſon",
+          "headword_normalised": "Cabasson",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain little, toothleſs, and great headed fiſh.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            623
+          ]
+        },
+        {
+          "raw_entry": "Cabat : as Cabal.",
+          "headword_as_printed": "Cabat",
+          "headword_normalised": "Cabat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cabal.",
+          "cross_references": [
+            "Cabal"
+          ],
+          "y_span": [
+            621,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Cabau : as Cabal.",
+          "headword_as_printed": "Cabau",
+          "headword_normalised": "Cabau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cabal.",
+          "cross_references": [
+            "Cabal"
+          ],
+          "y_span": [
+            630,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Cabaillau : m. Freſh cod.",
+          "headword_as_printed": "Cabaillau",
+          "headword_normalised": "Cabaillau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Freſh cod.",
+          "cross_references": [],
+          "y_span": [
+            638,
+            649
+          ]
+        },
+        {
+          "raw_entry": "Cabeçon : as Caveçon.",
+          "headword_as_printed": "Cabeçon",
+          "headword_normalised": "Cabeçon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Caveçon.",
+          "cross_references": [
+            "Caveçon"
+          ],
+          "y_span": [
+            647,
+            659
+          ]
+        },
+        {
+          "raw_entry": "Cabeſtant : m. The Capſtane of a ſhip.",
+          "headword_as_printed": "Cabeſtant",
+          "headword_normalised": "Cabestant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Capſtane of a ſhip.",
+          "cross_references": [],
+          "y_span": [
+            655,
+            667
+          ]
+        },
+        {
+          "raw_entry": "Cabilaud : m. The Chevin ; (termed ſo by French Purveyors.)",
+          "headword_as_printed": "Cabilaud",
+          "headword_normalised": "Cabilaud",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Chevin ; (termed ſo by French Purveyors.)",
+          "cross_references": [],
+          "y_span": [
+            665,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Cabillau : m. Freſh cod.",
+          "headword_as_printed": "Cabillau",
+          "headword_normalised": "Cabillau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Freſh cod.",
+          "cross_references": [],
+          "y_span": [
+            681,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Cabinet : m. A cabinet, or casket, for jewels, &c. alſo, a cloſet, little chamber, a wardrobe, wherein one keeps his beſt, or moſt eſteemed, ſubſtance ; alſo, an arbour in a garden.",
+          "headword_as_printed": "Cabinet",
+          "headword_normalised": "Cabinet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cabinet, or casket, for jewels, &c. alſo, a cloſet, little chamber, a wardrobe, wherein one keeps his beſt, or moſt eſteemed, ſubſtance ; alſo, an arbour in a garden.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Cabinet d'Allemagne. A kind of ſtandiſh ; or a ſmall cabinet ſerving for, or having in it a ſtandiſh.",
+          "headword_as_printed": "Cabinet d'Allemagne",
+          "headword_normalised": "Cabinet d'Allemagne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabinet",
+          "target_gloss": "A kind of ſtandiſh ; or a ſmall cabinet ſerving for, or having in it a ſtandiſh.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            755
+          ]
+        },
+        {
+          "raw_entry": "Le cabinet du Roy. The privy chamber.",
+          "headword_as_printed": "Le cabinet du Roy",
+          "headword_normalised": "Le cabinet du Roy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cabinet",
+          "target_gloss": "The privy chamber.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Cabirotade : as Capirotade.",
+          "headword_as_printed": "Cabirotade",
+          "headword_normalised": "Cabirotade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Capirotade.",
+          "cross_references": [
+            "Capirotade"
+          ],
+          "y_span": [
+            762,
+            773
+          ]
+        },
+        {
+          "raw_entry": "Cabirots : m. The ſperm, or ſpawn of Sturgeons, ſpread upon bread, and eaten with vinegar, oyl and pepper.",
+          "headword_as_printed": "Cabirots",
+          "headword_normalised": "Cabirots",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſperm, or ſpawn of Sturgeons, ſpread upon bread, and eaten with vinegar, oyl and pepper.",
+          "cross_references": [],
+          "y_span": [
+            771,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Cable : m. A cable, or great rope.",
+          "headword_as_printed": "Cable",
+          "headword_normalised": "Cable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cable, or great rope.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Cable : f. A wind-fall, a tree overthrown, by wind, or tempeſtuous weather.",
+          "headword_as_printed": "Cable",
+          "headword_normalised": "Cable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wind-fall, a tree overthrown, by wind, or tempeſtuous weather.",
+          "cross_references": [],
+          "y_span": [
+            804,
+            825
+          ]
+        },
+        {
+          "raw_entry": "Cabochard : m. arde : f. Heady, wilful, obſtinate ; giddy, fantaſtical, hair-brain'd.",
+          "headword_as_printed": "Cabochard",
+          "headword_normalised": "Cabochard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. arde : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Heady, wilful, obſtinate ; giddy, fantaſtical, hair-brain'd.",
+          "cross_references": [],
+          "y_span": [
+            823,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Caboche : f. The Head. ¶ Pic. or Cabbidge. ¶ Jerz.",
+          "headword_as_printed": "Caboche",
+          "headword_normalised": "Caboche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Head. ¶ Pic. or Cabbidge. ¶ Jerz.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Caboche bien tymbrée. A well-garniſhed",
+          "headword_as_printed": "Caboche bien tymbrée",
+          "headword_normalised": "Caboche bien tymbrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caboche",
+          "target_gloss": "A well-garniſhed",
+          "cross_references": [],
+          "y_span": [
+            856,
+            874
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n105/mode/1up",
+    "width": 6193,
+    "height": 10368,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 648,
+      "x_div1": 2324,
+      "x_div2": 4016,
+      "x_right": 5716,
+      "y_frame_top": 884,
+      "y_header_bot": 1148,
+      "y_frame_bot": 9116
+    },
+    "vision_col_lines": [
+      84,
+      82,
+      87
+    ]
+  }
+}

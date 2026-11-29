@@ -1,0 +1,1892 @@
+{
+  "leaf_num": 601,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "VOI",
+    "VOI",
+    "VOL"
+  ],
+  "signature": null,
+  "catchword": "Volet :",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "VOI",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Voarrier : m. A Glaſier, a glaſs-maker.",
+          "headword_as_printed": "Voarrier",
+          "headword_normalised": "Voarrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Glaſier, a glaſs-maker.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Voarriere : f. A glaſs-window ; alſo, as Voarrerie.",
+          "headword_as_printed": "Voarriere",
+          "headword_normalised": "Voarriere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A glaſs-window ; alſo, as Voarrerie.",
+          "cross_references": [
+            "Voarrerie"
+          ],
+          "y_span": [
+            127,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Vocable : m. A word, a term.",
+          "headword_as_printed": "Vocable",
+          "headword_normalised": "Vocable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A word, a term.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Vocabulaire : m. A Vocabulary, Dictionary, world of words.",
+          "headword_as_printed": "Vocabulaire",
+          "headword_normalised": "Vocabulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Vocabulary, Dictionary, world of words.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Vocal : m. ale : f. Vocal ; belonging to, or conſiſting in, the voice ; alſo, well tuned, that maketh a diſtinct ſound, and reſounding, or that hath a loud voice.",
+          "headword_as_printed": "Vocal",
+          "headword_normalised": "Vocal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vocal ; belonging to, or conſiſting in, the voice ; alſo, well tuned, that maketh a diſtinct ſound, and reſounding, or that hath a loud voice.",
+          "cross_references": [],
+          "y_span": [
+            173,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Oiſeau vocale. A bird which may be taught to ſpeak.",
+          "headword_as_printed": "Oiſeau vocale",
+          "headword_normalised": "Oiseau vocale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vocal",
+          "target_gloss": "A bird which may be taught to ſpeak.",
+          "cross_references": [],
+          "y_span": [
+            207,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Vocale : f. A vowel.",
+          "headword_as_printed": "Vocale",
+          "headword_normalised": "Vocale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vowel.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            237
+          ]
+        },
+        {
+          "raw_entry": "Vocalizé : m. ée : f. Vowelled, made a Vowel.",
+          "headword_as_printed": "Vocalizé",
+          "headword_normalised": "Vocalizé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vowelled, made a Vowel.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Vocation : f. A vocation, a calling.",
+          "headword_as_printed": "Vocation",
+          "headword_normalised": "Vocation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vocation, a calling.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Vociferation : f. A vociferation, exclamation, braying, loud crying.",
+          "headword_as_printed": "Vociferation",
+          "headword_normalised": "Vociferation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vociferation, exclamation, braying, loud crying.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            282
+          ]
+        },
+        {
+          "raw_entry": "† Vociferer. To exclame, bray, cry out, cry aloud.",
+          "headword_as_printed": "Vociferer",
+          "headword_normalised": "Vociferer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To exclame, bray, cry out, cry aloud.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            298
+          ]
+        },
+        {
+          "raw_entry": "† Vociter. To call often.",
+          "headword_as_printed": "Vociter",
+          "headword_normalised": "Vociter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To call often.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Voeu : m. A vow, religious promiſe, deep or devout proteſtation.",
+          "headword_as_printed": "Voeu",
+          "headword_normalised": "Voeu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A vow, religious promiſe, deep or devout proteſtation.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Vogue : f. Vogue, ſway, ſwindge ; authority, power ; a clear paſſage, as of a ſhip in a broad ſea.",
+          "headword_as_printed": "Vogue",
+          "headword_normalised": "Vogue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vogue, ſway, ſwindge ; authority, power ; a clear paſſage, as of a ſhip in a broad ſea.",
+          "cross_references": [],
+          "y_span": [
+            323,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Une vogue de faveur de peu de durée. A geer of favour, momentary grace.",
+          "headword_as_printed": "Une vogue de faveur de peu de durée",
+          "headword_normalised": "Une vogue de faveur de peu de durée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vogue",
+          "target_gloss": "A geer of favour, momentary grace.",
+          "cross_references": [],
+          "y_span": [
+            351,
+            372
+          ]
+        },
+        {
+          "raw_entry": "Voguement : m. A ſailing forth, or forward ; a parting, or paſſing along under ſail.",
+          "headword_as_printed": "Voguement",
+          "headword_normalised": "Voguement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſailing forth, or forward ; a parting, or paſſing along under ſail.",
+          "cross_references": [],
+          "y_span": [
+            369,
+            391
+          ]
+        },
+        {
+          "raw_entry": "† Voguer. To ſail forth, or forward ; to ſet ſail, hoiſe up ſails, put forth unto the ſea ; to part, or paſs along under ſail.",
+          "headword_as_printed": "Voguer",
+          "headword_normalised": "Voguer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſail forth, or forward ; to ſet ſail, hoiſe up ſails, put forth unto the ſea ; to part, or paſs along under ſail.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Vogue avant. On a Gods name, on forward, on afore.",
+          "headword_as_printed": "Vogue avant",
+          "headword_normalised": "Vogue avant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voguer",
+          "target_gloss": "On a Gods name, on forward, on afore.",
+          "cross_references": [],
+          "y_span": [
+            414,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Vogue la gallere. See Gallere.",
+          "headword_as_printed": "Vogue la gallere",
+          "headword_normalised": "Vogue la gallere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voguer",
+          "target_gloss": "See Gallere.",
+          "cross_references": [
+            "Gallere"
+          ],
+          "y_span": [
+            432,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Voici. See here, look here, behold here.",
+          "headword_as_printed": "Voici",
+          "headword_normalised": "Voici",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See here, look here, behold here.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Voicture, & Voicturier. See Voiture, & Voiturier.",
+          "headword_as_printed": "Voicture, & Voicturier",
+          "headword_normalised": "Voicture, & Voicturier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Voiture, & Voiturier.",
+          "cross_references": [
+            "Voiture",
+            "Voiturier"
+          ],
+          "y_span": [
+            459,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Voïe. See Voye.",
+          "headword_as_printed": "Voïe",
+          "headword_normalised": "Voïe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Voye.",
+          "cross_references": [
+            "Voye"
+          ],
+          "y_span": [
+            477,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Voïer. Look Voyer.",
+          "headword_as_printed": "Voïer",
+          "headword_normalised": "Voïer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Voyer.",
+          "cross_references": [
+            "Voyer"
+          ],
+          "y_span": [
+            486,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Voilà. Look, ſee, loe, behold, there.",
+          "headword_as_printed": "Voilà",
+          "headword_normalised": "Voilà",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look, ſee, loe, behold, there.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Voilà ce que ie demande. Why that's the thing I ask.",
+          "headword_as_printed": "Voilà ce que ie demande",
+          "headword_normalised": "Voilà ce que ie demande",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voilà",
+          "target_gloss": "Why that's the thing I ask.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Ie croy que voilà le plus propre. This is, as I think, the fitteſt.",
+          "headword_as_printed": "Ie croy que voilà le plus propre",
+          "headword_normalised": "Ie croy que voilà le plus propre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voilà",
+          "target_gloss": "This is, as I think, the fitteſt.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Voile : m. A Vail ; ( uſed by Nuns, widows, or churched women ; ) alſo, a curtain or other cloth to cover, or lay over, a thing.",
+          "headword_as_printed": "Voile",
+          "headword_normalised": "Voile",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Vail ; ( uſed by Nuns, widows, or churched women ; ) alſo, a curtain or other cloth to cover, or lay over, a thing.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Voile : f. The ſail of a ſhip ; alſo, a ſail, or ſhip ; whence, 200 voiles ; 200 ſhips, or ſail of ſhips.",
+          "headword_as_printed": "Voile",
+          "headword_normalised": "Voile",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſail of a ſhip ; alſo, a ſail, or ſhip ; whence, 200 voiles ; 200 ſhips, or ſail of ſhips.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            587
+          ]
+        },
+        {
+          "raw_entry": "À voile deſployée. With ſails diſplaied ; haſtily, ſpeedily, furiouſly ; with might and main, as faſt, and as much, as one can.",
+          "headword_as_printed": "À voile deſployée",
+          "headword_normalised": "À voile desployée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voile",
+          "target_gloss": "With ſails diſplaied ; haſtily, ſpeedily, furiouſly ; with might and main, as faſt, and as much, as one can.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            613
+          ]
+        },
+        {
+          "raw_entry": "À voile rancade. See Rancade.",
+          "headword_as_printed": "À voile rancade",
+          "headword_normalised": "À voile rancade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voile",
+          "target_gloss": "See Rancade.",
+          "cross_references": [
+            "Rancade"
+          ],
+          "y_span": [
+            610,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Friand à la voile. Navire friand à la voile. A ſhip that goes exceeding well and ſwiftly, an excellent ſailer.",
+          "headword_as_printed": "Friand à la voile. Navire friand à la voile",
+          "headword_normalised": "Friand à la voile. Navire friand à la voile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voile",
+          "target_gloss": "A ſhip that goes exceeding well and ſwiftly, an excellent ſailer.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Donner ( ou faire ) voile à tous vents. To ſail with, or be carried by, every wind ; to do always as others do ; alſo, to be tranſported by every windie motion of his own vain thoughts.",
+          "headword_as_printed": "Donner ( ou faire ) voile à tous vents",
+          "headword_normalised": "Donner ( ou faire ) voile à tous vents",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voile",
+          "target_gloss": "To ſail with, or be carried by, every wind ; to do always as others do ; alſo, to be tranſported by every windie motion of his own vain thoughts.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Faire voile. To ſet ſail, to make out to ſea, &c.",
+          "headword_as_printed": "Faire voile",
+          "headword_normalised": "Faire voile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voile",
+          "target_gloss": "To ſet ſail, to make out to ſea, &c.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Voilé : m. ée : f. Vayled ; attired in, or covered with, a vayl ; alſo, profeſſed, as a Nun ; alſo, furniſhed, with ſayls.",
+          "headword_as_printed": "Voilé",
+          "headword_normalised": "Voilé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vayled ; attired in, or covered with, a vayl ; alſo, profeſſed, as a Nun ; alſo, furniſhed, with ſayls.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Voiler. To vail, to cover with, or attire in, a vail ; alſo, to make a Nun of ; alſo, to excuſe, overſhadow, hide, conceal.",
+          "headword_as_printed": "Voiler",
+          "headword_normalised": "Voiler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vail, to cover with, or attire in, a vail ; alſo, to make a Nun of ; alſo, to excuſe, overſhadow, hide, conceal.",
+          "cross_references": [],
+          "y_span": [
+            717,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Voilier : m. ere : f. Of a ſail, having ſails.",
+          "headword_as_printed": "Voilier",
+          "headword_normalised": "Voilier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of a ſail, having ſails.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Voir : m. Truth, a true tale or matter, ſooth. ( v.m )",
+          "headword_as_printed": "Voir",
+          "headword_normalised": "Voir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Truth, a true tale or matter, ſooth. ( v.m )",
+          "cross_references": [],
+          "y_span": [
+            762,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Voir. To ſee. Look Veoir.",
+          "headword_as_printed": "Voir",
+          "headword_normalised": "Voir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſee. Look Veoir.",
+          "cross_references": [
+            "Veoir"
+          ],
+          "y_span": [
+            780,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Voire. But, yea but ; ſurely, certainly, verily, indeed ; forſooth ; alſo,",
+          "headword_as_printed": "Voire",
+          "headword_normalised": "Voire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "But, yea but ; ſurely, certainly, verily, indeed ; forſooth ; alſo,",
+          "cross_references": [],
+          "y_span": [
+            789,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Voire Dea. ( Ironicall ) yes forſooth, yea, ywis, much, as though, in my tother hoſe.",
+          "headword_as_printed": "Voire Dea",
+          "headword_normalised": "Voire Dea",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voire",
+          "target_gloss": "( Ironicall ) yes forſooth, yea, ywis, much, as though, in my tother hoſe.",
+          "cross_references": [],
+          "y_span": [
+            807,
+            828
+          ]
+        },
+        {
+          "raw_entry": "Voire voirement s'il n'eſtoit point ainſi. As though forſooth it were not ſo ; or by your favour ſir it was even ſo :",
+          "headword_as_printed": "Voire voirement s'il n'eſtoit point ainſi",
+          "headword_normalised": "Voire voirement s'il n'estoit point ainsi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voire",
+          "target_gloss": "As though forſooth it were not ſo ; or by your favour ſir it was even ſo :",
+          "cross_references": [],
+          "y_span": [
+            824,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Il s'eſt mocque de moy, voire il ma batu. He mocked me, yea, and beat me to ; or, he gave me both quips and cuts, both mocks and ſtroaks, to boot.",
+          "headword_as_printed": "Il s'eſt mocque de moy, voire il ma batu",
+          "headword_normalised": "Il s'est mocque de moy, voire il ma batu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voire",
+          "target_gloss": "He mocked me, yea, and beat me to ; or, he gave me both quips and cuts, both mocks and ſtroaks, to boot.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            889
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "VOI",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Voirement. Surely, certainly, verily ; for-ſooth ; indeed.",
+          "headword_as_printed": "Voirement",
+          "headword_normalised": "Voirement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Surely, certainly, verily ; for-ſooth ; indeed.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            136
+          ]
+        },
+        {
+          "raw_entry": "Voirie : f. Juriſdiction, &c. as Iuſtice ; whence,",
+          "headword_as_printed": "Voirie",
+          "headword_normalised": "Voirie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Juriſdiction, &c. as Iuſtice ; whence,",
+          "cross_references": [
+            "Iuſtice"
+          ],
+          "y_span": [
+            134,
+            155
+          ]
+        },
+        {
+          "raw_entry": "Grande voirie. Mean Juriſdiction ; or as, La moyenne Iuſtice ; & ſimple voirie. Baſe, or low Juriſdiction.",
+          "headword_as_printed": "Grande voirie",
+          "headword_normalised": "Grande voirie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voirie",
+          "target_gloss": "Mean Juriſdiction ; or as, La moyenne Iuſtice ; & ſimple voirie. Baſe, or low Juriſdiction.",
+          "cross_references": [
+            "La moyenne Iuſtice"
+          ],
+          "y_span": [
+            151,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Voirie : f. A way, path, road, or ſtreet ; alſo, the layſtal of a Town ; the place whereon all the dung, and filth of a town is laid, or unloaden ; (in which ſenſe it is much uſed plurally.)",
+          "headword_as_printed": "Voirie",
+          "headword_normalised": "Voirie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A way, path, road, or ſtreet ; alſo, the layſtal of a Town ; the place whereon all the dung, and filth of a town is laid, or unloaden ; (in which ſenſe it is much uſed plurally.)",
+          "cross_references": [],
+          "y_span": [
+            179,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Gens de voirie. Scavingers, dung-farmers, gold-finders.",
+          "headword_as_printed": "Gens de voirie",
+          "headword_normalised": "Gens de voirie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voirie",
+          "target_gloss": "Scavingers, dung-farmers, gold-finders.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Voiriſier. Allez voiriſier. A Pariſian equi-vocation upon Allez vous fier ; truſt to it if you liſt ; and uſed in deteſtation of a filthy, or dung-hill-like thing.",
+          "headword_as_printed": "Voiriſier",
+          "headword_normalised": "Voirisier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Allez voiriſier. A Pariſian equi-vocation upon Allez vous fier ; truſt to it if you liſt ; and uſed in deteſtation of a filthy, or dung-hill-like thing.",
+          "cross_references": [],
+          "y_span": [
+            232,
+            269
+          ]
+        },
+        {
+          "raw_entry": "† Voirre : m. Glaß.",
+          "headword_as_printed": "Voirre",
+          "headword_normalised": "Voirre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaß.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            279
+          ]
+        },
+        {
+          "raw_entry": "Voirre dormant. Look under Dormant.",
+          "headword_as_printed": "Voirre dormant",
+          "headword_normalised": "Voirre dormant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voirre",
+          "target_gloss": "Look under Dormant.",
+          "cross_references": [
+            "Dormant"
+          ],
+          "y_span": [
+            277,
+            288
+          ]
+        },
+        {
+          "raw_entry": "† Voirré : m. ée : f. Glaſſie, of glaß.",
+          "headword_as_printed": "Voirré",
+          "headword_normalised": "Voirré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaſſie, of glaß.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            298
+          ]
+        },
+        {
+          "raw_entry": "† Voirrier : m. A Glaſier.",
+          "headword_as_printed": "Voirrier",
+          "headword_normalised": "Voirrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Glaſier.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            306
+          ]
+        },
+        {
+          "raw_entry": "† Voirriere : f. A glaß-window, glaß-work.",
+          "headword_as_printed": "Voirriere",
+          "headword_normalised": "Voirriere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A glaß-window, glaß-work.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            323
+          ]
+        },
+        {
+          "raw_entry": "† Voirrin : m. ine : f. Glaſſie, of glaß ; alſo, tranſparent.",
+          "headword_as_printed": "Voirrin",
+          "headword_normalised": "Voirrin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaſſie, of glaß ; alſo, tranſparent.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            342
+          ]
+        },
+        {
+          "raw_entry": "† Voirrine : f. as Voirriere.",
+          "headword_as_printed": "Voirrine",
+          "headword_normalised": "Voirrine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Voirriere.",
+          "cross_references": [
+            "Voirriere"
+          ],
+          "y_span": [
+            340,
+            350
+          ]
+        },
+        {
+          "raw_entry": "† Voirrinier : m. A Glaſier ; a glaſs-maker ; a worker in glaſs.",
+          "headword_as_printed": "Voirrinier",
+          "headword_normalised": "Voirrinier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Glaſier ; a glaſs-maker ; a worker in glaſs.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            369
+          ]
+        },
+        {
+          "raw_entry": "† Voiſe, voiſent. Qu'il s'en voiſe ; qu'ils s'en voiſent. Let him, or them, go.",
+          "headword_as_printed": "Voiſe, voiſent",
+          "headword_normalised": "Voise, voisent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Qu'il s'en voiſe ; qu'ils s'en voiſent. Let him, or them, go.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Voiſin . m. A neighbour.",
+          "headword_as_printed": "Voiſin",
+          "headword_normalised": "Voisin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A neighbour.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            396
+          ]
+        },
+        {
+          "raw_entry": "Bien eſt en ſa maiſon qui de ſes voiſins eſt aimé ; Prov. He that hath neighbours love lives well at home.",
+          "headword_as_printed": "Bien eſt en ſa maiſon qui de ſes voiſins eſt aimé ; Prov.",
+          "headword_normalised": "Bien est en sa maison qui de ses voisins est aimé ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſin",
+          "target_gloss": "He that hath neighbours love lives well at home.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Bon advocat mauvais voiſin ; Prov. The beſt Lawyer is the worſt neighbour ; thoſe that know moſt are worſt to dwell by.",
+          "headword_as_printed": "Bon advocat mauvais voiſin ; Prov.",
+          "headword_normalised": "Bon advocat mauvais voisin ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſin",
+          "target_gloss": "The beſt Lawyer is the worſt neighbour ; thoſe that know moſt are worſt to dwell by.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Qui a bon voiſin a bon matin ; Prov. He that hath a good neighbour gets good words.",
+          "headword_as_printed": "Qui a bon voiſin a bon matin ; Prov.",
+          "headword_normalised": "Qui a bon voisin a bon matin ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſin",
+          "target_gloss": "He that hath a good neighbour gets good words.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Tenir ne faut pour bon voiſin un ami de table, & de vin ; Prov. Trencher friends are ſeldom good neighbours ; they will feaſt it, but not faſt it with you ; or when your proviſion fails them, their company fails you.",
+          "headword_as_printed": "Tenir ne faut pour bon voiſin un ami de table, & de vin ; Prov.",
+          "headword_normalised": "Tenir ne faut pour bon voisin un ami de table, & de vin ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſin",
+          "target_gloss": "Trencher friends are ſeldom good neighbours ; they will feaſt it, but not faſt it with you ; or when your proviſion fails them, their company fails you.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Voiſin : m. ine : f. Neighbouring, or near unto ; hard by, not far off ; alſo, very like un-to.",
+          "headword_as_printed": "Voiſin",
+          "headword_normalised": "Voisin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ine : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neighbouring, or near unto ; hard by, not far off ; alſo, very like un-to.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            538
+          ]
+        },
+        {
+          "raw_entry": "Voiſinage: m. Neighbourhood, nighneſs, near-neſs.",
+          "headword_as_printed": "Voiſinage",
+          "headword_normalised": "Voisinage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neighbourhood, nighneſs, near-neſs.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            557
+          ]
+        },
+        {
+          "raw_entry": "En mauvais voiſinage ſe loge on ; Prov. The pooreſt ſwad affords a pad ; ill neighbours may be lodged among.",
+          "headword_as_printed": "En mauvais voiſinage ſe loge on ; Prov.",
+          "headword_normalised": "En mauvais voisinage se loge on ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſinage",
+          "target_gloss": "The pooreſt ſwad affords a pad ; ill neighbours may be lodged among.",
+          "cross_references": [],
+          "y_span": [
+            554,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Voiſinal : m. ale : f. Neighbouring, or neigh-bourly.",
+          "headword_as_printed": "Voiſinal",
+          "headword_normalised": "Voisinal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neighbouring, or neigh-bourly.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Chemin voiſinal. as under Chemin.",
+          "headword_as_printed": "Chemin voiſinal",
+          "headword_normalised": "Chemin voisinal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſinal",
+          "target_gloss": "as under Chemin.",
+          "cross_references": [
+            "Chemin"
+          ],
+          "y_span": [
+            600,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Teſmoings voiſinaux. Which dwell near the land, &c. in controverſie.",
+          "headword_as_printed": "Teſmoings voiſinaux",
+          "headword_normalised": "Tesmoings voisinaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiſinal",
+          "target_gloss": "Which dwell near the land, &c. in controverſie.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Voiſinance : f. Nearneſs, neighbourhood.",
+          "headword_as_printed": "Voiſinance",
+          "headword_normalised": "Voisinance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nearneſs, neighbourhood.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Voiſiné : m. Ceux du voiſiné. The neigh-bours, or thoſe that dwell thereabouts.",
+          "headword_as_printed": "Voiſiné",
+          "headword_normalised": "Voisiné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ceux du voiſiné. The neigh-bours, or thoſe that dwell thereabouts.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Voiſine : f. A ſhe neighbour ; whence the Proverb ; Pour graſſe que ſoit la geline, elle a beſoing de ſa voiſine ; The fatteſt hen within the coop, without good neighbours will ſoon droop.",
+          "headword_as_printed": "Voiſine",
+          "headword_normalised": "Voisine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhe neighbour ; whence the Proverb ; Pour graſſe que ſoit la geline, elle a beſoing de ſa voiſine ; The fatteſt hen within the coop, without good neighbours will ſoon droop.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Voiſiner. To be neibour, nigh, near, or ad-joyning unto ; alſo, to goſſip it, or go to viſit neighbours.",
+          "headword_as_printed": "Voiſiner",
+          "headword_normalised": "Voisiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To be neibour, nigh, near, or ad-joyning unto ; alſo, to goſſip it, or go to viſit neighbours.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            726
+          ]
+        },
+        {
+          "raw_entry": "† Voiſtrer. Look Veautrer.",
+          "headword_as_printed": "Voiſtrer",
+          "headword_normalised": "Voistrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Veautrer.",
+          "cross_references": [
+            "Veautrer"
+          ],
+          "y_span": [
+            725,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Voiture : f Carriage, portage, fraight, loading ; alſo, a load, Carr-ful, or Cart-full.",
+          "headword_as_printed": "Voiture",
+          "headword_normalised": "Voiture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Carriage, portage, fraight, loading ; alſo, a load, Carr-ful, or Cart-full.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Voituré : m. ée : f. Carried by a Cart, &c.",
+          "headword_as_printed": "Voituré",
+          "headword_normalised": "Voituré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Carried by a Cart, &c.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            762
+          ]
+        },
+        {
+          "raw_entry": "Voiturer. To carry by Cart, Wain, wag-gon, &c.",
+          "headword_as_printed": "Voiturer",
+          "headword_normalised": "Voiturer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To carry by Cart, Wain, wag-gon, &c.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Bien voiturer ſa viande.. Throughly to diſgeſt (or as we ſay, to ſhake down) his meat by tra-vel, or exerciſe.",
+          "headword_as_printed": "Bien voiturer ſa viande",
+          "headword_normalised": "Bien voiturer sa viande",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voiturer",
+          "target_gloss": "Throughly to diſgeſt (or as we ſay, to ſhake down) his meat by tra-vel, or exerciſe.",
+          "cross_references": [],
+          "y_span": [
+            779,
+            808
+          ]
+        },
+        {
+          "raw_entry": "Voiturier : m. A Carrier, (eſpecially by Wain, or Wagon) a Wain-man, or Wagon-man.",
+          "headword_as_printed": "Voiturier",
+          "headword_normalised": "Voiturier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Carrier, (eſpecially by Wain, or Wagon) a Wain-man, or Wagon-man.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Voix : f. A voice, a ſound, noiſe, tune, word, cry ; or repercuſſion of the air ; talk, bruit, report.",
+          "headword_as_printed": "Voix",
+          "headword_normalised": "Voix",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A voice, a ſound, noiſe, tune, word, cry ; or repercuſſion of the air ; talk, bruit, report.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            844
+          ]
+        },
+        {
+          "raw_entry": "Avoir voix en chapitre. To be heard attentive-ly and with reſpect ; to be of authority, or bear ſome ſway, in a publick aſſembly.",
+          "headword_as_printed": "Avoir voix en chapitre",
+          "headword_normalised": "Avoir voix en chapitre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voix",
+          "target_gloss": "To be heard attentive-ly and with reſpect ; to be of authority, or bear ſome ſway, in a publick aſſembly.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Ie n'en ay eu vent, ny voix. I ne'r heard word of it.",
+          "headword_as_printed": "Ie n'en ay eu vent, ny voix",
+          "headword_normalised": "Ie n'en ay eu vent, ny voix",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voix",
+          "target_gloss": "I ne'r heard word of it.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            889
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "VOL",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Vol : m. A flight, or flying ; a quick running, a ſpeedy paſſage ; haſty courſe ; alſo, robbing, or ſtripping by the high-way ſide ; alſo, a Lure, in Blazon.",
+          "headword_as_printed": "Vol",
+          "headword_normalised": "Vol",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flight, or flying ; a quick running, a ſpeedy paſſage ; haſty courſe ; alſo, robbing, or ſtripping by the high-way ſide ; alſo, a Lure, in Blazon.",
+          "cross_references": [],
+          "y_span": [
+            114,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Le vol du chapon. Is by the cuſtoms of Clermont, Orleans, Berri, le Perche, Blois, Romorantin, Leuroux, & Trembleui, an Arpent ; ( by thoſe of Chaſteauneuf, an Arpent and an half ; by thoſe of S. Aignan, Chabris, & Auvergne, a ſeſterée ; and by thoſe of Anjou, and le Maine 320 ſingle paces, of the ground lying nex unto, or about a gentlemans Mannor houſe, or principal meſſuage ; with which in default of a competent garden, it ever falls unto the ſhare of the eldeſt heir,",
+          "headword_as_printed": "Le vol du chapon.",
+          "headword_normalised": "Le vol du chapon.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vol",
+          "target_gloss": "Is by the cuſtoms of Clermont, Orleans, Berri, le Perche, Blois, Romorantin, Leuroux, & Trembleui, an Arpent ; ( by thoſe of Chaſteauneuf, an Arpent and an half ; by thoſe of S. Aignan, Chabris, & Auvergne, a ſeſterée ; and by thoſe of Anjou, and le Maine 320 ſingle paces, of the ground lying nex unto, or about a gentlemans Mannor houſe, or principal meſſuage ; with which in default of a competent garden, it ever falls unto the ſhare of the eldeſt heir,",
+          "cross_references": [],
+          "y_span": [
+            150,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Volage : com. Light, giddy, ſhittle-headed ; inconſtant, fickle, humourous ; flitting ; ſhallow-brain'd, inconſiderate, raſh.",
+          "headword_as_printed": "Volage",
+          "headword_normalised": "Volage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Light, giddy, ſhittle-headed ; inconſtant, fickle, humourous ; flitting ; ſhallow-brain'd, inconſiderate, raſh.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            279
+          ]
+        },
+        {
+          "raw_entry": "Appel volage. Look Appel.",
+          "headword_as_printed": "Appel volage.",
+          "headword_normalised": "Appel volage.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volage",
+          "target_gloss": "Look Appel.",
+          "cross_references": [
+            "Appel"
+          ],
+          "y_span": [
+            276,
+            287
+          ]
+        },
+        {
+          "raw_entry": "Rente volage. A rent raiſed of, or purchaſed for money.",
+          "headword_as_printed": "Rente volage.",
+          "headword_normalised": "Rente volage.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volage",
+          "target_gloss": "A rent raiſed of, or purchaſed for money.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            304
+          ]
+        },
+        {
+          "raw_entry": "Volagement. Lightly, giddily, inconſtantly, fickly ; humorouſly ; raſhly.",
+          "headword_as_printed": "Volagement",
+          "headword_normalised": "Volagement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lightly, giddily, inconſtantly, fickly ; humorouſly ; raſhly.",
+          "cross_references": [],
+          "y_span": [
+            321,
+            334
+          ]
+        },
+        {
+          "raw_entry": "Volageté : f. Lightneſs, giddineſs ; humorouſneſs, inconſtancy, fickleneſs ; inconſideration, raſhneſs.",
+          "headword_as_printed": "Volageté",
+          "headword_normalised": "Volageté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lightneſs, giddineſs ; humorouſneſs, inconſtancy, fickleneſs ; inconſideration, raſhneſs.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            350
+          ]
+        },
+        {
+          "raw_entry": "Volant : m. The ſea-Bat, or Reermouſe of the ſea ; a flying fiſh ; alſo, the ſail of a Windmill ; (alſo, a cloke, and a Capon, or other piece of Pullein ; in the language of Rogues ; alſo, a Shittlecock.)",
+          "headword_as_printed": "Volant",
+          "headword_normalised": "Volant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſea-Bat, or Reermouſe of the ſea ; a flying fiſh ; alſo, the ſail of a Windmill ; (alſo, a cloke, and a Capon, or other piece of Pullein ; in the language of Rogues ; alſo, a Shittlecock.)",
+          "cross_references": [],
+          "y_span": [
+            349,
+            395
+          ]
+        },
+        {
+          "raw_entry": "Volant : m. ante : f. Flying, ſwiftly-paſſing, faſt running ; momentany, flitting ; ſubject to remove often, or to frequent removes.",
+          "headword_as_printed": "Volant",
+          "headword_normalised": "Volant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flying, ſwiftly-paſſing, faſt running ; momentany, flitting ; ſubject to remove often, or to frequent removes.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Camp volant. A flying camp, a camp of light horſemen for ordinary roads.",
+          "headword_as_printed": "Camp volant.",
+          "headword_normalised": "Camp volant.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volant",
+          "target_gloss": "A flying camp, a camp of light horſemen for ordinary roads.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Pont volant. The ladder of a ſhip.",
+          "headword_as_printed": "Pont volant.",
+          "headword_normalised": "Pont volant.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volant",
+          "target_gloss": "The ladder of a ſhip.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Rente volant, ou volante. A rent-ſeck, rent-charge ; or any rent that's raiſed of, or bought for, money.",
+          "headword_as_printed": "Rente volant, ou volante.",
+          "headword_normalised": "Rente volant, ou volante.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volant",
+          "target_gloss": "A rent-ſeck, rent-charge ; or any rent that's raiſed of, or bought for, money.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Volante : f. A looſe Jerkin, or Caſſock, a Mandilion.",
+          "headword_as_printed": "Volante",
+          "headword_normalised": "Volante",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A looſe Jerkin, or Caſſock, a Mandilion.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Volatil : m. ile : f. Flying ; fleeting, or flitting.",
+          "headword_as_printed": "Volatil",
+          "headword_normalised": "Volatil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ile : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flying ; fleeting, or flitting.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            512
+          ]
+        },
+        {
+          "raw_entry": "† Volatiliſer. To fly, flicker, flit, waver.",
+          "headword_as_printed": "Volatiliſer",
+          "headword_normalised": "Volatiliser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To fly, flicker, flit, waver.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Vole : f. The palm, or hollowneſs of an half-open hand ; the joynt, or muſcle under the thumbe.",
+          "headword_as_printed": "Vole",
+          "headword_normalised": "Vole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The palm, or hollowneſs of an half-open hand ; the joynt, or muſcle under the thumbe.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Volé : m. ée : f. Fled ; alſo, robbed, pilled, ſpoyled.",
+          "headword_as_printed": "Volé",
+          "headword_normalised": "Volé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fled ; alſo, robbed, pilled, ſpoyled.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Volée : f. A flight, or flying ; alſo, a whole flight, flock, or company of birds ; and, a brood of fowl of one ſeaſon.",
+          "headword_as_printed": "Volée",
+          "headword_normalised": "Volée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flight, or flying ; alſo, a whole flight, flock, or company of birds ; and, a brood of fowl of one ſeaſon.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            591
+          ]
+        },
+        {
+          "raw_entry": "À la volée. Raſhly, unadviſedly, inconſiderately ; at random, at rovers, at all adventures, even as it chances, falls out, happens.",
+          "headword_as_printed": "À la volée.",
+          "headword_normalised": "À la volée.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volée",
+          "target_gloss": "Raſhly, unadviſedly, inconſiderately ; at random, at rovers, at all adventures, even as it chances, falls out, happens.",
+          "cross_references": [],
+          "y_span": [
+            588,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Perdre la volée pour le bond. To loſe, or let ſlip, an opportunity, in hope that it will return.",
+          "headword_as_printed": "Perdre la volée pour le bond.",
+          "headword_normalised": "Perdre la volée pour le bond.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volée",
+          "target_gloss": "To loſe, or let ſlip, an opportunity, in hope that it will return.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            637
+          ]
+        },
+        {
+          "raw_entry": "Que de bond que de volée. More by meer hap than any good cunning ; or by one courſe or another, what by one means and another.",
+          "headword_as_printed": "Que de bond que de volée.",
+          "headword_normalised": "Que de bond que de volée.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volée",
+          "target_gloss": "More by meer hap than any good cunning ; or by one courſe or another, what by one means and another.",
+          "cross_references": [],
+          "y_span": [
+            634,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Meſchante parole iectée va par tout à la volée ; Prov. See Parole.",
+          "headword_as_printed": "Meſchante parole iectée va par tout à la volée ; Prov.",
+          "headword_normalised": "Meschante parole iectée va par tout à la volée ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Volée",
+          "target_gloss": "See Parole.",
+          "cross_references": [
+            "Parole"
+          ],
+          "y_span": [
+            670,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Volement : m. A flying, fleeting, flitting, ſpeedy running, ſwift paſſing.",
+          "headword_as_printed": "Volement",
+          "headword_normalised": "Volement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A flying, fleeting, flitting, ſpeedy running, ſwift paſſing.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Le voler. A certain trick uſed in priſons for the drawing of drinking money from newcome gueſts.",
+          "headword_as_printed": "Le voler",
+          "headword_normalised": "Le voler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain trick uſed in priſons for the drawing of drinking money from newcome gueſts.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Voler. To flye ; take a flight, be on wing ; run ſwiftly, paſs away quickly ; fleet, or flit ſpeedily ; alſo, to rob, rifle, ſtrip, deſpoil of all.",
+          "headword_as_printed": "Voler",
+          "headword_normalised": "Voler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To flye ; take a flight, be on wing ; run ſwiftly, paſs away quickly ; fleet, or flit ſpeedily ; alſo, to rob, rifle, ſtrip, deſpoil of all.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            760
+          ]
+        },
+        {
+          "raw_entry": "Voler à faulte. A hawk to loſe, or miſs her flight.",
+          "headword_as_printed": "Voler à faulte.",
+          "headword_normalised": "Voler à faulte.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voler",
+          "target_gloss": "A hawk to loſe, or miſs her flight.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            779
+          ]
+        },
+        {
+          "raw_entry": "Voler de haute aile ; & voler ſans ailes. Look Aile.",
+          "headword_as_printed": "Voler de haute aile ; & voler ſans ailes.",
+          "headword_normalised": "Voler de haute aile ; & voler sans ailes.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voler",
+          "target_gloss": "Look Aile.",
+          "cross_references": [
+            "Aile"
+          ],
+          "y_span": [
+            777,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Ie ne vole point ſur la gorge. I uſe not to exerciſe preſently after meat.",
+          "headword_as_printed": "Ie ne vole point ſur la gorge.",
+          "headword_normalised": "Ie ne vole point sur la gorge.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voler",
+          "target_gloss": "I uſe not to exerciſe preſently after meat.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Faire bourre voler. To play much at Tennis ; alſo, to uſe much any coſtly game, or paſtime.",
+          "headword_as_printed": "Faire bourre voler.",
+          "headword_normalised": "Faire bourre voler.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voler",
+          "target_gloss": "To play much at Tennis ; alſo, to uſe much any coſtly game, or paſtime.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Tel penſe voler qui ne ſçauroit bouger ; Prov. Look Bouger.",
+          "headword_as_printed": "Tel penſe voler qui ne ſçauroit bouger ; Prov.",
+          "headword_normalised": "Tel pense voler qui ne sçauroit bouger ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Voler",
+          "target_gloss": "Look Bouger.",
+          "cross_references": [
+            "Bouger"
+          ],
+          "y_span": [
+            830,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Volerie : f. A robbery ; robbing, ranſacking ; a violent road wherein all goes to wrack ; alſo, a place over a ſtage which we call the Heaven.",
+          "headword_as_printed": "Volerie",
+          "headword_normalised": "Volerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A robbery ; robbing, ranſacking ; a violent road wherein all goes to wrack ; alſo, a place over a ſtage which we call the Heaven.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            881
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n601/mode/1up",
+    "width": 6217,
+    "height": 10400,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 728,
+      "x_div1": 2424,
+      "x_div2": 4112,
+      "x_right": 5816,
+      "y_frame_top": 924,
+      "y_header_bot": 1168,
+      "y_frame_bot": 9324
+    },
+    "vision_col_lines": [
+      85,
+      86,
+      86
+    ]
+  }
+}

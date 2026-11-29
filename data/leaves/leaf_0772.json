@@ -1,0 +1,3254 @@
+{
+  "leaf_num": 772,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "SPE",
+    "SPI",
+    "SPO"
+  ],
+  "signature": null,
+  "catchword": "A",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "SPE",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "The Spawne (of fiſh.) Oeufs de poiſſon, fray, œuve, ou Oeuvance des poiſſons.",
+          "headword_as_printed": "Spawne",
+          "headword_normalised": "Spawne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oeufs de poiſſon, fray, œuve, ou Oeuvance des poiſſons.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            137
+          ]
+        },
+        {
+          "raw_entry": "The ſpawne of Sturgion (eaten with oile, vinegar, and pepper.) Cabirots.",
+          "headword_as_printed": "The ſpawne of Sturgion (eaten with oile, vinegar, and pepper.)",
+          "headword_normalised": "The spawne of Sturgion (eaten with oile, vinegar, and pepper.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spawne",
+          "target_gloss": "Cabirots.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            157
+          ]
+        },
+        {
+          "raw_entry": "To ſpay. Chaſtrer.",
+          "headword_as_printed": "ſpay",
+          "headword_normalised": "spay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chaſtrer.",
+          "cross_references": [],
+          "y_span": [
+            151,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Spayed. Chaſtré.",
+          "headword_as_printed": "Spayed",
+          "headword_normalised": "Spayed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chaſtré.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Speach. Parler, propos, language. Voyez Speech.",
+          "headword_as_printed": "Speach",
+          "headword_normalised": "Speach",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parler, propos, language. Voyez Speech.",
+          "cross_references": [
+            "Speech"
+          ],
+          "y_span": [
+            168,
+            190
+          ]
+        },
+        {
+          "raw_entry": "A ſet ſpeach. Harangue.",
+          "headword_as_printed": "A ſet ſpeach",
+          "headword_normalised": "A set speach",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speach",
+          "target_gloss": "Harangue.",
+          "cross_references": [],
+          "y_span": [
+            187,
+            199
+          ]
+        },
+        {
+          "raw_entry": "A pleaſant ſpeach. Sornette.",
+          "headword_as_printed": "A pleaſant ſpeach",
+          "headword_normalised": "A pleasant speach",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speach",
+          "target_gloss": "Sornette.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            207
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak. Parler, bacler.",
+          "headword_as_printed": "ſpeak",
+          "headword_normalised": "speak",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parler, bacler.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            215
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak face to face unto. Aboucher.",
+          "headword_as_printed": "To ſpeak face to face unto",
+          "headword_normalised": "To speak face to face unto",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeak",
+          "target_gloss": "Aboucher.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            225
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak againſt. Contre-dire.",
+          "headword_as_printed": "To ſpeak againſt",
+          "headword_normalised": "To speak against",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeak",
+          "target_gloss": "Contre-dire.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            235
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak evil of. Meſdire de, meſparler de.",
+          "headword_as_printed": "To ſpeak evil of",
+          "headword_normalised": "To speak evil of",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeak",
+          "target_gloss": "Meſdire de, meſparler de.",
+          "cross_references": [],
+          "y_span": [
+            231,
+            252
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak merrily. Sorner.",
+          "headword_as_printed": "To ſpeak merrily",
+          "headword_normalised": "To speak merrily",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeak",
+          "target_gloss": "Sorner.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            261
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak through the noſe. Parler regnaut.",
+          "headword_as_printed": "To ſpeak through the noſe",
+          "headword_normalised": "To speak through the nose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeak",
+          "target_gloss": "Parler regnaut.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            277
+          ]
+        },
+        {
+          "raw_entry": "To ſpeak diſcreetly. Avoir bon bec.",
+          "headword_as_printed": "To ſpeak diſcreetly",
+          "headword_normalised": "To speak discreetly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeak",
+          "target_gloss": "Avoir bon bec.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            289
+          ]
+        },
+        {
+          "raw_entry": "A ſpeaker. Parleur.",
+          "headword_as_printed": "ſpeaker",
+          "headword_normalised": "speaker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parleur.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            297
+          ]
+        },
+        {
+          "raw_entry": "A ſpeaking. Parlement.",
+          "headword_as_printed": "ſpeaking",
+          "headword_normalised": "speaking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parlement.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Speaking. Parlant.",
+          "headword_as_printed": "Speaking",
+          "headword_normalised": "Speaking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parlant.",
+          "cross_references": [],
+          "y_span": [
+            303,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Evill opprobrious ſpeaking. Maledicence.",
+          "headword_as_printed": "Evill opprobrious ſpeaking",
+          "headword_normalised": "Evill opprobrious speaking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speaking",
+          "target_gloss": "Maledicence.",
+          "cross_references": [],
+          "y_span": [
+            310,
+            331
+          ]
+        },
+        {
+          "raw_entry": "A (horſemans) ſpeare. Lance.",
+          "headword_as_printed": "ſpeare",
+          "headword_normalised": "speare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lance.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            340
+          ]
+        },
+        {
+          "raw_entry": "A ſpear-man. Lancier.",
+          "headword_as_printed": "ſpear-man",
+          "headword_normalised": "spear-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lancier.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            351
+          ]
+        },
+        {
+          "raw_entry": "An Eele-ſpeare. Fourche-fiere à trois pointes.",
+          "headword_as_printed": "Eele-ſpeare",
+          "headword_normalised": "Eele-speare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeare",
+          "target_gloss": "Fourche-fiere à trois pointes.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Speare-mint. Herbe de ſainte Marie, Baulme.",
+          "headword_as_printed": "Speare-mint",
+          "headword_normalised": "Speare-mint",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herbe de ſainte Marie, Baulme.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Spech-greaſe. Surpoint. Voyez Peece-greaſe.",
+          "headword_as_printed": "Spech-greaſe",
+          "headword_normalised": "Spech-grease",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Surpoint. Voyez Peece-greaſe.",
+          "cross_references": [
+            "Peece-greaſe"
+          ],
+          "y_span": [
+            382,
+            408
+          ]
+        },
+        {
+          "raw_entry": "A ſpecht. Pic rouge ; ou, comme Speight.",
+          "headword_as_printed": "ſpecht",
+          "headword_normalised": "specht",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pic rouge ; ou, comme Speight.",
+          "cross_references": [
+            "Speight"
+          ],
+          "y_span": [
+            400,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Special. Eſpecial, ſpecial, ſpecifique.",
+          "headword_as_printed": "Special",
+          "headword_normalised": "Special",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpecial, ſpecial, ſpecifique.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Specially. Specialement, par eſpecial, ſpecifiquement.",
+          "headword_as_printed": "Specially",
+          "headword_normalised": "Specially",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Specialement, par eſpecial, ſpecifiquement.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            448
+          ]
+        },
+        {
+          "raw_entry": "To ſpecifie. Specifier.",
+          "headword_as_printed": "ſpecifie",
+          "headword_normalised": "specifie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Specifier.",
+          "cross_references": [],
+          "y_span": [
+            447,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Specified. Specifié.",
+          "headword_as_printed": "Specified",
+          "headword_normalised": "Specified",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Specifié.",
+          "cross_references": [],
+          "y_span": [
+            455,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Specious. Specieux.",
+          "headword_as_printed": "Specious",
+          "headword_normalised": "Specious",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Specieux.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            477
+          ]
+        },
+        {
+          "raw_entry": "A ſpeck, or ſpeckle. Macule, tacheture.",
+          "headword_as_printed": "ſpeck, or ſpeckle",
+          "headword_normalised": "speck, or speckle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Macule, tacheture.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            486
+          ]
+        },
+        {
+          "raw_entry": "To ſpeck, or ſpeckle. Tacheter, maculer, grivoler, marteler, taveler.",
+          "headword_as_printed": "ſpeck, or ſpeckle",
+          "headword_normalised": "speck, or speckle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tacheter, maculer, grivoler, marteler, taveler.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Specked, or ſpeckled. Maculé, tacheté, griveté, grivele, grivolé, haglé, martelé, tavelé.",
+          "headword_as_printed": "Specked, or ſpeckled",
+          "headword_normalised": "Specked, or speckled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maculé, tacheté, griveté, grivele, grivolé, haglé, martelé, tavelé.",
+          "cross_references": [],
+          "y_span": [
+            500,
+            513
+          ]
+        },
+        {
+          "raw_entry": "A ſpeckling. Grivelement, grivolement, griveleure, grivoleure, tavellement, tavelure, tacheture.",
+          "headword_as_printed": "ſpeckling",
+          "headword_normalised": "speckling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grivelement, grivolement, griveleure, grivoleure, tavellement, tavelure, tacheture.",
+          "cross_references": [],
+          "y_span": [
+            500,
+            529
+          ]
+        },
+        {
+          "raw_entry": "A ſpectacle. Spectacle.",
+          "headword_as_printed": "ſpectacle",
+          "headword_normalised": "spectacle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spectacle.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            546
+          ]
+        },
+        {
+          "raw_entry": "A pair of ſpectacles. Lunettes, beſicles, beſycles.",
+          "headword_as_printed": "A pair of ſpectacles",
+          "headword_normalised": "A pair of spectacles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpectacle",
+          "target_gloss": "Lunettes, beſicles, beſycles.",
+          "cross_references": [],
+          "y_span": [
+            543,
+            563
+          ]
+        },
+        {
+          "raw_entry": "A ſpectacle-maker. Beſiclier, beſyclier, faiſeur des lunettes.",
+          "headword_as_printed": "ſpectacle-maker",
+          "headword_normalised": "spectacle-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beſiclier, beſyclier, faiſeur des lunettes.",
+          "cross_references": [],
+          "y_span": [
+            561,
+            581
+          ]
+        },
+        {
+          "raw_entry": "A ſpectator. Spectateur, regardeur.",
+          "headword_as_printed": "ſpectator",
+          "headword_normalised": "spectator",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spectateur, regardeur.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            599
+          ]
+        },
+        {
+          "raw_entry": "A ſpectatrix. Spectatrice.",
+          "headword_as_printed": "ſpectatrix",
+          "headword_normalised": "spectatrix",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spectatrice.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            609
+          ]
+        },
+        {
+          "raw_entry": "To ſpeculate. Speculer.",
+          "headword_as_printed": "ſpeculate",
+          "headword_normalised": "speculate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Speculer.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            609
+          ]
+        },
+        {
+          "raw_entry": "A ſpeculator. Speculateur.",
+          "headword_as_printed": "ſpeculator",
+          "headword_normalised": "speculator",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Speculateur.",
+          "cross_references": [],
+          "y_span": [
+            606,
+            618
+          ]
+        },
+        {
+          "raw_entry": "A ſpeculatrix. Speculatrice.",
+          "headword_as_printed": "ſpeculatrix",
+          "headword_normalised": "speculatrix",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Speculatrice.",
+          "cross_references": [],
+          "y_span": [
+            615,
+            627
+          ]
+        },
+        {
+          "raw_entry": "A ſpeculation. Speculation, inſpection.",
+          "headword_as_printed": "ſpeculation",
+          "headword_normalised": "speculation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Speculation, inſpection.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            636
+          ]
+        },
+        {
+          "raw_entry": "Speech. Parler, propos, language, oraiſon.",
+          "headword_as_printed": "Speech",
+          "headword_normalised": "Speech",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parler, propos, language, oraiſon.",
+          "cross_references": [],
+          "y_span": [
+            632,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Fair ſpeech. Blandices, mignardiſe.",
+          "headword_as_printed": "Fair ſpeech",
+          "headword_normalised": "Fair speech",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speech",
+          "target_gloss": "Blandices, mignardiſe.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Ill ſpeech. Maledicence.",
+          "headword_as_printed": "Ill ſpeech",
+          "headword_normalised": "Ill speech",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speech",
+          "target_gloss": "Maledicence.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Rudeneſs of ſpeech. Rudeſſe de parolles.",
+          "headword_as_printed": "Rudeneſs of ſpeech",
+          "headword_normalised": "Rudeness of speech",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speech",
+          "target_gloss": "Rudeſſe de parolles.",
+          "cross_references": [],
+          "y_span": [
+            658,
+            671
+          ]
+        },
+        {
+          "raw_entry": "An opprobrious ſpeech. Mediſſon, meſdiſance, mordacité.",
+          "headword_as_printed": "An opprobrious ſpeech",
+          "headword_normalised": "An opprobrious speech",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speech",
+          "target_gloss": "Mediſſon, meſdiſance, mordacité.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Speechleſs. Muët.",
+          "headword_as_printed": "Speechleſs",
+          "headword_normalised": "Speechless",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Muët.",
+          "cross_references": [],
+          "y_span": [
+            677,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Speed. Expedition, haſte ; auſſi, proſperité, ou bon ſucces en un affaire ; d'ou vient, God ſpeed you ; Dieu vous benie & proſpere, (maniere de ſalutation, ou ſouhait.)",
+          "headword_as_printed": "Speed",
+          "headword_normalised": "Speed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Expedition, haſte ; auſſi, proſperité, ou bon ſucces en un affaire ; d'ou vient, God ſpeed you ; Dieu vous benie & proſpere, (maniere de ſalutation, ou ſouhait.)",
+          "cross_references": [],
+          "y_span": [
+            694,
+            733
+          ]
+        },
+        {
+          "raw_entry": "To ſpeed. Expedier, ſe haſter, accelerer ; auſſi, proſperer en un affaire.",
+          "headword_as_printed": "ſpeed",
+          "headword_normalised": "speed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Expedier, ſe haſter, accelerer ; auſſi, proſperer en un affaire.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            751
+          ]
+        },
+        {
+          "raw_entry": "Great ſpeed. Soudaineté.",
+          "headword_as_printed": "Great ſpeed",
+          "headword_normalised": "Great speed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Speed",
+          "target_gloss": "Soudaineté.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            759
+          ]
+        },
+        {
+          "raw_entry": "To ſpeed well. Proſperer en un affaire ; avoir bon heur, bonne adventure, ou bon ſucces.",
+          "headword_as_printed": "To ſpeed well",
+          "headword_normalised": "To speed well",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpeed",
+          "target_gloss": "Proſperer en un affaire ; avoir bon heur, bonne adventure, ou bon ſucces.",
+          "cross_references": [],
+          "y_span": [
+            758,
+            785
+          ]
+        },
+        {
+          "raw_entry": "Speeded. Haſté.",
+          "headword_as_printed": "Speeded",
+          "headword_normalised": "Speeded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Haſté.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            796
+          ]
+        },
+        {
+          "raw_entry": "A ſpeeder. Accelerateur.",
+          "headword_as_printed": "ſpeeder",
+          "headword_normalised": "speeder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accelerateur.",
+          "cross_references": [],
+          "y_span": [
+            793,
+            803
+          ]
+        },
+        {
+          "raw_entry": "Speedie. Expeditif, haſtif, haſteleux, ſoudain, ſubit.",
+          "headword_as_printed": "Speedie",
+          "headword_normalised": "Speedie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Expeditif, haſtif, haſteleux, ſoudain, ſubit.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Speedily. Haſtivement, avec expedition, ſoudainement, ſubitement.",
+          "headword_as_printed": "Speedily",
+          "headword_normalised": "Speedily",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Haſtivement, avec expedition, ſoudainement, ſubitement.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            839
+          ]
+        },
+        {
+          "raw_entry": "Speedineſs. Expedition, haſtiveté.",
+          "headword_as_printed": "Speedineſs",
+          "headword_normalised": "Speediness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Expedition, haſtiveté.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            849
+          ]
+        },
+        {
+          "raw_entry": "A ſpeight. Beche bois, pic rouge.",
+          "headword_as_printed": "ſpeight",
+          "headword_normalised": "speight",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beche bois, pic rouge.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            859
+          ]
+        },
+        {
+          "raw_entry": "To ſpell. Eſpeler.",
+          "headword_as_printed": "ſpell",
+          "headword_normalised": "spell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpeler.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            876
+          ]
+        },
+        {
+          "raw_entry": "Spelled. Eſpelé.",
+          "headword_as_printed": "Spelled",
+          "headword_normalised": "Spelled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpelé.",
+          "cross_references": [],
+          "y_span": [
+            873,
+            885
+          ]
+        },
+        {
+          "raw_entry": "A ſpell (or charm.) Sort.",
+          "headword_as_printed": "ſpell",
+          "headword_normalised": "spell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sort.",
+          "cross_references": [],
+          "y_span": [
+            873,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "SPI",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Spelt (corn.) Eſpeaultre, ſpeaultre, ſpeltre.",
+          "headword_as_printed": "Spelt",
+          "headword_normalised": "Spelt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpeaultre, ſpeaultre, ſpeltre.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            162
+          ]
+        },
+        {
+          "raw_entry": "A ſpence (or larder.) Deſpencerie, deſpence.",
+          "headword_as_printed": "ſpence",
+          "headword_normalised": "spence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpencerie, deſpence.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            170
+          ]
+        },
+        {
+          "raw_entry": "To ſpend. Deſpendre, deſpencer, deſpenſer.",
+          "headword_as_printed": "ſpend",
+          "headword_normalised": "spend",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpendre, deſpencer, deſpenſer.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            188
+          ]
+        },
+        {
+          "raw_entry": "A ſpender. Deſpendeur, deſpenſier.",
+          "headword_as_printed": "ſpender",
+          "headword_normalised": "spender",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpendeur, deſpenſier.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            215
+          ]
+        },
+        {
+          "raw_entry": "Spendful. Deſpendeux.",
+          "headword_as_printed": "Spendful",
+          "headword_normalised": "Spendful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpendeux.",
+          "cross_references": [],
+          "y_span": [
+            212,
+            225
+          ]
+        },
+        {
+          "raw_entry": "A ſpending. Le deſpendre.",
+          "headword_as_printed": "ſpending",
+          "headword_normalised": "spending",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le deſpendre.",
+          "cross_references": [],
+          "y_span": [
+            212,
+            225
+          ]
+        },
+        {
+          "raw_entry": "Spending. Deſpenſier.",
+          "headword_as_printed": "Spending",
+          "headword_normalised": "Spending",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpenſier.",
+          "cross_references": [],
+          "y_span": [
+            212,
+            225
+          ]
+        },
+        {
+          "raw_entry": "Exceſſive ſpending. Bobance, bobans.",
+          "headword_as_printed": "Exceſſive ſpending",
+          "headword_normalised": "Excessive spending",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spending",
+          "target_gloss": "Bobance, bobans.",
+          "cross_references": [],
+          "y_span": [
+            223,
+            231
+          ]
+        },
+        {
+          "raw_entry": "A ſpend-thrift. Gaſpilleur, terrible ſacre; ou, comme a Spender.",
+          "headword_as_printed": "ſpend-thrift",
+          "headword_normalised": "spend-thrift",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaſpilleur, terrible ſacre; ou, comme a Spender.",
+          "cross_references": [
+            "a Spender"
+          ],
+          "y_span": [
+            223,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Spent. Deſpendu, deſpencé, deſpenſé; auſſi, recreu.",
+          "headword_as_printed": "Spent",
+          "headword_normalised": "Spent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpendu, deſpencé, deſpenſé; auſſi, recreu.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Sperage. Aſperges.",
+          "headword_as_printed": "Sperage",
+          "headword_normalised": "Sperage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſperges.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Sperme. Sperme.",
+          "headword_as_printed": "Sperme",
+          "headword_normalised": "Sperme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sperme.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Spermatick, full of ſperme. Spermatique.",
+          "headword_as_printed": "Spermatick, full of ſperme",
+          "headword_normalised": "Spermatick, full of sperme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spermatique.",
+          "cross_references": [],
+          "y_span": [
+            246,
+            267
+          ]
+        },
+        {
+          "raw_entry": "To ſpermatize, or eject ſperme. Spermatiſer.",
+          "headword_as_printed": "ſpermatize, or eject ſperme",
+          "headword_normalised": "spermatize, or eject sperme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spermatiſer.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Spet. Voyez Spit.",
+          "headword_as_printed": "Spet",
+          "headword_normalised": "Spet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Spit.",
+          "cross_references": [
+            "Spit"
+          ],
+          "y_span": [
+            284,
+            295
+          ]
+        },
+        {
+          "raw_entry": "To ſpew. Vomir.",
+          "headword_as_printed": "ſpew",
+          "headword_normalised": "spew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vomir.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            303
+          ]
+        },
+        {
+          "raw_entry": "That makes one ready to ſpew. Nauſeatif.",
+          "headword_as_printed": "That makes one ready to ſpew",
+          "headword_normalised": "That makes one ready to spew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpew",
+          "target_gloss": "Nauſeatif.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Spewed. Vomi.",
+          "headword_as_printed": "Spewed",
+          "headword_normalised": "Spewed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vomi.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            330
+          ]
+        },
+        {
+          "raw_entry": "A ſpewing. Vomiſſement.",
+          "headword_as_printed": "ſpewing",
+          "headword_normalised": "spewing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vomiſſement.",
+          "cross_references": [],
+          "y_span": [
+            328,
+            339
+          ]
+        },
+        {
+          "raw_entry": "To ſpey a ſow. Saner une truye.",
+          "headword_as_printed": "ſpey a ſow",
+          "headword_normalised": "spey a sow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saner une truye.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            348
+          ]
+        },
+        {
+          "raw_entry": "A ſphere. Sphere.",
+          "headword_as_printed": "ſphere",
+          "headword_normalised": "sphere",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sphere.",
+          "cross_references": [],
+          "y_span": [
+            345,
+            358
+          ]
+        },
+        {
+          "raw_entry": "Sherical. Spherique.",
+          "headword_as_printed": "Sherical",
+          "headword_normalised": "Sherical",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spherique.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            367
+          ]
+        },
+        {
+          "raw_entry": "The Sphinga, or ſphinx. Sphinge.",
+          "headword_as_printed": "Sphinga, or ſphinx",
+          "headword_normalised": "Sphinga, or sphinx",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sphinge.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Spice. Eſpice.",
+          "headword_as_printed": "Spice",
+          "headword_normalised": "Spice",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpice.",
+          "cross_references": [],
+          "y_span": [
+            373,
+            385
+          ]
+        },
+        {
+          "raw_entry": "Spices, or ſpicery. Eſpices, eſpicerie.",
+          "headword_as_printed": "Spices, or ſpicery",
+          "headword_normalised": "Spices, or spicery",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpices, eſpicerie.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            395
+          ]
+        },
+        {
+          "raw_entry": "To ſpice, ſeaſon with ſpice. Eſpicer.",
+          "headword_as_printed": "ſpice, ſeaſon with ſpice",
+          "headword_normalised": "spice, season with spice",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpicer.",
+          "cross_references": [],
+          "y_span": [
+            392,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Spiced. Eſpicé.",
+          "headword_as_printed": "Spiced",
+          "headword_normalised": "Spiced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpicé.",
+          "cross_references": [],
+          "y_span": [
+            409,
+            421
+          ]
+        },
+        {
+          "raw_entry": "A ſeller of ſpices. Eſpicier.",
+          "headword_as_printed": "A ſeller of ſpices",
+          "headword_normalised": "A seller of spices",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spice",
+          "target_gloss": "Eſpicier.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            430
+          ]
+        },
+        {
+          "raw_entry": "Spicknel, or ſpignel. Siſtre.",
+          "headword_as_printed": "Spicknel, or ſpignel",
+          "headword_normalised": "Spicknel, or spignel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Siſtre.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            438
+          ]
+        },
+        {
+          "raw_entry": "A ſpider. Araigne.",
+          "headword_as_printed": "ſpider",
+          "headword_normalised": "spider",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Araigne.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            448
+          ]
+        },
+        {
+          "raw_entry": "Full of ſpiders. Araigneux.",
+          "headword_as_printed": "Full of ſpiders",
+          "headword_normalised": "Full of spiders",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpider",
+          "target_gloss": "Araigneux.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            465
+          ]
+        },
+        {
+          "raw_entry": "A water ſpider. Tipule.",
+          "headword_as_printed": "water ſpider",
+          "headword_normalised": "water spider",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpider",
+          "target_gloss": "Tipule.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            475
+          ]
+        },
+        {
+          "raw_entry": "Spiderie. Araignier.",
+          "headword_as_printed": "Spiderie",
+          "headword_normalised": "Spiderie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Araignier.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            483
+          ]
+        },
+        {
+          "raw_entry": "A ſpie. Eſpie, mouchard, mouſchard, mouſche.",
+          "headword_as_printed": "ſpie",
+          "headword_normalised": "spie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpie, mouchard, mouſchard, mouſche.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            483
+          ]
+        },
+        {
+          "raw_entry": "To ſpie. Eſpier, moucharder, mouſcher.",
+          "headword_as_printed": "ſpie",
+          "headword_normalised": "spie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpier, moucharder, mouſcher.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            493
+          ]
+        },
+        {
+          "raw_entry": "To ſpie afar off. Speculer.",
+          "headword_as_printed": "ſpie afar off",
+          "headword_normalised": "spie afar off",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpie",
+          "target_gloss": "Speculer.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Spied. Eſpié.",
+          "headword_as_printed": "Spied",
+          "headword_normalised": "Spied",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpié.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            509
+          ]
+        },
+        {
+          "raw_entry": "A ſpier. Eſpieur.",
+          "headword_as_printed": "ſpier",
+          "headword_normalised": "spier",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpieur.",
+          "cross_references": [],
+          "y_span": [
+            507,
+            518
+          ]
+        },
+        {
+          "raw_entry": "A ſpying. Voyez le en ſon lieu.",
+          "headword_as_printed": "ſpying",
+          "headword_normalised": "spying",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez le en ſon lieu.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            529
+          ]
+        },
+        {
+          "raw_entry": "To ſpight. Deſpiter. Voyez to Spite.",
+          "headword_as_printed": "ſpight",
+          "headword_normalised": "spight",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpiter. Voyez to Spite.",
+          "cross_references": [
+            "to Spite"
+          ],
+          "y_span": [
+            524,
+            536
+          ]
+        },
+        {
+          "raw_entry": "A ſpigot. Robinet, ſiphon, ſyphon.",
+          "headword_as_printed": "ſpigot",
+          "headword_normalised": "spigot",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Robinet, ſiphon, ſyphon.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            546
+          ]
+        },
+        {
+          "raw_entry": "Spike, Lavender ſpike. Spique, nard baſtard, nard d'Italie.",
+          "headword_as_printed": "Spike, Lavender ſpike",
+          "headword_normalised": "Spike, Lavender spike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spique, nard baſtard, nard d'Italie.",
+          "cross_references": [],
+          "y_span": [
+            542,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Roman ſpike. Spicaire.",
+          "headword_as_printed": "Roman ſpike",
+          "headword_normalised": "Roman spike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spike",
+          "target_gloss": "Spicaire.",
+          "cross_references": [],
+          "y_span": [
+            559,
+            572
+          ]
+        },
+        {
+          "raw_entry": "Oile of ſpike. Huile nardin.",
+          "headword_as_printed": "Oile of ſpike",
+          "headword_normalised": "Oile of spike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spike",
+          "target_gloss": "Huile nardin.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Spikenard. Spicquenard, ſpiquenard, nard.",
+          "headword_as_printed": "Spikenard",
+          "headword_normalised": "Spikenard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spicquenard, ſpiquenard, nard.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            591
+          ]
+        },
+        {
+          "raw_entry": "French ſpikenard. Nard celtique, nard gaulois.",
+          "headword_as_printed": "French ſpikenard",
+          "headword_normalised": "French spikenard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spikenard",
+          "target_gloss": "Nard celtique, nard gaulois.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Wild ſpikenard. Cabaret, nard ſauvage, ou ruſtique.",
+          "headword_as_printed": "Wild ſpikenard",
+          "headword_normalised": "Wild spikenard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Spikenard",
+          "target_gloss": "Cabaret, nard ſauvage, ou ruſtique.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            623
+          ]
+        },
+        {
+          "raw_entry": "To ſpill. Eſpandre, reſpandre, repandre.",
+          "headword_as_printed": "ſpill",
+          "headword_normalised": "spill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpandre, reſpandre, repandre.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            625
+          ]
+        },
+        {
+          "raw_entry": "A ſpiller. Reſpandeur.",
+          "headword_as_printed": "ſpiller",
+          "headword_normalised": "spiller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſpandeur.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            635
+          ]
+        },
+        {
+          "raw_entry": "A ſpilling. Reſpandement.",
+          "headword_as_printed": "ſpilling",
+          "headword_normalised": "spilling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſpandement.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Spilt, or ſpilled. Reſpandu.",
+          "headword_as_printed": "Spilt, or ſpilled",
+          "headword_normalised": "Spilt, or spilled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Reſpandu.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Spinage. Eſpinars, herbe d'Eſpaigne.",
+          "headword_as_printed": "Spinage",
+          "headword_normalised": "Spinage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpinars, herbe d'Eſpaigne.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            671
+          ]
+        },
+        {
+          "raw_entry": "A ſpindle. Fuſeau.",
+          "headword_as_printed": "ſpindle",
+          "headword_normalised": "spindle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fuſeau.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            679
+          ]
+        },
+        {
+          "raw_entry": "A ſpindle full. Fuſée.",
+          "headword_as_printed": "ſpindle full",
+          "headword_normalised": "spindle full",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpindle",
+          "target_gloss": "Fuſée.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Made like a ſpindle. Fuſelé.",
+          "headword_as_printed": "Made like a ſpindle",
+          "headword_normalised": "Made like a spindle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpindle",
+          "target_gloss": "Fuſelé.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            697
+          ]
+        },
+        {
+          "raw_entry": "A ſpindle-maker. Fuſelier.",
+          "headword_as_printed": "ſpindle-maker",
+          "headword_normalised": "spindle-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fuſelier.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            705
+          ]
+        },
+        {
+          "raw_entry": "The ſpindle (or nuell) of a winding ſtaire. Noyau.",
+          "headword_as_printed": "The ſpindle (or nuell) of a winding ſtaire",
+          "headword_normalised": "The spindle (or nuell) of a winding staire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpindle",
+          "target_gloss": "Noyau.",
+          "cross_references": [],
+          "y_span": [
+            712,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Spindle-tree. Fuſain, fuzain, fuſier, evonyme.",
+          "headword_as_printed": "Spindle-tree",
+          "headword_normalised": "Spindle-tree",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fuſain, fuzain, fuſier, evonyme.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            741
+          ]
+        },
+        {
+          "raw_entry": "A ſpinke (bird.) Quinſon, berle grinſon, pinſon.",
+          "headword_as_printed": "ſpinke",
+          "headword_normalised": "spinke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quinſon, berle grinſon, pinſon.",
+          "cross_references": [],
+          "y_span": [
+            738,
+            758
+          ]
+        },
+        {
+          "raw_entry": "A mountain ſpinke. Moineau de bois.",
+          "headword_as_printed": "mountain ſpinke",
+          "headword_normalised": "mountain spinke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpinke",
+          "target_gloss": "Moineau de bois.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            768
+          ]
+        },
+        {
+          "raw_entry": "To ſpin. Filer.",
+          "headword_as_printed": "ſpin",
+          "headword_normalised": "spin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Filer.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            777
+          ]
+        },
+        {
+          "raw_entry": "A ſpinner. Filandier, ou, comme A ſpinſter, auſſi, araigne.",
+          "headword_as_printed": "ſpinner",
+          "headword_normalised": "spinner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Filandier, ou, comme A ſpinſter, auſſi, araigne.",
+          "cross_references": [
+            "A ſpinſter"
+          ],
+          "y_span": [
+            773,
+            796
+          ]
+        },
+        {
+          "raw_entry": "A ſpinning. Filandrerie.",
+          "headword_as_printed": "ſpinning",
+          "headword_normalised": "spinning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Filandrerie.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            804
+          ]
+        },
+        {
+          "raw_entry": "A ſpinning wheel. Rouët.",
+          "headword_as_printed": "ſpinning wheel",
+          "headword_normalised": "spinning wheel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "ſpinning",
+          "target_gloss": "Rouët.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            812
+          ]
+        },
+        {
+          "raw_entry": "A ſpinſter. Finoire, filandier, filandiere.",
+          "headword_as_printed": "ſpinſter",
+          "headword_normalised": "spinster",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Finoire, filandier, filandiere.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            823
+          ]
+        },
+        {
+          "raw_entry": "A ſpire ſteeple. Tour d'Egliſe piramidale & ſpirale.",
+          "headword_as_printed": "ſpire ſteeple",
+          "headword_normalised": "spire steeple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tour d'Egliſe piramidale & ſpirale.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            840
+          ]
+        },
+        {
+          "raw_entry": "A ſpirit. Eſprit.",
+          "headword_as_printed": "ſpirit",
+          "headword_normalised": "spirit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſprit.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            849
+          ]
+        },
+        {
+          "raw_entry": "A ſpirit (goblin, ghoſt.) Eſprit, demon, maſſoret, ſpectre.",
+          "headword_as_printed": "ſpirit",
+          "headword_normalised": "spirit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſprit, demon, maſſoret, ſpectre.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Spirit (or wit.) Eſprit, vivacité d'eſprit.",
+          "headword_as_printed": "Spirit",
+          "headword_normalised": "Spirit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſprit, vivacité d'eſprit.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            878
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "SPO",
+      "printed_line_count": 80,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Full of ſpirit, or ſpiritful. Vivace, eſcarbillat, ſcrabillat.",
+          "headword_as_printed": "ſpirit, or ſpiritful",
+          "headword_normalised": "spirit, or spiritful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vivace, eſcarbillat, ſcrabillat.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            134
+          ]
+        },
+        {
+          "raw_entry": "Spiritual. Spirituel, ſpiritueux, ſpiriteux.",
+          "headword_as_printed": "Spiritual",
+          "headword_normalised": "Spiritual",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spirituel, ſpiritueux, ſpiriteux.",
+          "cross_references": [],
+          "y_span": [
+            131,
+            145
+          ]
+        },
+        {
+          "raw_entry": "Spiritually. Spirituellement.",
+          "headword_as_printed": "Spiritually",
+          "headword_normalised": "Spiritually",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spirituellement.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            153
+          ]
+        },
+        {
+          "raw_entry": "A ſpit. Broche, haſte.",
+          "headword_as_printed": "ſpit",
+          "headword_normalised": "spit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Broche, haſte.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            178
+          ]
+        },
+        {
+          "raw_entry": "To ſpit meat. Brocher la viande.",
+          "headword_as_printed": "ſpit",
+          "headword_normalised": "spit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brocher la viande.",
+          "cross_references": [],
+          "y_span": [
+            229,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Spitted. Broché.",
+          "headword_as_printed": "Spitted",
+          "headword_normalised": "Spitted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Broché.",
+          "cross_references": [],
+          "y_span": [
+            238,
+            250
+          ]
+        },
+        {
+          "raw_entry": "A turn-ſpit. Tourne-broche.",
+          "headword_as_printed": "ſpit",
+          "headword_normalised": "spit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tourne-broche.",
+          "cross_references": [],
+          "y_span": [
+            238,
+            250
+          ]
+        },
+        {
+          "raw_entry": "A ſpit (fiſh.) Spet, hautin.",
+          "headword_as_printed": "ſpit",
+          "headword_normalised": "spit",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spet, hautin.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Spite. Deſpit.",
+          "headword_as_printed": "Spite",
+          "headword_normalised": "Spite",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpit.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            258
+          ]
+        },
+        {
+          "raw_entry": "To ſpite. Deſpiter ; haïr.",
+          "headword_as_printed": "ſpite",
+          "headword_normalised": "spite",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpiter ; haïr.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Spite of their hearts. Maulgré eux.",
+          "headword_as_printed": "Spite",
+          "headword_normalised": "Spite",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maulgré eux.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Spiteful. Deſpiteux.",
+          "headword_as_printed": "Spiteful",
+          "headword_normalised": "Spiteful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpiteux.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            276
+          ]
+        },
+        {
+          "raw_entry": "Spitefully. Deſpiteuſement.",
+          "headword_as_printed": "Spitefully",
+          "headword_normalised": "Spitefully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpiteuſement.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            276
+          ]
+        },
+        {
+          "raw_entry": "To ſpit, or ſpet. Cracher.",
+          "headword_as_printed": "ſpit, or ſpet",
+          "headword_normalised": "spit, or spet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cracher.",
+          "cross_references": [],
+          "y_span": [
+            272,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Spit, or ſpet upon. Craché.",
+          "headword_as_printed": "Spit, or ſpet",
+          "headword_normalised": "Spit, or spet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Craché.",
+          "cross_references": [],
+          "y_span": [
+            309,
+            321
+          ]
+        },
+        {
+          "raw_entry": "A ſpitter. Cracheur.",
+          "headword_as_printed": "ſpitter",
+          "headword_normalised": "spitter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cracheur.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            332
+          ]
+        },
+        {
+          "raw_entry": "A ſpitting. Crachement.",
+          "headword_as_printed": "ſpitting",
+          "headword_normalised": "spitting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crachement.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            332
+          ]
+        },
+        {
+          "raw_entry": "Spittle. Crachat, crachard, ſalive.",
+          "headword_as_printed": "Spittle",
+          "headword_normalised": "Spittle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crachat, crachard, ſalive.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            332
+          ]
+        },
+        {
+          "raw_entry": "To be full of, or yield much ſpittle. Saliver.",
+          "headword_as_printed": "ſpittle",
+          "headword_normalised": "spittle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saliver.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            332
+          ]
+        },
+        {
+          "raw_entry": "A having of much ſpittle. Salivation.",
+          "headword_as_printed": "ſpittle",
+          "headword_normalised": "spittle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Salivation.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            341
+          ]
+        },
+        {
+          "raw_entry": "Spittlie, full of ſpittle. Salival, ſaliveux.",
+          "headword_as_printed": "Spittlie, full of ſpittle",
+          "headword_normalised": "Spittlie, full of spittle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Salival, ſaliveux.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            341
+          ]
+        },
+        {
+          "raw_entry": "A ſpittle, or ſpittle houſe. Hoſpital, hoſtel dieu, maladerie, noſocome, oſtiere.",
+          "headword_as_printed": "ſpittle, or ſpittle",
+          "headword_normalised": "spittle, or spittle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hoſpital, hoſtel dieu, maladerie, noſocome, oſtiere.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            341
+          ]
+        },
+        {
+          "raw_entry": "A ſpittle beggar. Vn gueux de l'oſtiere.",
+          "headword_as_printed": "ſpittle",
+          "headword_normalised": "spittle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vn gueux de l'oſtiere.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            351
+          ]
+        },
+        {
+          "raw_entry": "A ſplay foot. Pied billard, pied gauche.",
+          "headword_as_printed": "ſplay",
+          "headword_normalised": "splay",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pied billard, pied gauche.",
+          "cross_references": [],
+          "y_span": [
+            345,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Splay-footed. Gavar, goibier, tortipé.",
+          "headword_as_printed": "Splay-footed",
+          "headword_normalised": "Splay-footed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gavar, goibier, tortipé.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            369
+          ]
+        },
+        {
+          "raw_entry": "The Spleen. La rate, ratelle.",
+          "headword_as_printed": "Spleen",
+          "headword_normalised": "Spleen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La rate, ratelle.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Troubled with the ſpleen. Splenetique.",
+          "headword_as_printed": "ſpleen",
+          "headword_normalised": "spleen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Splenetique.",
+          "cross_references": [],
+          "y_span": [
+            371,
+            385
+          ]
+        },
+        {
+          "raw_entry": "Of, or in the ſpleen. Splenique.",
+          "headword_as_printed": "ſpleen",
+          "headword_normalised": "spleen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Splenique.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Spleenatick. Rattier, ſplenatique.",
+          "headword_as_printed": "Spleenatick",
+          "headword_normalised": "Spleenatick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rattier, ſplenatique.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            408
+          ]
+        },
+        {
+          "raw_entry": "The ſpleen vein. Veine ſplenique.",
+          "headword_as_printed": "ſpleen",
+          "headword_normalised": "spleen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veine ſplenique.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Spleen-wort. Scolopendrie vraye.",
+          "headword_as_printed": "Spleen-wort",
+          "headword_normalised": "Spleen-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Scolopendrie vraye.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Splendor. Splendeur, reſplendeur, reſplendiſſeur, luſtre.",
+          "headword_as_printed": "Splendor",
+          "headword_normalised": "Splendor",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Splendeur, reſplendeur, reſplendiſſeur, luſtre.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            438
+          ]
+        },
+        {
+          "raw_entry": "A ſplent (or ſtick to make a ſplent of.) Attelle.",
+          "headword_as_printed": "ſplent",
+          "headword_normalised": "splent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attelle.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            455
+          ]
+        },
+        {
+          "raw_entry": "A ſplent in a horſes legs. Spinul.",
+          "headword_as_printed": "ſplent",
+          "headword_normalised": "splent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spinul.",
+          "cross_references": [],
+          "y_span": [
+            451,
+            466
+          ]
+        },
+        {
+          "raw_entry": "Little ſplents of broken bones. Squitles d'os.",
+          "headword_as_printed": "ſplents",
+          "headword_normalised": "splents",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Squitles d'os.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Splints for broken and broken fingers. Gaſchettes pour tenir les doigts fermes.",
+          "headword_as_printed": "Splints",
+          "headword_normalised": "Splints",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaſchettes pour tenir les doigts fermes.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Little ſplints (for hawks broken legs.) Haſtelettes.",
+          "headword_as_printed": "ſplints",
+          "headword_normalised": "splints",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Haſtelettes.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            526
+          ]
+        },
+        {
+          "raw_entry": "Splinters. Eſclats.",
+          "headword_as_printed": "Splinters",
+          "headword_normalised": "Splinters",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſclats.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            537
+          ]
+        },
+        {
+          "raw_entry": "To ſplit aſunder. Se fendre, ſe desbriſer.",
+          "headword_as_printed": "ſplit",
+          "headword_normalised": "split",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se fendre, ſe desbriſer.",
+          "cross_references": [],
+          "y_span": [
+            541,
+            555
+          ]
+        },
+        {
+          "raw_entry": "Split, or ſplitted. Desbriſé.",
+          "headword_as_printed": "Split, or ſplitted",
+          "headword_normalised": "Split, or splitted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desbriſé.",
+          "cross_references": [],
+          "y_span": [
+            551,
+            563
+          ]
+        },
+        {
+          "raw_entry": "A ſplitting. Desbriſement, debris.",
+          "headword_as_printed": "ſplitting",
+          "headword_normalised": "splitting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Desbriſement, debris.",
+          "cross_references": [],
+          "y_span": [
+            559,
+            580
+          ]
+        },
+        {
+          "raw_entry": "To ſpoile (or rifle.) Deſpouiller, riffler, ſpolier.",
+          "headword_as_printed": "ſpoile",
+          "headword_normalised": "spoile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpouiller, riffler, ſpolier.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            593
+          ]
+        },
+        {
+          "raw_entry": "To ſpoile (or mar.) Gaſter, heudrir, perdre, perimer, ruiner.",
+          "headword_as_printed": "ſpoile",
+          "headword_normalised": "spoile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaſter, heudrir, perdre, perimer, ruiner.",
+          "cross_references": [],
+          "y_span": [
+            586,
+            599
+          ]
+        },
+        {
+          "raw_entry": "A ſpoile. Deſpouille ; auſſi, gaſtement, ſac, ruiné.",
+          "headword_as_printed": "ſpoile",
+          "headword_normalised": "spoile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpouille ; auſſi, gaſtement, ſac, ruiné.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Spoiled. Deſpoillé, gaſté, vicié, ruiné.",
+          "headword_as_printed": "Spoiled",
+          "headword_normalised": "Spoiled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpoillé, gaſté, vicié, ruiné.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            628
+          ]
+        },
+        {
+          "raw_entry": "A ſpoiler. Spoliateur, ruineur, gaſteur.",
+          "headword_as_printed": "ſpoiler",
+          "headword_normalised": "spoiler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spoliateur, ruineur, gaſteur.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            638
+          ]
+        },
+        {
+          "raw_entry": "A ſpoiling. Deſpouillement, ſpoliation ; auſſi, gaſtement, ruinement.",
+          "headword_as_printed": "ſpoiling",
+          "headword_normalised": "spoiling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſpouillement, ſpoliation ; auſſi, gaſtement, ruinement.",
+          "cross_references": [],
+          "y_span": [
+            631,
+            653
+          ]
+        },
+        {
+          "raw_entry": "A ſpoiling woman. Spoliatrice.",
+          "headword_as_printed": "ſpoiling",
+          "headword_normalised": "spoiling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spoliatrice.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            663
+          ]
+        },
+        {
+          "raw_entry": "The ſpoke of a wheel. La raye d'une roué.",
+          "headword_as_printed": "ſpoke",
+          "headword_normalised": "spoke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La raye d'une roué.",
+          "cross_references": [],
+          "y_span": [
+            658,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Spoken. Dict, parlé. (Participe du verbe to ſpeak.)",
+          "headword_as_printed": "Spoken",
+          "headword_normalised": "Spoken",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dict, parlé. (Participe du verbe to ſpeak.)",
+          "cross_references": [
+            "to ſpeak"
+          ],
+          "y_span": [
+            667,
+            687
+          ]
+        },
+        {
+          "raw_entry": "A ſpokeſman. Orateur.",
+          "headword_as_printed": "ſpokeſman",
+          "headword_normalised": "spokesman",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orateur.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            698
+          ]
+        },
+        {
+          "raw_entry": "A weavers ſpole. Eſpaule.",
+          "headword_as_printed": "ſpole",
+          "headword_normalised": "spole",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpaule.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            708
+          ]
+        },
+        {
+          "raw_entry": "A ſponge. Voyez a Spunge.",
+          "headword_as_printed": "ſponge",
+          "headword_normalised": "sponge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Spunge.",
+          "cross_references": [
+            "a Spunge"
+          ],
+          "y_span": [
+            703,
+            717
+          ]
+        },
+        {
+          "raw_entry": "A ſpoole, and a ſpoole full. Voyez Spindle, and Spindleful.",
+          "headword_as_printed": "ſpoole, and a ſpoole",
+          "headword_normalised": "spoole, and a spoole",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Spindle, and Spindleful.",
+          "cross_references": [
+            "Spindle",
+            "Spindleful"
+          ],
+          "y_span": [
+            710,
+            733
+          ]
+        },
+        {
+          "raw_entry": "A ſpoon. Cuillier, happe ſoupe.",
+          "headword_as_printed": "ſpoon",
+          "headword_normalised": "spoon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cuillier, happe ſoupe.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            761
+          ]
+        },
+        {
+          "raw_entry": "A ſpoonful. Cuillerée.",
+          "headword_as_printed": "ſpoonful",
+          "headword_normalised": "spoonful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cuillerée.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Spoon-wort. Herbe aux cuilliers.",
+          "headword_as_printed": "Spoon-wort",
+          "headword_normalised": "Spoon-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herbe aux cuilliers.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Sport. Jeu, esbat, deduit, recreation, gallerie.",
+          "headword_as_printed": "Sport",
+          "headword_normalised": "Sport",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jeu, esbat, deduit, recreation, gallerie.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            787
+          ]
+        },
+        {
+          "raw_entry": "To ſport. Jouër, s'esbatre.",
+          "headword_as_printed": "ſport",
+          "headword_normalised": "sport",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jouër, s'esbatre.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            849
+          ]
+        },
+        {
+          "raw_entry": "To entertain with variety of ſport. Galler.",
+          "headword_as_printed": "ſport",
+          "headword_normalised": "sport",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Galler.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Entertained with ſport. Gallé.",
+          "headword_as_printed": "ſport",
+          "headword_normalised": "sport",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gallé.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            858
+          ]
+        },
+        {
+          "raw_entry": "To make ſport unto. Objecter.",
+          "headword_as_printed": "ſport",
+          "headword_normalised": "sport",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Objecter.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            858
+          ]
+        },
+        {
+          "raw_entry": "To ſport himſelf in the Sun. Se rigoler au ſoleil.",
+          "headword_as_printed": "ſport",
+          "headword_normalised": "sport",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se rigoler au ſoleil.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Sported. Joué.",
+          "headword_as_printed": "Sported",
+          "headword_normalised": "Sported",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Joué.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            867
+          ]
+        },
+        {
+          "raw_entry": "A ſporter. Jouëur.",
+          "headword_as_printed": "ſporter",
+          "headword_normalised": "sporter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jouëur.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            867
+          ]
+        },
+        {
+          "raw_entry": "A ſhe ſporter. Jouëreſſe.",
+          "headword_as_printed": "ſporter",
+          "headword_normalised": "sporter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jouëreſſe.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Sportful. Recreatif.",
+          "headword_as_printed": "Sportful",
+          "headword_normalised": "Sportful",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Recreatif.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        },
+        {
+          "raw_entry": "Sportfully. Recreativement.",
+          "headword_as_printed": "Sportfully",
+          "headword_normalised": "Sportfully",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Recreativement.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n772/mode/1up",
+    "width": 6282,
+    "height": 10336,
+    "deskew_deg": -0.44,
+    "frame": {
+      "x_left": 488,
+      "x_div1": 2172,
+      "x_div2": 3848,
+      "x_right": 5552,
+      "y_frame_top": 904,
+      "y_header_bot": 1140,
+      "y_frame_bot": 9248
+    },
+    "vision_col_lines": [
+      86,
+      83,
+      80
+    ]
+  }
+}

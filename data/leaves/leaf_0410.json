@@ -1,0 +1,1795 @@
+{
+  "leaf_num": 410,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "MOU",
+    "MOU",
+    "MOU"
+  ],
+  "signature": "Ddd 2",
+  "catchword": "to",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "MOU",
+      "printed_line_count": 84,
+      "leading_continuation_text": "about the mouth (moſt properly) of beaſts; the muzzle, or chuff.",
+      "entries": [
+        {
+          "raw_entry": "Mourre: f. The play of love; wherein one turning his face from another, gueſſes how many fingers he holds up.",
+          "headword_as_printed": "Mourre",
+          "headword_normalised": "Mourre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The play of love; wherein one turning his face from another, gueſſes how many fingers he holds up.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            154
+          ]
+        },
+        {
+          "raw_entry": "Mourrin. A mite, or weevel.",
+          "headword_as_printed": "Mourrin",
+          "headword_normalised": "Mourrin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mite, or weevel.",
+          "cross_references": [],
+          "y_span": [
+            151,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Mourron: m. The herb called Pimpernell; Some alſo term Chickweed ſo, becauſe of the reſemblance that is between ſome kinds of Chickweed, and Pimpernel.",
+          "headword_as_printed": "Mourron",
+          "headword_normalised": "Mourron",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb called Pimpernell; Some alſo term Chickweed ſo, becauſe of the reſemblance that is between ſome kinds of Chickweed, and Pimpernel.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Mourron baſtard. Baſtard Chickweed (whereof Gerard deſcribeth four kinds.)",
+          "headword_as_printed": "Mourron baſtard",
+          "headword_normalised": "Mourron bastard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "Baſtard Chickweed (whereof Gerard deſcribeth four kinds.)",
+          "cross_references": [],
+          "y_span": [
+            192,
+            214
+          ]
+        },
+        {
+          "raw_entry": "Mourron blanc. Ordinary Chickweed.",
+          "headword_as_printed": "Mourron blanc",
+          "headword_normalised": "Mourron blanc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "Ordinary Chickweed.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Mourron bleu. Blue Pimpernel, female Pimpernel.",
+          "headword_as_printed": "Mourron bleu",
+          "headword_normalised": "Mourron bleu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "Blue Pimpernel, female Pimpernel.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            233
+          ]
+        },
+        {
+          "raw_entry": "Mourron femelle: as Mourron bleu.",
+          "headword_as_printed": "Mourron femelle",
+          "headword_normalised": "Mourron femelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "as Mourron bleu.",
+          "cross_references": [
+            "Mourron bleu"
+          ],
+          "y_span": [
+            237,
+            248
+          ]
+        },
+        {
+          "raw_entry": "Mourron maſle. Male Pimpernel; the colour of whoſe flower is between a red, and a purple, and in ſome places fully red; and therefore it is alſo called,",
+          "headword_as_printed": "Mourron maſle",
+          "headword_normalised": "Mourron masle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "Male Pimpernel; the colour of whoſe flower is between a red, and a purple, and in ſome places fully red; and therefore it is alſo called,",
+          "cross_references": [],
+          "y_span": [
+            245,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Mourron rouge. Red Pimpernel.",
+          "headword_as_printed": "Mourron rouge",
+          "headword_normalised": "Mourron rouge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "Red Pimpernel.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Mourron quarré. So do ſome (who expreſſe Chickweed by Mourron) term Pimpernel.",
+          "headword_as_printed": "Mourron quarré",
+          "headword_normalised": "Mourron quarré",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "So do ſome (who expreſſe Chickweed by Mourron) term Pimpernel.",
+          "cross_references": [
+            "Mourron"
+          ],
+          "y_span": [
+            288,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Mourron ſauvage: as Mourron violet.",
+          "headword_as_printed": "Mourron ſauvage",
+          "headword_normalised": "Mourron sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "as Mourron violet.",
+          "cross_references": [
+            "Mourron violet"
+          ],
+          "y_span": [
+            316,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Mourron violet. Purple Snap-dragon, or Calves-ſnowt is called ſo (but ſomewhat improperly; for Snap-dragon reſembles no manner of Pimpernel;) Some alſo call great Henne-bit thus.",
+          "headword_as_printed": "Mourron violet",
+          "headword_normalised": "Mourron violet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "Purple Snap-dragon, or Calves-ſnowt is called ſo (but ſomewhat improperly; for Snap-dragon reſembles no manner of Pimpernel;) Some alſo call great Henne-bit thus.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Petit mourron: as Mourron quarré.",
+          "headword_as_printed": "Petit mourron",
+          "headword_normalised": "Petit mourron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourron",
+          "target_gloss": "as Mourron quarré.",
+          "cross_references": [
+            "Mourron quarré"
+          ],
+          "y_span": [
+            387,
+            397
+          ]
+        },
+        {
+          "raw_entry": "Mourru: m. uë: f. Chuffie, broad, out-ſtanding, like the face of a Lion, muzzle of an Oxe, &c.",
+          "headword_as_printed": "Mourru",
+          "headword_normalised": "Mourru",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chuffie, broad, out-ſtanding, like the face of a Lion, muzzle of an Oxe, &c.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Mourrues: f. The Piles, or Emrods in the fundament; alſo, the mumps, or mourning of the Chine.",
+          "headword_as_printed": "Mourrues",
+          "headword_normalised": "Mourrues",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Piles, or Emrods in the fundament; alſo, the mumps, or mourning of the Chine.",
+          "cross_references": [],
+          "y_span": [
+            402,
+            416
+          ]
+        },
+        {
+          "raw_entry": "Mouruë: f. The mumps; and (in a horſe, &c.) the mourning of the Chine. A fiſh called Poor Jack.",
+          "headword_as_printed": "Mouruë",
+          "headword_normalised": "Mouruë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The mumps; and (in a horſe, &c.) the mourning of the Chine. A fiſh called Poor Jack.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            449
+          ]
+        },
+        {
+          "raw_entry": "Mouſce: as Mouſſe.",
+          "headword_as_printed": "Mouſce",
+          "headword_normalised": "Mousce",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouſſe.",
+          "cross_references": [
+            "Mouſſe"
+          ],
+          "y_span": [
+            446,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Mouſchard: as Mouchard.",
+          "headword_as_printed": "Mouſchard",
+          "headword_normalised": "Mouschard",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouchard.",
+          "cross_references": [
+            "Mouchard"
+          ],
+          "y_span": [
+            454,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Mouſche: f. A Flie; alſo, the play called Muſſe; alſo, a Spie, Eave-dropper, Informer, Promooter.",
+          "headword_as_printed": "Mouſche",
+          "headword_normalised": "Mousche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Flie; alſo, the play called Muſſe; alſo, a Spie, Eave-dropper, Informer, Promooter.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Mouſche à chien. A Tick, or Tike.",
+          "headword_as_printed": "Mouſche à chien",
+          "headword_normalised": "Mousche à chien",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "A Tick, or Tike.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            499
+          ]
+        },
+        {
+          "raw_entry": "Mouſche de lippée. A lickorous, or ſawcy companion.",
+          "headword_as_printed": "Mouſche de lippée",
+          "headword_normalised": "Mousche de lippée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "A lickorous, or ſawcy companion.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            518
+          ]
+        },
+        {
+          "raw_entry": "Mouſche de mer. The ordinary ſmall muskle. ¶ Langued.",
+          "headword_as_printed": "Mouſche de mer",
+          "headword_normalised": "Mousche de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "The ordinary ſmall muskle. ¶ Langued.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            536
+          ]
+        },
+        {
+          "raw_entry": "Mouſche à miel. A Bee, the ſmall honey Bee.",
+          "headword_as_printed": "Mouſche à miel",
+          "headword_normalised": "Mousche à miel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "A Bee, the ſmall honey Bee.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Mouſches en laict. A clear proof, manifeſt thing, a plain and palpable matter.",
+          "headword_as_printed": "Mouſches en laict",
+          "headword_normalised": "Mousches en laict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "A clear proof, manifeſt thing, a plain and palpable matter.",
+          "cross_references": [],
+          "y_span": [
+            550,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Abbreuvoir à mouſches. A wound, or bloud-wipe.",
+          "headword_as_printed": "Abbreuvoir à mouſches",
+          "headword_normalised": "Abbreuvoir à mousches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "A wound, or bloud-wipe.",
+          "cross_references": [],
+          "y_span": [
+            568,
+            587
+          ]
+        },
+        {
+          "raw_entry": "L'Aube des mouſches. Some three or four hours after Sun-riſe.",
+          "headword_as_printed": "L'Aube des mouſches",
+          "headword_normalised": "L'Aube des mousches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "Some three or four hours after Sun-riſe.",
+          "cross_references": [],
+          "y_span": [
+            585,
+            604
+          ]
+        },
+        {
+          "raw_entry": "Chaſſeut de mouſches. A kill-Flie, kill-Cow, braggadochio, vain fellow; whence",
+          "headword_as_printed": "Chaſſeur de mouſches",
+          "headword_normalised": "Chasseur de mousches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "A kill-Flie, kill-Cow, braggadochio, vain fellow; whence",
+          "cross_references": [],
+          "y_span": [
+            602,
+            623
+          ]
+        },
+        {
+          "raw_entry": "Chaſſer apres les mouſches. To ſpend the time moſt idly, or vainly.",
+          "headword_as_printed": "Chaſſer apres les mouſches",
+          "headword_normalised": "Chasser apres les mousches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "To ſpend the time moſt idly, or vainly.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Maiſtre mouſche. (The name of a cunning Jugler; hence alſo) a crafty fellow, ſubtil companion, ſlie mate.",
+          "headword_as_printed": "Maiſtre mouſche",
+          "headword_normalised": "Maistre mousche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "(The name of a cunning Jugler; hence alſo) a crafty fellow, ſubtil companion, ſlie mate.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Teſte de mouſche. An imperfection in the eye, which makes the membrane Uvée peere out through the hornie tunicle in the form, and of the quantity, of a Flies head.",
+          "headword_as_printed": "Teſte de mouſche",
+          "headword_normalised": "Teste de mousche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "An imperfection in the eye, which makes the membrane Uvée peere out through the hornie tunicle in the form, and of the quantity, of a Flies head.",
+          "cross_references": [],
+          "y_span": [
+            661,
+            701
+          ]
+        },
+        {
+          "raw_entry": "Quelle mouſche l'a pique? What is the matter that ſo nettles him? what ſudden humour is there come upon him?",
+          "headword_as_printed": "Quelle mouſche l'a pique?",
+          "headword_normalised": "Quelle mousche l'a pique?",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "What is the matter that ſo nettles him? what ſudden humour is there come upon him?",
+          "cross_references": [],
+          "y_span": [
+            696,
+            734
+          ]
+        },
+        {
+          "raw_entry": "On euſt dit qu'il n'euſt ſceu deſlier une mouſche. One would have thought he had been very ſimple.",
+          "headword_as_printed": "On euſt dit qu'il n'euſt ſceu deſlier une mouſche",
+          "headword_normalised": "On eust dit qu'il n'eust sceu deslier une mousche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "One would have thought he had been very ſimple.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Les mouſches vont touſiours aux chevaux maigres; Prov. Hungry flies are boldeſt with lean horſes; purloyning officers with thread-bare peaſants.",
+          "headword_as_printed": "Les mouſches vont touſiours aux chevaux maigres",
+          "headword_normalised": "Les mousches vont tousiours aux chevaux maigres",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſche",
+          "target_gloss": "Hungry flies are boldeſt with lean horſes; purloyning officers with thread-bare peaſants.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            787
+          ]
+        },
+        {
+          "raw_entry": "Mouſchebout: m. The ſpotted Cod whereof Haberdine is made.",
+          "headword_as_printed": "Mouſchebout",
+          "headword_normalised": "Mouschebout",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſpotted Cod whereof Haberdine is made.",
+          "cross_references": [],
+          "y_span": [
+            784,
+            803
+          ]
+        },
+        {
+          "raw_entry": "Mouſcher. To ſpie, pry, ſneak into corners, thruſt his noſe into every thing; or wipe the noſe.",
+          "headword_as_printed": "Mouſcher",
+          "headword_normalised": "Mouscher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſpie, pry, ſneak into corners, thruſt his noſe into every thing; or wipe the noſe.",
+          "cross_references": [],
+          "y_span": [
+            802,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Mouſcheron: m. A Muſhrome, or Toad-ſtool; alſo, a little Flie; a Gnat; alſo, an up-ſtart Gentleman; alſo, as Moucheron.",
+          "headword_as_printed": "Mouſcheron",
+          "headword_normalised": "Mouscheron",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Muſhrome, or Toad-ſtool; alſo, a little Flie; a Gnat; alſo, an up-ſtart Gentleman; alſo, as Moucheron.",
+          "cross_references": [
+            "Moucheron"
+          ],
+          "y_span": [
+            820,
+            858
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "MOU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Mouſchet : as Mouchet.",
+          "headword_as_printed": "Mouſchet",
+          "headword_normalised": "Mouschet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouchet.",
+          "cross_references": [
+            "Mouchet"
+          ],
+          "y_span": [
+            104,
+            115
+          ]
+        },
+        {
+          "raw_entry": "Mouſcheté : m. ée : f. Spotted ; powdered with many ſpots of ſundry, or the ſame, colours (eſpecially black ; ) alſo, pinked, or cut upon with ſmall cuts.",
+          "headword_as_printed": "Mouſcheté",
+          "headword_normalised": "Mouscheté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Spotted ; powdered with many ſpots of ſundry, or the ſame, colours (eſpecially black ; ) alſo, pinked, or cut upon with ſmall cuts.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            150
+          ]
+        },
+        {
+          "raw_entry": "Fuſtaine mouſchetée. Look Fuſtaine.",
+          "headword_as_printed": "Fuſtaine mouſchetée.",
+          "headword_normalised": "Fustaine mouschetée.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſcheté",
+          "target_gloss": "Look Fuſtaine.",
+          "cross_references": [
+            "Fuſtaine"
+          ],
+          "y_span": [
+            147,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Taffetas mouſcheté. Tuftaffata, or tufted Taffata.",
+          "headword_as_printed": "Taffetas mouſcheté.",
+          "headword_normalised": "Taffetas mouscheté.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſcheté",
+          "target_gloss": "Tuftaffata, or tufted Taffata.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            170
+          ]
+        },
+        {
+          "raw_entry": "Mouſcheter. To ſpot ; to powder, or diverſifie with many ſpots of ſundry, or the ſame, colours (eſpecially black ; ) alſo, to pink, or cut with ſmall cuts ; alſo, to tuft, or ſet thick with little tufts ; alſo, to twinkle, or ſparkle, as a ſtarr.",
+          "headword_as_printed": "Mouſcheter",
+          "headword_normalised": "Mouscheter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſpot ; to powder, or diverſifie with many ſpots of ſundry, or the ſame, colours (eſpecially black ; ) alſo, to pink, or cut with ſmall cuts ; alſo, to tuft, or ſet thick with little tufts ; alſo, to twinkle, or ſparkle, as a ſtarr.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            227
+          ]
+        },
+        {
+          "raw_entry": "Mouſchetiere : f. A Flie-flap ; alſo, the end of a beaſt's tail.",
+          "headword_as_printed": "Mouſchetiere",
+          "headword_normalised": "Mouschetiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Flie-flap ; alſo, the end of a beaſt's tail.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Mouſcheture : f. A ſpottedneſſe, or ſpotting ; alſo, a pinking, or tufting ; alſo, little, and thick ſpots ; pinks, or tufts, upon a thing.",
+          "headword_as_printed": "Mouſcheture",
+          "headword_normalised": "Mouscheture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſpottedneſſe, or ſpotting ; alſo, a pinking, or tufting ; alſo, little, and thick ſpots ; pinks, or tufts, upon a thing.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Mouſcheur : m. A Flie-catcher ; (or, a nickname beſtowed by the Italians, &c. on the French Monſieur.)",
+          "headword_as_printed": "Mouſcheur",
+          "headword_normalised": "Mouscheur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Flie-catcher ; (or, a nickname beſtowed by the Italians, &c. on the French Monſieur.)",
+          "cross_references": [],
+          "y_span": [
+            270,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Aujourd'huy Monſieur, demain mouſcheur ; Prov. To day a maſter, to morrow a micher.",
+          "headword_as_printed": "Aujourd'huy Monſieur, demain mouſcheur ; Prov.",
+          "headword_normalised": "Aujourd'huy Monsieur, demain mouscheur ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſcheur",
+          "target_gloss": "To day a maſter, to morrow a micher.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Mouſchon : m. A little Flie.",
+          "headword_as_printed": "Mouſchon",
+          "headword_normalised": "Mouschon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Flie.",
+          "cross_references": [],
+          "y_span": [
+            314,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Mouſque : m. A nickname, or name of contempt, for an ordinary boy ; whence Venez ça mouſque ; Come hither you raſcal, or, come hither wag (for it implies only an extenuation without injury ; ) alſo, a man that hath loſt his ears ; in which ſenſe it is alſo uſed Adjectively; as in Chien mouſque. A curtall, and earleß curr ; a dog that hath loſt both his ears, and his tail.",
+          "headword_as_printed": "Mouſque",
+          "headword_normalised": "Mousque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A nickname, or name of contempt, for an ordinary boy ; whence Venez ça mouſque ; Come hither you raſcal, or, come hither wag (for it implies only an extenuation without injury ; ) alſo, a man that hath loſt his ears ; in which ſenſe it is alſo uſed Adjectively; as in Chien mouſque. A curtall, and earleß curr ; a dog that hath loſt both his ears, and his tail.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Mouſquet : m. A Musket, (Hawk, or Piece.)",
+          "headword_as_printed": "Mouſquet",
+          "headword_normalised": "Mousquet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Musket, (Hawk, or Piece.)",
+          "cross_references": [],
+          "y_span": [
+            400,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Mouſquetaire : m. A Musketeer ; a Souldier that ſerves with a Musket.",
+          "headword_as_printed": "Mouſquetaire",
+          "headword_normalised": "Mousquetaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Musketeer ; a Souldier that ſerves with a Musket.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Mouſſe : m. A Skipper ; or, a Ship-boy.",
+          "headword_as_printed": "Mouſſe",
+          "headword_normalised": "Mousse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Skipper ; or, a Ship-boy.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            438
+          ]
+        },
+        {
+          "raw_entry": "Mouſſe : f. Moſſe ; alſo , the moſſie down that grows upon Quinces, Peaches, &c.",
+          "headword_as_printed": "Mouſſe",
+          "headword_normalised": "Mousse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moſſe ; alſo , the moſſie down that grows upon Quinces, Peaches, &c.",
+          "cross_references": [],
+          "y_span": [
+            436,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Mouſſe marine. Sea-moſſe, Coral-moſſe ; Coralline.",
+          "headword_as_printed": "Mouſſe marine.",
+          "headword_normalised": "Mousse marine.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſſe",
+          "target_gloss": "Sea-moſſe, Coral-moſſe ; Coralline.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Mouſſe marine à largez fueilles. Slank, Wrake, Laver ; alſo, Oyſter-green, Sea Lung-wort.",
+          "headword_as_printed": "Mouſſe marine à largez fueilles.",
+          "headword_normalised": "Mousse marine à largez fueilles.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſſe",
+          "target_gloss": "Slank, Wrake, Laver ; alſo, Oyſter-green, Sea Lung-wort.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Mouſſe terreſtre, ou de terre. Common ground-moſſe ; alſo, Club-moſſe, Wolf-claw-moſſe, Wolves foot.",
+          "headword_as_printed": "Mouſſe terreſtre, ou de terre.",
+          "headword_normalised": "Mousse terrestre, ou de terre.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſſe",
+          "target_gloss": "Common ground-moſſe ; alſo, Club-moſſe, Wolf-claw-moſſe, Wolves foot.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            524
+          ]
+        },
+        {
+          "raw_entry": "La mouſſe luy eſt creuë au goſier. His mouth is all moſſe-begrown, his chaps have long been idle, he hath faſted long.",
+          "headword_as_printed": "La mouſſe luy eſt creuë au goſier.",
+          "headword_normalised": "La mousse luy est creuë au gosier.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſſe",
+          "target_gloss": "His mouth is all moſſe-begrown, his chaps have long been idle, he hath faſted long.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Jamais tu ne cueilleras mouſſe. Thou wilt never grow rich ; from the Proverb ; Pierre qui ſe remue n'accueille point de mouſſe ; Prov. The rolling ſtone gathers no moſſe.",
+          "headword_as_printed": "Jamais tu ne cueilleras mouſſe.",
+          "headword_normalised": "Jamais tu ne cueilleras mousse.",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſſe",
+          "target_gloss": "Thou wilt never grow rich ; from the Proverb ; Pierre qui ſe remue n'accueille point de mouſſe ; Prov. The rolling ſtone gathers no moſſe.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            586
+          ]
+        },
+        {
+          "raw_entry": "Mouſſe : com. Dull, blunt, edgeleſſe, or pointleſſe.",
+          "headword_as_printed": "Mouſſe",
+          "headword_normalised": "Mousse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dull, blunt, edgeleſſe, or pointleſſe.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            603
+          ]
+        },
+        {
+          "raw_entry": "Mouſſé : m. ée : f. Dulled, blunted, made edgeleſſe, or pointleſſe.",
+          "headword_as_printed": "Mouſſé",
+          "headword_normalised": "Moussé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dulled, blunted, made edgeleſſe, or pointleſſe.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Mouſſeau : m. A little round heap, or ball of moſſe.",
+          "headword_as_printed": "Mouſſeau",
+          "headword_normalised": "Mousseau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little round heap, or ball of moſſe.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Mouſſelu : m. uë : f. Moſſie.",
+          "headword_as_printed": "Mouſſelu",
+          "headword_normalised": "Mousselu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moſſie.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Mouſſeron : as Mouſcheron.",
+          "headword_as_printed": "Mouſſeron",
+          "headword_normalised": "Mousseron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouſcheron.",
+          "cross_references": [
+            "Mouſcheron"
+          ],
+          "y_span": [
+            644,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Mouſſeux : m. euſe : f. Moſſie, full of moß.",
+          "headword_as_printed": "Mouſſeux",
+          "headword_normalised": "Mousseux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moſſie, full of moß.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            664
+          ]
+        },
+        {
+          "raw_entry": "Mouſſon : f. A Cows milk , or milking ; as much as ſhe yields at a milking, or meal.",
+          "headword_as_printed": "Mouſſon",
+          "headword_normalised": "Mousson",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cows milk , or milking ; as much as ſhe yields at a milking, or meal.",
+          "cross_references": [],
+          "y_span": [
+            662,
+            681
+          ]
+        },
+        {
+          "raw_entry": "Mouſſu : as Mouſſeux.",
+          "headword_as_printed": "Mouſſu",
+          "headword_normalised": "Moussu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouſſeux.",
+          "cross_references": [
+            "Mouſſeux"
+          ],
+          "y_span": [
+            679,
+            689
+          ]
+        },
+        {
+          "raw_entry": "Mouſt : m. Muſt ; Wine unrefined ; new, or ſweet wine ; alſo, the wort of Ale, or Beer.",
+          "headword_as_printed": "Mouſt",
+          "headword_normalised": "Moust",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Muſt ; Wine unrefined ; new, or ſweet wine ; alſo, the wort of Ale, or Beer.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Mouſtache : m. A muſtachoe, or the Muſtachoes.",
+          "headword_as_printed": "Mouſtache",
+          "headword_normalised": "Moustache",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A muſtachoe, or the Muſtachoes.",
+          "cross_references": [],
+          "y_span": [
+            705,
+            723
+          ]
+        },
+        {
+          "raw_entry": "Ce ſeroit pour luy bien hauſſer les mouſtaches. This would make him raiſe his hope, or thoughts, to a very high pitch.",
+          "headword_as_printed": "Ce ſeroit pour luy bien hauſſer les mouſtaches.",
+          "headword_normalised": "Ce seroit pour luy bien hausser les moustaches.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtache",
+          "target_gloss": "This would make him raiſe his hope, or thoughts, to a very high pitch.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            759
+          ]
+        },
+        {
+          "raw_entry": "Mouſtaché : m. ée : f. Having a muſtachoe, or long hair, on the upper lip.",
+          "headword_as_printed": "Mouſtaché",
+          "headword_normalised": "Moustaché",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Having a muſtachoe, or long hair, on the upper lip.",
+          "cross_references": [],
+          "y_span": [
+            758,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Mouſtarde : f. Muſtard.",
+          "headword_as_printed": "Mouſtarde",
+          "headword_normalised": "Moustarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Muſtard.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Mouſtarde blanche. White Senvie, white Muſtard, garden Muſtard.",
+          "headword_as_printed": "Mouſtarde blanche.",
+          "headword_normalised": "Moustarde blanche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "White Senvie, white Muſtard, garden Muſtard.",
+          "cross_references": [],
+          "y_span": [
+            775,
+            796
+          ]
+        },
+        {
+          "raw_entry": "Mouſtarde noire. Common Senvie, field Senvie, field Muſtard.",
+          "headword_as_printed": "Mouſtarde noire.",
+          "headword_normalised": "Moustarde noire.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "Common Senvie, field Senvie, field Muſtard.",
+          "cross_references": [],
+          "y_span": [
+            791,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Mouſtarde ſauvage. Treacle Muſtard, wild Muſtard, wild Sene.",
+          "headword_as_printed": "Mouſtarde ſauvage.",
+          "headword_normalised": "Moustarde sauvage.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "Treacle Muſtard, wild Muſtard, wild Sene.",
+          "cross_references": [],
+          "y_span": [
+            808,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Baveux comme un pot à mouſtarde. As frothy as a muſtard-pot ; foaming at the mouth like a Boar (ſay we.)",
+          "headword_as_printed": "Baveux comme un pot à mouſtarde.",
+          "headword_normalised": "Baveux comme un pot à moustarde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "As frothy as a muſtard-pot ; foaming at the mouth like a Boar (ſay we.)",
+          "cross_references": [],
+          "y_span": [
+            827,
+            855
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "MOU",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Les Enfans en vendent à la mouſtarde. It is ſo contemptible, or common, that muſtard-pots are ſtopt withal.",
+          "headword_as_printed": "Les Enfans en vendent à la mouſtarde.",
+          "headword_normalised": "Les Enfans en vendent à la moustarde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "It is ſo contemptible, or common, that muſtard-pots are ſtopt withal.",
+          "cross_references": [],
+          "y_span": [
+            104,
+            127
+          ]
+        },
+        {
+          "raw_entry": "Amuſer quelqu'un à la mouſtarde. To hold him buſied about trifles (from ſuch as trouble themſelves, and others in controlling ſleight expences (as, it is not poſſible that I ſhould have ſpent ſo much in ſawce, &c.) and in the mean while paſs over great matters.)",
+          "headword_as_printed": "Amuſer quelqu'un à la mouſtarde.",
+          "headword_normalised": "Amuser quelqu'un à la moustarde.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "To hold him buſied about trifles (from ſuch as trouble themſelves, and others in controlling ſleight expences (as, it is not poſſible that I ſhould have ſpent ſo much in ſawce, &c.) and in the mean while paſs over great matters.)",
+          "cross_references": [],
+          "y_span": [
+            123,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Mouſtarde apres diſner; Prov. After meat muſtard; help when danger, ſupply when want, hath left us.",
+          "headword_as_printed": "Mouſtarde apres diſner; Prov.",
+          "headword_normalised": "Moustarde apres disner; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſtarde",
+          "target_gloss": "After meat muſtard; help when danger, ſupply when want, hath left us.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Mouſtardier : m. A muſtard-pot; alſo, a maker, or ſeller, of muſtard.",
+          "headword_as_printed": "Mouſtardier",
+          "headword_normalised": "Moustardier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A muſtard-pot; alſo, a maker, or ſeller, of muſtard.",
+          "cross_references": [],
+          "y_span": [
+            205,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Mouſtardier : m. ere : f. Of, or affecting muſtard.",
+          "headword_as_printed": "Mouſtardier",
+          "headword_normalised": "Moustardier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or affecting muſtard.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Mouſtele : f. The little beaſt called, a weeſel.",
+          "headword_as_printed": "Mouſtele",
+          "headword_normalised": "Moustele",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The little beaſt called, a weeſel.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Mouſtoile : as Mouſtele.",
+          "headword_as_printed": "Mouſtoile",
+          "headword_normalised": "Moustoile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouſtele.",
+          "cross_references": [
+            "Mouſtele"
+          ],
+          "y_span": [
+            260,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Mouſture : f. as Moulture. Multure; griſt, grinding; and the toll that's due for grinding; alſo, the meal that falls, as it grinds, into the bag, or mill-cheſt.",
+          "headword_as_printed": "Mouſture",
+          "headword_normalised": "Mousture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moulture. Multure; griſt, grinding; and the toll that's due for grinding; alſo, the meal that falls, as it grinds, into the bag, or mill-cheſt.",
+          "cross_references": [
+            "Moulture"
+          ],
+          "y_span": [
+            269,
+            307
+          ]
+        },
+        {
+          "raw_entry": "Prendre d'un ſac deux mouſtures. To take double fees.",
+          "headword_as_printed": "Prendre d'un ſac deux mouſtures.",
+          "headword_normalised": "Prendre d'un sac deux moustures.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouſture",
+          "target_gloss": "To take double fees.",
+          "cross_references": [],
+          "y_span": [
+            303,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Mout : as Moult.",
+          "headword_as_printed": "Mout",
+          "headword_normalised": "Mout",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moult.",
+          "cross_references": [
+            "Moult"
+          ],
+          "y_span": [
+            321,
+            333
+          ]
+        },
+        {
+          "raw_entry": "Moutardier : m. The great, black, and ſcreetching Martin, or Swallow.",
+          "headword_as_printed": "Moutardier",
+          "headword_normalised": "Moutardier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The great, black, and ſcreetching Martin, or Swallow.",
+          "cross_references": [],
+          "y_span": [
+            331,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Moute : f. Multure, griſt, grinding.",
+          "headword_as_printed": "Moute",
+          "headword_normalised": "Moute",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Multure, griſt, grinding.",
+          "cross_references": [],
+          "y_span": [
+            348,
+            361
+          ]
+        },
+        {
+          "raw_entry": "Mouton : m. A Mutton, a weather; alſo, Mutton; alſo, the battering Engine called a Ram; alſo, a a wild (Indian) Peacock; alſo, an ignorant, ſilly, or plain-dealing fellow; one that's eaſily over-raught, gulled, or beguiled.",
+          "headword_as_printed": "Mouton",
+          "headword_normalised": "Mouton",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Mutton, a weather; alſo, Mutton; alſo, the battering Engine called a Ram; alſo, a a wild (Indian) Peacock; alſo, an ignorant, ſilly, or plain-dealing fellow; one that's eaſily over-raught, gulled, or beguiled.",
+          "cross_references": [],
+          "y_span": [
+            356,
+            411
+          ]
+        },
+        {
+          "raw_entry": "Mouton à la grande laine. A ſheep well-woolled, or of great burthen; alſo, a coin of gold ſtamped on the one ſide with a ſheep, on the other with a croſs Fleury, having at each angle a Flower-de-Luce; (John Duke of Berry firſt cauſed it to be made about the year 1371.)",
+          "headword_as_printed": "Mouton à la grande laine.",
+          "headword_normalised": "Mouton à la grande laine.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "A ſheep well-woolled, or of great burthen; alſo, a coin of gold ſtamped on the one ſide with a ſheep, on the other with a croſs Fleury, having at each angle a Flower-de-Luce; (John Duke of Berry firſt cauſed it to be made about the year 1371.)",
+          "cross_references": [],
+          "y_span": [
+            409,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Pain mouton. Small white loaves (with outſides ſtuck full of grains of wheat) for children.",
+          "headword_as_printed": "Pain mouton.",
+          "headword_normalised": "Pain mouton.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "Small white loaves (with outſides ſtuck full of grains of wheat) for children.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Sault du mouton. Look Sault.",
+          "headword_as_printed": "Sault du mouton.",
+          "headword_normalised": "Sault du mouton.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "Look Sault.",
+          "cross_references": [
+            "Sault"
+          ],
+          "y_span": [
+            487,
+            499
+          ]
+        },
+        {
+          "raw_entry": "A nos moutons. To our matter again.",
+          "headword_as_printed": "A nos moutons.",
+          "headword_normalised": "A nos moutons.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "To our matter again.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            508
+          ]
+        },
+        {
+          "raw_entry": "Cercher cinq pieds en un mouton. To expect more from a thing than it can yield.",
+          "headword_as_printed": "Cercher cinq pieds en un mouton.",
+          "headword_normalised": "Cercher cinq pieds en un mouton.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "To expect more from a thing than it can yield.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            526
+          ]
+        },
+        {
+          "raw_entry": "C'eſt un mouton de Berry, il eſt marqué ſur le nez. He hath gotten a rap over the noſe; (whereon the Shepherds of Berry mark their ſheep.)",
+          "headword_as_printed": "C'eſt un mouton de Berry, il eſt marqué ſur le nez.",
+          "headword_normalised": "C'est un mouton de Berry, il est marqué sur le nez.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "He hath gotten a rap over the noſe; (whereon the Shepherds of Berry mark their ſheep.)",
+          "cross_references": [],
+          "y_span": [
+            522,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Sentir ſon eſpaule de mouton. To ſmell very rank, or rammiſh.",
+          "headword_as_printed": "Sentir ſon eſpaule de mouton.",
+          "headword_normalised": "Sentir son espaule de mouton.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "To ſmell very rank, or rammiſh.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            578
+          ]
+        },
+        {
+          "raw_entry": "A petite choiſon le loup prend le mouton; Prov. See Loup.",
+          "headword_as_printed": "A petite choiſon le loup prend le mouton; Prov.",
+          "headword_normalised": "A petite choison le loup prend le mouton; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "See Loup.",
+          "cross_references": [
+            "Loup"
+          ],
+          "y_span": [
+            575,
+            594
+          ]
+        },
+        {
+          "raw_entry": "Chair de mouton manger de glouton; Prov. Fleſh of a mutton is food for a glutton; (or was held ſo in old time, when Beef and Bacon were your only dainties.)",
+          "headword_as_printed": "Chair de mouton manger de glouton; Prov.",
+          "headword_normalised": "Chair de mouton manger de glouton; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouton",
+          "target_gloss": "Fleſh of a mutton is food for a glutton; (or was held ſo in old time, when Beef and Bacon were your only dainties.)",
+          "cross_references": [],
+          "y_span": [
+            593,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Moutonnage : m. Toll payed unto certain Lords by thoſe that buy and ſell beaſts, or other merchandize, within their Territories.",
+          "headword_as_printed": "Moutonnage",
+          "headword_normalised": "Moutonnage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Toll payed unto certain Lords by thoſe that buy and ſell beaſts, or other merchandize, within their Territories.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            656
+          ]
+        },
+        {
+          "raw_entry": "Moutonnaille : f. Sheep, weathers.",
+          "headword_as_printed": "Moutonnaille",
+          "headword_normalised": "Moutonnaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sheep, weathers.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Moutonnée : f. A tractable, fond, or ſilly wench.",
+          "headword_as_printed": "Moutonnée",
+          "headword_normalised": "Moutonnée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tractable, fond, or ſilly wench.",
+          "cross_references": [],
+          "y_span": [
+            661,
+            681
+          ]
+        },
+        {
+          "raw_entry": "Moutonnier : m. A Shepherd, or keeper of Sheep.",
+          "headword_as_printed": "Moutonnier",
+          "headword_normalised": "Moutonnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Shepherd, or keeper of Sheep.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Moutonnier : m. ere : f. Of Mutton; belonging to a Mutton, or Weather.",
+          "headword_as_printed": "Moutonnier",
+          "headword_normalised": "Moutonnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of Mutton; belonging to a Mutton, or Weather.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            717
+          ]
+        },
+        {
+          "raw_entry": "Mouvance de fief. An holding of, depending on, a doing of ſuit and ſervice unto, another, or an higher, fief.",
+          "headword_as_printed": "Mouvance de fief.",
+          "headword_normalised": "Mouvance de fief.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An holding of, depending on, a doing of ſuit and ſervice unto, another, or an higher, fief.",
+          "cross_references": [],
+          "y_span": [
+            714,
+            744
+          ]
+        },
+        {
+          "raw_entry": "Mouvement : m. A moving, ſtirring; motion, agitation, courſe; agility; moveableneſſe; an inclination, diſpoſition, free will.",
+          "headword_as_printed": "Mouvement",
+          "headword_normalised": "Mouvement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A moving, ſtirring; motion, agitation, courſe; agility; moveableneſſe; an inclination, diſpoſition, free will.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Mouvement de terre. An Earth-quake.",
+          "headword_as_printed": "Mouvement de terre.",
+          "headword_normalised": "Mouvement de terre.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouvement",
+          "target_gloss": "An Earth-quake.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Mouveur : m. A mover, or ſtirrer; a ſtirring, buſie, or troubleſome fellow.",
+          "headword_as_printed": "Mouveur",
+          "headword_normalised": "Mouveur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mover, or ſtirrer; a ſtirring, buſie, or troubleſome fellow.",
+          "cross_references": [],
+          "y_span": [
+            776,
+            796
+          ]
+        },
+        {
+          "raw_entry": "Mouvoir. To move, ſtir, jog, wag; to remove; alſo, to induce, allure, intice, perſwade, incline, provoke, incite; alſo, as Relever, to hold land of; alſo, to break up land for fallow.",
+          "headword_as_printed": "Mouvoir",
+          "headword_normalised": "Mouvoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To move, ſtir, jog, wag; to remove; alſo, to induce, allure, intice, perſwade, incline, provoke, incite; alſo, as Relever, to hold land of; alſo, to break up land for fallow.",
+          "cross_references": [
+            "Relever"
+          ],
+          "y_span": [
+            793,
+            837
+          ]
+        },
+        {
+          "raw_entry": "Mouvoir la Camerine. To ſtir a ſtinking puddle,",
+          "headword_as_printed": "Mouvoir la Camerine.",
+          "headword_normalised": "Mouvoir la Camerine.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouvoir",
+          "target_gloss": "To ſtir a ſtinking puddle,",
+          "cross_references": [],
+          "y_span": [
+            835,
+            849
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n410/mode/1up",
+    "width": 6161,
+    "height": 10336,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 352,
+      "x_div1": 2000,
+      "x_div2": 3660,
+      "x_right": 5308,
+      "y_frame_top": 792,
+      "y_header_bot": 1048,
+      "y_frame_bot": 8936
+    },
+    "vision_col_lines": [
+      84,
+      84,
+      85
+    ]
+  }
+}

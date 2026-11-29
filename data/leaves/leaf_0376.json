@@ -1,0 +1,2220 @@
+{
+  "leaf_num": 376,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "LYC",
+    "MAC",
+    "MAC"
+  ],
+  "signature": "Z z",
+  "catchword": "Macrobe.",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "LYC",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Lupin : m. The pulſe Lupines; alſo, the Baſe, or Sea-wolf.",
+          "headword_as_printed": "Lupin",
+          "headword_normalised": "Lupin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pulſe Lupines; alſo, the Baſe, or Sea-wolf.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            152
+          ]
+        },
+        {
+          "raw_entry": "Lupoge: as Lupege.",
+          "headword_as_printed": "Lupoge",
+          "headword_normalised": "Lupoge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Lupege.",
+          "cross_references": [
+            "Lupege"
+          ],
+          "y_span": [
+            149,
+            160
+          ]
+        },
+        {
+          "raw_entry": "Lurré : m. ée : f. Lured, inticed, allured.",
+          "headword_as_printed": "Lurré",
+          "headword_normalised": "Lurré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lured, inticed, allured.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Lus : m. A Pike (fiſh.)",
+          "headword_as_printed": "Lus",
+          "headword_normalised": "Lus",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pike (fiſh.)",
+          "cross_references": [],
+          "y_span": [
+            165,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Lus marin. A Cod, or Cod-fiſh; ſome alſo, call the Haddock ſo.",
+          "headword_as_printed": "Lus marin.",
+          "headword_normalised": "Lus marin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Lus",
+          "target_gloss": "A Cod, or Cod-fiſh; ſome alſo, call the Haddock ſo.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Luſerne : f. A Gloe-worm; alſo, as Luzerne.",
+          "headword_as_printed": "Luſerne",
+          "headword_normalised": "Luserne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Gloe-worm; alſo, as Luzerne.",
+          "cross_references": [
+            "Luzerne"
+          ],
+          "y_span": [
+            190,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Luſtre : m. A luſter, or gloſſe; a ſhining, or gliſtering; a graceful bright colour; alſo, a tearm of four years, or fifty months; alſo, a Cenſorian overſight over Citizens eſtates, and behaviour.",
+          "headword_as_printed": "Luſtre",
+          "headword_normalised": "Lustre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A luſter, or gloſſe; a ſhining, or gliſtering; a graceful bright colour; alſo, a tearm of four years, or fifty months; alſo, a Cenſorian overſight over Citizens eſtates, and behaviour.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Donner luſtre à. To grace, beautifie, illuſtrate, adorn; fleek, burniſh, brighten; ſet a gloſſe on, give a luſtre unto.",
+          "headword_as_printed": "Donner luſtre à.",
+          "headword_normalised": "Donner lustre à.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Luſtre",
+          "target_gloss": "To grace, beautifie, illuſtrate, adorn; fleek, burniſh, brighten; ſet a gloſſe on, give a luſtre unto.",
+          "cross_references": [],
+          "y_span": [
+            250,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Luſtrer. To look round about, view, or ſurvey on each ſide, behold every way; to weigh diligently, examine throughly, ſeriouſly conſider of, pry narrowly into; alſo, to purge, or cleanſe by ſacrifice; alſo, as Donner luſtre.",
+          "headword_as_printed": "Luſtrer",
+          "headword_normalised": "Lustrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To look round about, view, or ſurvey on each ſide, behold every way; to weigh diligently, examine throughly, ſeriouſly conſider of, pry narrowly into; alſo, to purge, or cleanſe by ſacrifice; alſo, as Donner luſtre.",
+          "cross_references": [
+            "Donner luſtre"
+          ],
+          "y_span": [
+            277,
+            331
+          ]
+        },
+        {
+          "raw_entry": "Luſtreux : m. euſe : f. Luſtrous, radiant, ſhining, gliſtening, gliſtering, glittering.",
+          "headword_as_printed": "Luſtreux",
+          "headword_normalised": "Lustreux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Luſtrous, radiant, ſhining, gliſtening, gliſtering, glittering.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Luſtrueux : as Luſtreux.",
+          "headword_as_printed": "Luſtrueux",
+          "headword_normalised": "Lustrueux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Luſtreux.",
+          "cross_references": [
+            "Luſtreux"
+          ],
+          "y_span": [
+            347,
+            357
+          ]
+        },
+        {
+          "raw_entry": "Lut : m. A Lute; alſo, clay, mould, loam, dirt; alſo, a kind of bark, or boat.",
+          "headword_as_printed": "Lut",
+          "headword_normalised": "Lut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lute; alſo, clay, mould, loam, dirt; alſo, a kind of bark, or boat.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            376
+          ]
+        },
+        {
+          "raw_entry": "Luté : m. ée : f. Dawbed, cloſed, or done over, with clay; alſo, bemired, bewrayed, beſmeared.",
+          "headword_as_printed": "Luté",
+          "headword_normalised": "Luté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dawbed, cloſed, or done over, with clay; alſo, bemired, bewrayed, beſmeared.",
+          "cross_references": [],
+          "y_span": [
+            373,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Luter. To daub, or clay; to cloſe, or do over with loam, or clay; alſo, to bedawb, defile, bemire, beſmear, bewray.",
+          "headword_as_printed": "Luter",
+          "headword_normalised": "Luter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To daub, or clay; to cloſe, or do over with loam, or clay; alſo, to bedawb, defile, bemire, beſmear, bewray.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Luth : m. A Lute.",
+          "headword_as_printed": "Luth",
+          "headword_normalised": "Luth",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lute.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Lutin : m. A Goblin, Robin-good-fellow, Hob-thruſh; a ſpirit which playes reaks in mens houſes anights.",
+          "headword_as_printed": "Lutin",
+          "headword_normalised": "Lutin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Goblin, Robin-good-fellow, Hob-thruſh; a ſpirit which playes reaks in mens houſes anights.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Lutiner. To play the Goblin, or night-ſpirit; to keep a foul rumbling, or terrible racket up and down a houſe in the night.",
+          "headword_as_printed": "Lutiner",
+          "headword_normalised": "Lutiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the Goblin, or night-ſpirit; to keep a foul rumbling, or terrible racket up and down a houſe in the night.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Lutiz : m. Clay, loam; dirt.",
+          "headword_as_printed": "Lutiz",
+          "headword_normalised": "Lutiz",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Clay, loam; dirt.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Lutre : as Loutre.",
+          "headword_as_printed": "Lutre",
+          "headword_normalised": "Lutre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Loutre.",
+          "cross_references": [
+            "Loutre"
+          ],
+          "y_span": [
+            494,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Lutrin : m. A desk in a Church.",
+          "headword_as_printed": "Lutrin",
+          "headword_normalised": "Lutrin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A desk in a Church.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            514
+          ]
+        },
+        {
+          "raw_entry": "† Luxation : f. A luxation, looſneſſe, or looſning; a being out of joynt.",
+          "headword_as_printed": "Luxation",
+          "headword_normalised": "Luxation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A luxation, looſneſſe, or looſning; a being out of joynt.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Luxe : m. Exceſs, riot, ſuperfluity.",
+          "headword_as_printed": "Luxe",
+          "headword_normalised": "Luxe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Exceſs, riot, ſuperfluity.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Luxer. To looſe, or put out of joint; alſo, to be out of joynt, or out of due place.",
+          "headword_as_printed": "Luxer",
+          "headword_normalised": "Luxer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To looſe, or put out of joint; alſo, to be out of joynt, or out of due place.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            561
+          ]
+        },
+        {
+          "raw_entry": "Luxure : f. Luxury, ſenſuality, concupiſcence, fleſhlineſſe; any ſuperfluity; or exceſſe in carnal delights.",
+          "headword_as_printed": "Luxure",
+          "headword_normalised": "Luxure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Luxury, ſenſuality, concupiſcence, fleſhlineſſe; any ſuperfluity; or exceſſe in carnal delights.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Luxurieux : m. euſe : f. Luxurious, voluptuous, fleſhly, luſtful, ſenſual; exceſſive, riotous.",
+          "headword_as_printed": "Luxurieux",
+          "headword_normalised": "Luxurieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Luxurious, voluptuous, fleſhly, luſtful, ſenſual; exceſſive, riotous.",
+          "cross_references": [],
+          "y_span": [
+            579,
+            609
+          ]
+        },
+        {
+          "raw_entry": "Luy : m. He, him, the ſame man.",
+          "headword_as_printed": "Luy",
+          "headword_normalised": "Luy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "He, him, the ſame man.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Luyton : as Luiton, or Lutin.",
+          "headword_as_printed": "Luyton",
+          "headword_normalised": "Luyton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Luiton, or Lutin.",
+          "cross_references": [
+            "Luiton",
+            "Lutin"
+          ],
+          "y_span": [
+            616,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Luz : m. as Lus.",
+          "headword_as_printed": "Luz",
+          "headword_normalised": "Luz",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Lus.",
+          "cross_references": [
+            "Lus"
+          ],
+          "y_span": [
+            625,
+            635
+          ]
+        },
+        {
+          "raw_entry": "Luzerne : f. as Luſerne; Alſo, Medick fodder, Spaniſh Trefoile, horned Claver, ſnail Claver.",
+          "headword_as_printed": "Luzerne",
+          "headword_normalised": "Luzerne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Luſerne; Alſo, Medick fodder, Spaniſh Trefoile, horned Claver, ſnail Claver.",
+          "cross_references": [
+            "Luſerne"
+          ],
+          "y_span": [
+            634,
+            661
+          ]
+        },
+        {
+          "raw_entry": "† Luzerner. To glow, gliſten, or glimmer. (v. m.)",
+          "headword_as_printed": "Luzerner",
+          "headword_normalised": "Luzerner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To glow, gliſten, or glimmer. (v. m.)",
+          "cross_references": [],
+          "y_span": [
+            660,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Luzerniere : f. A cloſe, field, or plot ſowed with Medick fodder.",
+          "headword_as_printed": "Luzerniere",
+          "headword_normalised": "Luzerniere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cloſe, field, or plot ſowed with Medick fodder.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Ly : as Le. ¶ Gaſcon.",
+          "headword_as_printed": "Ly",
+          "headword_normalised": "Ly",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Le. ¶ Gaſcon.",
+          "cross_references": [
+            "Le"
+          ],
+          "y_span": [
+            694,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Lyarre : m. Ivy. Seek Lierre.",
+          "headword_as_printed": "Lyarre",
+          "headword_normalised": "Lyarre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ivy. Seek Lierre.",
+          "cross_references": [
+            "Lierre"
+          ],
+          "y_span": [
+            703,
+            714
+          ]
+        },
+        {
+          "raw_entry": "Lyaſſe : as Liaſſe.",
+          "headword_as_printed": "Lyaſſe",
+          "headword_normalised": "Lyasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Liaſſe.",
+          "cross_references": [
+            "Liaſſe"
+          ],
+          "y_span": [
+            711,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Lycanthropie : f. A frenzie, or melancholy, which cauſeth the patient (who thinks he is turned woolf) to flee all company, and hide himſelf in dens, and corners.",
+          "headword_as_printed": "Lycanthropie",
+          "headword_normalised": "Lycanthropie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A frenzie, or melancholy, which cauſeth the patient (who thinks he is turned woolf) to flee all company, and hide himſelf in dens, and corners.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Lyce : f. A bitch, &c. as in Lice.",
+          "headword_as_printed": "Lyce",
+          "headword_normalised": "Lyce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bitch, &c. as in Lice.",
+          "cross_references": [
+            "Lice"
+          ],
+          "y_span": [
+            755,
+            767
+          ]
+        },
+        {
+          "raw_entry": "Une fauſſe lyce. A lewd quean, falſe trull, ungracious whore, wicked harlot.",
+          "headword_as_printed": "Une fauſſe lyce.",
+          "headword_normalised": "Une fausse lyce.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Lyce",
+          "target_gloss": "A lewd quean, falſe trull, ungracious whore, wicked harlot.",
+          "cross_references": [],
+          "y_span": [
+            763,
+            784
+          ]
+        },
+        {
+          "raw_entry": "Lychnobien : m. The wiek of a candle; or one who in ſtead of the day uſeth the night, doing all his buſineſſe by candle light. ¶ Rab.",
+          "headword_as_printed": "Lychnobien",
+          "headword_normalised": "Lychnobien",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The wiek of a candle; or one who in ſtead of the day uſeth the night, doing all his buſineſſe by candle light. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Lychnocoſomité. The chiefeſt light, or lanthorn of the world.",
+          "headword_as_printed": "Lychnocoſomité",
+          "headword_normalised": "Lychnocosomité",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The chiefeſt light, or lanthorn of the world.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Lychnon : m. A light, candle, or link; alſo, the wiek of a candle, or match of a lamp; alſo, a lanthorn. ¶ Rab.",
+          "headword_as_printed": "Lychnon",
+          "headword_normalised": "Lychnon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A light, candle, or link; alſo, the wiek of a candle, or match of a lamp; alſo, a lanthorn. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Lycopſe. A kind of the (red-rooted) herb Orchanet.",
+          "headword_as_printed": "Lycopſe",
+          "headword_normalised": "Lycopse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of the (red-rooted) herb Orchanet.",
+          "cross_references": [],
+          "y_span": [
+            858,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "MAC",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Lycopthalmie: f. A precious ſtone of four ſundry colours. ¶ Rab.",
+          "headword_as_printed": "Lycopthalmie",
+          "headword_normalised": "Lycopthalmie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A precious ſtone of four ſundry colours. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            149
+          ]
+        },
+        {
+          "raw_entry": "Lye : as Lie.",
+          "headword_as_printed": "Lye",
+          "headword_normalised": "Lye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Lie.",
+          "cross_references": [
+            "Lie"
+          ],
+          "y_span": [
+            147,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Lyerre. Ivy. Seek Lierre.",
+          "headword_as_printed": "Lyerre",
+          "headword_normalised": "Lyerre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ivy. Seek Lierre.",
+          "cross_references": [
+            "Lierre"
+          ],
+          "y_span": [
+            156,
+            167
+          ]
+        },
+        {
+          "raw_entry": "Lymitrophe : com. Bordering upon, adjoyning, or lying near unto.",
+          "headword_as_printed": "Lymitrophe",
+          "headword_normalised": "Lymitrophe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bordering upon, adjoyning, or lying near unto.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Lymon : as Limon.",
+          "headword_as_printed": "Lymon",
+          "headword_normalised": "Lymon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Limon.",
+          "cross_references": [
+            "Limon"
+          ],
+          "y_span": [
+            182,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Lymphatique : com. Allayed, or mixed with water ; alſo, mad, furious, beſtraught ; giddy, fantaſtical.",
+          "headword_as_printed": "Lymphatique",
+          "headword_normalised": "Lymphatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Allayed, or mixed with water ; alſo, mad, furious, beſtraught ; giddy, fantaſtical.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Lyncée : f. A Linx ; a Woolf-reſembling beaſt that's full of ſpots.",
+          "headword_as_printed": "Lyncée",
+          "headword_normalised": "Lyncée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Linx ; a Woolf-reſembling beaſt that's full of ſpots.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Yeux de Lyncée. Sharp, quick, piercing eyes.",
+          "headword_as_printed": "Yeux de Lyncée",
+          "headword_normalised": "Yeux de Lyncée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Lyncée",
+          "target_gloss": "Sharp, quick, piercing eyes.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Lyncurie : f. A precious ſtone bred of the congealed urine of a Linx, and preſerving the eyes from charms.",
+          "headword_as_printed": "Lyncurie",
+          "headword_normalised": "Lyncurie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A precious ſtone bred of the congealed urine of a Linx, and preſerving the eyes from charms.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            270
+          ]
+        },
+        {
+          "raw_entry": "Lynges : as Liens ; Bands, &c. ¶ Rab.",
+          "headword_as_printed": "Lynges",
+          "headword_normalised": "Lynges",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Liens ; Bands, &c. ¶ Rab.",
+          "cross_references": [
+            "Liens"
+          ],
+          "y_span": [
+            268,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Lyon. Seek Lion.",
+          "headword_as_printed": "Lyon",
+          "headword_normalised": "Lyon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Lion.",
+          "cross_references": [
+            "Lion"
+          ],
+          "y_span": [
+            277,
+            288
+          ]
+        },
+        {
+          "raw_entry": "Lyonceau : m. A Lyons whelp, or young Lyon.",
+          "headword_as_printed": "Lyonceau",
+          "headword_normalised": "Lyonceau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lyons whelp, or young Lyon.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            305
+          ]
+        },
+        {
+          "raw_entry": "Lype : as Lippe ; A lip.",
+          "headword_as_printed": "Lype",
+          "headword_normalised": "Lype",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Lippe ; A lip.",
+          "cross_references": [
+            "Lippe"
+          ],
+          "y_span": [
+            302,
+            316
+          ]
+        },
+        {
+          "raw_entry": "Faire la lype. To powt, lowt, lowre, hang the lip, as a child that's ſullen, or about to cry.",
+          "headword_as_printed": "Faire la lype",
+          "headword_normalised": "Faire la lype",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Lype",
+          "target_gloss": "To powt, lowt, lowre, hang the lip, as a child that's ſullen, or about to cry.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            331
+          ]
+        },
+        {
+          "raw_entry": "Lypothymie: f. A kind of deadly ſwooning.",
+          "headword_as_printed": "Lypothymie",
+          "headword_normalised": "Lypothymie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of deadly ſwooning.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            341
+          ]
+        },
+        {
+          "raw_entry": "Lyre : f. A Lyra, or Harp.",
+          "headword_as_printed": "Lyre",
+          "headword_normalised": "Lyre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lyra, or Harp.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            350
+          ]
+        },
+        {
+          "raw_entry": "† Lyripipié : & Lyripipion : as Liripipié, & Liripipion.",
+          "headword_as_printed": "Lyripipié : & Lyripipion",
+          "headword_normalised": "Lyripipié : & Lyripipion",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Liripipié, & Liripipion.",
+          "cross_references": [
+            "Liripipié",
+            "Liripipion"
+          ],
+          "y_span": [
+            357,
+            366
+          ]
+        },
+        {
+          "raw_entry": "Lyrique : com. Lyrick ; of a Harp ; ſung to the Harp ; playing on a Harp.",
+          "headword_as_printed": "Lyrique",
+          "headword_normalised": "Lyrique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lyrick ; of a Harp ; ſung to the Harp ; playing on a Harp.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Lys : as Lis.",
+          "headword_as_printed": "Lys",
+          "headword_normalised": "Lys",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Lis.",
+          "cross_references": [
+            "Lis"
+          ],
+          "y_span": [
+            381,
+            393
+          ]
+        },
+        {
+          "raw_entry": "Lyſarde. Seek Liſarde.",
+          "headword_as_printed": "Lyſarde",
+          "headword_normalised": "Lysarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Liſarde.",
+          "cross_references": [
+            "Liſarde"
+          ],
+          "y_span": [
+            389,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Lyſimachie: f. Willow-herb, Looſe-ſtrife, Water-willow.",
+          "headword_as_printed": "Lyſimachie",
+          "headword_normalised": "Lysimachie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Willow-herb, Looſe-ſtrife, Water-willow.",
+          "cross_references": [],
+          "y_span": [
+            399,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Lyſimachie rouge. The red, or codded Willow-herb.",
+          "headword_as_printed": "Lyſimachie rouge",
+          "headword_normalised": "Lysimachie rouge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Lyſimachie",
+          "target_gloss": "The red, or codded Willow-herb.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            436
+          ]
+        },
+        {
+          "raw_entry": "Lyſteau : as Liſteau.",
+          "headword_as_printed": "Lyſteau",
+          "headword_normalised": "Lysteau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Liſteau.",
+          "cross_references": [
+            "Liſteau"
+          ],
+          "y_span": [
+            434,
+            445
+          ]
+        },
+        {
+          "raw_entry": "Lyturgie, ou Lyturgue : f. A Liturgy, or form of Service uſed in Churches.",
+          "headword_as_printed": "Lyturgie, ou Lyturgue",
+          "headword_normalised": "Lyturgie, ou Lyturgue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Liturgy, or form of Service uſed in Churches.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            487
+          ]
+        },
+        {
+          "raw_entry": "MA. The feminine of Mon ; My.",
+          "headword_as_printed": "MA",
+          "headword_normalised": "MA",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The feminine of Mon ; My.",
+          "cross_references": [
+            "Mon"
+          ],
+          "y_span": [
+            496,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Ma dia. Seek Madia. ¶ Rab.",
+          "headword_as_printed": "Ma dia",
+          "headword_normalised": "Ma dia",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Madia. ¶ Rab.",
+          "cross_references": [
+            "Madia"
+          ],
+          "y_span": [
+            505,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Macabré. Danſe Macabré. Death.",
+          "headword_as_printed": "Macabré",
+          "headword_normalised": "Macabré",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Danſe Macabré. Death.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Macaleb. The baſtard Coral, or Pomander, Privet, of whoſe ſweet and ſhining black berries, chains and bracelets be made.",
+          "headword_as_printed": "Macaleb",
+          "headword_normalised": "Macaleb",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The baſtard Coral, or Pomander, Privet, of whoſe ſweet and ſhining black berries, chains and bracelets be made.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Macalep, & Macalet : as Macaleb.",
+          "headword_as_printed": "Macalep, & Macalet",
+          "headword_normalised": "Macalep, & Macalet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Macaleb.",
+          "cross_references": [
+            "Macaleb"
+          ],
+          "y_span": [
+            549,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Macar : m. A mate, match, marrow, fellow.",
+          "headword_as_printed": "Macar",
+          "headword_normalised": "Macar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mate, match, marrow, fellow.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Macareau : m. A Mackerel fiſh.",
+          "headword_as_printed": "Macareau",
+          "headword_normalised": "Macareau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Mackerel fiſh.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            577
+          ]
+        },
+        {
+          "raw_entry": "Macaronique : com. A Macaronick ; a confuſed heap, or huddle of many ſeveral things.",
+          "headword_as_printed": "Macaronique",
+          "headword_normalised": "Macaronique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Macaronick ; a confuſed heap, or huddle of many ſeveral things.",
+          "cross_references": [],
+          "y_span": [
+            575,
+            595
+          ]
+        },
+        {
+          "raw_entry": "Macarons : m. Macarons ; little Fritter-like Buns, or thick Loſenges, compounded of Sugar, Almonds, Roſewater, and Musk, pounded together, and baked with a gentle fire ; alſo, the Italian Macaroni ; lumps or gobbets of boyled paſte ſerved up in butter, and ſtrewed over with ſpice, and grated cheeſe.",
+          "headword_as_printed": "Macarons",
+          "headword_normalised": "Macarons",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Macarons ; little Fritter-like Buns, or thick Loſenges, compounded of Sugar, Almonds, Roſewater, and Musk, pounded together, and baked with a gentle fire ; alſo, the Italian Macaroni ; lumps or gobbets of boyled paſte ſerved up in butter, and ſtrewed over with ſpice, and grated cheeſe.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            656
+          ]
+        },
+        {
+          "raw_entry": "† Macault : m. A ſcrip, or wallet ; alſo, a cheſt filled with precious ſtuff, and hidden, or hoorded up, in a ſecret corner.",
+          "headword_as_printed": "Macault",
+          "headword_normalised": "Macault",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſcrip, or wallet ; alſo, a cheſt filled with precious ſtuff, and hidden, or hoorded up, in a ſecret corner.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Macé : m. (A proper name for a man) Matthew.",
+          "headword_as_printed": "Macé",
+          "headword_normalised": "Macé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A proper name for a man) Matthew.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            697
+          ]
+        },
+        {
+          "raw_entry": "Je ſuis Preſtre Macé. An equivocal alluſion to Maiſtre Paſſé. A ſworn maſter, or free-man of a Trade.",
+          "headword_as_printed": "Je ſuis Preſtre Macé",
+          "headword_normalised": "Je suis Prestre Macé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Macé",
+          "target_gloss": "An equivocal alluſion to Maiſtre Paſſé. A ſworn maſter, or free-man of a Trade.",
+          "cross_references": [],
+          "y_span": [
+            696,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Mace. Juge Mace : as Juge Mage (in Mage.)",
+          "headword_as_printed": "Mace",
+          "headword_normalised": "Mace",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Juge Mace : as Juge Mage (in Mage.)",
+          "cross_references": [
+            "Mage"
+          ],
+          "y_span": [
+            722,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Macée : f. Mat, or Macie ; (a proper name for a woman.)",
+          "headword_as_printed": "Macée",
+          "headword_normalised": "Macée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mat, or Macie ; (a proper name for a woman.)",
+          "cross_references": [],
+          "y_span": [
+            740,
+            759
+          ]
+        },
+        {
+          "raw_entry": "Macer : m. Is not mace (as many imagine) but a reddiſh, aromatical, and aſtringent rind of a certain Indian root.",
+          "headword_as_printed": "Macer",
+          "headword_normalised": "Macer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Is not mace (as many imagine) but a reddiſh, aromatical, and aſtringent rind of a certain Indian root.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            804
+          ]
+        },
+        {
+          "raw_entry": "Maceration : f. A maceration, macerating, making lean ; a mortifying, weakning, or taming of the body by abſtinence, &c. alſo, a ſoaking, or ſteeping in liquor.",
+          "headword_as_printed": "Maceration",
+          "headword_normalised": "Maceration",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maceration, macerating, making lean ; a mortifying, weakning, or taming of the body by abſtinence, &c. alſo, a ſoaking, or ſteeping in liquor.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Maceré : m. ée : f. Macerated, made lean ; weakned, mortified, brought low, tamed, ſubdued ; alſo, allayed, ſoaked, or ſteeped in water.",
+          "headword_as_printed": "Maceré",
+          "headword_normalised": "Maceré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Macerated, made lean ; weakned, mortified, brought low, tamed, ſubdued ; alſo, allayed, ſoaked, or ſteeped in water.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            874
+          ]
+        },
+        {
+          "raw_entry": "† Macerer. To macerate, or make lean ; to mortifie, weaken, bring down, puniſh or pull under the body ; to ſuppreſs, or ſubdue the",
+          "headword_as_printed": "Macerer",
+          "headword_normalised": "Macerer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To macerate, or make lean ; to mortifie, weaken, bring down, puniſh or pull under the body ; to ſuppreſs, or ſubdue the",
+          "cross_references": [],
+          "y_span": [
+            869,
+            882
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "MAC",
+      "printed_line_count": 86,
+      "leading_continuation_text": "luſts thereof by abſtinence, or hard fare; alſo, to allay, ſoak, or ſteep in liquor.",
+      "entries": [
+        {
+          "raw_entry": "Maceris : as Macer.",
+          "headword_as_printed": "Maceris",
+          "headword_normalised": "Maceris",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Macer.",
+          "cross_references": [
+            "Macer"
+          ],
+          "y_span": [
+            147,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Maceron : m. The herb Candy Alexanders, or through-waxed Parſley.",
+          "headword_as_printed": "Maceron",
+          "headword_normalised": "Maceron",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Candy Alexanders, or through-waxed Parſley.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            177
+          ]
+        },
+        {
+          "raw_entry": "Maceronne : as Maceron.",
+          "headword_as_printed": "Maceronne",
+          "headword_normalised": "Maceronne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maceron.",
+          "cross_references": [
+            "Maceron"
+          ],
+          "y_span": [
+            174,
+            184
+          ]
+        },
+        {
+          "raw_entry": "Mache : f. Water-torch, Cats-tail, Marſh peſtil, Douch down; (an herb.)",
+          "headword_as_printed": "Mache",
+          "headword_normalised": "Mache",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Water-torch, Cats-tail, Marſh peſtil, Douch down; (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            182,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Machecoulis. Look Maſchecoulis.",
+          "headword_as_printed": "Machecoulis",
+          "headword_normalised": "Machecoulis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Maſchecoulis.",
+          "cross_references": [
+            "Maſchecoulis"
+          ],
+          "y_span": [
+            200,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Machefer. The droſſe of Iron.",
+          "headword_as_printed": "Machefer",
+          "headword_normalised": "Machefer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The droſſe of Iron.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            220
+          ]
+        },
+        {
+          "raw_entry": "Mache-foin. A nick-name for ſuch a Judge, or Lawyer, as takes of clients the hay his horſes feed on; or, as Maſchefoin.",
+          "headword_as_printed": "Mache-foin",
+          "headword_normalised": "Mache-foin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A nick-name for ſuch a Judge, or Lawyer, as takes of clients the hay his horſes feed on; or, as Maſchefoin.",
+          "cross_references": [
+            "Maſchefoin"
+          ],
+          "y_span": [
+            216,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Machelier : m. ere : f. Of, or belonging to, a jaw.",
+          "headword_as_printed": "Machelier",
+          "headword_normalised": "Machelier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to, a jaw.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Dents Machelieres. The cheek-teeth, or grinders.",
+          "headword_as_printed": "Dents Machelieres",
+          "headword_normalised": "Dents Machelieres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Machelier",
+          "target_gloss": "The cheek-teeth, or grinders.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            279
+          ]
+        },
+        {
+          "raw_entry": "Macher : as Maſcher.",
+          "headword_as_printed": "Macher",
+          "headword_normalised": "Macher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maſcher.",
+          "cross_references": [
+            "Maſcher"
+          ],
+          "y_span": [
+            276,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Mache-rave. A Turnep-eater : An Epithete for a Lymoſin (who feeds much on Turneps.)",
+          "headword_as_printed": "Mache-rave",
+          "headword_normalised": "Mache-rave",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Turnep-eater : An Epithete for a Lymoſin (who feeds much on Turneps.)",
+          "cross_references": [],
+          "y_span": [
+            287,
+            306
+          ]
+        },
+        {
+          "raw_entry": "† Mache-rivet. A Cobler, or Shoomaker.",
+          "headword_as_printed": "Mache-rivet",
+          "headword_normalised": "Mache-rivet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cobler, or Shoomaker.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Macheron : as Maceron.",
+          "headword_as_printed": "Macheron",
+          "headword_normalised": "Macheron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maceron.",
+          "cross_references": [
+            "Maceron"
+          ],
+          "y_span": [
+            312,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Maches : f. The maſhes or holes of a net between thread and thread.",
+          "headword_as_printed": "Maches",
+          "headword_normalised": "Maches",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The maſhes or holes of a net between thread and thread.",
+          "cross_references": [],
+          "y_span": [
+            321,
+            340
+          ]
+        },
+        {
+          "raw_entry": "Machette : f. The Owl, or Madge-howlet; as in Cheveche.",
+          "headword_as_printed": "Machette",
+          "headword_normalised": "Machette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Owl, or Madge-howlet; as in Cheveche.",
+          "cross_references": [
+            "Cheveche"
+          ],
+          "y_span": [
+            338,
+            357
+          ]
+        },
+        {
+          "raw_entry": "Macheure : f. A black ſmutch, or ſmear ; alſo, a cruſh, or bruiſe, which leaves a black, or blew ſpot after it.",
+          "headword_as_printed": "Macheure",
+          "headword_normalised": "Macheure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A black ſmutch, or ſmear ; alſo, a cruſh, or bruiſe, which leaves a black, or blew ſpot after it.",
+          "cross_references": [],
+          "y_span": [
+            356,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Macheure de fer. The droſſe of Iron.",
+          "headword_as_printed": "Macheure de fer",
+          "headword_normalised": "Macheure de fer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Macheure",
+          "target_gloss": "The droſſe of Iron.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            396
+          ]
+        },
+        {
+          "raw_entry": "† Macheuré : m. ée : f. Smeared, ſmutched, begrimed; alſo, made black and blew by a cruſh, &c.",
+          "headword_as_printed": "Macheuré",
+          "headword_normalised": "Macheuré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smeared, ſmutched, begrimed; alſo, made black and blew by a cruſh, &c.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Machiaveliſme : m. Machiaveliſm ; ſubtil policy, cunning roguery.",
+          "headword_as_printed": "Machiaveliſme",
+          "headword_normalised": "Machiavelisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Machiaveliſm ; ſubtil policy, cunning roguery.",
+          "cross_references": [],
+          "y_span": [
+            417,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Machiavelizer. To Machiavelize it ; to practiſe Machiavelliſm.",
+          "headword_as_printed": "Machiavelizer",
+          "headword_normalised": "Machiavelizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To Machiavelize it ; to practiſe Machiavelliſm.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            455
+          ]
+        },
+        {
+          "raw_entry": "Machicoulé : m. ée : f. Fortified with Maſchecoulis.",
+          "headword_as_printed": "Machicoulé",
+          "headword_normalised": "Machicoulé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortified with Maſchecoulis.",
+          "cross_references": [
+            "Maſchecoulis"
+          ],
+          "y_span": [
+            452,
+            471
+          ]
+        },
+        {
+          "raw_entry": "Machicoulis. Look Maſchecoulis.",
+          "headword_as_printed": "Machicoulis",
+          "headword_normalised": "Machicoulis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Maſchecoulis.",
+          "cross_references": [
+            "Maſchecoulis"
+          ],
+          "y_span": [
+            471,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Machinateur : m. A machinator, framer, contriver, deviſer (eſpecially of bad things.)",
+          "headword_as_printed": "Machinateur",
+          "headword_normalised": "Machinateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A machinator, framer, contriver, deviſer (eſpecially of bad things.)",
+          "cross_references": [],
+          "y_span": [
+            477,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Machination : f. A machination, frame, contrivement ; a ſubtil plot, or conſpiracy ; a crafty invention, ſhifting ſtratagem, circumventing trick.",
+          "headword_as_printed": "Machination",
+          "headword_normalised": "Machination",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A machination, frame, contrivement ; a ſubtil plot, or conſpiracy ; a crafty invention, ſhifting ſtratagem, circumventing trick.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Machine : f. A frame, engine, tool, inſtrument, invention, device.",
+          "headword_as_printed": "Machine",
+          "headword_normalised": "Machine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A frame, engine, tool, inſtrument, invention, device.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Machiné : m. ée : f. Framed , contrived, deviſed ; plotted , conſpired ; practiſed againſt.",
+          "headword_as_printed": "Machiné",
+          "headword_normalised": "Machiné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Framed , contrived, deviſed ; plotted , conſpired ; practiſed againſt.",
+          "cross_references": [],
+          "y_span": [
+            548,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Machiner. To machinate, frame, contrive, deviſe ; to practiſe, plot, conſpire againſt.",
+          "headword_as_printed": "Machiner",
+          "headword_normalised": "Machiner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To machinate, frame, contrive, deviſe ; to practiſe, plot, conſpire againſt.",
+          "cross_references": [],
+          "y_span": [
+            572,
+            597
+          ]
+        },
+        {
+          "raw_entry": "† Machoirier. A horned, and great-jawed Snake.",
+          "headword_as_printed": "Machoirier",
+          "headword_normalised": "Machoirier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A horned, and great-jawed Snake.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            611
+          ]
+        },
+        {
+          "raw_entry": "Machonner. To chaw ſlowly, or gently ; to mumble.",
+          "headword_as_printed": "Machonner",
+          "headword_normalised": "Machonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To chaw ſlowly, or gently ; to mumble.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Machoter. To champ, or chaw ſlowly, or without any great effect.",
+          "headword_as_printed": "Machoter",
+          "headword_normalised": "Machoter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To champ, or chaw ſlowly, or without any great effect.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Machoüeres : f. The jaws.",
+          "headword_as_printed": "Machoüeres",
+          "headword_normalised": "Machoüeres",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The jaws.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            655
+          ]
+        },
+        {
+          "raw_entry": "† Machurer. To black, ſmear, ſmutch, begrime, or disfigure with blacking.",
+          "headword_as_printed": "Machurer",
+          "headword_normalised": "Machurer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To black, ſmear, ſmutch, begrime, or disfigure with blacking.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Le chauderon machure la poiſle. One knave diſgraces, or, one neighbour detracts from, another.",
+          "headword_as_printed": "Le chauderon machure la poiſle",
+          "headword_normalised": "Le chauderon machure la poisle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Machurer",
+          "target_gloss": "One knave diſgraces, or, one neighbour detracts from, another.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Macis : m. The ſpice called Mace.",
+          "headword_as_printed": "Macis",
+          "headword_normalised": "Macis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſpice called Mace.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Macle : f. The maſh of a net ; alſo (in Blaſon) a Maſcle, or ſhort Lozenge, having a ſquare hole in the middeſt.",
+          "headword_as_printed": "Macle",
+          "headword_normalised": "Macle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The maſh of a net ; alſo (in Blaſon) a Maſcle, or ſhort Lozenge, having a ſquare hole in the middeſt.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            734
+          ]
+        },
+        {
+          "raw_entry": "Macle : com. Raw. ¶ Rab.",
+          "headword_as_printed": "Macle",
+          "headword_normalised": "Macle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Raw. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Macles : f. Pot-hangers ; the Irons whereupon pots are hung.",
+          "headword_as_printed": "Macles",
+          "headword_normalised": "Macles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pot-hangers ; the Irons whereupon pots are hung.",
+          "cross_references": [],
+          "y_span": [
+            740,
+            759
+          ]
+        },
+        {
+          "raw_entry": "Maçon : as Maſſon.",
+          "headword_as_printed": "Maçon",
+          "headword_normalised": "Maçon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maſſon.",
+          "cross_references": [
+            "Maſſon"
+          ],
+          "y_span": [
+            758,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Maçonné : m. ée : f. Wrought by Maſons; built of ſtone ; hewed, ſquared, layed, as ſtones by a Maſon.",
+          "headword_as_printed": "Maçonné",
+          "headword_normalised": "Maçonné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wrought by Maſons; built of ſtone ; hewed, ſquared, layed, as ſtones by a Maſon.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Maçonner. To play the Maſon, to build with, or of ſtone ; to hew, ſquare, work, lay ſtones, as a Maſon ; to work Maſons work.",
+          "headword_as_printed": "Maçonner",
+          "headword_normalised": "Maçonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To play the Maſon, to build with, or of ſtone ; to hew, ſquare, work, lay ſtones, as a Maſon ; to work Maſons work.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Maçonnerie. Seek Maſſonnerie.",
+          "headword_as_printed": "Maçonnerie",
+          "headword_normalised": "Maçonnerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seek Maſſonnerie.",
+          "cross_references": [
+            "Maſſonnerie"
+          ],
+          "y_span": [
+            818,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Macque. A Lozenge, or Net-maſh.",
+          "headword_as_printed": "Macque",
+          "headword_normalised": "Macque",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lozenge, or Net-maſh.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            840
+          ]
+        },
+        {
+          "raw_entry": "Macquereau : as Maquereau.",
+          "headword_as_printed": "Macquereau",
+          "headword_normalised": "Macquereau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maquereau.",
+          "cross_references": [
+            "Maquereau"
+          ],
+          "y_span": [
+            836,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Macquignon. Look Maquignon.",
+          "headword_as_printed": "Macquignon",
+          "headword_normalised": "Macquignon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Maquignon.",
+          "cross_references": [
+            "Maquignon"
+          ],
+          "y_span": [
+            844,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Macreau : m. A mackerel fiſh. Look Maquereau.",
+          "headword_as_printed": "Macreau",
+          "headword_normalised": "Macreau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mackerel fiſh. Look Maquereau.",
+          "cross_references": [
+            "Maquereau"
+          ],
+          "y_span": [
+            854,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Macreon : m. An old, or long-lived, man. ¶ Rab.",
+          "headword_as_printed": "Macreon",
+          "headword_normalised": "Macreon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An old, or long-lived, man. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            871,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Macerer",
+      "headword_normalised": "Macerer",
+      "merged_raw_entry": "† Macerer. To macerate, or make lean ; to mortifie, weaken, bring down, puniſh or pull under the body ; to ſuppreſs, or ſubdue the luſts thereof by abſtinence, or hard fare; alſo, to allay, ſoak, or ſteep in liquor.",
+      "merged_target_gloss": "To macerate, or make lean ; to mortifie, weaken, bring down, puniſh or pull under the body ; to ſuppreſs, or ſubdue the luſts thereof by abſtinence, or hard fare; alſo, to allay, ſoak, or ſteep in liquor."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n376/mode/1up",
+    "width": 6170,
+    "height": 10352,
+    "deskew_deg": -0.33,
+    "frame": {
+      "x_left": 484,
+      "x_div1": 2120,
+      "x_div2": 3756,
+      "x_right": 5412,
+      "y_frame_top": 1044,
+      "y_header_bot": 1296,
+      "y_frame_bot": 9188
+    },
+    "vision_col_lines": [
+      86,
+      82,
+      86
+    ]
+  }
+}

@@ -1,0 +1,2893 @@
+{
+  "leaf_num": 613,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "AFF",
+    "AFF",
+    "AGO"
+  ],
+  "signature": null,
+  "catchword": "To",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "AFF",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Advertiſed. Adverti ; Notifié.",
+          "headword_as_printed": "Advertiſed",
+          "headword_normalised": "Advertised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adverti ; Notifié.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            130
+          ]
+        },
+        {
+          "raw_entry": "An advertiſer. Advertiſeur.",
+          "headword_as_printed": "advertiſer",
+          "headword_normalised": "advertiser",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advertiſeur.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            151
+          ]
+        },
+        {
+          "raw_entry": "An advertiſement. Advertiſſement, monition, notice, notification.",
+          "headword_as_printed": "advertiſement",
+          "headword_normalised": "advertisement",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advertiſſement, monition, notice, notification.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            157
+          ]
+        },
+        {
+          "raw_entry": "Advertiſing. Monitoire.",
+          "headword_as_printed": "Advertiſing",
+          "headword_normalised": "Advertising",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Monitoire.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            163
+          ]
+        },
+        {
+          "raw_entry": "To adveſt. Adveſtir. Voyez to Inveſt.",
+          "headword_as_printed": "adveſt",
+          "headword_normalised": "advest",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adveſtir. Voyez to Inveſt.",
+          "cross_references": [
+            "to Inveſt"
+          ],
+          "y_span": [
+            172,
+            194
+          ]
+        },
+        {
+          "raw_entry": "An adveſture. Adveſt, adveſture.",
+          "headword_as_printed": "adveſture",
+          "headword_normalised": "advesture",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adveſt, adveſture.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            201
+          ]
+        },
+        {
+          "raw_entry": "Advice. Avis, advis, conſeil, opinion, advertiſſement.",
+          "headword_as_printed": "Advice",
+          "headword_normalised": "Advice",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Avis, advis, conſeil, opinion, advertiſſement.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            230
+          ]
+        },
+        {
+          "raw_entry": "To adviſe. Adviſer, aviſer, conſeiller, donner advis, advertir.",
+          "headword_as_printed": "adviſe",
+          "headword_normalised": "advise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adviſer, aviſer, conſeiller, donner advis, advertir.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            239
+          ]
+        },
+        {
+          "raw_entry": "To adviſe, or ask adviſe. S'adviſer, prendre advis, demander advis, prendre conſeil, conſulter.",
+          "headword_as_printed": "adviſe",
+          "headword_normalised": "advise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "adviſe",
+          "target_gloss": "S'adviſer, prendre advis, demander advis, prendre conſeil, conſulter.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Adviſed. Adviſé, aviſé ; accort ; adverti, ſage, homme retenu, meur.",
+          "headword_as_printed": "Adviſed",
+          "headword_normalised": "Advised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adviſé, aviſé ; accort ; adverti, ſage, homme retenu, meur.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Well adviſed. Bien adviſé ; ſageraut.",
+          "headword_as_printed": "Well adviſed",
+          "headword_normalised": "Well advised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Adviſed",
+          "target_gloss": "Bien adviſé ; ſageraut.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Ill adviſed. Mal conſeillé, maladviſé, malaviſé.",
+          "headword_as_printed": "Ill adviſed",
+          "headword_normalised": "Ill advised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Adviſed",
+          "target_gloss": "Mal conſeillé, maladviſé, malaviſé.",
+          "cross_references": [],
+          "y_span": [
+            271,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Adviſedly. Adviſément, par advis, avec advis, accortement, ſagement, meurement.",
+          "headword_as_printed": "Adviſedly",
+          "headword_normalised": "Advisedly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adviſément, par advis, avec advis, accortement, ſagement, meurement.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Adviſedneſs. Accorteſſe, Acortiſe, ſageſſe.",
+          "headword_as_printed": "Adviſedneſs",
+          "headword_normalised": "Advisedness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accorteſſe, Acortiſe, ſageſſe.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Adviſement. Adviſement.",
+          "headword_as_printed": "Adviſement",
+          "headword_normalised": "Advisement",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adviſement.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Adulation. Adulation. Voyez Flattery.",
+          "headword_as_printed": "Adulation",
+          "headword_normalised": "Adulation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adulation. Voyez Flattery.",
+          "cross_references": [
+            "Flattery"
+          ],
+          "y_span": [
+            325,
+            338
+          ]
+        },
+        {
+          "raw_entry": "Adulatory. Adulatoire.",
+          "headword_as_printed": "Adulatory",
+          "headword_normalised": "Adulatory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adulatoire.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            345
+          ]
+        },
+        {
+          "raw_entry": "Adulterate, or adulterated. Adulteré, contrefaict, abaſtardi.",
+          "headword_as_printed": "Adulterate, or adulterated",
+          "headword_normalised": "Adulterate, or adulterated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adulteré, contrefaict, abaſtardi.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            391
+          ]
+        },
+        {
+          "raw_entry": "To adulterate. Adultérer, corrompre, abaſtardir.",
+          "headword_as_printed": "adulterate",
+          "headword_normalised": "adulterate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adultérer, corrompre, abaſtardir.",
+          "cross_references": [],
+          "y_span": [
+            397,
+            418
+          ]
+        },
+        {
+          "raw_entry": "To adulterate (by mixture.) Miſtionner, mixtionner.",
+          "headword_as_printed": "adulterate",
+          "headword_normalised": "adulterate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "adulterate",
+          "target_gloss": "Miſtionner, mixtionner.",
+          "cross_references": [],
+          "y_span": [
+            427,
+            445
+          ]
+        },
+        {
+          "raw_entry": "An adulterater. Adulterateur, corrompeur, abaſtardiſſeur.",
+          "headword_as_printed": "adulterater",
+          "headword_normalised": "adulterater",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adulterateur, corrompeur, abaſtardiſſeur.",
+          "cross_references": [],
+          "y_span": [
+            452,
+            462
+          ]
+        },
+        {
+          "raw_entry": "An adulterating. Abaſtardiſſement, corrompement.",
+          "headword_as_printed": "adulterating",
+          "headword_normalised": "adulterating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abaſtardiſſement, corrompement.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Adultery. Adultere.",
+          "headword_as_printed": "Adultery",
+          "headword_normalised": "Adultery",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adultere.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            481
+          ]
+        },
+        {
+          "raw_entry": "To commit adultery. Adulterer.",
+          "headword_as_printed": "To commit adultery",
+          "headword_normalised": "To commit adultery",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Adultery",
+          "target_gloss": "Adulterer.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            489
+          ]
+        },
+        {
+          "raw_entry": "An adulterer. Adultere.",
+          "headword_as_printed": "adulterer",
+          "headword_normalised": "adulterer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adultere.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Adulterous. Plein d'adultere, nothe.",
+          "headword_as_printed": "Adulterous",
+          "headword_normalised": "Adulterous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plein d'adultere, nothe.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Adulterouſly. En adultere.",
+          "headword_as_printed": "Adulterouſly",
+          "headword_normalised": "Adulterously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "En adultere.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            489
+          ]
+        },
+        {
+          "raw_entry": "To Adumbrate. Adombrer.",
+          "headword_as_printed": "Adumbrate",
+          "headword_normalised": "Adumbrate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adombrer.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Adumbrated. Adombré. Voyez to Shadow.",
+          "headword_as_printed": "Adumbrated",
+          "headword_normalised": "Adumbrated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Adombré. Voyez to Shadow.",
+          "cross_references": [
+            "to Shadow"
+          ],
+          "y_span": [
+            487,
+            507
+          ]
+        },
+        {
+          "raw_entry": "An Advocate, or Counſellor at Law. Advocate, Advoyer.",
+          "headword_as_printed": "Advocate",
+          "headword_normalised": "Advocate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advocate, Advoyer.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            527
+          ]
+        },
+        {
+          "raw_entry": "A petty or ſilly Advocate. Advocaſſeau.",
+          "headword_as_printed": "A petty or ſilly Advocate",
+          "headword_normalised": "A petty or silly Advocate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Advocate",
+          "target_gloss": "Advocaſſeau.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            545
+          ]
+        },
+        {
+          "raw_entry": "To play the advocate. Advocaſſer.",
+          "headword_as_printed": "To play the advocate",
+          "headword_normalised": "To play the advocate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Advocate",
+          "target_gloss": "Advocaſſer.",
+          "cross_references": [],
+          "y_span": [
+            540,
+            554
+          ]
+        },
+        {
+          "raw_entry": "The playing the advocate. Advocaſſerie.",
+          "headword_as_printed": "The playing the advocate",
+          "headword_normalised": "The playing the advocate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Advocate",
+          "target_gloss": "Advocaſſerie.",
+          "cross_references": [],
+          "y_span": [
+            604,
+            617
+          ]
+        },
+        {
+          "raw_entry": "An advocate, or the place of an advocate. Advocatie.",
+          "headword_as_printed": "advocate",
+          "headword_normalised": "advocate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Advocate",
+          "target_gloss": "Advocatie.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            625
+          ]
+        },
+        {
+          "raw_entry": "To advow. Advouër, avouër, affirmer.",
+          "headword_as_printed": "advow",
+          "headword_normalised": "advow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advouër, avouër, affirmer.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            625
+          ]
+        },
+        {
+          "raw_entry": "Advowed. Advoué.",
+          "headword_as_printed": "Advowed",
+          "headword_normalised": "Advowed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advoué.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            634
+          ]
+        },
+        {
+          "raw_entry": "An advower. Advoüateur.",
+          "headword_as_printed": "advower",
+          "headword_normalised": "advower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advoüateur.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            634
+          ]
+        },
+        {
+          "raw_entry": "An advowing. Advouäiſon, adveu.",
+          "headword_as_printed": "advowing",
+          "headword_normalised": "advowing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advouäiſon, adveu.",
+          "cross_references": [],
+          "y_span": [
+            631,
+            645
+          ]
+        },
+        {
+          "raw_entry": "An advowſon. Advocation, advouäiſon ; c'eſt à dire la reverſion d'une promotion Eccleſiaſtique; ou le droict de patronage.",
+          "headword_as_printed": "advowſon",
+          "headword_normalised": "advowson",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Advocation, advouäiſon ; c'eſt à dire la reverſion d'une promotion Eccleſiaſtique; ou le droict de patronage.",
+          "cross_references": [],
+          "y_span": [
+            631,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Aduſt. Aduſt. Voyez Burnt, parched.",
+          "headword_as_printed": "Aduſt",
+          "headword_normalised": "Adust",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aduſt. Voyez Burnt, parched.",
+          "cross_references": [
+            "Burnt",
+            "parched"
+          ],
+          "y_span": [
+            651,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Aduſtible. Aduſtible.",
+          "headword_as_printed": "Aduſtible",
+          "headword_normalised": "Adustible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aduſtible.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Aduſtion. Aduſtion.",
+          "headword_as_printed": "Aduſtion",
+          "headword_normalised": "Adustion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aduſtion.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            661
+          ]
+        },
+        {
+          "raw_entry": "An Adze. Comme an Addice.",
+          "headword_as_printed": "Adze",
+          "headword_normalised": "Adze",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme an Addice.",
+          "cross_references": [
+            "an Addice"
+          ],
+          "y_span": [
+            658,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Afeard. Voyez Affraid. Ayant peur, peureux.",
+          "headword_as_printed": "Afeard",
+          "headword_normalised": "Afeard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Affraid. Ayant peur, peureux.",
+          "cross_references": [
+            "Affraid"
+          ],
+          "y_span": [
+            667,
+            688
+          ]
+        },
+        {
+          "raw_entry": "To be Afeard. Avoir peur.",
+          "headword_as_printed": "To be Afeard",
+          "headword_normalised": "To be Afeard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Afeard",
+          "target_gloss": "Avoir peur.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            697
+          ]
+        },
+        {
+          "raw_entry": "Affable. Affable, gracieux, courtois, abordable, de doux abord, gentil, humain.",
+          "headword_as_printed": "Affable",
+          "headword_normalised": "Affable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affable, gracieux, courtois, abordable, de doux abord, gentil, humain.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Affability. Affabilité, courtoiſie, gracieuſeté en paroles , humanité.",
+          "headword_as_printed": "Affability",
+          "headword_normalised": "Affability",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affabilité, courtoiſie, gracieuſeté en paroles , humanité.",
+          "cross_references": [],
+          "y_span": [
+            712,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Affably. Affablement, courtoiſement, humainement.",
+          "headword_as_printed": "Affably",
+          "headword_normalised": "Affably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affablement, courtoiſement, humainement.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            750
+          ]
+        },
+        {
+          "raw_entry": "An affair. Affaire, beſongne, negoce. Voyez Buſineſs.",
+          "headword_as_printed": "affair",
+          "headword_normalised": "affair",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affaire, beſongne, negoce. Voyez Buſineſs.",
+          "cross_references": [
+            "Buſineſs"
+          ],
+          "y_span": [
+            748,
+            769
+          ]
+        },
+        {
+          "raw_entry": "To handle affairs. Negocier.",
+          "headword_as_printed": "To handle affairs",
+          "headword_normalised": "To handle affairs",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "affair",
+          "target_gloss": "Negocier.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Affeard. Ayant peur, peureux.",
+          "headword_as_printed": "Affeard",
+          "headword_normalised": "Affeard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ayant peur, peureux.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            787
+          ]
+        },
+        {
+          "raw_entry": "To be affeard. Avoir peur. Voyez Affraid.",
+          "headword_as_printed": "To be affeard",
+          "headword_normalised": "To be affeard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affeard",
+          "target_gloss": "Avoir peur. Voyez Affraid.",
+          "cross_references": [
+            "Affraid"
+          ],
+          "y_span": [
+            783,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Affectation. Affectation, curioſité, affeterie, affecterie.",
+          "headword_as_printed": "Affectation",
+          "headword_normalised": "Affectation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affectation, curioſité, affeterie, affecterie.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            807
+          ]
+        },
+        {
+          "raw_entry": "To affect, or affectionate. Affecter, affectionner, s'affectionner, s'addonner à, appeter, aimer, regretter, regreter.",
+          "headword_as_printed": "affect, or affectionate",
+          "headword_normalised": "affect, or affectionate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affecter, affectionner, s'affectionner, s'addonner à, appeter, aimer, regretter, regreter.",
+          "cross_references": [],
+          "y_span": [
+            804,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Affected, affectioned, affectionated. Affecté, appeté, affectionné, regretté.",
+          "headword_as_printed": "Affected, affectioned, affectionated",
+          "headword_normalised": "Affected, affectioned, affectionated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affecté, appeté, affectionné, regretté.",
+          "cross_references": [],
+          "y_span": [
+            818,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Affected unto fleſh. Acharné.",
+          "headword_as_printed": "Affected unto fleſh",
+          "headword_normalised": "Affected unto flesh",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affected, affectioned, affectionated",
+          "target_gloss": "Acharné.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Affected unto. Addonné à.",
+          "headword_as_printed": "Affected unto",
+          "headword_normalised": "Affected unto",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affected, affectioned, affectionated",
+          "target_gloss": "Addonné à.",
+          "cross_references": [],
+          "y_span": [
+            865,
+            877
+          ]
+        },
+        {
+          "raw_entry": "Maliciouſly affected. Malentalenté, mal-affectionné.",
+          "headword_as_printed": "Maliciouſly affected",
+          "headword_normalised": "Maliciously affected",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affected, affectioned, affectionated",
+          "target_gloss": "Malentalenté, mal-affectionné.",
+          "cross_references": [],
+          "y_span": [
+            873,
+            895
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "AFF",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Affection. Affection, gré.",
+          "headword_as_printed": "Affection",
+          "headword_normalised": "Affection",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affection, gré.",
+          "cross_references": [],
+          "y_span": [
+            161,
+            173
+          ]
+        },
+        {
+          "raw_entry": "Affection unto. Regret.",
+          "headword_as_printed": "Affection unto",
+          "headword_normalised": "Affection unto",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affection",
+          "target_gloss": "Regret.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Affectionate, or full of affection. Affectueux.",
+          "headword_as_printed": "Affectionate",
+          "headword_normalised": "Affectionate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affectueux.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            192
+          ]
+        },
+        {
+          "raw_entry": "To affectionate. Affectionner, ou comme To affect.",
+          "headword_as_printed": "affectionate",
+          "headword_normalised": "affectionate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affectionner, ou comme To affect.",
+          "cross_references": [
+            "To affect"
+          ],
+          "y_span": [
+            187,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Affectionately. Affectionnément, affectueuſement, acertes.",
+          "headword_as_printed": "Affectionately",
+          "headword_normalised": "Affectionately",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affectionnément, affectueuſement, acertes.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            218
+          ]
+        },
+        {
+          "raw_entry": "Affiance. Fiance, confiance, confience, fiat.",
+          "headword_as_printed": "Affiance",
+          "headword_normalised": "Affiance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiance, confiance, confience, fiat.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            228
+          ]
+        },
+        {
+          "raw_entry": "To have affiance. Se fier.",
+          "headword_as_printed": "To have affiance",
+          "headword_normalised": "To have affiance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affiance",
+          "target_gloss": "Se fier.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            233
+          ]
+        },
+        {
+          "raw_entry": "To affiance, or betroth. Fiancer, accorder un fille. Voyez to betroth.",
+          "headword_as_printed": "affiance",
+          "headword_normalised": "affiance",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiancer, accorder un fille. Voyez to betroth.",
+          "cross_references": [
+            "to betroth"
+          ],
+          "y_span": [
+            233,
+            263
+          ]
+        },
+        {
+          "raw_entry": "Affianced. Affiancé, accordé, fiancé. Voyez Betrothed.",
+          "headword_as_printed": "Affianced",
+          "headword_normalised": "Affianced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affiancé, accordé, fiancé. Voyez Betrothed.",
+          "cross_references": [
+            "Betrothed"
+          ],
+          "y_span": [
+            259,
+            280
+          ]
+        },
+        {
+          "raw_entry": "An affiancing. Fiançailles. Voyez a Betrothing.",
+          "headword_as_printed": "affiancing",
+          "headword_normalised": "affiancing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiançailles. Voyez a Betrothing.",
+          "cross_references": [
+            "a Betrothing"
+          ],
+          "y_span": [
+            286,
+            308
+          ]
+        },
+        {
+          "raw_entry": "To affie. Affier. Voyez to aſſure, to affirm.",
+          "headword_as_printed": "affie",
+          "headword_normalised": "affie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affier. Voyez to aſſure, to affirm.",
+          "cross_references": [
+            "to aſſure",
+            "to affirm"
+          ],
+          "y_span": [
+            305,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Affied. Affié.",
+          "headword_as_printed": "Affied",
+          "headword_normalised": "Affied",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affié.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            325
+          ]
+        },
+        {
+          "raw_entry": "Affinity. Affinité, alliance.",
+          "headword_as_printed": "Affinity",
+          "headword_normalised": "Affinity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affinité, alliance.",
+          "cross_references": [],
+          "y_span": [
+            323,
+            336
+          ]
+        },
+        {
+          "raw_entry": "One with whom one hath affinity. Affin, allié.",
+          "headword_as_printed": "One with whom one hath affinity",
+          "headword_normalised": "One with whom one hath affinity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affinity",
+          "target_gloss": "Affin, allié.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            344
+          ]
+        },
+        {
+          "raw_entry": "To affirm. Affermer, affirmer, affier, advouër, acertener.",
+          "headword_as_printed": "affirm",
+          "headword_normalised": "affirm",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affermer, affirmer, affier, advouër, acertener.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            363
+          ]
+        },
+        {
+          "raw_entry": "A demandant, or defendant to affirm before a Judge. Fermer.",
+          "headword_as_printed": "A demandant, or defendant to affirm before a Judge",
+          "headword_normalised": "A demandant, or defendant to affirm before a Judge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "affirm",
+          "target_gloss": "Fermer.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            380
+          ]
+        },
+        {
+          "raw_entry": "Affirmed. Affirmé, affié, advoüé.",
+          "headword_as_printed": "Affirmed",
+          "headword_normalised": "Affirmed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affirmé, affié, advoüé.",
+          "cross_references": [],
+          "y_span": [
+            386,
+            398
+          ]
+        },
+        {
+          "raw_entry": "Affirmable. Affermable.",
+          "headword_as_printed": "Affirmable",
+          "headword_normalised": "Affirmable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affermable.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            416
+          ]
+        },
+        {
+          "raw_entry": "An affirmation. Affirmation, affiement, aſſertion, firmative.",
+          "headword_as_printed": "affirmation",
+          "headword_normalised": "affirmation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affirmation, affiement, aſſertion, firmative.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Affirmative. Affirmatif.",
+          "headword_as_printed": "Affirmative",
+          "headword_normalised": "Affirmative",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affirmatif.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Affirmatively. Affirmativement, aſſertivement.",
+          "headword_as_printed": "Affirmatively",
+          "headword_normalised": "Affirmatively",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affirmativement, aſſertivement.",
+          "cross_references": [],
+          "y_span": [
+            431,
+            443
+          ]
+        },
+        {
+          "raw_entry": "An Affirmer. Affirmateur.",
+          "headword_as_printed": "Affirmer",
+          "headword_normalised": "Affirmer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affirmateur.",
+          "cross_references": [],
+          "y_span": [
+            431,
+            443
+          ]
+        },
+        {
+          "raw_entry": "An affirming. Affirmement, affiement.",
+          "headword_as_printed": "affirming",
+          "headword_normalised": "affirming",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affirmement, affiement.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            452
+          ]
+        },
+        {
+          "raw_entry": "To affix unto. Afficher, affier.",
+          "headword_as_printed": "affix",
+          "headword_normalised": "affix",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Afficher, affier.",
+          "cross_references": [],
+          "y_span": [
+            450,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Affixed. Affiché, affié.",
+          "headword_as_printed": "Affixed",
+          "headword_normalised": "Affixed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affiché, affié.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            481
+          ]
+        },
+        {
+          "raw_entry": "An affixing. Affichement, affiement.",
+          "headword_as_printed": "affixing",
+          "headword_normalised": "affixing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affichement, affiement.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            487
+          ]
+        },
+        {
+          "raw_entry": "To afflict. Affliger, grever, malheurer; moleſter, vexer, naurer.",
+          "headword_as_printed": "afflict",
+          "headword_normalised": "afflict",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affliger, grever, malheurer; moleſter, vexer, naurer.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            505
+          ]
+        },
+        {
+          "raw_entry": "To afflict himſelf about. Se marrir, ſe chagriner.",
+          "headword_as_printed": "To afflict himſelf about",
+          "headword_normalised": "To afflict himself about",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "afflict",
+          "target_gloss": "Se marrir, ſe chagriner.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Afflicted. Affligé, marri; moleſté, nauré, vexé.",
+          "headword_as_printed": "Afflicted",
+          "headword_normalised": "Afflicted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affligé, marri; moleſté, nauré, vexé.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            542
+          ]
+        },
+        {
+          "raw_entry": "An Afflicter. Vexateur.",
+          "headword_as_printed": "Afflicter",
+          "headword_normalised": "Afflicter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vexateur.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Afflictive. Afflictif.",
+          "headword_as_printed": "Afflictive",
+          "headword_normalised": "Afflictive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Afflictif.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Affliction. Affliction; meſaiſe, moleſtie.",
+          "headword_as_printed": "Affliction",
+          "headword_normalised": "Affliction",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affliction; meſaiſe, moleſtie.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Full of affliction. Ahanneux.",
+          "headword_as_printed": "Full of affliction",
+          "headword_normalised": "Full of affliction",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affliction",
+          "target_gloss": "Ahanneux.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Affluence. Affluence, Afflux. Voyez Store, abundance.",
+          "headword_as_printed": "Affluence",
+          "headword_normalised": "Affluence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affluence, Afflux. Voyez Store, abundance.",
+          "cross_references": [
+            "Store",
+            "abundance"
+          ],
+          "y_span": [
+            539,
+            558
+          ]
+        },
+        {
+          "raw_entry": "The Affodill. Affrodille, afrodille, hache royalle.",
+          "headword_as_printed": "Affodill",
+          "headword_normalised": "Affodill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affrodille, afrodille, hache royalle.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            578
+          ]
+        },
+        {
+          "raw_entry": "Afore. Avant, devant; ou comme Before.",
+          "headword_as_printed": "Afore",
+          "headword_normalised": "Afore",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Avant, devant; ou comme Before.",
+          "cross_references": [
+            "Before"
+          ],
+          "y_span": [
+            574,
+            587
+          ]
+        },
+        {
+          "raw_entry": "To afford, (in ſelling.) Vendre pour le prix, donner pour le prix.",
+          "headword_as_printed": "afford",
+          "headword_normalised": "afford",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendre pour le prix, donner pour le prix.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            604
+          ]
+        },
+        {
+          "raw_entry": "I cannot afford it better cheap, for a leſſer price. Ie ne le ſçauray vendre à moins, meilleur marché, ou, à moindre prix.",
+          "headword_as_printed": "I cannot afford it better cheap, for a leſſer price",
+          "headword_normalised": "I cannot afford it better cheap, for a lesser price",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "afford",
+          "target_gloss": "Ie ne le ſçauray vendre à moins, meilleur marché, ou, à moindre prix.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            631
+          ]
+        },
+        {
+          "raw_entry": "To afford, give, or yield. Donner, bailler, miniſtrer à.",
+          "headword_as_printed": "afford",
+          "headword_normalised": "afford",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Donner, bailler, miniſtrer à.",
+          "cross_references": [],
+          "y_span": [
+            629,
+            649
+          ]
+        },
+        {
+          "raw_entry": "Afforded unto. Miniſtré.",
+          "headword_as_printed": "Afforded",
+          "headword_normalised": "Afforded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miniſtré.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            668
+          ]
+        },
+        {
+          "raw_entry": "To affray. Effrayer, effriter, eſpeurer. Voyez to fray, and to affright.",
+          "headword_as_printed": "affray",
+          "headword_normalised": "affray",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Effrayer, effriter, eſpeurer. Voyez to fray, and to affright.",
+          "cross_references": [
+            "to fray",
+            "to affright"
+          ],
+          "y_span": [
+            675,
+            703
+          ]
+        },
+        {
+          "raw_entry": "To make affraid. Effrayer, effroyer, eſpouventer, faire les affres à.",
+          "headword_as_printed": "affraid",
+          "headword_normalised": "affraid",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Effrayer, effroyer, eſpouventer, faire les affres à.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            740
+          ]
+        },
+        {
+          "raw_entry": "To be affraid. S'affrayer, s'eſpouventer, avoir peur.",
+          "headword_as_printed": "To be affraid",
+          "headword_normalised": "To be affraid",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "affraid",
+          "target_gloss": "S'affrayer, s'eſpouventer, avoir peur.",
+          "cross_references": [],
+          "y_span": [
+            736,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Affraid. Effrayé, effroyé, eſpouventé, ayant peur, effrité, eſpeuré.",
+          "headword_as_printed": "Affraid",
+          "headword_normalised": "Affraid",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Effrayé, effroyé, eſpouventé, ayant peur, effrité, eſpeuré.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Affreſh. Novellement.",
+          "headword_as_printed": "Affreſh",
+          "headword_normalised": "Affresh",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Novellement.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            756
+          ]
+        },
+        {
+          "raw_entry": "To affranchiſe. Affranchir, emanciper, mainmettre.",
+          "headword_as_printed": "affranchiſe",
+          "headword_normalised": "affranchise",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affranchir, emanciper, mainmettre.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Affranchiſed. Affranchi, emancipé, mainmis.",
+          "headword_as_printed": "Affranchiſed",
+          "headword_normalised": "Affranchised",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affranchi, emancipé, mainmis.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            776
+          ]
+        },
+        {
+          "raw_entry": "An affranchiſer. Affranchiſſeur.",
+          "headword_as_printed": "affranchiſer",
+          "headword_normalised": "affranchiser",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affranchiſſeur.",
+          "cross_references": [],
+          "y_span": [
+            773,
+            785
+          ]
+        },
+        {
+          "raw_entry": "An Affranchiſement. Affranchiſſement.",
+          "headword_as_printed": "Affranchiſement",
+          "headword_normalised": "Affranchisement",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affranchiſſement.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Affrick. Affrique.",
+          "headword_as_printed": "Affrick",
+          "headword_normalised": "Affrick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affrique.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            794
+          ]
+        },
+        {
+          "raw_entry": "An Affrican, or Affrick. Affriquain.",
+          "headword_as_printed": "Affrican",
+          "headword_normalised": "Affrican",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affriquain.",
+          "cross_references": [],
+          "y_span": [
+            791,
+            802
+          ]
+        },
+        {
+          "raw_entry": "To affright. Effroyer, eſpouventer, faire peur, faire esbahir, Ahurir, afriter, faire les affres à, eſpeurer, intimider.",
+          "headword_as_printed": "affright",
+          "headword_normalised": "affright",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Effroyer, eſpouventer, faire peur, faire esbahir, Ahurir, afriter, faire les affres à, eſpeurer, intimider.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            829
+          ]
+        },
+        {
+          "raw_entry": "An affright. Effroy, eſpouvente.",
+          "headword_as_printed": "affright",
+          "headword_normalised": "affright",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Effroy, eſpouvente.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            840
+          ]
+        },
+        {
+          "raw_entry": "Affrighted. Eſpouventé, effroyé, effrayé, effrité, eſpeuré, intimidé.",
+          "headword_as_printed": "Affrighted",
+          "headword_normalised": "Affrighted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſpouventé, effroyé, effrayé, effrité, eſpeuré, intimidé.",
+          "cross_references": [],
+          "y_span": [
+            836,
+            857
+          ]
+        },
+        {
+          "raw_entry": "To be affrighted. S'effrayer, S'eſpouventer, avoir grand peur, grandement s'effrayer.",
+          "headword_as_printed": "To be affrighted",
+          "headword_normalised": "To be affrighted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affrighted",
+          "target_gloss": "S'effrayer, S'eſpouventer, avoir grand peur, grandement s'effrayer.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            875
+          ]
+        },
+        {
+          "raw_entry": "I have affrighted him exceedingly. Ie luy ay donné de mauvaiſe affres.",
+          "headword_as_printed": "I have affrighted him exceedingly",
+          "headword_normalised": "I have affrighted him exceedingly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Affrighted",
+          "target_gloss": "Ie luy ay donné de mauvaiſe affres.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            893
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "AGO",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "An affrighting. Frayeur, eſpouventement, intimidation.",
+          "headword_as_printed": "affrighting",
+          "headword_normalised": "affrighting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Frayeur, eſpouventement, intimidation.",
+          "cross_references": [],
+          "y_span": [
+            114,
+            135
+          ]
+        },
+        {
+          "raw_entry": "To affront. Affronter, acarer, braver ; accoſter, avilir.",
+          "headword_as_printed": "affront",
+          "headword_normalised": "affront",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affronter, acarer, braver ; accoſter, avilir.",
+          "cross_references": [],
+          "y_span": [
+            170,
+            190
+          ]
+        },
+        {
+          "raw_entry": "To lie affront of. Affronter, aboutir.",
+          "headword_as_printed": "affront",
+          "headword_normalised": "affront",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "affront",
+          "target_gloss": "Affronter, aboutir.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            199
+          ]
+        },
+        {
+          "raw_entry": "An affront. Affront, ſupercherie.",
+          "headword_as_printed": "affront",
+          "headword_normalised": "affront",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affront, ſupercherie.",
+          "cross_references": [],
+          "y_span": [
+            195,
+            212
+          ]
+        },
+        {
+          "raw_entry": "Affronted. Affronté, acaré, accoſté, avillonné, avili.",
+          "headword_as_printed": "Affronted",
+          "headword_normalised": "Affronted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affronté, acaré, accoſté, avillonné, avili.",
+          "cross_references": [],
+          "y_span": [
+            215,
+            229
+          ]
+        },
+        {
+          "raw_entry": "An affronter. Affronteur.",
+          "headword_as_printed": "affronter",
+          "headword_normalised": "affronter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affronteur.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            235
+          ]
+        },
+        {
+          "raw_entry": "An affronting. Affrontement, acarement, acaration, avillonnement, avilement: obſolet.",
+          "headword_as_printed": "affronting",
+          "headword_normalised": "affronting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Affrontement, acarement, acaration, avillonnement, avilement: obſolet.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            235
+          ]
+        },
+        {
+          "raw_entry": "An affronting, or lying affront upon. Aboutiſſement.",
+          "headword_as_printed": "affronting",
+          "headword_normalised": "affronting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "affronting",
+          "target_gloss": "Aboutiſſement.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            235
+          ]
+        },
+        {
+          "raw_entry": "After. Apres ; Depuis.",
+          "headword_as_printed": "After",
+          "headword_normalised": "After",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Apres ; Depuis.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            245
+          ]
+        },
+        {
+          "raw_entry": "After, or afterwards. Apres, en apres, puis apres ; enſuite.",
+          "headword_as_printed": "After, or afterwards",
+          "headword_normalised": "After, or afterwards",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Apres, en apres, puis apres ; enſuite.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            291
+          ]
+        },
+        {
+          "raw_entry": "After, or behind. Apres luy, derriere luy.",
+          "headword_as_printed": "After",
+          "headword_normalised": "After",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "After",
+          "target_gloss": "Apres luy, derriere luy.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            322
+          ]
+        },
+        {
+          "raw_entry": "After, or according. Selon. Voyez According.",
+          "headword_as_printed": "After",
+          "headword_normalised": "After",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "After",
+          "target_gloss": "Selon. Voyez According.",
+          "cross_references": [
+            "According"
+          ],
+          "y_span": [
+            313,
+            326
+          ]
+        },
+        {
+          "raw_entry": "After the ſame manner, or faſhion. Tout ainſi que, tout de meſme que ; à la mode de.",
+          "headword_as_printed": "After",
+          "headword_normalised": "After",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "After",
+          "target_gloss": "Tout ainſi que, tout de meſme que ; à la mode de.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            326
+          ]
+        },
+        {
+          "raw_entry": "After the French Faſhion. A la françoiſe, à la mode de France.",
+          "headword_as_printed": "After",
+          "headword_normalised": "After",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "After",
+          "target_gloss": "A la françoiſe, à la mode de France.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            326
+          ]
+        },
+        {
+          "raw_entry": "The After-noon. L'apres-diſnée.",
+          "headword_as_printed": "After-noon",
+          "headword_normalised": "After-noon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "L'apres-diſnée.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Again. Derechef, encore, pour la ſeconde fois.",
+          "headword_as_printed": "Again",
+          "headword_normalised": "Again",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Derechef, encore, pour la ſeconde fois.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Again, and again. Encore une aultre fois ; auſſi, grandement, ſerieuſement, à bon eſcient ; auſſi, pluſieurs fois, par pluſieurs fois reiterées.",
+          "headword_as_printed": "Again, and again",
+          "headword_normalised": "Again, and again",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Again",
+          "target_gloss": "Encore une aultre fois ; auſſi, grandement, ſerieuſement, à bon eſcient ; auſſi, pluſieurs fois, par pluſieurs fois reiterées.",
+          "cross_references": [],
+          "y_span": [
+            342,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Againſt. Contre, à l'encontre ; contraire.",
+          "headword_as_printed": "Againſt",
+          "headword_normalised": "Against",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Contre, à l'encontre ; contraire.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            426
+          ]
+        },
+        {
+          "raw_entry": "To be againſt. Contrarier.",
+          "headword_as_printed": "againſt",
+          "headword_normalised": "against",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Againſt",
+          "target_gloss": "Contrarier.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            434
+          ]
+        },
+        {
+          "raw_entry": "To go againſt. Aller au devant de, aller encontre, aller à l'encontre.",
+          "headword_as_printed": "againſt",
+          "headword_normalised": "against",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Againſt",
+          "target_gloss": "Aller au devant de, aller encontre, aller à l'encontre.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Over againſt, right againſt, right over againſt. Vis à vis, encontre, tout vis à vis, tout contre, à l'oppoſite.",
+          "headword_as_printed": "againſt",
+          "headword_normalised": "against",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Againſt",
+          "target_gloss": "Vis à vis, encontre, tout vis à vis, tout contre, à l'oppoſite.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Agarick. Agaric.",
+          "headword_as_printed": "Agarick",
+          "headword_normalised": "Agarick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agaric.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            443
+          ]
+        },
+        {
+          "raw_entry": "To be agaſt. S'eſtonner, s'effroyer.",
+          "headword_as_printed": "agaſt",
+          "headword_normalised": "agast",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S'eſtonner, s'effroyer.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            453
+          ]
+        },
+        {
+          "raw_entry": "Agaſt. Eſtonné, effroyé, effrité, ahuré.",
+          "headword_as_printed": "Agaſt",
+          "headword_normalised": "Agast",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſtonné, effroyé, effrité, ahuré.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            463
+          ]
+        },
+        {
+          "raw_entry": "An Agate ſtone. Agathe.",
+          "headword_as_printed": "Agate",
+          "headword_normalised": "Agate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agathe.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            471
+          ]
+        },
+        {
+          "raw_entry": "An age. Age, Siecle, aage.",
+          "headword_as_printed": "age",
+          "headword_normalised": "age",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Age, Siecle, aage.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            482
+          ]
+        },
+        {
+          "raw_entry": "The age of Infancy. Enfance. Voyez Infancy.",
+          "headword_as_printed": "age",
+          "headword_normalised": "age",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "age",
+          "target_gloss": "Enfance. Voyez Infancy.",
+          "cross_references": [
+            "Infancy"
+          ],
+          "y_span": [
+            476,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Old age. Vieilleſſe. Voyez Old.",
+          "headword_as_printed": "age",
+          "headword_normalised": "age",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "age",
+          "target_gloss": "Vieilleſſe. Voyez Old.",
+          "cross_references": [
+            "Old"
+          ],
+          "y_span": [
+            485,
+            499
+          ]
+        },
+        {
+          "raw_entry": "Under age. Voyez Nonage.",
+          "headword_as_printed": "age",
+          "headword_normalised": "age",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "age",
+          "target_gloss": "Voyez Nonage.",
+          "cross_references": [
+            "Nonage"
+          ],
+          "y_span": [
+            494,
+            508
+          ]
+        },
+        {
+          "raw_entry": "To become aged. Vieillir.",
+          "headword_as_printed": "aged",
+          "headword_normalised": "aged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vieillir.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Aged. Aagée, vieil, aagé, vieux.",
+          "headword_as_printed": "Aged",
+          "headword_normalised": "Aged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aagée, vieil, aagé, vieux.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            542
+          ]
+        },
+        {
+          "raw_entry": "An aged man. Un vieillard.",
+          "headword_as_printed": "aged",
+          "headword_normalised": "aged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Aged",
+          "target_gloss": "Un vieillard.",
+          "cross_references": [],
+          "y_span": [
+            540,
+            553
+          ]
+        },
+        {
+          "raw_entry": "An aged woman. Une vieille.",
+          "headword_as_printed": "aged",
+          "headword_normalised": "aged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Aged",
+          "target_gloss": "Une vieille.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            563
+          ]
+        },
+        {
+          "raw_entry": "Agedly. En vieillard, vieillement.",
+          "headword_as_printed": "Agedly",
+          "headword_normalised": "Agedly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "En vieillard, vieillement.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            563
+          ]
+        },
+        {
+          "raw_entry": "An agent. Agent, facteur, negociateur, avoyer, faciendaire.",
+          "headword_as_printed": "agent",
+          "headword_normalised": "agent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agent, facteur, negociateur, avoyer, faciendaire.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            569
+          ]
+        },
+        {
+          "raw_entry": "The Kings agents. Miniſtres du Roy.",
+          "headword_as_printed": "agents",
+          "headword_normalised": "agents",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "agent",
+          "target_gloss": "Miniſtres du Roy.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            581
+          ]
+        },
+        {
+          "raw_entry": "To aggravate. Aggraver, aggravanter, exaggerer, exaſperer, ſurcharger, aigrir, aſperer, aſprir.",
+          "headword_as_printed": "aggravate",
+          "headword_normalised": "aggravate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aggraver, aggravanter, exaggerer, exaſperer, ſurcharger, aigrir, aſperer, aſprir.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            623
+          ]
+        },
+        {
+          "raw_entry": "Aggravated. Aggravé, aggravanté, aigri, exaggeré.",
+          "headword_as_printed": "Aggravated",
+          "headword_normalised": "Aggravated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aggravé, aggravanté, aigri, exaggeré.",
+          "cross_references": [],
+          "y_span": [
+            622,
+            633
+          ]
+        },
+        {
+          "raw_entry": "An aggravating, or aggravation. Aggravation, aſpriſſement, exaggeration, exaſperation.",
+          "headword_as_printed": "aggravating, or aggravation",
+          "headword_normalised": "aggravating, or aggravation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aggravation, aſpriſſement, exaggeration, exaſperation.",
+          "cross_references": [],
+          "y_span": [
+            630,
+            668
+          ]
+        },
+        {
+          "raw_entry": "To aggregate. Aggreger.",
+          "headword_as_printed": "aggregate",
+          "headword_normalised": "aggregate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aggreger.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Aggregated. Aggregé.",
+          "headword_as_printed": "Aggregated",
+          "headword_normalised": "Aggregated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aggregé.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Agile. Agile. Voyez. Nimble, active.",
+          "headword_as_printed": "Agile",
+          "headword_normalised": "Agile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agile. Voyez. Nimble, active.",
+          "cross_references": [
+            "Nimble",
+            "active"
+          ],
+          "y_span": [
+            666,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Agility. Agilité. Voyez Nimbleneſs.",
+          "headword_as_printed": "Agility",
+          "headword_normalised": "Agility",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agilité. Voyez Nimbleneſs.",
+          "cross_references": [
+            "Nimbleneſs"
+          ],
+          "y_span": [
+            675,
+            687
+          ]
+        },
+        {
+          "raw_entry": "With agility. Agilement.",
+          "headword_as_printed": "agility",
+          "headword_normalised": "agility",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Agility",
+          "target_gloss": "Agilement.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            696
+          ]
+        },
+        {
+          "raw_entry": "To agitate. Agiter. Voyez to toſs, move, wag, ſtir.",
+          "headword_as_printed": "agitate",
+          "headword_normalised": "agitate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agiter. Voyez to toſs, move, wag, ſtir.",
+          "cross_references": [
+            "to toſs",
+            "move",
+            "wag",
+            "ſtir"
+          ],
+          "y_span": [
+            693,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Agitated. Agité.",
+          "headword_as_printed": "Agitated",
+          "headword_normalised": "Agitated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agité.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Agitation. Agitation. Voyez Stirring.",
+          "headword_as_printed": "Agitation",
+          "headword_normalised": "Agitation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agitation. Voyez Stirring.",
+          "cross_references": [
+            "Stirring"
+          ],
+          "y_span": [
+            720,
+            731
+          ]
+        },
+        {
+          "raw_entry": "An Aglet. Le fer d'un eſguillette. Voyez the Tag of a point.",
+          "headword_as_printed": "Aglet",
+          "headword_normalised": "Aglet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le fer d'un eſguillette. Voyez the Tag of a point.",
+          "cross_references": [
+            "the Tag of a point"
+          ],
+          "y_span": [
+            728,
+            748
+          ]
+        },
+        {
+          "raw_entry": "An Aglet. Un affiquet.",
+          "headword_as_printed": "Aglet",
+          "headword_normalised": "Aglet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Un affiquet.",
+          "cross_references": [],
+          "y_span": [
+            745,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Golden Aglets. Guipures d'or.",
+          "headword_as_printed": "Aglets",
+          "headword_normalised": "Aglets",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Aglet",
+          "target_gloss": "Guipures d'or.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            767
+          ]
+        },
+        {
+          "raw_entry": "To Agglutinate. Agglutiner, aggluer.",
+          "headword_as_printed": "Agglutinate",
+          "headword_normalised": "Agglutinate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agglutiner, aggluer.",
+          "cross_references": [],
+          "y_span": [
+            764,
+            776
+          ]
+        },
+        {
+          "raw_entry": "An Agnaile, or ſore between the finger and nail. Onglée.",
+          "headword_as_printed": "Agnaile",
+          "headword_normalised": "Agnaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Onglée.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            803
+          ]
+        },
+        {
+          "raw_entry": "An Agnaile, or Corn. Agaſſin, frouelle. Voyez Corn.",
+          "headword_as_printed": "Agnaile",
+          "headword_normalised": "Agnaile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agaſſin, frouelle. Voyez Corn.",
+          "cross_references": [
+            "Corn"
+          ],
+          "y_span": [
+            800,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Agoe. Paſſé, y a.",
+          "headword_as_printed": "Agoe",
+          "headword_normalised": "Agoe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſſé, y a.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Long ago. Long temps y a, il y a long temps, pie ça, des pie ça : obſolet.",
+          "headword_as_printed": "ago",
+          "headword_normalised": "ago",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Agoe",
+          "target_gloss": "Long temps y a, il y a long temps, pie ça, des pie ça : obſolet.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            838
+          ]
+        },
+        {
+          "raw_entry": "A while ago. N'a gueres.",
+          "headword_as_printed": "ago",
+          "headword_normalised": "ago",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Agoe",
+          "target_gloss": "N'a gueres.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Not long ago. N'y a pas long temps, il n'y a gueres.",
+          "headword_as_printed": "ago",
+          "headword_normalised": "ago",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Agoe",
+          "target_gloss": "N'y a pas long temps, il n'y a gueres.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            865
+          ]
+        },
+        {
+          "raw_entry": "An Agony. Agonie, angoiſſe.",
+          "headword_as_printed": "Agony",
+          "headword_normalised": "Agony",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agonie, angoiſſe.",
+          "cross_references": [],
+          "y_span": [
+            862,
+            875
+          ]
+        },
+        {
+          "raw_entry": "To be full of agony. Agoniſer, eſtre plein d'angoiſſe.",
+          "headword_as_printed": "agony",
+          "headword_normalised": "agony",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Agony",
+          "target_gloss": "Agoniſer, eſtre plein d'angoiſſe.",
+          "cross_references": [],
+          "y_span": [
+            868,
+            886
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n613/mode/1up",
+    "width": 6185,
+    "height": 10240,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 740,
+      "x_div1": 2480,
+      "x_div2": 4144,
+      "x_right": 5808,
+      "y_frame_top": 908,
+      "y_header_bot": 1148,
+      "y_frame_bot": 9228
+    },
+    "vision_col_lines": [
+      84,
+      84,
+      85
+    ]
+  }
+}

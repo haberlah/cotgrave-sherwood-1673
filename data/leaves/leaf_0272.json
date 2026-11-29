@@ -1,0 +1,1785 @@
+{
+  "leaf_num": 272,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "FAI",
+    "FAI",
+    "FAI"
+  ],
+  "signature": "K k",
+  "catchword": "Faire",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "FAI",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Son proces eſt faict. He is already convicted, and condemned.",
+          "headword_as_printed": "Son proces eſt faict.",
+          "headword_normalised": "Son proces est faict.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faict",
+          "target_gloss": "He is already convicted, and condemned.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Teſte bien faicte. A well-bred ſpirit; a learned, and diſcreet head-piece.",
+          "headword_as_printed": "Teſte bien faicte.",
+          "headword_normalised": "Teste bien faicte.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faict",
+          "target_gloss": "A well-bred ſpirit; a learned, and diſcreet head-piece.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Cela vault faict; or, la choſe vault faicte. The matter is well-nigh diſpatched, or, as good as done.",
+          "headword_as_printed": "Cela vault faict; or, la choſe vault faicte.",
+          "headword_normalised": "Cela vault faict; or, la chose vault faicte.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faict",
+          "target_gloss": "The matter is well-nigh diſpatched, or, as good as done.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            174
+          ]
+        },
+        {
+          "raw_entry": "Bien faict n'eſt jamais perdu; Prov. One ſeldom loſes by a good deeds doing.",
+          "headword_as_printed": "Bien faict n'eſt jamais perdu; Prov.",
+          "headword_normalised": "Bien faict n'est jamais perdu; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faict",
+          "target_gloss": "One ſeldom loſes by a good deeds doing.",
+          "cross_references": [],
+          "y_span": [
+            173,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Toutes fois eſt faict ce qu'envis ont faict; Prov. Though againſt their wills they did it, yet 'tis done.",
+          "headword_as_printed": "Toutes fois eſt faict ce qu'envis ont faict; Prov.",
+          "headword_normalised": "Toutes fois est faict ce qu'envis ont faict; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faict",
+          "target_gloss": "Though againſt their wills they did it, yet 'tis done.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Faictis : m. iſſe : f. Made according to, framed after the likeneß, forged unto the reſemblance, of, another; alſo, neat, feat, comely, handſom, proper, well made, well featured, well ſet together.",
+          "headword_as_printed": "Faictis",
+          "headword_normalised": "Faictis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iſſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Made according to, framed after the likeneß, forged unto the reſemblance, of, another; alſo, neat, feat, comely, handſom, proper, well made, well featured, well ſet together.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            262
+          ]
+        },
+        {
+          "raw_entry": "† Faictiſſement. Neatly, handſomly, featly, trimly, fitly, gaily, exactly, quaintly, with much comelineß.",
+          "headword_as_printed": "Faictiſſement",
+          "headword_normalised": "Faictissement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Neatly, handſomly, featly, trimly, fitly, gaily, exactly, quaintly, with much comelineß.",
+          "cross_references": [],
+          "y_span": [
+            260,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Faicture : f. as Facture.",
+          "headword_as_printed": "Faicture",
+          "headword_normalised": "Faicture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Facture.",
+          "cross_references": [
+            "Facture"
+          ],
+          "y_span": [
+            283,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Faillance : f. A defection, failing; decaying.",
+          "headword_as_printed": "Faillance",
+          "headword_normalised": "Faillance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A defection, failing; decaying.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Faille : f. The (round and out-bearing) vail worn by Nuns and widows of the better ſort; alſo, a fail, miß, fault, or default; and hence;",
+          "headword_as_printed": "Faille",
+          "headword_normalised": "Faille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The (round and out-bearing) vail worn by Nuns and widows of the better ſort; alſo, a fail, miß, fault, or default; and hence;",
+          "cross_references": [],
+          "y_span": [
+            311,
+            348
+          ]
+        },
+        {
+          "raw_entry": "Sans faille. Certainly, aſſuredly, without doubt; alſo, without miſſing of a jot, of a bit, of an hair, &c.",
+          "headword_as_printed": "Sans faille.",
+          "headword_normalised": "Sans faille.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faille",
+          "target_gloss": "Certainly, aſſuredly, without doubt; alſo, without miſſing of a jot, of a bit, of an hair, &c.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Failli : m. ie : f. Failed; ſlipped, erred, miſſed, miſtaken; offended, gone aſtray, done amiß; alſo, imperfect, wanting, fainting; decayed, extreamly weakned; alſo, deceived, or diſappointed; alſo, ended, ſurceaſed, left off; alſo, broken, or, out at heels, as a bankrupt.",
+          "headword_as_printed": "Failli",
+          "headword_normalised": "Failli",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Failed; ſlipped, erred, miſſed, miſtaken; offended, gone aſtray, done amiß; alſo, imperfect, wanting, fainting; decayed, extreamly weakned; alſo, deceived, or diſappointed; alſo, ended, ſurceaſed, left off; alſo, broken, or, out at heels, as a bankrupt.",
+          "cross_references": [],
+          "y_span": [
+            371,
+            419
+          ]
+        },
+        {
+          "raw_entry": "A jour failli. At dark night, when day was even done.",
+          "headword_as_printed": "A jour failli.",
+          "headword_normalised": "A jour failli.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Failli",
+          "target_gloss": "At dark night, when day was even done.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            442
+          ]
+        },
+        {
+          "raw_entry": "Encore n'a pas failli qui a à ruer; Prov. He hath not miſt that hath one throw to caſt; or, he hath not yet miſt that hath once to throw.",
+          "headword_as_printed": "Encore n'a pas failli qui a à ruer; Prov.",
+          "headword_normalised": "Encore n'a pas failli qui a à ruer; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Failli",
+          "target_gloss": "He hath not miſt that hath one throw to caſt; or, he hath not yet miſt that hath once to throw.",
+          "cross_references": [],
+          "y_span": [
+            440,
+            478
+          ]
+        },
+        {
+          "raw_entry": "Faillir. To fail; ſlip, ſlide; erre, miß; miſtake, miſunderſtand; offend, go aſtray, do amiß; alſo, to omit; lack, want; alſo, to quail, decay, fade; faint, or tire; alſo, to deceive, or diſappoint; alſo, to ſurceaſe, leave, end.",
+          "headword_as_printed": "Faillir",
+          "headword_normalised": "Faillir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To fail; ſlip, ſlide; erre, miß; miſtake, miſunderſtand; offend, go aſtray, do amiß; alſo, to omit; lack, want; alſo, to quail, decay, fade; faint, or tire; alſo, to deceive, or diſappoint; alſo, to ſurceaſe, leave, end.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            524
+          ]
+        },
+        {
+          "raw_entry": "Faillir par le bec. To want words; or, to fail for want of words.",
+          "headword_as_printed": "Faillir par le bec.",
+          "headword_normalised": "Faillir par le bec.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "To want words; or, to fail for want of words.",
+          "cross_references": [],
+          "y_span": [
+            527,
+            547
+          ]
+        },
+        {
+          "raw_entry": "Faillir de promeſſe. To break promiſe, to go from his word.",
+          "headword_as_printed": "Faillir de promeſſe.",
+          "headword_normalised": "Faillir de promesse.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "To break promiſe, to go from his word.",
+          "cross_references": [],
+          "y_span": [
+            543,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Faillir au ſtyle: To commit an error in pleading, or in his plea.",
+          "headword_as_printed": "Faillir au ſtyle:",
+          "headword_normalised": "Faillir au style:",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "To commit an error in pleading, or in his plea.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Il faillit à. He was well-nigh, or very near; he had like to have.",
+          "headword_as_printed": "Il faillit à.",
+          "headword_normalised": "Il faillit à.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "He was well-nigh, or very near; he had like to have.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            599
+          ]
+        },
+        {
+          "raw_entry": "Il faillit belle. He had a fair ſcape.",
+          "headword_as_printed": "Il faillit belle.",
+          "headword_normalised": "Il faillit belle.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "He had a fair ſcape.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Il n'eſt ſi bon qui ne faille; Prov. The beſt men have their faults, the honeſteſt their errors.",
+          "headword_as_printed": "Il n'eſt ſi bon qui ne faille; Prov.",
+          "headword_normalised": "Il n'est si bon qui ne faille; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "The beſt men have their faults, the honeſteſt their errors.",
+          "cross_references": [],
+          "y_span": [
+            604,
+            633
+          ]
+        },
+        {
+          "raw_entry": "Les plus ſages faillent ſouvent en beau chemin; Prov. The skilfulleſt are often deceived in ordinary matters.",
+          "headword_as_printed": "Les plus ſages faillent ſouvent en beau chemin; Prov.",
+          "headword_normalised": "Les plus sages faillent souvent en beau chemin; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillir",
+          "target_gloss": "The skilfulleſt are often deceived in ordinary matters.",
+          "cross_references": [],
+          "y_span": [
+            631,
+            660
+          ]
+        },
+        {
+          "raw_entry": "† Faillite : f. A failing, as of corn, &c. in an unſeaſonable year; a deceiving, diſappointing; decaying, waſting; fainting.",
+          "headword_as_printed": "Faillite",
+          "headword_normalised": "Faillite",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A failing, as of corn, &c. in an unſeaſonable year; a deceiving, diſappointing; decaying, waſting; fainting.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Faire faillite. To break, or fall bankrupt.",
+          "headword_as_printed": "Faire faillite.",
+          "headword_normalised": "Faire faillite.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillite",
+          "target_gloss": "To break, or fall bankrupt.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Faire faillite à. To couſen, deceive, diſappoint; break his word with; fruſtrate th'expectation of.",
+          "headword_as_printed": "Faire faillite à.",
+          "headword_normalised": "Faire faillite à.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillite",
+          "target_gloss": "To couſen, deceive, diſappoint; break his word with; fruſtrate th'expectation of.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Payer ſes creanciers en faillites. To pay his creditors in papers.",
+          "headword_as_printed": "Payer ſes creanciers en faillites.",
+          "headword_normalised": "Payer ses creanciers en faillites.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faillite",
+          "target_gloss": "To pay his creditors in papers.",
+          "cross_references": [],
+          "y_span": [
+            717,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Faillon. (Dieu Colas faillon.) as Gompagnon. ¶ Lorrain. ¶ Rab.",
+          "headword_as_printed": "Faillon",
+          "headword_normalised": "Faillon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Dieu Colas faillon.) as Gompagnon. ¶ Lorrain. ¶ Rab.",
+          "cross_references": [
+            "Gompagnon"
+          ],
+          "y_span": [
+            735,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Faim : f. Hunger; a great appetite, or exceeding ſtomack, unto meat; and hence, an exceeding deſire of, or great longing after, any thing; alſo, dearth, famine, extream want of victuals.",
+          "headword_as_printed": "Faim",
+          "headword_normalised": "Faim",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hunger; a great appetite, or exceeding ſtomack, unto meat; and hence, an exceeding deſire of, or great longing after, any thing; alſo, dearth, famine, extream want of victuals.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            796
+          ]
+        },
+        {
+          "raw_entry": "Manger avec une faim de biſcuit. Look Biſcuit.",
+          "headword_as_printed": "Manger avec une faim de biſcuit.",
+          "headword_normalised": "Manger avec une faim de biscuit.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faim",
+          "target_gloss": "Look Biſcuit.",
+          "cross_references": [
+            "Biſcuit"
+          ],
+          "y_span": [
+            795,
+            814
+          ]
+        },
+        {
+          "raw_entry": "La faim chaſſe le loup hors du bois; Prov. Hunger drives the woolf out of the wood.",
+          "headword_as_printed": "La faim chaſſe le loup hors du bois; Prov.",
+          "headword_normalised": "La faim chasse le loup hors du bois; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faim",
+          "target_gloss": "Hunger drives the woolf out of the wood.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            832
+          ]
+        },
+        {
+          "raw_entry": "A la faim il n'y a point de mauvais pain; Prov. To him that's hungry any bread ſeems good; we ſay, hungry dogs love dirty puddings.",
+          "headword_as_printed": "A la faim il n'y a point de mauvais pain; Prov.",
+          "headword_normalised": "A la faim il n'y a point de mauvais pain; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faim",
+          "target_gloss": "To him that's hungry any bread ſeems good; we ſay, hungry dogs love dirty puddings.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            859
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "FAI",
+      "printed_line_count": 78,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Fainct : m. cte : f. Feigned, deviſed, forged, adulterated, counterfeited, ſuppoſed, falſe, diſſembled, ſeeming other than it is. Look Feinct.",
+          "headword_as_printed": "Fainct",
+          "headword_normalised": "Fainct",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. cte : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Feigned, deviſed, forged, adulterated, counterfeited, ſuppoſed, falſe, diſſembled, ſeeming other than it is. Look Feinct.",
+          "cross_references": [
+            "Feinct"
+          ],
+          "y_span": [
+            114,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Oeuvres fainctes. Things in Maſonry ſo joyned unto a wall, that the half, or part of them bears out, the reſt being faſtned, or ſuppoſed to be, within it.",
+          "headword_as_printed": "Oeuvres fainctes",
+          "headword_normalised": "Oeuvres fainctes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fainct",
+          "target_gloss": "Things in Maſonry ſo joyned unto a wall, that the half, or part of them bears out, the reſt being faſtned, or ſuppoſed to be, within it.",
+          "cross_references": [],
+          "y_span": [
+            139,
+            178
+          ]
+        },
+        {
+          "raw_entry": "Faindre. To feign, forge, diſſemble. See Feindre.",
+          "headword_as_printed": "Faindre",
+          "headword_normalised": "Faindre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To feign, forge, diſſemble. See Feindre.",
+          "cross_references": [
+            "Feindre"
+          ],
+          "y_span": [
+            174,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Faine : m. A Beech-tree.",
+          "headword_as_printed": "Faine",
+          "headword_normalised": "Faine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Beech-tree.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            203
+          ]
+        },
+        {
+          "raw_entry": "Faine : f. Beech-maſt, or Buck-maſt; the fruit of the Beech-tree.",
+          "headword_as_printed": "Faine",
+          "headword_normalised": "Faine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Beech-maſt, or Buck-maſt; the fruit of the Beech-tree.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Faineance : f. as Faineantiſe.",
+          "headword_as_printed": "Faineance",
+          "headword_normalised": "Faineance",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Faineantiſe.",
+          "cross_references": [
+            "Faineantiſe"
+          ],
+          "y_span": [
+            215,
+            232
+          ]
+        },
+        {
+          "raw_entry": "Faineant : m. An idle, drowſie, lither, ſlothful lusk; an heartleſs loyterer, a lazie fellow; one that's without wit, without vertue, without ſpirit; a droan, or dullard, an houſe-dove; alſo, a lewd companion, looſe fellow.",
+          "headword_as_printed": "Faineant",
+          "headword_normalised": "Faineant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An idle, drowſie, lither, ſlothful lusk; an heartleſs loyterer, a lazie fellow; one that's without wit, without vertue, without ſpirit; a droan, or dullard, an houſe-dove; alſo, a lewd companion, looſe fellow.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Faineantiſe : f. Idleneſs, lazineſs, loytring, ſlothfulneſs, litherneſs; drowſineſs, faint-heartedneſs, heartleſneſs, dulneſs.",
+          "headword_as_printed": "Faineantiſe",
+          "headword_normalised": "Faineantise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Idleneſs, lazineſs, loytring, ſlothfulneſs, litherneſs; drowſineſs, faint-heartedneſs, heartleſneſs, dulneſs.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Fainin : m. A kind of coyn.",
+          "headword_as_printed": "Fainin",
+          "headword_normalised": "Fainin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of coyn.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Faintement. Falſly, faintly, feignedly, fabulouſly, counterfeitly, with much diſſembling.",
+          "headword_as_printed": "Faintement",
+          "headword_normalised": "Faintement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Falſly, faintly, feignedly, fabulouſly, counterfeitly, with much diſſembling.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Faintiſe : f. Diſſembling, hypocriſie, feigning, cogging, counterfeiting, forging, foiſting; a falſe pretence, or colour.",
+          "headword_as_printed": "Faintiſe",
+          "headword_normalised": "Faintise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſſembling, hypocriſie, feigning, cogging, counterfeiting, forging, foiſting; a falſe pretence, or colour.",
+          "cross_references": [],
+          "y_span": [
+            340,
+            358
+          ]
+        },
+        {
+          "raw_entry": "Faire. To do, act, exploit, perform, effect, commit, work; to cauſe, make, form, forge, compoſe, frame, give a being, or faſhion unto; alſo, to counterfeit, reſemble, imitate; alſo, to be; as Faire chaud, froid, beu temps, &c.",
+          "headword_as_printed": "Faire",
+          "headword_normalised": "Faire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To do, act, exploit, perform, effect, commit, work; to cauſe, make, form, forge, compoſe, frame, give a being, or faſhion unto; alſo, to counterfeit, reſemble, imitate; alſo, to be; as Faire chaud, froid, beu temps, &c.",
+          "cross_references": [],
+          "y_span": [
+            356,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Faire les affres à. To fright, ſcare, affright, affray.",
+          "headword_as_printed": "Faire les affres à",
+          "headword_normalised": "Faire les affres à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To fright, ſcare, affright, affray.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Faire aiguade. To water, or take freſh water into ſhips.",
+          "headword_as_printed": "Faire aiguade",
+          "headword_normalised": "Faire aiguade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To water, or take freſh water into ſhips.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            445
+          ]
+        },
+        {
+          "raw_entry": "Faire ambezatz. To caſt aumes-ace. See Ambezatz.",
+          "headword_as_printed": "Faire ambezatz",
+          "headword_normalised": "Faire ambezatz",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To caſt aumes-ace. See Ambezatz.",
+          "cross_references": [
+            "Ambezatz"
+          ],
+          "y_span": [
+            441,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Faire armes. To fight; alſo, to fight valiantly.",
+          "headword_as_printed": "Faire armes",
+          "headword_normalised": "Faire armes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To fight; alſo, to fight valiantly.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            473
+          ]
+        },
+        {
+          "raw_entry": "Faire l'aſne. To play th'Aſs; and particularly in a kind of hard-play, to loſe a double ſtake, by loſing a game which he undertook to win.",
+          "headword_as_printed": "Faire l'aſne",
+          "headword_normalised": "Faire l'asne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To play th'Aſs; and particularly in a kind of hard-play, to loſe a double ſtake, by loſing a game which he undertook to win.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Faire la babaye : ou, la babou. Scoffingly to gape, or make a mouth at.",
+          "headword_as_printed": "Faire la babaye : ou, la babou",
+          "headword_normalised": "Faire la babaye : ou, la babou",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "Scoffingly to gape, or make a mouth at.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Faire la banniere. Il fait la ban. Said of a thieviſh Taylor, who in cutting out a garment makes over-large ſhreds.",
+          "headword_as_printed": "Faire la banniere",
+          "headword_normalised": "Faire la banniere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "Il fait la ban. Said of a thieviſh Taylor, who in cutting out a garment makes over-large ſhreds.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Faire barbe. To aſſemble together in troops; as bees do, before, or about, the doors of their hives, when they purpoſe to ſeek out a new lodging; a phraſe in uſe among the countrey people of Languedoc.",
+          "headword_as_printed": "Faire barbe",
+          "headword_normalised": "Faire barbe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To aſſemble together in troops; as bees do, before, or about, the doors of their hives, when they purpoſe to ſeek out a new lodging; a phraſe in uſe among the countrey people of Languedoc.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Faire la barbe à un. To barbe one; alſo, to withſtand, beard, or brave him to his teeth.",
+          "headword_as_printed": "Faire la barbe à un",
+          "headword_normalised": "Faire la barbe à un",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To barbe one; alſo, to withſtand, beard, or brave him to his teeth.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Faire barbe de foarre à. To contemn, ſcorn; couſen, delude; abuſe.",
+          "headword_as_printed": "Faire barbe de foarre à",
+          "headword_normalised": "Faire barbe de foarre à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To contemn, ſcorn; couſen, delude; abuſe.",
+          "cross_references": [],
+          "y_span": [
+            614,
+            635
+          ]
+        },
+        {
+          "raw_entry": "Faire barriere à. To ſtop; rail, or hem in; alſo, to back, ſhroud, or ſhield.",
+          "headword_as_printed": "Faire barriere à",
+          "headword_normalised": "Faire barriere à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To ſtop; rail, or hem in; alſo, to back, ſhroud, or ſhield.",
+          "cross_references": [],
+          "y_span": [
+            632,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Faire de tout bois fleches. To make uſe of any thing that comes in his way.",
+          "headword_as_printed": "Faire de tout bois fleches",
+          "headword_normalised": "Faire de tout bois fleches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To make uſe of any thing that comes in his way.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Il ne ſçait plus de quel bois faire fleches. He knows no longer what to do, nor whither to betake him.",
+          "headword_as_printed": "Il ne ſçait plus de quel bois faire fleches",
+          "headword_normalised": "Il ne sçait plus de quel bois faire fleches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "He knows no longer what to do, nor whither to betake him.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Faire bon pour. To anſwer, undertake, or give his word for; alſo, to play the game of.",
+          "headword_as_printed": "Faire bon pour",
+          "headword_normalised": "Faire bon pour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To anſwer, undertake, or give his word for; alſo, to play the game of.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            715
+          ]
+        },
+        {
+          "raw_entry": "Faire un faux bond. Look Bond.",
+          "headword_as_printed": "Faire un faux bond",
+          "headword_normalised": "Faire un faux bond",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "Look Bond.",
+          "cross_references": [
+            "Bond"
+          ],
+          "y_span": [
+            711,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Faire la bouche à. To inſtruct one, or give him his leſſon, before-hand.",
+          "headword_as_printed": "Faire la bouche à",
+          "headword_normalised": "Faire la bouche à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To inſtruct one, or give him his leſſon, before-hand.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Faire la petite bouche. To mince, or ſimper it; to make it goodly; to ſtand on nice tearms. Look Bouche.",
+          "headword_as_printed": "Faire la petite bouche",
+          "headword_normalised": "Faire la petite bouche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To mince, or ſimper it; to make it goodly; to ſtand on nice tearms. Look Bouche.",
+          "cross_references": [
+            "Bouche"
+          ],
+          "y_span": [
+            736,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Faire bourre voler. To play at Tennis; or, as in Bourre.",
+          "headword_as_printed": "Faire bourre voler",
+          "headword_normalised": "Faire bourre voler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To play at Tennis; or, as in Bourre.",
+          "cross_references": [
+            "Bourre"
+          ],
+          "y_span": [
+            759,
+            780
+          ]
+        },
+        {
+          "raw_entry": "Faire un bringue à. To drink unto.",
+          "headword_as_printed": "Faire un bringue à",
+          "headword_normalised": "Faire un bringue à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To drink unto.",
+          "cross_references": [],
+          "y_span": [
+            780,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Faire la buée. To lay, or waſh, a buck.",
+          "headword_as_printed": "Faire la buée",
+          "headword_normalised": "Faire la buée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To lay, or waſh, a buck.",
+          "cross_references": [],
+          "y_span": [
+            788,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Faire la cavalcade. To courſe up and down on horſeback.",
+          "headword_as_printed": "Faire la cavalcade",
+          "headword_normalised": "Faire la cavalcade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To courſe up and down on horſeback.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Faire de cent ſous quatre. To bring a noble to nine pence; to conſume a great ſum quickly.",
+          "headword_as_printed": "Faire de cent ſous quatre",
+          "headword_normalised": "Faire de cent sous quatre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To bring a noble to nine pence; to conſume a great ſum quickly.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Faire une chambre. To dreſs up a chamber.",
+          "headword_as_printed": "Faire une chambre",
+          "headword_normalised": "Faire une chambre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To dreſs up a chamber.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Faire une charruë de Regnards. To ſpend the time in moſt trifling imployments.",
+          "headword_as_printed": "Faire une charruë de Regnards",
+          "headword_normalised": "Faire une charruë de Regnards",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To ſpend the time in moſt trifling imployments.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            861
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "FAI",
+      "printed_line_count": 66,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Faire les cheveux à. To powle, barbe, trim.",
+          "headword_as_printed": "Faire les cheveux à",
+          "headword_normalised": "Faire les cheveux à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To powle, barbe, trim.",
+          "cross_references": [],
+          "y_span": [
+            113,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Faire ſes choux gras de. Greatly to inrich, or improve his eſtate by.",
+          "headword_as_printed": "Faire ſes choux gras de",
+          "headword_normalised": "Faire ses choux gras de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "Greatly to inrich, or improve his eſtate by.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            176
+          ]
+        },
+        {
+          "raw_entry": "Faire le contre. To ſecond, or help forward; or, as in Muſick, to bear a burden, or ſing the plain ſong whereon another deſcants; alſo, at a card-play to hold, or undertake, the game, as well as another.",
+          "headword_as_printed": "Faire le contre",
+          "headword_normalised": "Faire le contre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To ſecond, or help forward; or, as in Muſick, to bear a burden, or ſing the plain ſong whereon another deſcants; alſo, at a card-play to hold, or undertake, the game, as well as another.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Faire corvée. To do a thing unwillingly, or only of duty, without any hope of recompence.",
+          "headword_as_printed": "Faire corvée",
+          "headword_normalised": "Faire corvée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To do a thing unwillingly, or only of duty, without any hope of recompence.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            239
+          ]
+        },
+        {
+          "raw_entry": "Faire d'autruy cuir large courroye. To cut a wide ſleeve out of anothers cloth; to ſpend freely on another mans purſe.",
+          "headword_as_printed": "Faire d'autruy cuir large courroye",
+          "headword_normalised": "Faire d'autruy cuir large courroye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To cut a wide ſleeve out of anothers cloth; to ſpend freely on another mans purſe.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Faire la cuiſine. To dreſs meat, as a Cook in a Kitchin; or, to dreſs up a Kitchin.",
+          "headword_as_printed": "Faire la cuiſine",
+          "headword_normalised": "Faire la cuisine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To dreſs meat, as a Cook in a Kitchin; or, to dreſs up a Kitchin.",
+          "cross_references": [],
+          "y_span": [
+            321,
+            350
+          ]
+        },
+        {
+          "raw_entry": "Faire la culbute. To play the tumbler; to flie top over tail.",
+          "headword_as_printed": "Faire la culbute",
+          "headword_normalised": "Faire la culbute",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To play the tumbler; to flie top over tail.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            392
+          ]
+        },
+        {
+          "raw_entry": "Faire le demy ſault. To caper on a pair of gallows.",
+          "headword_as_printed": "Faire le demy ſault",
+          "headword_normalised": "Faire le demy sault",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To caper on a pair of gallows.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Faire le deſſus. To domineer, to ſignorize it; alſo, to hold, or ſing a treble part.",
+          "headword_as_printed": "Faire le deſſus",
+          "headword_normalised": "Faire le dessus",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To domineer, to ſignorize it; alſo, to hold, or ſing a treble part.",
+          "cross_references": [],
+          "y_span": [
+            401,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Faire d'un Diable deux. To make an ill thing worſe by ſtriving to amend it.",
+          "headword_as_printed": "Faire d'un Diable deux",
+          "headword_normalised": "Faire d'un Diable deux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To make an ill thing worſe by ſtriving to amend it.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            445
+          ]
+        },
+        {
+          "raw_entry": "Faire le Diable de vauvert. To play reaks; to keep an old coyl, an horrible ſtir; to make a hurly burly.",
+          "headword_as_printed": "Faire le Diable de vauvert",
+          "headword_normalised": "Faire le Diable de vauvert",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To play reaks; to keep an old coyl, an horrible ſtir; to make a hurly burly.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            471
+          ]
+        },
+        {
+          "raw_entry": "Faire ſes diligences. Look Diligence.",
+          "headword_as_printed": "Faire ſes diligences",
+          "headword_normalised": "Faire ses diligences",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "Look Diligence.",
+          "cross_references": [
+            "Diligence"
+          ],
+          "y_span": [
+            468,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Faire la dormeveille. To counterfeit ſleep, to make as though he were aſleep.",
+          "headword_as_printed": "Faire la dormeveille",
+          "headword_normalised": "Faire la dormeveille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To counterfeit ſleep, to make as though he were aſleep.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            507
+          ]
+        },
+        {
+          "raw_entry": "Faire eau. To leak; alſo, to take in freſh water.",
+          "headword_as_printed": "Faire eau",
+          "headword_normalised": "Faire eau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To leak; alſo, to take in freſh water.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            527
+          ]
+        },
+        {
+          "raw_entry": "Faire de l'entend-trois. To anſwer from the purpoſe, as though he underſtood not, or as one that will not underſtand, what was demanded.",
+          "headword_as_printed": "Faire de l'entend-trois",
+          "headword_normalised": "Faire de l'entend-trois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To anſwer from the purpoſe, as though he underſtood not, or as one that will not underſtand, what was demanded.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Faire envers (quelqu'vn.) To deal with, to be a means unto.",
+          "headword_as_printed": "Faire envers (quelqu'vn.)",
+          "headword_normalised": "Faire envers (quelqu'vn.)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To deal with, to be a means unto.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            553
+          ]
+        },
+        {
+          "raw_entry": "Faire l'eſcole buiſſonniere. To play the truant; to lurk among buſhes when he ſhould be at his book.",
+          "headword_as_printed": "Faire l'eſcole buiſſonniere",
+          "headword_normalised": "Faire l'escole buissonniere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To play the truant; to lurk among buſhes when he ſhould be at his book.",
+          "cross_references": [],
+          "y_span": [
+            547,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Faire l'eſcroue d'un priſonnier. To write his name in the Goalers book.",
+          "headword_as_printed": "Faire l'eſcroue d'un priſonnier",
+          "headword_normalised": "Faire l'escroue d'un prisonnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To write his name in the Goalers book.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            595
+          ]
+        },
+        {
+          "raw_entry": "Faire eſpaule à. To help, aſſiſt, back, ſupport, ſecond, give ſuccour unto.",
+          "headword_as_printed": "Faire eſpaule à",
+          "headword_normalised": "Faire espaule à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To help, aſſiſt, back, ſupport, ſecond, give ſuccour unto.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            611
+          ]
+        },
+        {
+          "raw_entry": "Faire eſtat de. To purpoſe, or make account; alſo, to uſe, or make a practiſe of.",
+          "headword_as_printed": "Faire eſtat de",
+          "headword_normalised": "Faire estat de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To purpoſe, or make account; alſo, to uſe, or make a practiſe of.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Faire l'eſtat de. To execute, or injoy the Office, or place of another.",
+          "headword_as_printed": "Faire l'eſtat de",
+          "headword_normalised": "Faire l'estat de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To execute, or injoy the Office, or place of another.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            635
+          ]
+        },
+        {
+          "raw_entry": "Faire l'eſtat de ſa Maiſon. To ſettle, or ſet down an order in; to look into, or take a view of, the eſtate of his family.",
+          "headword_as_printed": "Faire l'eſtat de ſa Maiſon",
+          "headword_normalised": "Faire l'estat de sa Maison",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To ſettle, or ſet down an order in; to look into, or take a view of, the eſtate of his family.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Faire ſon eſtat. To do his duty; to execute, or exerciſe his Office; to perform what's fit for one of his calling, or place.",
+          "headword_as_printed": "Faire ſon eſtat",
+          "headword_normalised": "Faire son estat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To do his duty; to execute, or exerciſe his Office; to perform what's fit for one of his calling, or place.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Faire le faict, & le desfaict. To do and undo; to weave Penelopes web.",
+          "headword_as_printed": "Faire le faict, & le desfaict",
+          "headword_normalised": "Faire le faict, & le desfaict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To do and undo; to weave Penelopes web.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Faire ſon propre faict de. To manage a buſineſs as well, or take as great care of it, as if it were his own.",
+          "headword_as_printed": "Faire ſon propre faict de",
+          "headword_normalised": "Faire son propre faict de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To manage a buſineſs as well, or take as great care of it, as if it were his own.",
+          "cross_references": [],
+          "y_span": [
+            703,
+            724
+          ]
+        },
+        {
+          "raw_entry": "Faire faillite. To break, or fall bankrupt.",
+          "headword_as_printed": "Faire faillite",
+          "headword_normalised": "Faire faillite",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To break, or fall bankrupt.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            736
+          ]
+        },
+        {
+          "raw_entry": "Faire faillite à. To deceive, diſappoint, fail, break with; alſo, to offend, or treſpaſs againſt.",
+          "headword_as_printed": "Faire faillite à",
+          "headword_normalised": "Faire faillite à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To deceive, diſappoint, fail, break with; alſo, to offend, or treſpaſs againſt.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            759
+          ]
+        },
+        {
+          "raw_entry": "Faire faire. To cauſe, procure, or force to be done.",
+          "headword_as_printed": "Faire faire",
+          "headword_normalised": "Faire faire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To cauſe, procure, or force to be done.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            778
+          ]
+        },
+        {
+          "raw_entry": "Faire faire ſes cheveüx. To get himſelf powled.",
+          "headword_as_printed": "Faire faire ſes cheveüx",
+          "headword_normalised": "Faire faire ses cheveüx",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To get himſelf powled.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Faire faucée. To pierce, break through, run in upon, run through.",
+          "headword_as_printed": "Faire faucée",
+          "headword_normalised": "Faire faucée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To pierce, break through, run in upon, run through.",
+          "cross_references": [],
+          "y_span": [
+            783,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Faire faute à. To fail, or forſake.",
+          "headword_as_printed": "Faire faute à",
+          "headword_normalised": "Faire faute à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To fail, or forſake.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            803
+          ]
+        },
+        {
+          "raw_entry": "Faire ferme. To ſtand faſt; or, to make a ſtand; alſo, to ſtop, or make to ſtand.",
+          "headword_as_printed": "Faire ferme",
+          "headword_normalised": "Faire ferme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To ſtand faſt; or, to make a ſtand; alſo, to ſtop, or make to ſtand.",
+          "cross_references": [],
+          "y_span": [
+            815,
+            829
+          ]
+        },
+        {
+          "raw_entry": "Faire feſte à. Look Feſte.",
+          "headword_as_printed": "Faire feſte à",
+          "headword_normalised": "Faire feste à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "Look Feſte.",
+          "cross_references": [
+            "Feſte"
+          ],
+          "y_span": [
+            824,
+            839
+          ]
+        },
+        {
+          "raw_entry": "Faire feſte de. To rejoyce at, or joy in; alſo, to brag, boaſt, be proud, make much, of.",
+          "headword_as_printed": "Faire feſte de",
+          "headword_normalised": "Faire feste de",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To rejoyce at, or joy in; alſo, to brag, boaſt, be proud, make much, of.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            847
+          ]
+        },
+        {
+          "raw_entry": "Faire fin. To finiſh, conclude, end; alſo, to thrive, cheeve, proſper.",
+          "headword_as_printed": "Faire fin",
+          "headword_normalised": "Faire fin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To finiſh, conclude, end; alſo, to thrive, cheeve, proſper.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Faire le fin. To make it dainty, to be nice, ſeem ſtrange where he would be bold, refuſe a thing he would be invited to take.",
+          "headword_as_printed": "Faire le fin",
+          "headword_normalised": "Faire le fin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To make it dainty, to be nice, ſeem ſtrange where he would be bold, refuſe a thing he would be invited to take.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Faire finance. To give money for an Office; alſo, to gather a ſtock of money.",
+          "headword_as_printed": "Faire finance",
+          "headword_normalised": "Faire finance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To give money for an Office; alſo, to gather a ſtock of money.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Faire folie. To play the wanton, tread her ſhooe awry.",
+          "headword_as_printed": "Faire folie",
+          "headword_normalised": "Faire folie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To play the wanton, tread her ſhooe awry.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Faire force. To indeavour, ſtrive, inforce himſelf.",
+          "headword_as_printed": "Faire force",
+          "headword_normalised": "Faire force",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Faire",
+          "target_gloss": "To indeavour, ſtrive, inforce himſelf.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            852
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n272/mode/1up",
+    "width": 6152,
+    "height": 10352,
+    "deskew_deg": -0.87,
+    "frame": {
+      "x_left": 380,
+      "x_div1": 2036,
+      "x_div2": 3692,
+      "x_right": 5340,
+      "y_frame_top": 876,
+      "y_header_bot": 1116,
+      "y_frame_bot": 8972
+    },
+    "vision_col_lines": [
+      83,
+      78,
+      66
+    ]
+  }
+}

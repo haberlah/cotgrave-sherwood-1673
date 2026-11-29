@@ -1,0 +1,31 @@
+# Dual Licence
+
+This repository distributes software and historical lexical data under separate terms:
+
+1. **Software and pipeline code** (`src/`, `web/`, `tests/`, `Makefile`, `.github/`) is licensed under the **MIT License** below.
+2. **Transcribed 1673 text and structured datasets** (`data/leaves/`, `gold/`, and derived corpus exports in SQLite, JSON, Excel, CSV, and plain text) are dedicated to the public domain under **CC0 1.0 Universal** (<https://creativecommons.org/publicdomain/zero/1.0/>). The underlying 1673 London edition of Randle Cotgrave and Robert Sherwood's *A French and English Dictionary* is in the public domain worldwide.
+3. **Vendored UI and font assets** inside `web/vendor/paper/` retain their respective upstream licences (MIT for Paper Design System, ISC for Lucide icons, and SIL Open Font License 1.1 for Inter and IBM Plex Mono), preserved in full alongside the assets.
+
+---
+
+## MIT License (Code)
+
+Copyright (c) 2026 David Haberlah
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

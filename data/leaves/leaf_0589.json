@@ -1,0 +1,1790 @@
+{
+  "leaf_num": 589,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "VEI",
+    "VEL",
+    "VEN"
+  ],
+  "signature": null,
+  "catchword": "to",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "VEI",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Veine mediane. The middle, common, or black vein, compounded of the two leſs branches of the liver, and head veins, and running along the middle of the arm, almoſt unto the wriſt, where it paſſes into the form of a Y into the hand: there is likewiſe another of this name under the inſtup.",
+          "headword_as_printed": "Veine mediane",
+          "headword_normalised": "Veine mediane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The middle, common, or black vein, compounded of the two leſs branches of the liver, and head veins, and running along the middle of the arm, almoſt unto the wriſt, where it paſſes into the form of a Y into the hand: there is likewiſe another of this name under the inſtup.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Veines meſeraïques, as Meſenteriques.",
+          "headword_as_printed": "Veines meſeraïques",
+          "headword_normalised": "Veines meseraïques",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Meſenteriques.",
+          "cross_references": [
+            "Meſenteriques"
+          ],
+          "y_span": [
+            182,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Veines meſenteriques. Two veines; one, a branch of la Porte, ends at the Meſentere; but is formerly divided into three branches, whereof the other is the third, and called ſo, becauſe it likewiſe ends at the Meſentere, in ſome 14 or 15 branches.",
+          "headword_as_printed": "Veines meſenteriques",
+          "headword_normalised": "Veines mesenteriques",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Two veines; one, a branch of la Porte, ends at the Meſentere; but is formerly divided into three branches, whereof the other is the third, and called ſo, becauſe it likewiſe ends at the Meſentere, in ſome 14 or 15 branches.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Veine muſculeuſe. The firſt branch of the flank veins; termed thus, becauſe it communicates it ſelf with divers muſcles about the belly and loins.",
+          "headword_as_printed": "Veine muſculeuſe",
+          "headword_normalised": "Veine musculeuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The firſt branch of the flank veins; termed thus, becauſe it communicates it ſelf with divers muſcles about the belly and loins.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            281
+          ]
+        },
+        {
+          "raw_entry": "Veine naſale. The noſe vein, ſeated between the noſtrils.",
+          "headword_as_printed": "Veine naſale",
+          "headword_normalised": "Veine nasale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The noſe vein, ſeated between the noſtrils.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Veine oculaire; ou, oeilliere. The eye vein; that part of the forehead vein which runs along by the inſide of the eye.",
+          "headword_as_printed": "Veine oculaire; ou, oeilliere",
+          "headword_normalised": "Veine oculaire; ou, oeilliere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The eye vein; that part of the forehead vein which runs along by the inſide of the eye.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Veines organiques, as Veines Iliaques.",
+          "headword_as_printed": "Veines organiques",
+          "headword_normalised": "Veines organiques",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Veines Iliaques.",
+          "cross_references": [
+            "Veines Iliaques"
+          ],
+          "y_span": [
+            325,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Veine pericardique. The ſecond branch of the Souſclaviere, whence it runs unto the Pericarde, and there ends.",
+          "headword_as_printed": "Veine pericardique",
+          "headword_normalised": "Veine pericardique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſecond branch of the Souſclaviere, whence it runs unto the Pericarde, and there ends.",
+          "cross_references": [],
+          "y_span": [
+            334,
+            363
+          ]
+        },
+        {
+          "raw_entry": "Veine popletique. The ham vein; as Jartiere.",
+          "headword_as_printed": "Veine popletique",
+          "headword_normalised": "Veine popletique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ham vein; as Jartiere.",
+          "cross_references": [
+            "Jartiere"
+          ],
+          "y_span": [
+            359,
+            378
+          ]
+        },
+        {
+          "raw_entry": "Veine porte. The port, or carrying vein; ſeated in the liver by divers roots, the which, at length, joyn in one ſtock, or trunck, and ſo paſs forth into the ventricle, ſpleen, gall, Meſentere, and other parts of the body.",
+          "headword_as_printed": "Veine porte",
+          "headword_normalised": "Veine porte",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The port, or carrying vein; ſeated in the liver by divers roots, the which, at length, joyn in one ſtock, or trunck, and ſo paſs forth into the ventricle, ſpleen, gall, Meſentere, and other parts of the body.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            425
+          ]
+        },
+        {
+          "raw_entry": "Veine ranulaire. The firſt branch of the outward throat-vein; aſcends unto the tongue, and parts in two under each ſide thereof.",
+          "headword_as_printed": "Veine ranulaire",
+          "headword_normalised": "Veine ranulaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The firſt branch of the outward throat-vein; aſcends unto the tongue, and parts in two under each ſide thereof.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Veines renales. The kidney veins; two thick, and ſhort branches of the deſcendent trunk of the hollow vein; a right, and a left one; divided into 7 or 8 others (when they come near the kidney, into the ſubſtance whereof they enter;) there is likewiſe another of this name ſeated under the inſtup.",
+          "headword_as_printed": "Veines renales",
+          "headword_normalised": "Veines renales",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The kidney veins; two thick, and ſhort branches of the deſcendent trunk of the hollow vein; a right, and a left one; divided into 7 or 8 others (when they come near the kidney, into the ſubſtance whereof they enter;) there is likewiſe another of this name ſeated under the inſtup.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Veine ſacrée. The ſecond branch of the flank vein, running to the Os ſacré, and thereupon getting this name.",
+          "headword_as_printed": "Veine ſacrée",
+          "headword_normalised": "Veine sacrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſecond branch of the flank vein, running to the Os ſacré, and thereupon getting this name.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Veine ſalvatelle. Is made of the two bigger branches of the liver, and head veins, from which it runs through the wriſt into the hand, and unto the root, or diviſion of the third, and little fingers.",
+          "headword_as_printed": "Veine ſalvatelle",
+          "headword_normalised": "Veine salvatelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Is made of the two bigger branches of the liver, and head veins, from which it runs through the wriſt into the hand, and unto the root, or diviſion of the third, and little fingers.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Veine ſans pair. A third branch of the hollow vein, out of the right ſide whereof it runs to nouriſh the ſpaces between eight ribs.",
+          "headword_as_printed": "Veine ſans pair",
+          "headword_normalised": "Veine sans pair",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A third branch of the hollow vein, out of the right ſide whereof it runs to nouriſh the ſpaces between eight ribs.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Veine ſaphene. The mother vein; the firſt branch of the thigh vein, conſiſting of two diviſions, the one inward, which ends among the inner kernels of the thigh; the other more outward hath three branches, the firſt ends in the skin of the thigh, the ſecond goes but unto the knees, the third unto the muſcles of the leg, whence running along above the inner ankle (where it is moſt opened, and known by this name) it comes unto the ſole of the foot, and there ends.",
+          "headword_as_printed": "Veine ſaphene",
+          "headword_normalised": "Veine saphene",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The mother vein; the firſt branch of the thigh vein, conſiſting of two diviſions, the one inward, which ends among the inner kernels of the thigh; the other more outward hath three branches, the firſt ends in the skin of the thigh, the ſecond goes but unto the knees, the third unto the muſcles of the leg, whence running along above the inner ankle (where it is moſt opened, and known by this name) it comes unto the ſole of the foot, and there ends.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            707
+          ]
+        },
+        {
+          "raw_entry": "Veine ſciatique. The ſciatick vein; a branch of the thigh vein, which deſcends down the leg unto the outward ankle, where it is commonly opened for the Sciatica, and thereupon gets this name.",
+          "headword_as_printed": "Veine ſciatique",
+          "headword_normalised": "Veine sciatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſciatick vein; a branch of the thigh vein, which deſcends down the leg unto the outward ankle, where it is commonly opened for the Sciatica, and thereupon gets this name.",
+          "cross_references": [],
+          "y_span": [
+            705,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Veine ſeynale, as Veine ſalvatelle.",
+          "headword_as_printed": "Veine ſeynale",
+          "headword_normalised": "Veine seynale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Veine ſalvatelle.",
+          "cross_references": [
+            "Veine ſalvatelle"
+          ],
+          "y_span": [
+            751,
+            762
+          ]
+        },
+        {
+          "raw_entry": "Veine ſouſclaviere. One of the two main aſcendent branches of the hollow vein; divided into ſix parts.",
+          "headword_as_printed": "Veine ſouſclaviere",
+          "headword_normalised": "Veine sousclaviere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One of the two main aſcendent branches of the hollow vein; divided into ſix parts.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            787
+          ]
+        },
+        {
+          "raw_entry": "Veine ſpermatique. The third branch of the trunk deſcendent of the hollow vein.",
+          "headword_as_printed": "Veine ſpermatique",
+          "headword_normalised": "Veine spermatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The third branch of the trunk deſcendent of the hollow vein.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Veine ſplenatique. The ſpleen vein; one of the two main branches of la Porte, from which it runs unto the ſpleen, and there ends divided into four parts.",
+          "headword_as_printed": "Veine ſplenatique",
+          "headword_normalised": "Veine splenatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſpleen vein; one of the two main branches of la Porte, from which it runs unto the ſpleen, and there ends divided into four parts.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            841
+          ]
+        },
+        {
+          "raw_entry": "Veine ſtomachiqne. The ſtomach vein; runs unto the hollow part of the ventricle, and there ends in two branches.",
+          "headword_as_printed": "Veine ſtomachiqne",
+          "headword_normalised": "Veine stomachiqne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſtomach vein; runs unto the hollow part of the ventricle, and there ends in two branches.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Veine ſurale. One af the two main branches of the thigh vein, moſt eminent in the bought of",
+          "headword_as_printed": "Veine ſurale",
+          "headword_normalised": "Veine surale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One af the two main branches of the thigh vein, moſt eminent in the bought of",
+          "cross_references": [],
+          "y_span": [
+            865,
+            887
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "VEL",
+      "printed_line_count": 86,
+      "leading_continuation_text": "the knee, from whence it beſtows, and loſes, it ſelf among the muſcles of the calf of the leg.",
+      "entries": [
+        {
+          "raw_entry": "Veine ſuſclaviere. The ſecond main aſcendant branch of the hollow vein, divided into three branches.",
+          "headword_as_printed": "Veine ſuſclaviere",
+          "headword_normalised": "Veine susclaviere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "The ſecond main aſcendant branch of the hollow vein, divided into three branches.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Veine temperale. The vein of the temples; opened for the Megrum, pain of the ears, and extraordinary watering of the eyes.",
+          "headword_as_printed": "Veine temperale",
+          "headword_normalised": "Veine temperale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "The vein of the temples; opened for the Megrum, pain of the ears, and extraordinary watering of the eyes.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Veine thorachique. The breaſt vein; the ſixth branch of la Souſclaviere; is divided into two others, both which beſtow themſelves among the muſcles of the Thorax.",
+          "headword_as_printed": "Veine thorachique",
+          "headword_normalised": "Veine thorachique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "The breaſt vein; the ſixth branch of la Souſclaviere; is divided into two others, both which beſtow themſelves among the muſcles of the Thorax.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Veine Thymique. The firſt branch of la Souſclaviere; goes unto the fag-piece, or kernel which is under the kannel bone.",
+          "headword_as_printed": "Veine Thymique",
+          "headword_normalised": "Veine Thymique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "The firſt branch of la Souſclaviere; goes unto the fag-piece, or kernel which is under the kannel bone.",
+          "cross_references": [],
+          "y_span": [
+            226,
+            256
+          ]
+        },
+        {
+          "raw_entry": "Veine torculaire. The ſecond branch of the outward throat vein, from which it aſcends by the inſide of the skull unto the brain, which it moiſtens and feeds.",
+          "headword_as_printed": "Veine torculaire",
+          "headword_normalised": "Veine torculaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "The ſecond branch of the outward throat vein, from which it aſcends by the inſide of the skull unto the brain, which it moiſtens and feeds.",
+          "cross_references": [],
+          "y_span": [
+            253,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Veine umbilicale. That whereby an infant in the womb receiveth nouriſhment, and which, it being born, doth cloſe it ſelf, and ſerveth as a ligament to ſettle the liver unto the navel.",
+          "headword_as_printed": "Veine umbilicale",
+          "headword_normalised": "Veine umbilicale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "That whereby an infant in the womb receiveth nouriſhment, and which, it being born, doth cloſe it ſelf, and ſerveth as a ligament to ſettle the liver unto the navel.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Laiſſer la lancette dans la veine. To fill a man with doubts, and leave him unreſolved; to bring him into trouble, and then to abandon him; or, to begin to remedy a miſchief, and preſently, (of malice, or negligence) to give over ſo good a beginning.",
+          "headword_as_printed": "Laiſſer la lancette dans la veine",
+          "headword_normalised": "Laisser la lancette dans la veine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "To fill a man with doubts, and leave him unreſolved; to bring him into trouble, and then to abandon him; or, to begin to remedy a miſchief, and preſently, (of malice, or negligence) to give over ſo good a beginning.",
+          "cross_references": [],
+          "y_span": [
+            351,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Il n'a veine qu'y tend. He hath no manner of humour unto it.",
+          "headword_as_printed": "Il n'a veine qu'y tend",
+          "headword_normalised": "Il n'a veine qu'y tend",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "He hath no manner of humour unto it.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Tu luy as bien trouvé la veine. Thou haſt hit him right.",
+          "headword_as_printed": "Tu luy as bien trouvé la veine",
+          "headword_normalised": "Tu luy as bien trouvé la veine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veine",
+          "target_gloss": "Thou haſt hit him right.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            453
+          ]
+        },
+        {
+          "raw_entry": "† Veiné : m. ée : f. Veined, or full of veins.",
+          "headword_as_printed": "Veiné",
+          "headword_normalised": "Veiné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veined, or full of veins.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            453
+          ]
+        },
+        {
+          "raw_entry": "Veinelette : f. A very little vein.",
+          "headword_as_printed": "Veinelette",
+          "headword_normalised": "Veinelette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A very little vein.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Veinette : f. A little vein.",
+          "headword_as_printed": "Veinette",
+          "headword_normalised": "Veinette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little vein.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Veineux : m. euſe . f. Veiny, full of veins.",
+          "headword_as_printed": "Veineux",
+          "headword_normalised": "Veineux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe . f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veiny, full of veins.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Artere veineuſe. Look Artere.",
+          "headword_as_printed": "Artere veineuſe",
+          "headword_normalised": "Artere veineuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veineux",
+          "target_gloss": "Look Artere.",
+          "cross_references": [
+            "Artere"
+          ],
+          "y_span": [
+            449,
+            460
+          ]
+        },
+        {
+          "raw_entry": "† Veinu : m. uë : f. Veiny; or, as Veineux.",
+          "headword_as_printed": "Veinu",
+          "headword_normalised": "Veinu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veiny; or, as Veineux.",
+          "cross_references": [
+            "Veineux"
+          ],
+          "y_span": [
+            457,
+            476
+          ]
+        },
+        {
+          "raw_entry": "† Vejove : m. A wicked ſpirit; a god that can do no hurt, and will do no good.",
+          "headword_as_printed": "Vejove",
+          "headword_normalised": "Vejove",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wicked ſpirit; a god that can do no hurt, and will do no good.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Veirat : m. The Mackerel fiſh.",
+          "headword_as_printed": "Veirat",
+          "headword_normalised": "Veirat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Mackerel fiſh.",
+          "cross_references": [],
+          "y_span": [
+            493,
+            505
+          ]
+        },
+        {
+          "raw_entry": "† Velà. as Voila.",
+          "headword_as_printed": "Velà",
+          "headword_normalised": "Velà",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Voila.",
+          "cross_references": [
+            "Voila"
+          ],
+          "y_span": [
+            502,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Velar : m. The herb called bank creſſes, and by ſome wild Muſtard (but not ſo properly;) others improperly call the Rape Chadlock, or Charlock, ſo.",
+          "headword_as_printed": "Velar",
+          "headword_normalised": "Velar",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb called bank creſſes, and by ſome wild Muſtard (but not ſo properly;) others improperly call the Rape Chadlock, or Charlock, ſo.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Veleure : f. Shag, hairineſs, nappineſs.",
+          "headword_as_printed": "Veleure",
+          "headword_normalised": "Veleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Shag, hairineſs, nappineſs.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            560
+          ]
+        },
+        {
+          "raw_entry": "Veleux : m. euſe : f. Full of, or abounding in, Calves.",
+          "headword_as_printed": "Veleux",
+          "headword_normalised": "Veleux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of, or abounding in, Calves.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            575
+          ]
+        },
+        {
+          "raw_entry": "Velin, as Venin; alſo, vellam; whence,",
+          "headword_as_printed": "Velin",
+          "headword_normalised": "Velin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Venin; alſo, vellam; whence,",
+          "cross_references": [
+            "Venin"
+          ],
+          "y_span": [
+            574,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Velins. Smooth pieces of fine parchment, or of vellam.",
+          "headword_as_printed": "Velins",
+          "headword_normalised": "Velins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velin",
+          "target_gloss": "Smooth pieces of fine parchment, or of vellam.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            602
+          ]
+        },
+        {
+          "raw_entry": "† Vellé : m. ée : f. Calved.",
+          "headword_as_printed": "Vellé",
+          "headword_normalised": "Vellé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calved.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            611
+          ]
+        },
+        {
+          "raw_entry": "† Veller. To veil, cover, &c. as Voiler; alſo, to calve.",
+          "headword_as_printed": "Veller",
+          "headword_normalised": "Veller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To veil, cover, &c. as Voiler; alſo, to calve.",
+          "cross_references": [
+            "Voiler"
+          ],
+          "y_span": [
+            607,
+            629
+          ]
+        },
+        {
+          "raw_entry": "La vache du riche velle ſouvent, celle du povre avorte; Prov. The rich mans cow doth often calve, the poor mans oft miſcarries.",
+          "headword_as_printed": "La vache du riche velle ſouvent, celle du povre avorte",
+          "headword_normalised": "La vache du riche velle souvent, celle du povre avorte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Veller",
+          "target_gloss": "The rich mans cow doth often calve, the poor mans oft miſcarries.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            658
+          ]
+        },
+        {
+          "raw_entry": "† Vellication : f. A plucking, pulling, lugging; alſo, a carping at, a depraving, or detracting from.",
+          "headword_as_printed": "Vellication",
+          "headword_normalised": "Vellication",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A plucking, pulling, lugging; alſo, a carping at, a depraving, or detracting from.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Velocité : f. Velocity, ſpeed, ſwiftneſs, fleetneſs, quickneſs, nimbleneſs.",
+          "headword_as_printed": "Velocité",
+          "headword_normalised": "Velocité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Velocity, ſpeed, ſwiftneſs, fleetneſs, quickneſs, nimbleneſs.",
+          "cross_references": [],
+          "y_span": [
+            681,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Velours : m. Velvet.",
+          "headword_as_printed": "Velours",
+          "headword_normalised": "Velours",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Velvet.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            720
+          ]
+        },
+        {
+          "raw_entry": "Velours figuré. Branched Velvet.",
+          "headword_as_printed": "Velours figuré",
+          "headword_normalised": "Velours figuré",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velours",
+          "target_gloss": "Branched Velvet.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            729
+          ]
+        },
+        {
+          "raw_entry": "Velours à fond de ſatin pourfilé. Figured Satin.",
+          "headword_as_printed": "Velours à fond de ſatin pourfilé",
+          "headword_normalised": "Velours à fond de satin pourfilé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velours",
+          "target_gloss": "Figured Satin.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Velours à long poil. Unſhorn Velvet.",
+          "headword_as_printed": "Velours à long poil",
+          "headword_normalised": "Velours à long poil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velours",
+          "target_gloss": "Unſhorn Velvet.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Tripe de velours. Valure, Mock-velvet, Fuſtian an Apes.",
+          "headword_as_printed": "Tripe de velours",
+          "headword_normalised": "Tripe de velours",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velours",
+          "target_gloss": "Valure, Mock-velvet, Fuſtian an Apes.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Ventre de velours robbe de bureau; Prov. Much belly-chear, and dainty fare, doth make the garments poor and bare.",
+          "headword_as_printed": "Ventre de velours robbe de bureau",
+          "headword_normalised": "Ventre de velours robbe de bureau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velours",
+          "target_gloss": "Much belly-chear, and dainty fare, doth make the garments poor and bare.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Velous, as Velours.",
+          "headword_as_printed": "Velous",
+          "headword_normalised": "Velous",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Velours.",
+          "cross_references": [
+            "Velours"
+          ],
+          "y_span": [
+            841,
+            853
+          ]
+        },
+        {
+          "raw_entry": "Velouté : m. ée : f. Velveted, of Velvet, clad or covered with Velvet.",
+          "headword_as_printed": "Velouté",
+          "headword_normalised": "Velouté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Velveted, of Velvet, clad or covered with Velvet.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Cuir velouté. Frize leather.",
+          "headword_as_printed": "Cuir velouté",
+          "headword_normalised": "Cuir velouté",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velouté",
+          "target_gloss": "Frize leather.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Taffetas velouté. Tuff-taffata.",
+          "headword_as_printed": "Taffetas velouté",
+          "headword_normalised": "Taffetas velouté",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velouté",
+          "target_gloss": "Tuff-taffata.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            862
+          ]
+        },
+        {
+          "raw_entry": "† Veloutier : m. A maker of Velvet.",
+          "headword_as_printed": "Veloutier",
+          "headword_normalised": "Veloutier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maker of Velvet.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Veloux, as Velours.",
+          "headword_as_printed": "Veloux",
+          "headword_normalised": "Veloux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Velours.",
+          "cross_references": [
+            "Velours"
+          ],
+          "y_span": [
+            850,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Velu : m. uë : f. Hairy, ſhag, nappy, or of a high nap, full of hair, rough with hair.",
+          "headword_as_printed": "Velu",
+          "headword_normalised": "Velu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hairy, ſhag, nappy, or of a high nap, full of hair, rough with hair.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Couverture veluë. An Iriſh Rug, Mantle, Cadow.",
+          "headword_as_printed": "Couverture veluë",
+          "headword_normalised": "Couverture veluë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velu",
+          "target_gloss": "An Iriſh Rug, Mantle, Cadow.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            886
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "VEN",
+      "printed_line_count": 77,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Herbe veluë. Cudwort, Cudweed, Cotton-weed, Chaff-weed.",
+          "headword_as_printed": "Herbe veluë",
+          "headword_normalised": "Herbe veluë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Velu",
+          "target_gloss": "Cudwort, Cudweed, Cotton-weed, Chaff-weed.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            139
+          ]
+        },
+        {
+          "raw_entry": "† Veluate, as Veluoté.",
+          "headword_as_printed": "Veluate",
+          "headword_normalised": "Veluate",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Veluoté.",
+          "cross_references": [
+            "Veluoté"
+          ],
+          "y_span": [
+            136,
+            149
+          ]
+        },
+        {
+          "raw_entry": "Veluette : f. Piloſella, Mouſe-ear.",
+          "headword_as_printed": "Veluette",
+          "headword_normalised": "Veluette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piloſella, Mouſe-ear.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            160
+          ]
+        },
+        {
+          "raw_entry": "† Veluoté : m. Speed-well, female Fluellin.",
+          "headword_as_printed": "Veluoté",
+          "headword_normalised": "Veluoté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Speed-well, female Fluellin.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            175
+          ]
+        },
+        {
+          "raw_entry": "† Veluté, as Velouté.",
+          "headword_as_printed": "Veluté",
+          "headword_normalised": "Veluté",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Velouté.",
+          "cross_references": [
+            "Velouté"
+          ],
+          "y_span": [
+            173,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Venaiſon : f. Veniſon ; the fleſh of (edible) Beaſts of chaſe ; as the Deer, wild Boar, &c. alſo, the fat of their fleſh ; whence,",
+          "headword_as_printed": "Venaiſon",
+          "headword_normalised": "Venaison",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Veniſon ; the fleſh of (edible) Beaſts of chaſe ; as the Deer, wild Boar, &c. alſo, the fat of their fleſh ; whence,",
+          "cross_references": [],
+          "y_span": [
+            181,
+            207
+          ]
+        },
+        {
+          "raw_entry": "Le ſanglier a chargé ſa venaiſon. The Boar is very fat ; and, Il a trois doigts de venaiſou ; He is three inches fat.",
+          "headword_as_printed": "Le ſanglier a chargé ſa venaiſon",
+          "headword_normalised": "Le sanglier a chargé sa venaison",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Venaiſon",
+          "target_gloss": "The Boar is very fat ; and, Il a trois doigts de venaiſou ; He is three inches fat.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            239
+          ]
+        },
+        {
+          "raw_entry": "Toute chair n'eſt pas venaiſon ; Prov. All diſhes are not dainties ; or as under Chair.",
+          "headword_as_printed": "Toute chair n'eſt pas venaiſon",
+          "headword_normalised": "Toute chair n'est pas venaison",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Venaiſon",
+          "target_gloss": "All diſhes are not dainties ; or as under Chair.",
+          "cross_references": [
+            "Chair"
+          ],
+          "y_span": [
+            232,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Venal : m. ale : f, Vendible, ſale, ſaleable, ſet or let unto ſale, that may be hired or had for mony ; that will do any thing for mony.",
+          "headword_as_printed": "Venal",
+          "headword_normalised": "Venal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f,",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendible, ſale, ſaleable, ſet or let unto ſale, that may be hired or had for mony ; that will do any thing for mony.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            296
+          ]
+        },
+        {
+          "raw_entry": "Venalement. Vendibly, ſaleably, ſellably.",
+          "headword_as_printed": "Venalement",
+          "headword_normalised": "Venalement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendibly, ſaleably, ſellably.",
+          "cross_references": [],
+          "y_span": [
+            288,
+            305
+          ]
+        },
+        {
+          "raw_entry": "† Venalité : f. Venality, vendibleneſs ; a being ſaleable ; a letting or ſetting unto ſale.",
+          "headword_as_printed": "Venalité",
+          "headword_normalised": "Venalité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Venality, vendibleneſs ; a being ſaleable ; a letting or ſetting unto ſale.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Venant. Coming, arriving ; happening ; growing.",
+          "headword_as_printed": "Venant",
+          "headword_normalised": "Venant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coming, arriving ; happening ; growing.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Vendable : com. as Vendible.",
+          "headword_as_printed": "Vendable",
+          "headword_normalised": "Vendable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vendible.",
+          "cross_references": [
+            "Vendible"
+          ],
+          "y_span": [
+            324,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Vendange ; (or better) Vendenge : f. Vintage, vine-harveſt, grape-harveſt, grape-gathering, wine-making ; and the ſeaſon wherein it is made ; (In all which ſenſes this word is, for the moſt part, uſed plurally ;) alſo, grapes, or the fruit of vintage.",
+          "headword_as_printed": "Vendange ; (or better) Vendenge",
+          "headword_normalised": "Vendange ; (or better) Vendenge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vintage, vine-harveſt, grape-harveſt, grape-gathering, wine-making ; and the ſeaſon wherein it is made ; (In all which ſenſes this word is, for the moſt part, uſed plurally ;) alſo, grapes, or the fruit of vintage.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Cuideur de vendenge, as under Cuideur.",
+          "headword_as_printed": "Cuideur de vendenge",
+          "headword_normalised": "Cuideur de vendenge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendenge",
+          "target_gloss": "as under Cuideur.",
+          "cross_references": [
+            "Cuideur"
+          ],
+          "y_span": [
+            386,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Adieu paniers vendenges ſont faittes. Farewell good fellows, we have no further need of you, or uſe for you ; our turn is already ſerved ; or buſineſs done.",
+          "headword_as_printed": "Adieu paniers vendenges ſont faittes",
+          "headword_normalised": "Adieu paniers vendenges sont faittes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendenge",
+          "target_gloss": "Farewell good fellows, we have no further need of you, or uſe for you ; our turn is already ſerved ; or buſineſs done.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            455
+          ]
+        },
+        {
+          "raw_entry": "Vendengé : m. ée : f. Cut, gathered, and made into wine, as grapes.",
+          "headword_as_printed": "Vendengé",
+          "headword_normalised": "Vendengé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cut, gathered, and made into wine, as grapes.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Vendengeoire : m. The basket, ſcuttle, or pannier whereinto grapes are gathered.",
+          "headword_as_printed": "Vendengeoire",
+          "headword_normalised": "Vendengeoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The basket, ſcuttle, or pannier whereinto grapes are gathered.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Vendenger. To cut and gather grapes for wine, to make wine of grapes ; to perform or finiſh his vintage, (whereof this word comprehends all the parts.)",
+          "headword_as_printed": "Vendenger",
+          "headword_normalised": "Vendenger",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cut and gather grapes for wine, to make wine of grapes ; to perform or finiſh his vintage, (whereof this word comprehends all the parts.)",
+          "cross_references": [],
+          "y_span": [
+            546,
+            570
+          ]
+        },
+        {
+          "raw_entry": "Vendengeret : m. ette : f. Belonging to, or ſerving for vintage.",
+          "headword_as_printed": "Vendengeret",
+          "headword_normalised": "Vendengeret",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Belonging to, or ſerving for vintage.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            586
+          ]
+        },
+        {
+          "raw_entry": "Vendengeur : m. A Vintager, or vine-reaper ; a cutter, or gatherer of grapes, in vintage.",
+          "headword_as_printed": "Vendengeur",
+          "headword_normalised": "Vendengeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Vintager, or vine-reaper ; a cutter, or gatherer of grapes, in vintage.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            595
+          ]
+        },
+        {
+          "raw_entry": "Vendengeuſe : f. A woman that's hired, &c. in vintage time, to cut, or gather grapes.",
+          "headword_as_printed": "Vendengeuſe",
+          "headword_normalised": "Vendengeuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A woman that's hired, &c. in vintage time, to cut, or gather grapes.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Vendereſſe : f. A woman that ſelleth.",
+          "headword_as_printed": "Vendereſſe",
+          "headword_normalised": "Venderesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A woman that ſelleth.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            625
+          ]
+        },
+        {
+          "raw_entry": "Vendeur : m. A ſeller.",
+          "headword_as_printed": "Vendeur",
+          "headword_normalised": "Vendeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſeller.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Vendeuſe : f. as Vendereſſe.",
+          "headword_as_printed": "Vendeuſe",
+          "headword_normalised": "Vendeuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Vendereſſe.",
+          "cross_references": [
+            "Vendereſſe"
+          ],
+          "y_span": [
+            620,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Vendible : com. Vendible, ſellable, ſale, alienable.",
+          "headword_as_printed": "Vendible",
+          "headword_normalised": "Vendible",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vendible, ſellable, ſale, alienable.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Vendiquer. To vindicate ; to claim, or challenge.",
+          "headword_as_printed": "Vendiquer",
+          "headword_normalised": "Vendiquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To vindicate ; to claim, or challenge.",
+          "cross_references": [],
+          "y_span": [
+            637,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Vendition : f. A ſale, or ſelling.",
+          "headword_as_printed": "Vendition",
+          "headword_normalised": "Vendition",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſale, or ſelling.",
+          "cross_references": [],
+          "y_span": [
+            637,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Droict de venditions. Look under Droict.",
+          "headword_as_printed": "Droict de venditions",
+          "headword_normalised": "Droict de venditions",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendition",
+          "target_gloss": "Look under Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            637,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Vendoiſe : f. A Dace, or Dare-fiſh.",
+          "headword_as_printed": "Vendoiſe",
+          "headword_normalised": "Vendoise",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Dace, or Dare-fiſh.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            659
+          ]
+        },
+        {
+          "raw_entry": "Vendre- To ſell, make ſale of, ſet to ſale ; to alien or paſs away for mony, &c. (Vendre en beaucoup des anciennes ordonnances ſignifie, Bailler à ferme. ¶ l'Oiſeau )",
+          "headword_as_printed": "Vendre",
+          "headword_normalised": "Vendre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſell, make ſale of, ſet to ſale ; to alien or paſs away for mony, &c. (Vendre en beaucoup des anciennes ordonnances ſignifie, Bailler à ferme. ¶ l'Oiſeau )",
+          "cross_references": [],
+          "y_span": [
+            655,
+            702
+          ]
+        },
+        {
+          "raw_entry": "`A l'hoſtel priſer, & au marché vendre ; Prov. Set prices on things at home, but paſs them away abroad.",
+          "headword_as_printed": "`A l'hoſtel priſer, & au marché vendre",
+          "headword_normalised": "`A l'hostel priser, & au marché vendre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendre",
+          "target_gloss": "Set prices on things at home, but paſs them away abroad.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            728
+          ]
+        },
+        {
+          "raw_entry": "Fille qui prend elle ſe vend ; Prov. A maid by taking ſells her liberty ; or, the maid that wooers proffered gifts doth take, a wanton bargain will be drawn to make.",
+          "headword_as_printed": "Fille qui prend elle ſe vend",
+          "headword_normalised": "Fille qui prend elle se vend",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendre",
+          "target_gloss": "A maid by taking ſells her liberty ; or, the maid that wooers proffered gifts doth take, a wanton bargain will be drawn to make.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Ou pain faut tout eſt à vendre ; Prov. A man will ſell all rather then be ſtarved.",
+          "headword_as_printed": "Ou pain faut tout eſt à vendre",
+          "headword_normalised": "Ou pain faut tout est à vendre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendre",
+          "target_gloss": "A man will ſell all rather then be ſtarved.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            783
+          ]
+        },
+        {
+          "raw_entry": "Pour laver ſes mains on n'en vend pas ſa terre ; Prov. It is no great coſt to be cleanly.",
+          "headword_as_printed": "Pour laver ſes mains on n'en vend pas ſa terre",
+          "headword_normalised": "Pour laver ses mains on n'en vend pas sa terre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendre",
+          "target_gloss": "It is no great coſt to be cleanly.",
+          "cross_references": [],
+          "y_span": [
+            780,
+            808
+          ]
+        },
+        {
+          "raw_entry": "Toute choſe ſe vend au pris de l'oeil de l'homme ; Prov. Mans eye doth rule the price of every thing.",
+          "headword_as_printed": "Toute choſe ſe vend au pris de l'oeil de l'homme",
+          "headword_normalised": "Toute chose se vend au pris de l'oeil de l'homme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendre",
+          "target_gloss": "Mans eye doth rule the price of every thing.",
+          "cross_references": [],
+          "y_span": [
+            807,
+            838
+          ]
+        },
+        {
+          "raw_entry": "Un quartier fait l'autre vendre ; Prov. One piece doth help to paſs away the other.",
+          "headword_as_printed": "Un quartier fait l'autre vendre",
+          "headword_normalised": "Un quartier fait l'autre vendre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendre",
+          "target_gloss": "One piece doth help to paſs away the other.",
+          "cross_references": [],
+          "y_span": [
+            834,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Vendredi : m. Friday.",
+          "headword_as_printed": "Vendredi",
+          "headword_normalised": "Vendredi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Friday.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Vendredi oré ; Sainct ; &, le grand vendredi. Good Friday,",
+          "headword_as_printed": "Vendredi oré ; Sainct ; &, le grand vendredi",
+          "headword_normalised": "Vendredi oré ; Sainct ; &, le grand vendredi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Vendredi",
+          "target_gloss": "Good Friday,",
+          "cross_references": [],
+          "y_span": [
+            859,
+            881
+          ]
+        },
+        {
+          "raw_entry": "Vendu : m. uë : f. Sold, made ſale of, ſet",
+          "headword_as_printed": "Vendu",
+          "headword_normalised": "Vendu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sold, made ſale of, ſet",
+          "cross_references": [],
+          "y_span": [
+            877,
+            895
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Veine ſurale",
+      "headword_normalised": "Veine surale",
+      "merged_raw_entry": "Veine ſurale. One af the two main branches of the thigh vein, moſt eminent in the bought of the knee, from whence it beſtows, and loſes, it ſelf among the muſcles of the calf of the leg.",
+      "merged_target_gloss": "One af the two main branches of the thigh vein, moſt eminent in the bought of the knee, from whence it beſtows, and loſes, it ſelf among the muſcles of the calf of the leg."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n589/mode/1up",
+    "width": 6193,
+    "height": 10400,
+    "deskew_deg": -0.56,
+    "frame": {
+      "x_left": 704,
+      "x_div1": 2400,
+      "x_div2": 4076,
+      "x_right": 5760,
+      "y_frame_top": 956,
+      "y_header_bot": 1200,
+      "y_frame_bot": 9324
+    },
+    "vision_col_lines": [
+      85,
+      86,
+      77
+    ]
+  }
+}

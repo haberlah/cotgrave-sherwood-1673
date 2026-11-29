@@ -1,0 +1,1938 @@
+{
+  "leaf_num": 545,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "SOL",
+    "SOL",
+    "SOL"
+  ],
+  "signature": null,
+  "catchword": "Orai-",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "SOL",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Soilure : f. A galling, or breaking of the skin, by frequent uſe, or overmuch rubbing ; ſome call it a chafe-gall.",
+          "headword_as_printed": "Soilure",
+          "headword_normalised": "Soilure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A galling, or breaking of the skin, by frequent uſe, or overmuch rubbing ; ſome call it a chafe-gall.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            151
+          ]
+        },
+        {
+          "raw_entry": "Soimeſme. Himſelf.",
+          "headword_as_printed": "Soimeſme",
+          "headword_normalised": "Soimesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Himſelf.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Soing : m. Care, ſtudy, diligence, vigilancy, warineſs, heed, regard, attention, circumſpection, induſtry, labour, pains.",
+          "headword_as_printed": "Soing",
+          "headword_normalised": "Soing",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Care, ſtudy, diligence, vigilancy, warineſs, heed, regard, attention, circumſpection, induſtry, labour, pains.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Soir : m. The evening.",
+          "headword_as_printed": "Soir",
+          "headword_normalised": "Soir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The evening.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Nul ſoir ſans iour ; Prov. No dawning without a day.",
+          "headword_as_printed": "Nul ſoir ſans iour",
+          "headword_normalised": "Nul soir sans iour",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soir",
+          "target_gloss": "No dawning without a day.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Les paroles du ſoir ne reſemblent pas à celles du matin ; Prov. E're night our morning ſtile is changed ; or, few make at night their mornings promiſe good.",
+          "headword_as_printed": "Les paroles du ſoir ne reſemblent pas à celles du matin",
+          "headword_normalised": "Les paroles du soir ne resemblent pas à celles du matin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soir",
+          "target_gloss": "E're night our morning ſtile is changed ; or, few make at night their mornings promiſe good.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Le rouge, & blanc matin, &c. Look Matin.",
+          "headword_as_printed": "Le rouge, & blanc matin, &c.",
+          "headword_normalised": "Le rouge, & blanc matin, &c.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soir",
+          "target_gloss": "Look Matin.",
+          "cross_references": [
+            "Matin"
+          ],
+          "y_span": [
+            243,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Tel rit au matin qui au ſoir pleure ; Prov. Some laugh a mornings, who e're night ſhed tears.",
+          "headword_as_printed": "Tel rit au matin qui au ſoir pleure",
+          "headword_normalised": "Tel rit au matin qui au soir pleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soir",
+          "target_gloss": "Some laugh a mornings, who e're night ſhed tears.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Soiré. Look Soireux.",
+          "headword_as_printed": "Soiré",
+          "headword_normalised": "Soiré",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Soireux.",
+          "cross_references": [
+            "Soireux"
+          ],
+          "y_span": [
+            282,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Soirée : f. The evening, or eveningtide.",
+          "headword_as_printed": "Soirée",
+          "headword_normalised": "Soirée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The evening, or eveningtide.",
+          "cross_references": [],
+          "y_span": [
+            298,
+            310
+          ]
+        },
+        {
+          "raw_entry": "Soireux : m. euſe : f. Of, or in, the evening ; late adays, towards night.",
+          "headword_as_printed": "Soireux",
+          "headword_normalised": "Soireux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or in, the evening ; late adays, towards night.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            328
+          ]
+        },
+        {
+          "raw_entry": "Soitier : m. A Silkman.",
+          "headword_as_printed": "Soitier",
+          "headword_normalised": "Soitier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Silkman.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            335
+          ]
+        },
+        {
+          "raw_entry": "Soitier : m. ere : f. as Setier ; alſo , of, or full of Silk.",
+          "headword_as_printed": "Soitier",
+          "headword_normalised": "Soitier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Setier ; alſo , of, or full of Silk.",
+          "cross_references": [
+            "Setier"
+          ],
+          "y_span": [
+            334,
+            353
+          ]
+        },
+        {
+          "raw_entry": "Soiture : f. A reaping of Corn.",
+          "headword_as_printed": "Soiture",
+          "headword_normalised": "Soiture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A reaping of Corn.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Soixante. Sixty, threeſcore.",
+          "headword_as_printed": "Soixante",
+          "headword_normalised": "Soixante",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sixty, threeſcore.",
+          "cross_references": [],
+          "y_span": [
+            361,
+            372
+          ]
+        },
+        {
+          "raw_entry": "Sol : m. The ſoil, ground ; land, foundation, or bottom of a place ; the floor , or loweſt ſtory of a houſe ; alſo , the Sun ; whence, un Eſcu ſol ; A Crown of the Sun ; the French Crown whereon a little Sun, or Star is figured.",
+          "headword_as_printed": "Sol",
+          "headword_normalised": "Sol",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſoil, ground ; land, foundation, or bottom of a place ; the floor , or loweſt ſtory of a houſe ; alſo , the Sun ; whence, un Eſcu ſol ; A Crown of the Sun ; the French Crown whereon a little Sun, or Star is figured.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Sol : m. A Sous ; or the French ſhilling ; whereof ten make one of ours : (But this is to be underſtood of the Sol Tournois, the moſt general and beſt known Sol in France ; and ever underſtood when the word Sol is uſed without addition.)",
+          "headword_as_printed": "Sol",
+          "headword_normalised": "Sol",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Sous ; or the French ſhilling ; whereof ten make one of ours : (But this is to be underſtood of the Sol Tournois, the moſt general and beſt known Sol in France ; and ever underſtood when the word Sol is uſed without addition.)",
+          "cross_references": [],
+          "y_span": [
+            412,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Sol Barrois. Is a ſixth part in twenty leſs then the Tournois, whereof fourteen are worth twenty of theſe.",
+          "headword_as_printed": "Sol Barrois",
+          "headword_normalised": "Sol Barrois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "Is a ſixth part in twenty leſs then the Tournois, whereof fourteen are worth twenty of theſe.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Sol Bourdelois. Is worth half as much as the Sol Pariſien.",
+          "headword_as_printed": "Sol Bourdelois",
+          "headword_normalised": "Sol Bourdelois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "Is worth half as much as the Sol Pariſien.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Sols forts. Look Forte monnoye , under Fort.",
+          "headword_as_printed": "Sols forts",
+          "headword_normalised": "Sols forts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "Look Forte monnoye , under Fort.",
+          "cross_references": [
+            "Forte monnoye",
+            "Fort"
+          ],
+          "y_span": [
+            511,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Sol de guerre. A Lorrain Coin of ſmall value.",
+          "headword_as_printed": "Sol de guerre",
+          "headword_normalised": "Sol de guerre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "A Lorrain Coin of ſmall value.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Sol Neret. Look Neret.",
+          "headword_as_printed": "Sol Neret",
+          "headword_normalised": "Sol Neret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "Look Neret.",
+          "cross_references": [
+            "Neret"
+          ],
+          "y_span": [
+            547,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Sol Manſais. Is worth two Sols Tournois.",
+          "headword_as_printed": "Sol Manſais",
+          "headword_normalised": "Sol Mansais",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "Is worth two Sols Tournois.",
+          "cross_references": [],
+          "y_span": [
+            557,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Sol Pariſien, ou de Paris. The Pariſien Sol, is as much as the Tournois, and a quarter ; for twenty of them amount unto twenty five of the other.",
+          "headword_as_printed": "Sol Pariſien, ou de Paris",
+          "headword_normalised": "Sol Parisien, ou de Paris",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "The Pariſien Sol, is as much as the Tournois, and a quarter ; for twenty of them amount unto twenty five of the other.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            612
+          ]
+        },
+        {
+          "raw_entry": "Sol Tournois. The tenth part of our ſhilling, or one part in ſix better then our penny ; the moſt ordinary , and moſt known Sol in France.",
+          "headword_as_printed": "Sol Tournois",
+          "headword_normalised": "Sol Tournois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "The tenth part of our ſhilling, or one part in ſix better then our penny ; the moſt ordinary , and moſt known Sol in France.",
+          "cross_references": [],
+          "y_span": [
+            609,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Il fait de ſix ſols un teſton. He makes a noble of nine-pence ; (appliable to an induſtrious thriver.)",
+          "headword_as_printed": "Il fait de ſix ſols un teſton",
+          "headword_normalised": "Il fait de six sols un teston",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "He makes a noble of nine-pence ; (appliable to an induſtrious thriver.)",
+          "cross_references": [],
+          "y_span": [
+            644,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Il fait de ſon teſton ſix ſols. (The contrary, and meant of a riotous unthrift, of whom we ſay) he will quickly bring a noble to nine pence.",
+          "headword_as_printed": "Il fait de ſon teſton ſix ſols",
+          "headword_normalised": "Il fait de son teston six sols",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sol",
+          "target_gloss": "(The contrary, and meant of a riotous unthrift, of whom we ſay) he will quickly bring a noble to nine pence.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            710
+          ]
+        },
+        {
+          "raw_entry": "† Solacier, ſe ſol. To ſolace, make merry, recreate himſelf.",
+          "headword_as_printed": "Solacier, ſe ſol.",
+          "headword_normalised": "Solacier, se sol.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſolace, make merry, recreate himſelf.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            728
+          ]
+        },
+        {
+          "raw_entry": "† Solacieux : m. euſe : f. Solacious, recreative, delightful, comfortable.",
+          "headword_as_printed": "Solacieux",
+          "headword_normalised": "Solacieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solacious, recreative, delightful, comfortable.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Solage : m. as Solaige ; alſo, ſoil, or good ground.",
+          "headword_as_printed": "Solage",
+          "headword_normalised": "Solage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Solaige ; alſo, ſoil, or good ground.",
+          "cross_references": [
+            "Solaige"
+          ],
+          "y_span": [
+            743,
+            764
+          ]
+        },
+        {
+          "raw_entry": "Solaige : m. Sunnage , or ſunnineſs ; the elevation, aſpect, force, or power of the Sun ; the effects of Sun-ſhine upon a place.",
+          "headword_as_printed": "Solaige",
+          "headword_normalised": "Solaige",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sunnage , or ſunnineſs ; the elevation, aſpect, force, or power of the Sun ; the effects of Sun-ſhine upon a place.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Solaire de la jambe. The greateſt of the ſix hinder muſcles of the leg , ending in the ſole of the foot, the which it ſerves to extend.",
+          "headword_as_printed": "Solaire de la jambe",
+          "headword_normalised": "Solaire de la jambe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The greateſt of the ſix hinder muſcles of the leg , ending in the ſole of the foot, the which it ſerves to extend.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            817
+          ]
+        },
+        {
+          "raw_entry": "Solaire : com. Sunny , of or belonging to the Sun.",
+          "headword_as_printed": "Solaire",
+          "headword_normalised": "Solaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sunny , of or belonging to the Sun.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Herbe ſolaire. The Marigold.",
+          "headword_as_printed": "Herbe ſolaire",
+          "headword_normalised": "Herbe solaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solaire",
+          "target_gloss": "The Marigold.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Vent ſolaire. An Eaſterly wind.",
+          "headword_as_printed": "Vent ſolaire",
+          "headword_normalised": "Vent solaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solaire",
+          "target_gloss": "An Eaſterly wind.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Solane : m. The herb Night-ſhade ; or as Solatre.",
+          "headword_as_printed": "Solane",
+          "headword_normalised": "Solane",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Night-ſhade ; or as Solatre.",
+          "cross_references": [
+            "Solatre"
+          ],
+          "y_span": [
+            849,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Solane grand. Dwale , Deadly Night-ſhade.",
+          "headword_as_printed": "Solane grand",
+          "headword_normalised": "Solane grand",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solane",
+          "target_gloss": "Dwale , Deadly Night-ſhade.",
+          "cross_references": [],
+          "y_span": [
+            868,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "SOL",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Solatre : m. Garden Night-ſhade, Morrel, petty Morrel.",
+          "headword_as_printed": "Solatre",
+          "headword_normalised": "Solatre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Garden Night-ſhade, Morrel, petty Morrel.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            137
+          ]
+        },
+        {
+          "raw_entry": "Solatre dormitif. Sleepy Nightſhade.",
+          "headword_as_printed": "Solatre dormitif",
+          "headword_normalised": "Solatre dormitif",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solatre",
+          "target_gloss": "Sleepy Nightſhade.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Solatre dormitif commun. Dwale, great Nightſhade, ſleeping Nightſhade.",
+          "headword_as_printed": "Solatre dormitif commun",
+          "headword_normalised": "Solatre dormitif commun",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solatre",
+          "target_gloss": "Dwale, great Nightſhade, ſleeping Nightſhade.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            168
+          ]
+        },
+        {
+          "raw_entry": "Solatre furieux. Raging Nightſhade.",
+          "headword_as_printed": "Solatre furieux",
+          "headword_normalised": "Solatre furieux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solatre",
+          "target_gloss": "Raging Nightſhade.",
+          "cross_references": [],
+          "y_span": [
+            164,
+            173
+          ]
+        },
+        {
+          "raw_entry": "Sold : m. A Sous. Look Sol.",
+          "headword_as_printed": "Sold",
+          "headword_normalised": "Sold",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Sous. Look Sol.",
+          "cross_references": [
+            "Sol"
+          ],
+          "y_span": [
+            172,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Soldade. `A la ſoldade. Souldier-like ; bravely, valiantly, ſwaggeringly.",
+          "headword_as_printed": "Soldade",
+          "headword_normalised": "Soldade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "`A la ſoldade. Souldier-like ; bravely, valiantly, ſwaggeringly.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Soldan. Look Souldan.",
+          "headword_as_printed": "Soldan",
+          "headword_normalised": "Soldan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Souldan.",
+          "cross_references": [
+            "Souldan"
+          ],
+          "y_span": [
+            235,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Soldanelle : f. Sea Withywind , ſea Bind weed, ſea-Coal,or ſea-Caul,ſea-Bells, ſea-Fole-goot, Scottiſh-Scurvigraſs.",
+          "headword_as_printed": "Soldanelle",
+          "headword_normalised": "Soldanelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sea Withywind , ſea Bind weed, ſea-Coal,or ſea-Caul,ſea-Bells, ſea-Fole-goot, Scottiſh-Scurvigraſs.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            301
+          ]
+        },
+        {
+          "raw_entry": "Soldat : m. A Souldier ; one that follows the Wars.",
+          "headword_as_printed": "Soldat",
+          "headword_normalised": "Soldat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Souldier ; one that follows the Wars.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            325
+          ]
+        },
+        {
+          "raw_entry": "Soldat de fortune. An adventurer, or voluntary ; one that ſerves without pay, or charge.",
+          "headword_as_printed": "Soldat de fortune",
+          "headword_normalised": "Soldat de fortune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soldat",
+          "target_gloss": "An adventurer, or voluntary ; one that ſerves without pay, or charge.",
+          "cross_references": [],
+          "y_span": [
+            324,
+            336
+          ]
+        },
+        {
+          "raw_entry": "`A jeune ſoldat vieil cheval ; Prov. A young Souldier would be fitted with an old horſe ; (both to temper his heat, and to help his ignorance.)",
+          "headword_as_printed": "`A jeune ſoldat vieil cheval",
+          "headword_normalised": "`A jeune soldat vieil cheval",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soldat",
+          "target_gloss": "A young Souldier would be fitted with an old horſe ; (both to temper his heat, and to help his ignorance.)",
+          "cross_references": [],
+          "y_span": [
+            333,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Soldateſque : f. Souldiery, alſo, a Troop or Company of Souldiers.",
+          "headword_as_printed": "Soldateſque",
+          "headword_normalised": "Soldatesque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Souldiery, alſo, a Troop or Company of Souldiers.",
+          "cross_references": [],
+          "y_span": [
+            341,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Soldateſque : com. Souldiery, of a Souldier, Souldier-like.",
+          "headword_as_printed": "Soldateſque",
+          "headword_normalised": "Soldatesque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Souldiery, of a Souldier, Souldier-like.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Soldateſquement. Souldierly ; Souldier-like.",
+          "headword_as_printed": "Soldateſquement",
+          "headword_normalised": "Soldatesquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Souldierly ; Souldier-like.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Soldatiſé : m. ée : f. Souldierized, made a Souldier, turned Souldier.",
+          "headword_as_printed": "Soldatiſé",
+          "headword_normalised": "Soldatisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Souldierized, made a Souldier, turned Souldier.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Solde. Look Soulde.",
+          "headword_as_printed": "Solde",
+          "headword_normalised": "Solde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Soulde.",
+          "cross_references": [
+            "Soulde"
+          ],
+          "y_span": [
+            376,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Sole : f. The ſole, plant, or under part of the foot ; (and hence) alſo, the ſole of a ſtocking, or ſhooe ; alſo, the Sole-fiſh ; alſo , the piece of timber called a Girder, or Joiſt between two Summers.",
+          "headword_as_printed": "Sole",
+          "headword_normalised": "Sole",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſole, plant, or under part of the foot ; (and hence) alſo, the ſole of a ſtocking, or ſhooe ; alſo, the Sole-fiſh ; alſo , the piece of timber called a Girder, or Joiſt between two Summers.",
+          "cross_references": [],
+          "y_span": [
+            386,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Paſque de Soles Palm-Sunday.",
+          "headword_as_printed": "Paſque de Soles",
+          "headword_normalised": "Pasque de Soles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sole",
+          "target_gloss": "Palm-Sunday.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Tant d'arpens à la ſole. The proportion of Land which is to be ſowed that year : (In many parts of France they ſowed every year but a third part of their arable.)",
+          "headword_as_printed": "Tant d'arpens à la ſole",
+          "headword_normalised": "Tant d'arpens à la sole",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sole",
+          "target_gloss": "The proportion of Land which is to be ſowed that year : (In many parts of France they ſowed every year but a third part of their arable.)",
+          "cross_references": [],
+          "y_span": [
+            439,
+            486
+          ]
+        },
+        {
+          "raw_entry": "Soleil : m. The Sun ; alſo, Gold ; called ſo by Alchymiſts.",
+          "headword_as_printed": "Soleil",
+          "headword_normalised": "Soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Sun ; alſo, Gold ; called ſo by Alchymiſts.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Soleil de mer. A certain fiſh, or ſea-vermine, which reſembles a painted Sun.",
+          "headword_as_printed": "Soleil de mer",
+          "headword_normalised": "Soleil de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "A certain fiſh, or ſea-vermine, which reſembles a painted Sun.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Biens au ſoleil. Lands, grounds, leaſes, cattel, &c, any poſſeſſions which lie without doors, and are often beheld by the Sun ; differing therein from mony which he but ſeldom looks on.",
+          "headword_as_printed": "Biens au ſoleil",
+          "headword_normalised": "Biens au soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "Lands, grounds, leaſes, cattel, &c, any poſſeſſions which lie without doors, and are often beheld by the Sun ; differing therein from mony which he but ſeldom looks on.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Herbe au ſoleil ; &, Herbe du ſoleil, as under Herbe.",
+          "headword_as_printed": "Herbe au ſoleil ; &, Herbe du ſoleil",
+          "headword_normalised": "Herbe au soleil ; &, Herbe du soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "as under Herbe.",
+          "cross_references": [
+            "Herbe"
+          ],
+          "y_span": [
+            546,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Roſée du ſoleil. The herb Sun dew.",
+          "headword_as_printed": "Roſée du ſoleil",
+          "headword_normalised": "Rosée du soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "The herb Sun dew.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Ros ſolis. Youth-wort, called in the North, Red-rot, and Moor-graſs.",
+          "headword_as_printed": "Ros ſolis",
+          "headword_normalised": "Ros solis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "Youth-wort, called in the North, Red-rot, and Moor-graſs.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Gratant le cul au ſoleil. Slothfully, lazily, litherly, careleſly, playing the idle and ſlovenly lozel, clawing his breech in the Sun.",
+          "headword_as_printed": "Gratant le cul au ſoleil",
+          "headword_normalised": "Gratant le cul au soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "Slothfully, lazily, litherly, careleſly, playing the idle and ſlovenly lozel, clawing his breech in the Sun.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Ie l'envoyeray bien grater le cul au ſoleil. I will ſend him packing , turn him out a grazing, make him go ſhake his ears abroad.",
+          "headword_as_printed": "Ie l'envoyeray bien grater le cul au ſoleil",
+          "headword_normalised": "Ie l'envoyeray bien grater le cul au soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "I will ſend him packing , turn him out a grazing, make him go ſhake his ears abroad.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            647
+          ]
+        },
+        {
+          "raw_entry": "Le ventre au ſoleil. Il y demeura le ventre au ſoleil. He was ſlain , or left dead in that place.",
+          "headword_as_printed": "Le ventre au ſoleil",
+          "headword_normalised": "Le ventre au soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "Il y demeura le ventre au ſoleil. He was ſlain , or left dead in that place.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Il ne laiſſe dormir ſa debte ſur le ſoleil. He ſuffers not the days debt to be unpayed at night, he loves to pay readily , loves to be ſoon out of debt.",
+          "headword_as_printed": "Il ne laiſſe dormir ſa debte ſur le ſoleil",
+          "headword_normalised": "Il ne laisse dormir sa debte sur le soleil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "He ſuffers not the days debt to be unpayed at night, he loves to pay readily , loves to be ſoon out of debt.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Soleil qui luiſarne au matin, femme qui parle Latin, & Enfant nourry de vin, ne vienent point à bonne fin ; Prov. A glaring morn, a woman Latiniſt, and Wine-fed child, make men cry had I wiſt.",
+          "headword_as_printed": "Soleil qui luiſarne au matin, femme qui parle Latin, & Enfant nourry de vin, ne vienent point à bonne fin",
+          "headword_normalised": "Soleil qui luisarne au matin, femme qui parle Latin, & Enfant nourry de vin, ne vienent point à bonne fin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "A glaring morn, a woman Latiniſt, and Wine-fed child, make men cry had I wiſt.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Tel eſt le gendre comme le ſoleil d'hyver ; Prov. Look Gendre.",
+          "headword_as_printed": "Tel eſt le gendre comme le ſoleil d'hyver",
+          "headword_normalised": "Tel est le gendre comme le soleil d'hyver",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Soleil",
+          "target_gloss": "Look Gendre.",
+          "cross_references": [
+            "Gendre"
+          ],
+          "y_span": [
+            751,
+            772
+          ]
+        },
+        {
+          "raw_entry": "† Soleillant : m. ante : f. Sunning, Sunny.",
+          "headword_as_printed": "Soleillant",
+          "headword_normalised": "Soleillant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sunning, Sunny.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            790
+          ]
+        },
+        {
+          "raw_entry": "† Soleillé : m. ée : f. Sunned ; aired or wethered by, dried, or warmed at, laid in, expoſed unto, the Sun ; alſo, warm, Sunny, ſhining or heating like the Sun.",
+          "headword_as_printed": "Soleillé",
+          "headword_normalised": "Soleillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sunned ; aired or wethered by, dried, or warmed at, laid in, expoſed unto, the Sun ; alſo, warm, Sunny, ſhining or heating like the Sun.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            826
+          ]
+        },
+        {
+          "raw_entry": "† Soleiller. To Sun ; to air or weather in, dry or warm at, expoſe unto, lay out into the Sun.",
+          "headword_as_printed": "Soleiller",
+          "headword_normalised": "Soleiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To Sun ; to air or weather in, dry or warm at, expoſe unto, lay out into the Sun.",
+          "cross_references": [],
+          "y_span": [
+            823,
+            851
+          ]
+        },
+        {
+          "raw_entry": "† Soleilleux : m. euſe : f. Sunny ; open unto, or lying full in, the Sun.",
+          "headword_as_printed": "Soleilleux",
+          "headword_normalised": "Soleilleux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sunny ; open unto, or lying full in, the Sun.",
+          "cross_references": [],
+          "y_span": [
+            850,
+            871
+          ]
+        },
+        {
+          "raw_entry": "Solennel : m. elle : f. Solemn ( not altogether as we do commonly underſtand it , but)",
+          "headword_as_printed": "Solennel",
+          "headword_normalised": "Solennel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. elle : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solemn ( not altogether as we do commonly underſtand it , but)",
+          "cross_references": [],
+          "y_span": [
+            868,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "SOL",
+      "printed_line_count": 85,
+      "leading_continuation_text": "annual, yearly, ordinary, wont, uſed, acccuſtomed, done publickly, and at a certain time.",
+      "entries": [
+        {
+          "raw_entry": "Solennellement. Solemnly; publickly; annually, ordinarily, uſually, accuſtomably.",
+          "headword_as_printed": "Solennellement",
+          "headword_normalised": "Solennellement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solemnly; publickly; annually, ordinarily, uſually, accuſtomably.",
+          "cross_references": [],
+          "y_span": [
+            140,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Solennité : f. A ſolemnity, or ſolemn feaſt; alſo, a preſcript form, preciſe manner, ordinary cuſtom, uſual faſhion, kept or held.",
+          "headword_as_printed": "Solennité",
+          "headword_normalised": "Solennité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſolemnity, or ſolemn feaſt; alſo, a preſcript form, preciſe manner, ordinary cuſtom, uſual faſhion, kept or held.",
+          "cross_references": [],
+          "y_span": [
+            194,
+            215
+          ]
+        },
+        {
+          "raw_entry": "Solennization : f. A Solemnization, or Celebration.",
+          "headword_as_printed": "Solennization",
+          "headword_normalised": "Solennization",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Solemnization, or Celebration.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Solennizer. To ſolemnize, celebrate, obſerve ſolemnly, uſe reverently.",
+          "headword_as_printed": "Solennizer",
+          "headword_normalised": "Solennizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſolemnize, celebrate, obſerve ſolemnly, uſe reverently.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Soler. To ſole (a ſhooe or ſtocking)",
+          "headword_as_printed": "Soler",
+          "headword_normalised": "Soler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſole (a ſhooe or ſtocking)",
+          "cross_references": [],
+          "y_span": [
+            232,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Solerets : m. Look Sollerets.",
+          "headword_as_printed": "Solerets",
+          "headword_normalised": "Solerets",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Sollerets.",
+          "cross_references": [
+            "Sollerets"
+          ],
+          "y_span": [
+            242,
+            253
+          ]
+        },
+        {
+          "raw_entry": "Solerre : m. The Eaſt-wind.",
+          "headword_as_printed": "Solerre",
+          "headword_normalised": "Solerre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Eaſt-wind.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            263
+          ]
+        },
+        {
+          "raw_entry": "Soles, les ſoles. The groundſel of a houſe.",
+          "headword_as_printed": "Soles, les ſoles",
+          "headword_normalised": "Soles, les soles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The groundſel of a houſe.",
+          "cross_references": [],
+          "y_span": [
+            259,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Soleyé : m. ée : f. Sunned; aired in, heated by, expoſed unto, the Sun.",
+          "headword_as_printed": "Soleyé",
+          "headword_normalised": "Soleyé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sunned; aired in, heated by, expoſed unto, the Sun.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Solfe : f. A Solfa; a note in ſinging.",
+          "headword_as_printed": "Solfe",
+          "headword_normalised": "Solfe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Solfa; a note in ſinging.",
+          "cross_references": [],
+          "y_span": [
+            287,
+            298
+          ]
+        },
+        {
+          "raw_entry": "† Solfié . m. ée : f. Solfaed; alſo, diſtempered.",
+          "headword_as_printed": "Solfié",
+          "headword_normalised": "Solfié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solfaed; alſo, diſtempered.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Solicitation : f. A ſolicitation, or ſoliciting; a moving, or importuning unto; an inſtant purſuit, the following of a ſute.",
+          "headword_as_printed": "Solicitation",
+          "headword_normalised": "Solicitation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſolicitation, or ſoliciting; a moving, or importuning unto; an inſtant purſuit, the following of a ſute.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            343
+          ]
+        },
+        {
+          "raw_entry": "Solicité : m. ée : f. Solicited, or importuned, often and earneſtly moved; inſtantly purſued or followed; alſo, heedfully or carefully looked unto.",
+          "headword_as_printed": "Solicité",
+          "headword_normalised": "Solicité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solicited, or importuned, often and earneſtly moved; inſtantly purſued or followed; alſo, heedfully or carefully looked unto.",
+          "cross_references": [],
+          "y_span": [
+            339,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Soliciter. To ſolicit, move, importune, intreat inſtantly, purſue earneſtly, follow hard; alſo, to heed ſeriouſly, look very carefully unto.",
+          "headword_as_printed": "Soliciter",
+          "headword_normalised": "Soliciter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſolicit, move, importune, intreat inſtantly, purſue earneſtly, follow hard; alſo, to heed ſeriouſly, look very carefully unto.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Soliciteur : m. A Solicitor, or follower of a cauſe for another; alſo, the mover, importuner, or inciter of another.",
+          "headword_as_printed": "Soliciteur",
+          "headword_normalised": "Soliciteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Solicitor, or follower of a cauſe for another; alſo, the mover, importuner, or inciter of another.",
+          "cross_references": [],
+          "y_span": [
+            402,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Solicitude : f. Solicitude, care, cark, thoughtfulneſs; heavineſs, penſiveneſs, fretfulneſs, perplexity, or anguiſh of mind.",
+          "headword_as_printed": "Solicitude",
+          "headword_normalised": "Solicitude",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solicitude, care, cark, thoughtfulneſs; heavineſs, penſiveneſs, fretfulneſs, perplexity, or anguiſh of mind.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Solidaire : com. Solid, whole; in for, liable to, the whole.",
+          "headword_as_printed": "Solidaire",
+          "headword_normalised": "Solidaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solid, whole; in for, liable to, the whole.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Solidairement. Solidly, ſoundly, ſurely; alſo, wholly; or (as our Bond-Latin in Solido) for the whole.",
+          "headword_as_printed": "Solidairement",
+          "headword_normalised": "Solidairement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solidly, ſoundly, ſurely; alſo, wholly; or (as our Bond-Latin in Solido) for the whole.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Solide : com. Solid, ſound, whole, faſt, firm, full, ſtrong, tough, ſtiff, hard, ſure, pithy, maſſive.",
+          "headword_as_printed": "Solide",
+          "headword_normalised": "Solide",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solid, ſound, whole, faſt, firm, full, ſtrong, tough, ſtiff, hard, ſure, pithy, maſſive.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            529
+          ]
+        },
+        {
+          "raw_entry": "Solier : m. A Cellar, or low garner; alſo, as Plancher; alſo, as Soulier.",
+          "headword_as_printed": "Solier",
+          "headword_normalised": "Solier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cellar, or low garner; alſo, as Plancher; alſo, as Soulier.",
+          "cross_references": [
+            "Plancher",
+            "Soulier"
+          ],
+          "y_span": [
+            527,
+            548
+          ]
+        },
+        {
+          "raw_entry": "† Solifuge : f. A kind of Spider, or vermin like a Spider, in the ſilver mines of Sardinia; termed thus, becauſe it ever flies from light.",
+          "headword_as_printed": "Solifuge",
+          "headword_normalised": "Solifuge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Spider, or vermin like a Spider, in the ſilver mines of Sardinia; termed thus, becauſe it ever flies from light.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            575
+          ]
+        },
+        {
+          "raw_entry": "† Soliſeque : com. Sun-following.",
+          "headword_as_printed": "Soliſeque",
+          "headword_normalised": "Soliseque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sun-following.",
+          "cross_references": [],
+          "y_span": [
+            573,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Soliſtime. Divination by a falling on the ground of bread given unto chickens. ¶ Rab.",
+          "headword_as_printed": "Soliſtime",
+          "headword_normalised": "Solistime",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divination by a falling on the ground of bread given unto chickens. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Solitaire : com. Solitary, lonely, deavely, deſert, private, without company, all alone.",
+          "headword_as_printed": "Solitaire",
+          "headword_normalised": "Solitaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solitary, lonely, deavely, deſert, private, without company, all alone.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Paſſe ſolitaire. Look Paſſe.",
+          "headword_as_printed": "Paſſe ſolitaire",
+          "headword_normalised": "Passe solitaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Solitaire",
+          "target_gloss": "Look Paſſe.",
+          "cross_references": [
+            "Paſſe"
+          ],
+          "y_span": [
+            618,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Solitude . f. Solitude, ſolitarineſs, lonelineſs, privacy, want of company, deavelineſs; alſo, a deſert, wilderneſs, uncouth and uninhabited place; alſo, a forlorn, or ſuccourleſs eſtate.",
+          "headword_as_printed": "Solitude",
+          "headword_normalised": "Solitude",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solitude, ſolitarineſs, lonelineſs, privacy, want of company, deavelineſs; alſo, a deſert, wilderneſs, uncouth and uninhabited place; alſo, a forlorn, or ſuccourleſs eſtate.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Solive : f. The piece of timber called a Girder, or Joiſt (between two Summers.)",
+          "headword_as_printed": "Solive",
+          "headword_normalised": "Solive",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The piece of timber called a Girder, or Joiſt (between two Summers.)",
+          "cross_references": [],
+          "y_span": [
+            671,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Soliveau : m. A little Girder or Joiſt.",
+          "headword_as_printed": "Soliveau",
+          "headword_normalised": "Soliveau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Girder or Joiſt.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            703
+          ]
+        },
+        {
+          "raw_entry": "Solle. Look Sole.",
+          "headword_as_printed": "Solle",
+          "headword_normalised": "Solle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Sole.",
+          "cross_references": [
+            "Sole"
+          ],
+          "y_span": [
+            698,
+            708
+          ]
+        },
+        {
+          "raw_entry": "Sollerets : m. Supeters; foot pieces of Armour; Armour for the feet.",
+          "headword_as_printed": "Sollerets",
+          "headword_normalised": "Sollerets",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Supeters; foot pieces of Armour; Armour for the feet.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            726
+          ]
+        },
+        {
+          "raw_entry": "Sollette · f. A little ſole.",
+          "headword_as_printed": "Sollette",
+          "headword_normalised": "Sollette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little ſole.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            736
+          ]
+        },
+        {
+          "raw_entry": "La ſollette d'un eſperon. The under leather of a Spur.",
+          "headword_as_printed": "La ſollette d'un eſperon",
+          "headword_normalised": "La sollette d'un esperon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Sollette",
+          "target_gloss": "The under leather of a Spur.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Sollier : m. A Cellar, or low garner.",
+          "headword_as_printed": "Sollier",
+          "headword_normalised": "Sollier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cellar, or low garner.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Solloüoir : m. A ſalting, or ſowcing tub. ¶ Rab.",
+          "headword_as_printed": "Solloüoir",
+          "headword_normalised": "Solloüoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſalting, or ſowcing tub. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            780
+          ]
+        },
+        {
+          "raw_entry": "Soleciſme : m. Soleciſm, or incongruity.",
+          "headword_as_printed": "Soleciſme",
+          "headword_normalised": "Solecisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Soleciſm, or incongruity.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            790
+          ]
+        },
+        {
+          "raw_entry": "Soloir. Look Souloir.",
+          "headword_as_printed": "Soloir",
+          "headword_normalised": "Soloir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Souloir.",
+          "cross_references": [
+            "Souloir"
+          ],
+          "y_span": [
+            787,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Sols. Look Sol.",
+          "headword_as_printed": "Sols",
+          "headword_normalised": "Sols",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Sol.",
+          "cross_references": [
+            "Sol"
+          ],
+          "y_span": [
+            797,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Solſie. Look Soulſie.",
+          "headword_as_printed": "Solſie",
+          "headword_normalised": "Solsie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Soulſie.",
+          "cross_references": [
+            "Soulſie"
+          ],
+          "y_span": [
+            804,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Solſtice : m. The Solſtice, Sun-ſtead, or ſtay of the Sun; the longeſt or ſhorteſt day of the year; or the ſeaſon wherein the days be at longeſt, or the ſhorteſt.",
+          "headword_as_printed": "Solſtice",
+          "headword_normalised": "Solstice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Solſtice, Sun-ſtead, or ſtay of the Sun; the longeſt or ſhorteſt day of the year; or the ſeaſon wherein the days be at longeſt, or the ſhorteſt.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Solſticial; ou, Solſtitial : m. ale : f. Solſticial; of, or in the Solſtice.",
+          "headword_as_printed": "Solſticial; ou, Solſtitial",
+          "headword_normalised": "Solsticial; ou, Solstitial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Solſticial; of, or in the Solſtice.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Solu : m. uë : f. Looſe, free, careleſs, of ſcope.",
+          "headword_as_printed": "Solu",
+          "headword_normalised": "Solu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Looſe, free, careleſs, of ſcope.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            880
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Solennel",
+      "headword_normalised": "Solennel",
+      "merged_raw_entry": "Solennel : m. elle : f. Solemn ( not altogether as we do commonly underſtand it , but) annual, yearly, ordinary, wont, uſed, acccuſtomed, done publickly, and at a certain time.",
+      "merged_target_gloss": "Solemn ( not altogether as we do commonly underſtand it , but) annual, yearly, ordinary, wont, uſed, acccuſtomed, done publickly, and at a certain time."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n545/mode/1up",
+    "width": 6177,
+    "height": 10336,
+    "deskew_deg": -0.01,
+    "frame": {
+      "x_left": 856,
+      "x_div1": 2536,
+      "x_div2": 4184,
+      "x_right": 5844,
+      "y_frame_top": 932,
+      "y_header_bot": 1180,
+      "y_frame_bot": 9256
+    },
+    "vision_col_lines": [
+      85,
+      85,
+      86
+    ]
+  }
+}

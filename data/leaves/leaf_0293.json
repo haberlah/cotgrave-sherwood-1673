@@ -1,0 +1,1935 @@
+{
+  "leaf_num": 293,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "FOR",
+    "FOS",
+    "FOU"
+  ],
+  "signature": null,
+  "catchword": "Foüées",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "FOR",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Forſage. Over-weight in money; when a piece is heavier than it ſhould be.",
+          "headword_as_printed": "Forſage",
+          "headword_normalised": "Forsage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Over-weight in money; when a piece is heavier than it ſhould be.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            139
+          ]
+        },
+        {
+          "raw_entry": "Forſaire : m. A Gally-ſlave.",
+          "headword_as_printed": "Forſaire",
+          "headword_normalised": "Forsaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Gally-ſlave.",
+          "cross_references": [],
+          "y_span": [
+            138,
+            147
+          ]
+        },
+        {
+          "raw_entry": "Forſené : as Forcené.",
+          "headword_as_printed": "Forſené",
+          "headword_normalised": "Forsené",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Forcené.",
+          "cross_references": [
+            "Forcené"
+          ],
+          "y_span": [
+            146,
+            155
+          ]
+        },
+        {
+          "raw_entry": "Fort : m. A Fort, Hold, Fortreſs; alſo, a ſtanding, or ſetled Camp, defended and girt about with ditches, rampiers, or palliſadoes, and little Baſtions; alſo, the herb Wormwood (ſo tearmed of the ſtrong ſmell which it hath.)",
+          "headword_as_printed": "Fort",
+          "headword_normalised": "Fort",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Fort, Hold, Fortreſs; alſo, a ſtanding, or ſetled Camp, defended and girt about with ditches, rampiers, or palliſadoes, and little Baſtions; alſo, the herb Wormwood (ſo tearmed of the ſtrong ſmell which it hath.)",
+          "cross_references": [],
+          "y_span": [
+            152,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Le fort d'un affaire. The chiefeſt point in, hardeſt part of, a buſineſs.",
+          "headword_as_printed": "Le fort d'un affaire",
+          "headword_normalised": "Le fort d'un affaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "The chiefeſt point in, hardeſt part of, a buſineſs.",
+          "cross_references": [],
+          "y_span": [
+            187,
+            218
+          ]
+        },
+        {
+          "raw_entry": "Le fort d'un boule. The drawing part, or Byas of a Bowl.",
+          "headword_as_printed": "Le fort d'un boule",
+          "headword_normalised": "Le fort d'un boule",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "The drawing part, or Byas of a Bowl.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            234
+          ]
+        },
+        {
+          "raw_entry": "Le fort d'un cerf. The hold of a Stag; the thicket, or covert wherein he lyes, or whereto he flies.",
+          "headword_as_printed": "Le fort d'un cerf",
+          "headword_normalised": "Le fort d'un cerf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "The hold of a Stag; the thicket, or covert wherein he lyes, or whereto he flies.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Les forts des foreſts. Thickets, or the thickeſt parts of forreſts.",
+          "headword_as_printed": "Les forts des foreſts",
+          "headword_normalised": "Les forts des forests",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Thickets, or the thickeſt parts of forreſts.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Le fort d'un lievre. The Covert of an Hare.",
+          "headword_as_printed": "Le fort d'un lievre",
+          "headword_normalised": "Le fort d'un lievre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "The Covert of an Hare.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Fort : m. forte : f. Strong; tough, maſſive, hardy, ſturdy, luſty, able-bodied; mighty, forcible; powerful, effectual; able to bear a great ſhock, aſſault, or brunt.",
+          "headword_as_printed": "Fort",
+          "headword_normalised": "Fort",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. forte : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Strong; tough, maſſive, hardy, ſturdy, luſty, able-bodied; mighty, forcible; powerful, effectual; able to bear a great ſhock, aſſault, or brunt.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Forte clameur. A fine of 2 s. 6 d. Tour. due to the King within the Chaſtelleny of Montereau (upon every perſonal action) for the firſt ſummons , or ſerving of the Writ , although the parties agree, and the cauſe proceeding no further; If it do, and come to an hearing, 7 s. 6 d. muſt be paid; both by the party that firſt yields, or is foyled.",
+          "headword_as_printed": "Forte clameur",
+          "headword_normalised": "Forte clameur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "A fine of 2 s. 6 d. Tour. due to the King within the Chaſtelleny of Montereau (upon every perſonal action) for the firſt ſummons , or ſerving of the Writ , although the parties agree, and the cauſe proceeding no further; If it do, and come to an hearing, 7 s. 6 d. muſt be paid; both by the party that firſt yields, or is foyled.",
+          "cross_references": [],
+          "y_span": [
+            316,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Forte monnoye, ſolz forts. Good money, money of the beſt ſort, or moſt value; (for 25 ſolz forts are worth 40 ſols Tour.) A word peculiar to the Sol, and uſed when the reckoning and rates of money were grounded thereon.",
+          "headword_as_printed": "Forte monnoye, ſolz forts",
+          "headword_normalised": "Forte monnoye, solz forts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Good money, money of the beſt ſort, or moſt value; (for 25 ſolz forts are worth 40 ſols Tour.) A word peculiar to the Sol, and uſed when the reckoning and rates of money were grounded thereon.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Vn bois fort. A thick wood.",
+          "headword_as_printed": "Vn bois fort",
+          "headword_normalised": "Vn bois fort",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "A thick wood.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            451
+          ]
+        },
+        {
+          "raw_entry": "Le faict fort. See Faict.",
+          "headword_as_printed": "Le faict fort",
+          "headword_normalised": "Le faict fort",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "See Faict.",
+          "cross_references": [
+            "Faict"
+          ],
+          "y_span": [
+            448,
+            457
+          ]
+        },
+        {
+          "raw_entry": "Terroir fort. An hard, or hungry ſoyl.",
+          "headword_as_printed": "Terroir fort",
+          "headword_normalised": "Terroir fort",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "An hard, or hungry ſoyl.",
+          "cross_references": [],
+          "y_span": [
+            456,
+            467
+          ]
+        },
+        {
+          "raw_entry": "Fort en bride. Stubborn, ſtout, unruly, headſtrong.",
+          "headword_as_printed": "Fort en bride",
+          "headword_normalised": "Fort en bride",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Stubborn, ſtout, unruly, headſtrong.",
+          "cross_references": [],
+          "y_span": [
+            463,
+            485
+          ]
+        },
+        {
+          "raw_entry": "Fort comme un Dauphin en terre. Moſt weak, moſt feeble, of no force at all.",
+          "headword_as_printed": "Fort comme un Dauphin en terre",
+          "headword_normalised": "Fort comme un Dauphin en terre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Moſt weak, moſt feeble, of no force at all.",
+          "cross_references": [],
+          "y_span": [
+            481,
+            502
+          ]
+        },
+        {
+          "raw_entry": "Le fort portant le foible. Good and bad together, one with another.",
+          "headword_as_printed": "Le fort portant le foible",
+          "headword_normalised": "Le fort portant le foible",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Good and bad together, one with another.",
+          "cross_references": [],
+          "y_span": [
+            498,
+            519
+          ]
+        },
+        {
+          "raw_entry": "Tes fortes fievres. A plague choak thee; a peſtilence take thee.",
+          "headword_as_printed": "Tes fortes fievres",
+          "headword_normalised": "Tes fortes fievres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "A plague choak thee; a peſtilence take thee.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            535
+          ]
+        },
+        {
+          "raw_entry": "Cecy n'eſt pas fort à faire. There is no great difficulty in this; it is not hard to do.",
+          "headword_as_printed": "Cecy n'eſt pas fort à faire",
+          "headword_normalised": "Cecy n'est pas fort à faire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "There is no great difficulty in this; it is not hard to do.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Je me fais fort de cela. I take that matter upon me; I am aſſured of it; I preſume, rely, or build on it; I dare undertake that it will bear me out.",
+          "headword_as_printed": "Je me fais fort de cela",
+          "headword_normalised": "Je me fais fort de cela",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "I take that matter upon me; I am aſſured of it; I preſume, rely, or build on it; I dare undertake that it will bear me out.",
+          "cross_references": [],
+          "y_span": [
+            550,
+            586
+          ]
+        },
+        {
+          "raw_entry": "Faire main forte à. Look Faire.",
+          "headword_as_printed": "Faire main forte à",
+          "headword_normalised": "Faire main forte à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Look Faire.",
+          "cross_references": [
+            "Faire"
+          ],
+          "y_span": [
+            585,
+            596
+          ]
+        },
+        {
+          "raw_entry": "Forteſt qui abbat, & plus fort qui ſe releve; Prov. He that recovers a foyl is ſtronger than he that gave it.",
+          "headword_as_printed": "Forteſt qui abbat, & plus fort qui ſe releve",
+          "headword_normalised": "Fortest qui abbat, & plus fort qui se releve",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "He that recovers a foyl is ſtronger than he that gave it.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            622
+          ]
+        },
+        {
+          "raw_entry": "Qui attend il a fort temps; Prov. viz. Thinks his time very long.",
+          "headword_as_printed": "Qui attend il a fort temps",
+          "headword_normalised": "Qui attend il a fort temps",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov. viz.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Thinks his time very long.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Fort. (Adverb.) Very, moſt, very much, mainly, exceedingly, exceſſively, extreamly, vehemently.",
+          "headword_as_printed": "Fort",
+          "headword_normalised": "Fort",
+          "headword_typeface": "roman",
+          "pos_or_gender": "(Adverb.)",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Very, moſt, very much, mainly, exceedingly, exceſſively, extreamly, vehemently.",
+          "cross_references": [],
+          "y_span": [
+            637,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Fort & Ferme. Look Ferme.",
+          "headword_as_printed": "Fort & Ferme",
+          "headword_normalised": "Fort & Ferme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "Look Ferme.",
+          "cross_references": [
+            "Ferme"
+          ],
+          "y_span": [
+            664,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Au fort aller. At moſt, at worſt, if the worſt come to the worſt.",
+          "headword_as_printed": "Au fort aller",
+          "headword_normalised": "Au fort aller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fort",
+          "target_gloss": "At moſt, at worſt, if the worſt come to the worſt.",
+          "cross_references": [],
+          "y_span": [
+            672,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Fortelet : m. ette : f. A little ſtrong, pretty and forcible, or pretty and ſtrong to his age.",
+          "headword_as_printed": "Fortelet",
+          "headword_normalised": "Fortelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little ſtrong, pretty and forcible, or pretty and ſtrong to his age.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            710
+          ]
+        },
+        {
+          "raw_entry": "Fortement. Strongly; forcibly, mightily, powerfully, ably; effectually; toughly, hardily; extreamly; mainly; very much.",
+          "headword_as_printed": "Fortement",
+          "headword_normalised": "Fortement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Strongly; forcibly, mightily, powerfully, ably; effectually; toughly, hardily; extreamly; mainly; very much.",
+          "cross_references": [],
+          "y_span": [
+            706,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Fortereſſe : f. A Fortreſs, or Hold.",
+          "headword_as_printed": "Fortereſſe",
+          "headword_normalised": "Forteresse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Fortreſs, or Hold.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Fortet : as Fortelet. Pretty and ſtrong.",
+          "headword_as_printed": "Fortet",
+          "headword_normalised": "Fortet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fortelet. Pretty and ſtrong.",
+          "cross_references": [
+            "Fortelet"
+          ],
+          "y_span": [
+            741,
+            752
+          ]
+        },
+        {
+          "raw_entry": "Fortifiable : com. Fortifiable; which may be fortified.",
+          "headword_as_printed": "Fortifiable",
+          "headword_normalised": "Fortifiable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortifiable; which may be fortified.",
+          "cross_references": [],
+          "y_span": [
+            750,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Fortification : f. Fortification; the Art, or work, of fortifying.",
+          "headword_as_printed": "Fortification",
+          "headword_normalised": "Fortification",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortification; the Art, or work, of fortifying.",
+          "cross_references": [],
+          "y_span": [
+            766,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Fortifié : m. ée : f. Fortified, ſtrengthened, corroborated; inforced, enabled, confirmed; hardened, ſetled, aſſured.",
+          "headword_as_printed": "Fortifié",
+          "headword_normalised": "Fortifié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortified, ſtrengthened, corroborated; inforced, enabled, confirmed; hardened, ſetled, aſſured.",
+          "cross_references": [],
+          "y_span": [
+            784,
+            814
+          ]
+        },
+        {
+          "raw_entry": "Fortifiement : m. A fortifying, ſtrengthening, inforcing, enabling.",
+          "headword_as_printed": "Fortifiement",
+          "headword_normalised": "Fortifiement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fortifying, ſtrengthening, inforcing, enabling.",
+          "cross_references": [],
+          "y_span": [
+            810,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Fortifier. To fortifie, ſtrengthen, corroborate; enable; inforce, confirm; harden, ſettle, aſſure.",
+          "headword_as_printed": "Fortifier",
+          "headword_normalised": "Fortifier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To fortifie, ſtrengthen, corroborate; enable; inforce, confirm; harden, ſettle, aſſure.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            849
+          ]
+        },
+        {
+          "raw_entry": "Fortiltrer. A Deer to ſhun the place wherein dogs are laid for him.",
+          "headword_as_printed": "Fortiltrer",
+          "headword_normalised": "Fortiltrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Deer to ſhun the place wherein dogs are laid for him.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            865
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "FOS",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Fortraction : f. A lurching, purloyning; with-drawing.",
+          "headword_as_printed": "Fortraction",
+          "headword_normalised": "Fortraction",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lurching, purloyning; with-drawing.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            152
+          ]
+        },
+        {
+          "raw_entry": "Fortraire. To lurch, purloyn; withdraw from.",
+          "headword_as_printed": "Fortraire",
+          "headword_normalised": "Fortraire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To lurch, purloyn; withdraw from.",
+          "cross_references": [],
+          "y_span": [
+            150,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Fortrait : m. aite : f. Lurched, purloyned, withdrawn.",
+          "headword_as_printed": "Fortrait",
+          "headword_normalised": "Fortrait",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. aite : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lurched, purloyned, withdrawn.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            168
+          ]
+        },
+        {
+          "raw_entry": "Fortuit : m. ite : f. Caſual, accidental, at adventure, hapning by chance.",
+          "headword_as_printed": "Fortuit",
+          "headword_normalised": "Fortuit",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ite : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſual, accidental, at adventure, hapning by chance.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            187
+          ]
+        },
+        {
+          "raw_entry": "Cas fortuit. An offence committed by chance-medly.",
+          "headword_as_printed": "Cas fortuit",
+          "headword_normalised": "Cas fortuit",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortuit",
+          "target_gloss": "An offence committed by chance-medly.",
+          "cross_references": [],
+          "y_span": [
+            185,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Fortuitement. Caſually, by chance, at adventure, by hap-hazard; more by hap than any cunning.",
+          "headword_as_printed": "Fortuitement",
+          "headword_normalised": "Fortuitement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſually, by chance, at adventure, by hap-hazard; more by hap than any cunning.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Fortunable : com. Diſaſtrous, unfortunate. (v. m.)",
+          "headword_as_printed": "Fortunable",
+          "headword_normalised": "Fortunable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Diſaſtrous, unfortunate. (v. m.)",
+          "cross_references": [],
+          "y_span": [
+            245,
+            264
+          ]
+        },
+        {
+          "raw_entry": "Fortunal : as Fortune. Alſo, a great, and ſudden tempeſt at ſea.",
+          "headword_as_printed": "Fortunal",
+          "headword_normalised": "Fortunal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fortune. Alſo, a great, and ſudden tempeſt at ſea.",
+          "cross_references": [
+            "Fortune"
+          ],
+          "y_span": [
+            288,
+            299
+          ]
+        },
+        {
+          "raw_entry": "Fortune : f. Fortune; alſo, hap, chance, luck, lot, hazard, adventure; alſo, deſtiny, fatal neceſſity.",
+          "headword_as_printed": "Fortune",
+          "headword_normalised": "Fortune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortune; alſo, hap, chance, luck, lot, hazard, adventure; alſo, deſtiny, fatal neceſſity.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Courir fortune. To be in great danger; to incur a great hazard (whether of ſhipwrack; or any other miſchief;) to be near, or next door, to a ſhipwrack.",
+          "headword_as_printed": "Courir fortune",
+          "headword_normalised": "Courir fortune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "To be in great danger; to incur a great hazard (whether of ſhipwrack; or any other miſchief;) to be near, or next door, to a ſhipwrack.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            326
+          ]
+        },
+        {
+          "raw_entry": "Suyvre la fortune. To follow, or adhere unto, the ſtronger ſide.",
+          "headword_as_printed": "Suyvre la fortune",
+          "headword_normalised": "Suyvre la fortune",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "To follow, or adhere unto, the ſtronger ſide.",
+          "cross_references": [],
+          "y_span": [
+            324,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Fortune aide à celuy qui ſe veut aider; Prov. Fortune aids him that loves to aid himſelf; fortune helps on the forward.",
+          "headword_as_printed": "Fortune aide à celuy qui ſe veut aider",
+          "headword_normalised": "Fortune aide à celuy qui se veut aider",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "Fortune aids him that loves to aid himſelf; fortune helps on the forward.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Fortune n'eſpargne ny ſerviteur ny Maiſtre, elle donne & reprend, tel eſt ſon eſtre; Prov. Fortune ſpares no man, keeps no covenants, obſerves no condition.",
+          "headword_as_printed": "Fortune n'eſpargne ny ſerviteur ny Maiſtre, elle donne & reprend, tel eſt ſon eſtre",
+          "headword_normalised": "Fortune n'espargne ny serviteur ny Maistre, elle donne & reprend, tel est son estre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "Fortune ſpares no man, keeps no covenants, obſerves no condition.",
+          "cross_references": [],
+          "y_span": [
+            384,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Fortune ne vient ſeule; Prov. Ill luck comes not along; or, one ill luck follows in the neck of another.",
+          "headword_as_printed": "Fortune ne vient ſeule",
+          "headword_normalised": "Fortune ne vient seule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "Ill luck comes not along; or, one ill luck follows in the neck of another.",
+          "cross_references": [],
+          "y_span": [
+            401,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Les biens de fortune paſſent comme la Lune; Prov. Fortunes bleſſings flit like the Moon; or hardly continue the age of a Moon.",
+          "headword_as_printed": "Les biens de fortune paſſent comme la Lune",
+          "headword_normalised": "Les biens de fortune passent comme la Lune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "Fortunes bleſſings flit like the Moon; or hardly continue the age of a Moon.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            455
+          ]
+        },
+        {
+          "raw_entry": "Contre fortune nul ne peut; Prov. No man can withſtand his deſtiny; or, be againſt a chance.",
+          "headword_as_printed": "Contre fortune nul ne peut",
+          "headword_normalised": "Contre fortune nul ne peut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "No man can withſtand his deſtiny; or, be againſt a chance.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Aſſez fait qui fortune paſſe, & plus encor qui putain chaſſe; Prov. He does much that ill fortune miſſes, but he does more that quits a whore.",
+          "headword_as_printed": "Aſſez fait qui fortune paſſe, & plus encor qui putain chaſſe",
+          "headword_normalised": "Assez fait qui fortune passe, & plus encor qui putain chasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "He does much that ill fortune miſſes, but he does more that quits a whore.",
+          "cross_references": [],
+          "y_span": [
+            488,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Aux yeux la Lune bonne fortune; Prov. See Lune.",
+          "headword_as_printed": "Aux yeux la Lune bonne fortune",
+          "headword_normalised": "Aux yeux la Lune bonne fortune",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "See Lune.",
+          "cross_references": [
+            "Lune"
+          ],
+          "y_span": [
+            513,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Mieux vaut une once de fortune qu'une livre de ſageſſe; Prov. Better is an ounce of good fortune than a pound of good forecaſt.",
+          "headword_as_printed": "Mieux vaut une once de fortune qu'une livre de ſageſſe",
+          "headword_normalised": "Mieux vaut une once de fortune qu'une livre de sagesse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fortune",
+          "target_gloss": "Better is an ounce of good fortune than a pound of good forecaſt.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Fortuné : m. ée : f. Fortunate, happy, luckie; alſo, made fortunate, bleſſed with good hap.",
+          "headword_as_printed": "Fortuné",
+          "headword_normalised": "Fortuné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortunate, happy, luckie; alſo, made fortunate, bleſſed with good hap.",
+          "cross_references": [],
+          "y_span": [
+            554,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Fortunément. Fortunately, happily, luckily, ſucceſſively, proſperouſly.",
+          "headword_as_printed": "Fortunément",
+          "headword_normalised": "Fortunément",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortunately, happily, luckily, ſucceſſively, proſperouſly.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            594
+          ]
+        },
+        {
+          "raw_entry": "Fortuner. To make fortunate, bleſs with good hap, give good ſucceſs unto.",
+          "headword_as_printed": "Fortuner",
+          "headword_normalised": "Fortuner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To make fortunate, bleſs with good hap, give good ſucceſs unto.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            611
+          ]
+        },
+        {
+          "raw_entry": "Forvoyer. To erre, to go aſtray. See Fourvoyer.",
+          "headword_as_printed": "Forvoyer",
+          "headword_normalised": "Forvoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To erre, to go aſtray. See Fourvoyer.",
+          "cross_references": [
+            "Fourvoyer"
+          ],
+          "y_span": [
+            608,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Foſſailli m. ie : f. Ditched in, trenched about; or that hath a pit made into it.",
+          "headword_as_printed": "Foſſailli",
+          "headword_normalised": "Fossailli",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ditched in, trenched about; or that hath a pit made into it.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            644
+          ]
+        },
+        {
+          "raw_entry": "Foſſailler. To ditch it; to make a pit, or ditch.",
+          "headword_as_printed": "Foſſailler",
+          "headword_normalised": "Fossailler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ditch it; to make a pit, or ditch.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            662
+          ]
+        },
+        {
+          "raw_entry": "Foſſat : m. as Foſſé, or Foſſe. ¶ Langued.",
+          "headword_as_printed": "Foſſat",
+          "headword_normalised": "Fossat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Foſſé, or Foſſe. ¶ Langued.",
+          "cross_references": [
+            "Foſſé",
+            "Foſſe"
+          ],
+          "y_span": [
+            662,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Foſſé : m. A long hole, or pit made in the ground; hence, a dike, ditch, or trench about a town, fort, camp, cloſe, or houſe. Look Foſſé.",
+          "headword_as_printed": "Foſſé",
+          "headword_normalised": "Fossé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A long hole, or pit made in the ground; hence, a dike, ditch, or trench about a town, fort, camp, cloſe, or houſe. Look Foſſé.",
+          "cross_references": [
+            "Foſſé"
+          ],
+          "y_span": [
+            669,
+            698
+          ]
+        },
+        {
+          "raw_entry": "Cul de foſſé. A dungeon, or deep hole in a priſon for hainous malefactors.",
+          "headword_as_printed": "Cul de foſſé",
+          "headword_normalised": "Cul de fossé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſé",
+          "target_gloss": "A dungeon, or deep hole in a priſon for hainous malefactors.",
+          "cross_references": [],
+          "y_span": [
+            696,
+            714
+          ]
+        },
+        {
+          "raw_entry": "Entre la haye & le foſſé. Between bark and tree; on narrow tearms; at a ſtrait pinch; when one hath but little ſhift to make for himſelf; when he muſt either break through the hedge, and be ſcratched; or, wade through the ditch, and be wet.",
+          "headword_as_printed": "Entre la haye & le foſſé",
+          "headword_normalised": "Entre la haye & le fossé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſé",
+          "target_gloss": "Between bark and tree; on narrow tearms; at a ſtrait pinch; when one hath but little ſhift to make for himſelf; when he muſt either break through the hedge, and be ſcratched; or, wade through the ditch, and be wet.",
+          "cross_references": [],
+          "y_span": [
+            713,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Faire de la terre le foſſé. To diſpoſe of his own at his own pleaſure; or, to make reaſonable good ſhift with that he hath; or, by charging to diſcharge, by hurting to help, himſelf.",
+          "headword_as_printed": "Faire de la terre le foſſé",
+          "headword_normalised": "Faire de la terre le fossé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſé",
+          "target_gloss": "To diſpoſe of his own at his own pleaſure; or, to make reaſonable good ſhift with that he hath; or, by charging to diſcharge, by hurting to help, himſelf.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            804
+          ]
+        },
+        {
+          "raw_entry": "De terre d'autruy remplir ſon foſſé. To make up his mouth, or ſtuff his purſe full, with another mans money.",
+          "headword_as_printed": "De terre d'autruy remplir ſon foſſé",
+          "headword_normalised": "De terre d'autruy remplir son fossé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſé",
+          "target_gloss": "To make up his mouth, or ſtuff his purſe full, with another mans money.",
+          "cross_references": [],
+          "y_span": [
+            799,
+            827
+          ]
+        },
+        {
+          "raw_entry": "Foſſe : f. Any pit, or hole; but moſt commonly that which is round (for Foſſé is more properly a long one) and made into, and appearing above, the ground (for a cave, den, or hollow,",
+          "headword_as_printed": "Foſſe",
+          "headword_normalised": "Fosse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Any pit, or hole; but moſt commonly that which is round (for Foſſé is more properly a long one) and made into, and appearing above, the ground (for a cave, den, or hollow,",
+          "cross_references": [
+            "Foſſé"
+          ],
+          "y_span": [
+            825,
+            863
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "FOU",
+      "printed_line_count": 85,
+      "leading_continuation_text": "whoſe greater part is hidden under ground, is more fitly treamed, Caverne, &c.) hence, a grave, a Mote, a pond for fiſh; and ſometimes (though ſeldom) a ditch, trench, or deep channel.",
+      "entries": [
+        {
+          "raw_entry": "Foſſe coye. A privy, jakes, houſe of office.",
+          "headword_as_printed": "Foſſe coye",
+          "headword_normalised": "Fosse coye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſe",
+          "target_gloss": "A privy, jakes, houſe of office.",
+          "cross_references": [],
+          "y_span": [
+            149,
+            162
+          ]
+        },
+        {
+          "raw_entry": "Foſſe à poiſſons. A little fiſh pond, or ſtue for fiſh.",
+          "headword_as_printed": "Foſſe à poiſſons",
+          "headword_normalised": "Fosse à poissons",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſe",
+          "target_gloss": "A little fiſh pond, or ſtue for fiſh.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Il eſt ſur le bord de la foſſe. He hath already one foot in the grave.",
+          "headword_as_printed": "Il eſt ſur le bord de la foſſe",
+          "headword_normalised": "Il est sur le bord de la fosse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſe",
+          "target_gloss": "He hath already one foot in the grave.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Mettre les clefs ſur la foſſe. A widow to renounce the adminiſtration of her husbands goods.",
+          "headword_as_printed": "Mettre les clefs ſur la foſſe",
+          "headword_normalised": "Mettre les clefs sur la fosse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſe",
+          "target_gloss": "A widow to renounce the adminiſtration of her husbands goods.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            222
+          ]
+        },
+        {
+          "raw_entry": "Vn aveugle meine l'autre en la foſſe; Prov. Look Aveugle.",
+          "headword_as_printed": "Vn aveugle meine l'autre en la foſſe",
+          "headword_normalised": "Vn aveugle meine l'autre en la fosse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſe",
+          "target_gloss": "Look Aveugle.",
+          "cross_references": [
+            "Aveugle"
+          ],
+          "y_span": [
+            218,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Foſſelu : m. uë : f. Dimpled; that hath a little pit, or hole in the midſt of it.",
+          "headword_as_printed": "Foſſelu",
+          "headword_normalised": "Fosselu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dimpled; that hath a little pit, or hole in the midſt of it.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Foſſette : f. A little pit; ſmall hole; narrow ditch, or trench; alſo, a dimple on the cheek; or chin; alſo, the hollowneſs that is between the ſhoulder blades.",
+          "headword_as_printed": "Foſſette",
+          "headword_normalised": "Fossette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little pit; ſmall hole; narrow ditch, or trench; alſo, a dimple on the cheek; or chin; alſo, the hollowneſs that is between the ſhoulder blades.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Foſſette de l'œil. The eye-pit.",
+          "headword_as_printed": "Foſſette de l'œil",
+          "headword_normalised": "Fossette de l'œil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſette",
+          "target_gloss": "The eye-pit.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Foſſette de la teſte. The nape of the neck.",
+          "headword_as_printed": "Foſſette de la teſte",
+          "headword_normalised": "Fossette de la teste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſette",
+          "target_gloss": "The nape of the neck.",
+          "cross_references": [],
+          "y_span": [
+            287,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Jouër à la foſſette. To play at cherry-pit (with nuts.)",
+          "headword_as_printed": "Jouër à la foſſette",
+          "headword_normalised": "Jouër à la fossette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſette",
+          "target_gloss": "To play at cherry-pit (with nuts.)",
+          "cross_references": [],
+          "y_span": [
+            297,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Foſſetterie : f. Pockineſs, or being full of pock-holes.",
+          "headword_as_printed": "Foſſetterie",
+          "headword_normalised": "Fossetterie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pockineſs, or being full of pock-holes.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            332
+          ]
+        },
+        {
+          "raw_entry": "Fiſſetteux : m. euſe : f. Full of little pits, pockards, or pockholes.",
+          "headword_as_printed": "Fiſſetteux",
+          "headword_normalised": "Fissetteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of little pits, pockards, or pockholes.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Foſſile. Grand f. The biger of the two bones in the leg.",
+          "headword_as_printed": "Foſſile",
+          "headword_normalised": "Fossile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grand f. The biger of the two bones in the leg.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Petite foſſile. The leſs. Look Focile.",
+          "headword_as_printed": "Petite foſſile",
+          "headword_normalised": "Petite fossile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſile",
+          "target_gloss": "The leſs. Look Focile.",
+          "cross_references": [
+            "Focile"
+          ],
+          "y_span": [
+            365,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Foſſile : com. which is, or may be, digged.",
+          "headword_as_printed": "Foſſile",
+          "headword_normalised": "Fossile",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "which is, or may be, digged.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Foſſoir : m. as Hoyau.",
+          "headword_as_printed": "Foſſoir",
+          "headword_normalised": "Fossoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Hoyau.",
+          "cross_references": [
+            "Hoyau"
+          ],
+          "y_span": [
+            381,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Entre deux comperes ſe perdit le foſſoir; Prov. Between two ſtools the tail goes to the ground; or, as under Compere.",
+          "headword_as_printed": "Entre deux comperes ſe perdit le foſſoir",
+          "headword_normalised": "Entre deux comperes se perdit le fossoir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foſſoir",
+          "target_gloss": "Between two ſtools the tail goes to the ground; or, as under Compere.",
+          "cross_references": [
+            "Compere"
+          ],
+          "y_span": [
+            391,
+            427
+          ]
+        },
+        {
+          "raw_entry": "† Foſſourer : as Foſſoyer.",
+          "headword_as_printed": "Foſſourer",
+          "headword_normalised": "Fossourer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Foſſoyer.",
+          "cross_references": [
+            "Foſſoyer"
+          ],
+          "y_span": [
+            434,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Foſſoyant. Digging, ditching, trenching.",
+          "headword_as_printed": "Foſſoyant",
+          "headword_normalised": "Fossoyant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Digging, ditching, trenching.",
+          "cross_references": [],
+          "y_span": [
+            452,
+            469
+          ]
+        },
+        {
+          "raw_entry": "Foſſoye : f. A certain garment uſed in old time.",
+          "headword_as_printed": "Foſſoye",
+          "headword_normalised": "Fossoye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain garment uſed in old time.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Foſſoyé : m. ée : f. Digged; ditched, trenched about.",
+          "headword_as_printed": "Foſſoyé",
+          "headword_normalised": "Fossoyé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Digged; ditched, trenched about.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            499
+          ]
+        },
+        {
+          "raw_entry": "Foſſoyement : m. A digging; a ditching, trenching, pit-making.",
+          "headword_as_printed": "Foſſoyement",
+          "headword_normalised": "Fossoyement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A digging; a ditching, trenching, pit-making.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Foſſoyer. To dig, to ditch, or trench about; to make a pit.",
+          "headword_as_printed": "Foſſoyer",
+          "headword_normalised": "Fossoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To dig, to ditch, or trench about; to make a pit.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            504
+          ]
+        },
+        {
+          "raw_entry": "Foſſoyeur : m. A digger, or ditcher; alſo, a grave-maker.",
+          "headword_as_printed": "Foſſoyeur",
+          "headword_normalised": "Fossoyeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A digger, or ditcher; alſo, a grave-maker.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Foſſoyeure : f. A digging; a ditching, a pit-making.",
+          "headword_as_printed": "Foſſoyeure",
+          "headword_normalised": "Fossoyeure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A digging; a ditching, a pit-making.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Foterle. Saraſins Birthwort, or Hart-wort.",
+          "headword_as_printed": "Foterle",
+          "headword_normalised": "Foterle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saraſins Birthwort, or Hart-wort.",
+          "cross_references": [],
+          "y_span": [
+            537,
+            551
+          ]
+        },
+        {
+          "raw_entry": "Foterne : as Foterle.",
+          "headword_as_printed": "Foterne",
+          "headword_normalised": "Foterne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Foterle.",
+          "cross_references": [
+            "Foterle"
+          ],
+          "y_span": [
+            545,
+            556
+          ]
+        },
+        {
+          "raw_entry": "† Fotu : m. A fomentation, or medicine, applyed to warm, or comfort, a diſeaſed part.",
+          "headword_as_printed": "Fotu",
+          "headword_normalised": "Fotu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fomentation, or medicine, applyed to warm, or comfort, a diſeaſed part.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Fou : m. A Beech-tree.",
+          "headword_as_printed": "Fou",
+          "headword_normalised": "Fou",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Beech-tree.",
+          "cross_references": [],
+          "y_span": [
+            571,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Fou. (Buvez-fou; venez fou; Drink, or come, out) corruptly uſed for Fols.",
+          "headword_as_printed": "Fou",
+          "headword_normalised": "Fou",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Buvez-fou; venez fou; Drink, or come, out) corruptly uſed for Fols.",
+          "cross_references": [
+            "Fols"
+          ],
+          "y_span": [
+            579,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Foüace : f. A thick cake haſtily baked, on a hot harth, by hot imbers laid on it, and burning coals over them; a round Bun; alſo, a great Kid, Baven, or faggot of ſmall ſticks. Look Fougaſſe.",
+          "headword_as_printed": "Foüace",
+          "headword_normalised": "Foüace",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thick cake haſtily baked, on a hot harth, by hot imbers laid on it, and burning coals over them; a round Bun; alſo, a great Kid, Baven, or faggot of ſmall ſticks. Look Fougaſſe.",
+          "cross_references": [
+            "Fougaſſe"
+          ],
+          "y_span": [
+            598,
+            643
+          ]
+        },
+        {
+          "raw_entry": "Manger ſa foüace ſans pain. To eat dry bread for want of other victuals.",
+          "headword_as_printed": "Manger ſa foüace ſans pain",
+          "headword_normalised": "Manger sa foüace sans pain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Foüace",
+          "target_gloss": "To eat dry bread for want of other victuals.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            662
+          ]
+        },
+        {
+          "raw_entry": "Foüacier:m. One that makes,or ſells,Foüaces.",
+          "headword_as_printed": "Foüacier",
+          "headword_normalised": "Foüacier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One that makes,or ſells,Foüaces.",
+          "cross_references": [
+            "Foüace"
+          ],
+          "y_span": [
+            659,
+            670
+          ]
+        },
+        {
+          "raw_entry": "Foüage. An yearly tax, or duty, levied in old time by ſupream Lords upon every chimney, or houſe-fire kept within their dominions; In Charles the fifths time it was 4 livres Tourn. ſince that time, in moſt places, the Tailles have been introduced in lieu thereof.",
+          "headword_as_printed": "Foüage",
+          "headword_normalised": "Foüage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An yearly tax, or duty, levied in old time by ſupream Lords upon every chimney, or houſe-fire kept within their dominions; In Charles the fifths time it was 4 livres Tourn. ſince that time, in moſt places, the Tailles have been introduced in lieu thereof.",
+          "cross_references": [],
+          "y_span": [
+            668,
+            723
+          ]
+        },
+        {
+          "raw_entry": "Foüaille. The reward which hunters give their dogs at the death of a wild Swine.",
+          "headword_as_printed": "Foüaille",
+          "headword_normalised": "Foüaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The reward which hunters give their dogs at the death of a wild Swine.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            739
+          ]
+        },
+        {
+          "raw_entry": "Foüailler : m. The ſindging, or dreſſing of a wild Swine.",
+          "headword_as_printed": "Foüailler",
+          "headword_normalised": "Foüailler",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſindging, or dreſſing of a wild Swine.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            757
+          ]
+        },
+        {
+          "raw_entry": "Foüant : m. A Musk-cat; or, as Fouïnne.",
+          "headword_as_printed": "Foüant",
+          "headword_normalised": "Foüant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Musk-cat; or, as Fouïnne.",
+          "cross_references": [
+            "Fouïnne"
+          ],
+          "y_span": [
+            755,
+            767
+          ]
+        },
+        {
+          "raw_entry": "Fouarre : as Foarre.",
+          "headword_as_printed": "Fouarre",
+          "headword_normalised": "Fouarre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Foarre.",
+          "cross_references": [
+            "Foarre"
+          ],
+          "y_span": [
+            764,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Foüaſſe : f. A Bun, or Cake haſtily baked. Look Foüace.",
+          "headword_as_printed": "Foüaſſe",
+          "headword_normalised": "Foüasse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Bun, or Cake haſtily baked. Look Foüace.",
+          "cross_references": [
+            "Foüace"
+          ],
+          "y_span": [
+            771,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Foüaſſier. A Cake-maker; as Foüacier.",
+          "headword_as_printed": "Foüaſſier",
+          "headword_normalised": "Foüassier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cake-maker; as Foüacier.",
+          "cross_references": [
+            "Foüacier"
+          ],
+          "y_span": [
+            789,
+            800
+          ]
+        },
+        {
+          "raw_entry": "Foucque : f. A Coote, or fen-Duck.",
+          "headword_as_printed": "Foucque",
+          "headword_normalised": "Foucque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Coote, or fen-Duck.",
+          "cross_references": [],
+          "y_span": [
+            798,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Foudre : as Fouldre.",
+          "headword_as_printed": "Foudre",
+          "headword_normalised": "Foudre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fouldre.",
+          "cross_references": [
+            "Fouldre"
+          ],
+          "y_span": [
+            806,
+            817
+          ]
+        },
+        {
+          "raw_entry": "Foudroyant. Thunder-ſtriking; darting thunderbolts; violently beating, impetuouſly bearing down (as thunder, and lightning) whatſoever it lights on.",
+          "headword_as_printed": "Foudroyant",
+          "headword_normalised": "Foudroyant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thunder-ſtriking; darting thunderbolts; violently beating, impetuouſly bearing down (as thunder, and lightning) whatſoever it lights on.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Foudroyer : as Fouldroyer.",
+          "headword_as_printed": "Foudroyer",
+          "headword_normalised": "Foudroyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Fouldroyer.",
+          "cross_references": [
+            "Fouldroyer"
+          ],
+          "y_span": [
+            849,
+            860
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Foſſe",
+      "headword_normalised": "Fosse",
+      "merged_raw_entry": "Foſſe : f. Any pit, or hole; but moſt commonly that which is round (for Foſſé is more properly a long one) and made into, and appearing above, the ground (for a cave, den, or hollow, whoſe greater part is hidden under ground, is more fitly treamed, Caverne, &c.) hence, a grave, a Mote, a pond for fiſh; and ſometimes (though ſeldom) a ditch, trench, or deep channel.",
+      "merged_target_gloss": "Any pit, or hole; but moſt commonly that which is round (for Foſſé is more properly a long one) and made into, and appearing above, the ground (for a cave, den, or hollow, whoſe greater part is hidden under ground, is more fitly treamed, Caverne, &c.) hence, a grave, a Mote, a pond for fiſh; and ſometimes (though ſeldom) a ditch, trench, or deep channel."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n293/mode/1up",
+    "width": 6209,
+    "height": 10352,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 816,
+      "x_div1": 2484,
+      "x_div2": 4160,
+      "x_right": 5812,
+      "y_frame_top": 880,
+      "y_header_bot": 1164,
+      "y_frame_bot": 8992
+    },
+    "vision_col_lines": [
+      85,
+      85,
+      86
+    ]
+  }
+}

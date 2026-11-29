@@ -1,0 +1,3250 @@
+{
+  "leaf_num": 673,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "FEL",
+    "FER",
+    "FIE"
+  ],
+  "signature": null,
+  "catchword": "To",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "FEL",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A feather. Plume.",
+          "headword_as_printed": "feather",
+          "headword_normalised": "feather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plume.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            142
+          ]
+        },
+        {
+          "raw_entry": "A little feather. Plumette.",
+          "headword_as_printed": "feather",
+          "headword_normalised": "feather",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feather",
+          "target_gloss": "Plumette.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            169
+          ]
+        },
+        {
+          "raw_entry": "Feathers. Plumage.",
+          "headword_as_printed": "Feathers",
+          "headword_normalised": "Feathers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plumage.",
+          "cross_references": [],
+          "y_span": [
+            167,
+            179
+          ]
+        },
+        {
+          "raw_entry": "A plume of feathers. Plumail, plumart.",
+          "headword_as_printed": "feathers",
+          "headword_normalised": "feathers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feathers",
+          "target_gloss": "Plumail, plumart.",
+          "cross_references": [],
+          "y_span": [
+            204,
+            222
+          ]
+        },
+        {
+          "raw_entry": "Full of feathers. Plumeux.",
+          "headword_as_printed": "feathers",
+          "headword_normalised": "feathers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feathers",
+          "target_gloss": "Plumeux.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            232
+          ]
+        },
+        {
+          "raw_entry": "A bunch of feathers. Plumaceau, plumart.",
+          "headword_as_printed": "feathers",
+          "headword_normalised": "feathers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feathers",
+          "target_gloss": "Plumaceau, plumart.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Featherfew. Voyez Feverfew, and federfew.",
+          "headword_as_printed": "Featherfew",
+          "headword_normalised": "Featherfew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Feverfew, and federfew.",
+          "cross_references": [
+            "Feverfew",
+            "federfew"
+          ],
+          "y_span": [
+            230,
+            241
+          ]
+        },
+        {
+          "raw_entry": "A feather-maker. Plumaſſier.",
+          "headword_as_printed": "feather-maker",
+          "headword_normalised": "feather-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Plumaſſier.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            241
+          ]
+        },
+        {
+          "raw_entry": "To pluck the feathers off. Voyez to Plume.",
+          "headword_as_printed": "feathers",
+          "headword_normalised": "feathers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feathers",
+          "target_gloss": "Voyez to Plume.",
+          "cross_references": [
+            "to Plume"
+          ],
+          "y_span": [
+            230,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Feathered. Qui a des plumes.",
+          "headword_as_printed": "Feathered",
+          "headword_normalised": "Feathered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Qui a des plumes.",
+          "cross_references": [],
+          "y_span": [
+            230,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Feature. Mine, le traict du viſage.",
+          "headword_as_printed": "Feature",
+          "headword_normalised": "Feature",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mine, le traict du viſage.",
+          "cross_references": [],
+          "y_span": [
+            239,
+            250
+          ]
+        },
+        {
+          "raw_entry": "A feaver. Fievre, fiebvre.",
+          "headword_as_printed": "feaver",
+          "headword_normalised": "feaver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fievre, fiebvre.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            259
+          ]
+        },
+        {
+          "raw_entry": "A ſleight feaver, or ague. Fiebvrette.",
+          "headword_as_printed": "feaver",
+          "headword_normalised": "feaver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feaver",
+          "target_gloss": "Fiebvrette.",
+          "cross_references": [],
+          "y_span": [
+            257,
+            268
+          ]
+        },
+        {
+          "raw_entry": "A burning feaver. Fievre ardente, chaud mal,",
+          "headword_as_printed": "feaver",
+          "headword_normalised": "feaver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feaver",
+          "target_gloss": "Fievre ardente, chaud mal,",
+          "cross_references": [],
+          "y_span": [
+            266,
+            286
+          ]
+        },
+        {
+          "raw_entry": "A continual Feaver. Fievre continue.",
+          "headword_as_printed": "Feaver",
+          "headword_normalised": "Feaver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feaver",
+          "target_gloss": "Fievre continue.",
+          "cross_references": [],
+          "y_span": [
+            284,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Feaver-wort. Sacotin.",
+          "headword_as_printed": "Feaver-wort",
+          "headword_normalised": "Feaver-wort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sacotin.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Feaverfew. Tanée, maronne, aſpergoute; ou comme Federfew, lequel Voyez.",
+          "headword_as_printed": "Feaverfew",
+          "headword_normalised": "Feaverfew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Tanée, maronne, aſpergoute; ou comme Federfew, lequel Voyez.",
+          "cross_references": [
+            "Federfew"
+          ],
+          "y_span": [
+            301,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Feaveriſh. Fievreux, febril, febrifique.",
+          "headword_as_printed": "Feaveriſh",
+          "headword_normalised": "Feaverish",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fievreux, febril, febrifique.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            330
+          ]
+        },
+        {
+          "raw_entry": "February. Fevrier, febvrier.",
+          "headword_as_printed": "February",
+          "headword_normalised": "February",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fevrier, febvrier.",
+          "cross_references": [],
+          "y_span": [
+            328,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Fed. Repu, alimenté, nourri, paiſſu.",
+          "headword_as_printed": "Fed",
+          "headword_normalised": "Fed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Repu, alimenté, nourri, paiſſu.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            349
+          ]
+        },
+        {
+          "raw_entry": "Fed on. Mangé.",
+          "headword_as_printed": "Fed",
+          "headword_normalised": "Fed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fed",
+          "target_gloss": "Mangé.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            357
+          ]
+        },
+        {
+          "raw_entry": "Fed with corn. Agrené, aggrené.",
+          "headword_as_printed": "Fed",
+          "headword_normalised": "Fed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fed",
+          "target_gloss": "Agrené, aggrené.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            366
+          ]
+        },
+        {
+          "raw_entry": "Fed with the hand. Appaſtelé.",
+          "headword_as_printed": "Fed",
+          "headword_normalised": "Fed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fed",
+          "target_gloss": "Appaſtelé.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Fedderfew. Matricaire, matricave, maronne, mincefeuille.",
+          "headword_as_printed": "Fedderfew",
+          "headword_normalised": "Fedderfew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Matricaire, matricave, maronne, mincefeuille.",
+          "cross_references": [],
+          "y_span": [
+            373,
+            394
+          ]
+        },
+        {
+          "raw_entry": "A fedle. Belaud, mignot, bedaud.",
+          "headword_as_printed": "fedle",
+          "headword_normalised": "fedle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Belaud, mignot, bedaud.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            401
+          ]
+        },
+        {
+          "raw_entry": "To fedle. Cadeler, mignoter, mignarder, amignoter. Voyez to Cocker.",
+          "headword_as_printed": "fedle",
+          "headword_normalised": "fedle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cadeler, mignoter, mignarder, amignoter. Voyez to Cocker.",
+          "cross_references": [
+            "to Cocker"
+          ],
+          "y_span": [
+            399,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Fedled Cadelé, mignardé.",
+          "headword_as_printed": "Fedled",
+          "headword_normalised": "Fedled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cadelé, mignardé.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            428
+          ]
+        },
+        {
+          "raw_entry": "A fedling. Mignotiſe.",
+          "headword_as_printed": "fedling",
+          "headword_normalised": "fedling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mignotiſe.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            439
+          ]
+        },
+        {
+          "raw_entry": "A fee. Guerdon, ſalaire, penſion.",
+          "headword_as_printed": "fee",
+          "headword_normalised": "fee",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Guerdon, ſalaire, penſion.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            463
+          ]
+        },
+        {
+          "raw_entry": "To be in fee with. Eſtre en penſion.",
+          "headword_as_printed": "fee",
+          "headword_normalised": "fee",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fee",
+          "target_gloss": "Eſtre en penſion.",
+          "cross_references": [],
+          "y_span": [
+            497,
+            508
+          ]
+        },
+        {
+          "raw_entry": "Fees (or vailes.) Menus droicts.",
+          "headword_as_printed": "Fees",
+          "headword_normalised": "Fees",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Menus droicts.",
+          "cross_references": [],
+          "y_span": [
+            506,
+            518
+          ]
+        },
+        {
+          "raw_entry": "A fee-ſimple. Fief.",
+          "headword_as_printed": "fee-ſimple",
+          "headword_normalised": "fee-simple",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fief.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            539
+          ]
+        },
+        {
+          "raw_entry": "A fee-farme. Fiefferme, adcenſivement, bail à ferme d'heritage.",
+          "headword_as_printed": "fee-farme",
+          "headword_normalised": "fee-farme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiefferme, adcenſivement, bail à ferme d'heritage.",
+          "cross_references": [],
+          "y_span": [
+            531,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Held in fee-farme. Main ferme.",
+          "headword_as_printed": "fee-farme",
+          "headword_normalised": "fee-farme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fee-farme",
+          "target_gloss": "Main ferme.",
+          "cross_references": [],
+          "y_span": [
+            550,
+            561
+          ]
+        },
+        {
+          "raw_entry": "To alien in fee-farme. Alberger.",
+          "headword_as_printed": "fee-farme",
+          "headword_normalised": "fee-farme",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fee-farme",
+          "target_gloss": "Alberger.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Feeble. Foible; alangouri, caduque, flaque, ohié.",
+          "headword_as_printed": "Feeble",
+          "headword_normalised": "Feeble",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foible; alangouri, caduque, flaque, ohié.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            589
+          ]
+        },
+        {
+          "raw_entry": "To make feeble. Affoiblir, ohier. Voyez to Enfeeble.",
+          "headword_as_printed": "feeble",
+          "headword_normalised": "feeble",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feeble",
+          "target_gloss": "Affoiblir, ohier. Voyez to Enfeeble.",
+          "cross_references": [
+            "to Enfeeble"
+          ],
+          "y_span": [
+            587,
+            597
+          ]
+        },
+        {
+          "raw_entry": "To grow feeble. Alachir, s'alangourir, s'afflaquir, s'avachir.",
+          "headword_as_printed": "feeble",
+          "headword_normalised": "feeble",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feeble",
+          "target_gloss": "Alachir, s'alangourir, s'afflaquir, s'avachir.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Grown feeble. Alachi.",
+          "headword_as_printed": "feeble",
+          "headword_normalised": "feeble",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feeble",
+          "target_gloss": "Alachi.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            597
+          ]
+        },
+        {
+          "raw_entry": "A growing feeble. Alachiſſement.",
+          "headword_as_printed": "feeble",
+          "headword_normalised": "feeble",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feeble",
+          "target_gloss": "Alachiſſement.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Feebleneſſe. Foibleſſe, ohie.",
+          "headword_as_printed": "Feebleneſſe",
+          "headword_normalised": "Feeblenesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foibleſſe, ohie.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Aged feebleneſſe. Caducité.",
+          "headword_as_printed": "feebleneſſe",
+          "headword_normalised": "feeblenesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Feebleneſſe",
+          "target_gloss": "Caducité.",
+          "cross_references": [],
+          "y_span": [
+            587,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Feebly. Foiblement.",
+          "headword_as_printed": "Feebly",
+          "headword_normalised": "Feebly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Foiblement.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            606
+          ]
+        },
+        {
+          "raw_entry": "To feed. Paiſtre, repaiſtre, alimenter, nourrir; s'aviander, paſturer.",
+          "headword_as_printed": "feed",
+          "headword_normalised": "feed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paiſtre, repaiſtre, alimenter, nourrir; s'aviander, paſturer.",
+          "cross_references": [],
+          "y_span": [
+            604,
+            624
+          ]
+        },
+        {
+          "raw_entry": "To feed on. Manger.",
+          "headword_as_printed": "feed",
+          "headword_normalised": "feed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feed",
+          "target_gloss": "Manger.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            632
+          ]
+        },
+        {
+          "raw_entry": "To feed ravenouſly. Galiffrer, morfiailler.",
+          "headword_as_printed": "feed",
+          "headword_normalised": "feed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feed",
+          "target_gloss": "Galiffrer, morfiailler.",
+          "cross_references": [],
+          "y_span": [
+            630,
+            643
+          ]
+        },
+        {
+          "raw_entry": "To feede with corne. Aggrener, agrener.",
+          "headword_as_printed": "feede",
+          "headword_normalised": "feede",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feed",
+          "target_gloss": "Aggrener, agrener.",
+          "cross_references": [],
+          "y_span": [
+            639,
+            651
+          ]
+        },
+        {
+          "raw_entry": "To feed by hand. Appaſteler.",
+          "headword_as_printed": "feed",
+          "headword_normalised": "feed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feed",
+          "target_gloss": "Appaſteler.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            659
+          ]
+        },
+        {
+          "raw_entry": "A feeder. Qui repaiſt, mangeur, nourriſſeur.",
+          "headword_as_printed": "feeder",
+          "headword_normalised": "feeder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Qui repaiſt, mangeur, nourriſſeur.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            668
+          ]
+        },
+        {
+          "raw_entry": "A ravenous feeder. Galaffre, galiffre.",
+          "headword_as_printed": "feeder",
+          "headword_normalised": "feeder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeder",
+          "target_gloss": "Galaffre, galiffre.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            687
+          ]
+        },
+        {
+          "raw_entry": "A feeding. Paſture, paſturage, nourriſſement; paſt, paſturement.",
+          "headword_as_printed": "feeding",
+          "headword_normalised": "feeding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſture, paſturage, nourriſſement; paſt, paſturement.",
+          "cross_references": [],
+          "y_span": [
+            701,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Much feeding. Alimenteux.",
+          "headword_as_printed": "feeding",
+          "headword_normalised": "feeding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeding",
+          "target_gloss": "Alimenteux.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Feeding, or feeding on. Mangeant.",
+          "headword_as_printed": "Feeding",
+          "headword_normalised": "Feeding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeding",
+          "target_gloss": "Mangeant.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Ravenous, or greedy feeding. Galaffrerie, morſaille, mangerie.",
+          "headword_as_printed": "feeding",
+          "headword_normalised": "feeding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeding",
+          "target_gloss": "Galaffrerie, morſaille, mangerie.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Feeding for cattel. Paſturage.",
+          "headword_as_printed": "Feeding",
+          "headword_normalised": "Feeding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeding",
+          "target_gloss": "Paſturage.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            740
+          ]
+        },
+        {
+          "raw_entry": "The feeding of Wild Boores. Mangeure.",
+          "headword_as_printed": "feeding",
+          "headword_normalised": "feeding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeding",
+          "target_gloss": "Mangeure.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            749
+          ]
+        },
+        {
+          "raw_entry": "To feele. Sentir.",
+          "headword_as_printed": "feele",
+          "headword_normalised": "feele",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sentir.",
+          "cross_references": [],
+          "y_span": [
+            748,
+            757
+          ]
+        },
+        {
+          "raw_entry": "To feele ſoftly. Attoucher, palper.",
+          "headword_as_printed": "feele",
+          "headword_normalised": "feele",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feele",
+          "target_gloss": "Attoucher, palper.",
+          "cross_references": [],
+          "y_span": [
+            755,
+            767
+          ]
+        },
+        {
+          "raw_entry": "A feeling. Sentiment, ſentement,",
+          "headword_as_printed": "feeling",
+          "headword_normalised": "feeling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sentiment, ſentement,",
+          "cross_references": [],
+          "y_span": [
+            765,
+            775
+          ]
+        },
+        {
+          "raw_entry": "A ſoft feeling of. Attouchement, attrectation.",
+          "headword_as_printed": "feeling",
+          "headword_normalised": "feeling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeling",
+          "target_gloss": "Attouchement, attrectation.",
+          "cross_references": [],
+          "y_span": [
+            774,
+            784
+          ]
+        },
+        {
+          "raw_entry": "The ſence of feeling. Sentive.",
+          "headword_as_printed": "feeling",
+          "headword_normalised": "feeling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feeling",
+          "target_gloss": "Sentive.",
+          "cross_references": [],
+          "y_span": [
+            783,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Feeld, and feend. Voyez Field and Fiend.",
+          "headword_as_printed": "Feeld, and feend",
+          "headword_normalised": "Feeld, and feend",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Field and Fiend.",
+          "cross_references": [
+            "Field",
+            "Fiend"
+          ],
+          "y_span": [
+            791,
+            802
+          ]
+        },
+        {
+          "raw_entry": "The felanders. Filandres.",
+          "headword_as_printed": "felanders",
+          "headword_normalised": "felanders",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Filandres.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Full of the felanders. Filandré.",
+          "headword_as_printed": "felanders",
+          "headword_normalised": "felanders",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "felanders",
+          "target_gloss": "Filandré.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            820
+          ]
+        },
+        {
+          "raw_entry": "Felicity. Felicité, heureté, heureuſeté, heurté.",
+          "headword_as_printed": "Felicity",
+          "headword_normalised": "Felicity",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Felicité, heureté, heureuſeté, heurté.",
+          "cross_references": [],
+          "y_span": [
+            818,
+            838
+          ]
+        },
+        {
+          "raw_entry": "A fell. Peau, panne.",
+          "headword_as_printed": "fell",
+          "headword_normalised": "fell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peau, panne.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            846
+          ]
+        },
+        {
+          "raw_entry": "A Fell-monger. Peaucier, Pelletier, megiſſier, megicier.",
+          "headword_as_printed": "Fell-monger",
+          "headword_normalised": "Fell-monger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peaucier, Pelletier, megiſſier, megicier.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            866
+          ]
+        },
+        {
+          "raw_entry": "Fell. Atroce, felon; havre, affreux.",
+          "headword_as_printed": "Fell",
+          "headword_normalised": "Fell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Atroce, felon; havre, affreux.",
+          "cross_references": [],
+          "y_span": [
+            863,
+            873
+          ]
+        },
+        {
+          "raw_entry": "To fell down. Terraſſer, aſſommer, abattre, avaller.",
+          "headword_as_printed": "fell",
+          "headword_normalised": "fell",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Terraſſer, aſſommer, abattre, avaller.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            890
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "FER",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Felled down. Aſſommé, terraſſé, abbatu, avallé.",
+          "headword_as_printed": "Felled",
+          "headword_normalised": "Felled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſſommé, terraſſé, abbatu, avallé.",
+          "cross_references": [],
+          "y_span": [
+            120,
+            141
+          ]
+        },
+        {
+          "raw_entry": "A feller down to the earth. Aſſommeur, abbateur, avalleur.",
+          "headword_as_printed": "feller",
+          "headword_normalised": "feller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aſſommeur, abbateur, avalleur.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            159
+          ]
+        },
+        {
+          "raw_entry": "A feller of wood. Boicheron.",
+          "headword_as_printed": "feller",
+          "headword_normalised": "feller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Boicheron.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            167
+          ]
+        },
+        {
+          "raw_entry": "A felling down. Abbatement, abbateure.",
+          "headword_as_printed": "felling",
+          "headword_normalised": "felling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abbatement, abbateure.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            177
+          ]
+        },
+        {
+          "raw_entry": "Felneſſe. Atrocité, felonnie, affreuſeté:",
+          "headword_as_printed": "Felneſſe",
+          "headword_normalised": "Felnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Atrocité, felonnie, affreuſeté:",
+          "cross_references": [],
+          "y_span": [
+            174,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Felly. Atrocement, felonnement, affreuſement.",
+          "headword_as_printed": "Felly",
+          "headword_normalised": "Felly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Atrocement, felonnement, affreuſement.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            202
+          ]
+        },
+        {
+          "raw_entry": "A fellon. Criminel, larron. Voyez Felon.",
+          "headword_as_printed": "fellon",
+          "headword_normalised": "fellon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Criminel, larron. Voyez Felon.",
+          "cross_references": [
+            "Felon"
+          ],
+          "y_span": [
+            201,
+            212
+          ]
+        },
+        {
+          "raw_entry": "A fellow. Compagnon; macar, adjoinct, pair.",
+          "headword_as_printed": "fellow",
+          "headword_normalised": "fellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Compagnon; macar, adjoinct, pair.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            222
+          ]
+        },
+        {
+          "raw_entry": "A fellow (or match.) Un pareil.",
+          "headword_as_printed": "fellow",
+          "headword_normalised": "fellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Un pareil.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            230
+          ]
+        },
+        {
+          "raw_entry": "A baſe fellow. Hallefeſſier.",
+          "headword_as_printed": "fellow",
+          "headword_normalised": "fellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fellow",
+          "target_gloss": "Hallefeſſier.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            239
+          ]
+        },
+        {
+          "raw_entry": "A good fellow. Bon compagnon, goinfre, gale bon temps, gaultier, bon rompu, affieux, averlan.",
+          "headword_as_printed": "fellow",
+          "headword_normalised": "fellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fellow",
+          "target_gloss": "Bon compagnon, goinfre, gale bon temps, gaultier, bon rompu, affieux, averlan.",
+          "cross_references": [],
+          "y_span": [
+            237,
+            265
+          ]
+        },
+        {
+          "raw_entry": "The fellows of a wheel. Jarrons d'une rouë, jantes.",
+          "headword_as_printed": "fellows",
+          "headword_normalised": "fellows",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fellow",
+          "target_gloss": "Jarrons d'une rouë, jantes.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            282
+          ]
+        },
+        {
+          "raw_entry": "To play the good fellow. Galler le bon temps.",
+          "headword_as_printed": "fellow",
+          "headword_normalised": "fellow",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "fellow",
+          "target_gloss": "Galler le bon temps.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Fellowſhip. Compagnie, accompagnement, alliance, aſſociation.",
+          "headword_as_printed": "Fellowſhip",
+          "headword_normalised": "Fellowship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Compagnie, accompagnement, alliance, aſſociation.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            337
+          ]
+        },
+        {
+          "raw_entry": "Fit to hold fellowſhip with. Aſſociable.",
+          "headword_as_printed": "fellowſhip",
+          "headword_normalised": "fellowship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fellowſhip",
+          "target_gloss": "Aſſociable.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            355
+          ]
+        },
+        {
+          "raw_entry": "To joyn in fellowſhip. Compagnonner, allier.",
+          "headword_as_printed": "fellowſhip",
+          "headword_normalised": "fellowship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fellowſhip",
+          "target_gloss": "Compagnonner, allier.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Joyned in fellowſhip. Compagnonné, allié.",
+          "headword_as_printed": "fellowſhip",
+          "headword_normalised": "fellowship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fellowſhip",
+          "target_gloss": "Compagnonné, allié.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            364
+          ]
+        },
+        {
+          "raw_entry": "To hold fellowſhip with. Aſſocier.",
+          "headword_as_printed": "fellowſhip",
+          "headword_normalised": "fellowship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fellowſhip",
+          "target_gloss": "Aſſocier.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Having fellowſhip of. Accompagné.",
+          "headword_as_printed": "fellowſhip",
+          "headword_normalised": "fellowship",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fellowſhip",
+          "target_gloss": "Accompagné.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            364
+          ]
+        },
+        {
+          "raw_entry": "A felon (or out-law.) Furuncule, panary.",
+          "headword_as_printed": "felon",
+          "headword_normalised": "felon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Furuncule, panary.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            373
+          ]
+        },
+        {
+          "raw_entry": "A felon. Criminel, larron. (Celuy qui commet quelque crime digne de mort; comme, meurtre, larrecin, &c.) Tirelaine.",
+          "headword_as_printed": "felon",
+          "headword_normalised": "felon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Criminel, larron. (Celuy qui commet quelque crime digne de mort; comme, meurtre, larrecin, &c.) Tirelaine.",
+          "cross_references": [],
+          "y_span": [
+            371,
+            400
+          ]
+        },
+        {
+          "raw_entry": "Felonie. Un (tel) crime qui merite la mort; larrecin.",
+          "headword_as_printed": "Felonie",
+          "headword_normalised": "Felonie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Un (tel) crime qui merite la mort; larrecin.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Felonious. Furtif, larronneux, larrecineux, felon.",
+          "headword_as_printed": "Felonious",
+          "headword_normalised": "Felonious",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Furtif, larronneux, larrecineux, felon.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            446
+          ]
+        },
+        {
+          "raw_entry": "Feloniouſly. Furtivement, larrecineuſement, felonnement.",
+          "headword_as_printed": "Feloniouſly",
+          "headword_normalised": "Feloniously",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Furtivement, larrecineuſement, felonnement.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            454
+          ]
+        },
+        {
+          "raw_entry": "Felt. Senti. Participe du verbe to Feel.",
+          "headword_as_printed": "Felt",
+          "headword_normalised": "Felt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Senti. Participe du verbe to Feel.",
+          "cross_references": [
+            "to Feel"
+          ],
+          "y_span": [
+            451,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Felt ſoftly Attouché.",
+          "headword_as_printed": "Felt",
+          "headword_normalised": "Felt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Felt",
+          "target_gloss": "Attouché.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            473
+          ]
+        },
+        {
+          "raw_entry": "A felt. Feultre, feutre.",
+          "headword_as_printed": "felt",
+          "headword_normalised": "felt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Feultre, feutre.",
+          "cross_references": [],
+          "y_span": [
+            470,
+            480
+          ]
+        },
+        {
+          "raw_entry": "To make of felt. Feultrer.",
+          "headword_as_printed": "felt",
+          "headword_normalised": "felt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "felt",
+          "target_gloss": "Feultrer.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Made of felt. Feultré, feutré.",
+          "headword_as_printed": "felt",
+          "headword_normalised": "felt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "felt",
+          "target_gloss": "Feultré, feutré.",
+          "cross_references": [],
+          "y_span": [
+            514,
+            524
+          ]
+        },
+        {
+          "raw_entry": "A felt-cloake. Caban, gaban.",
+          "headword_as_printed": "felt-cloake",
+          "headword_normalised": "felt-cloake",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caban, gaban.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A felt-maker. Feultrier.",
+          "headword_as_printed": "felt-maker",
+          "headword_normalised": "felt-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Feultrier.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A maker of felt-cloaks. Gabaonite.",
+          "headword_as_printed": "felt-cloaks",
+          "headword_normalised": "felt-cloaks",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "felt-cloake",
+          "target_gloss": "Gabaonite.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A female. Femelle.",
+          "headword_as_printed": "female",
+          "headword_normalised": "female",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Femelle.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            534
+          ]
+        },
+        {
+          "raw_entry": "Feminine. Feminin.",
+          "headword_as_printed": "Feminine",
+          "headword_normalised": "Feminine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Feminin.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            541
+          ]
+        },
+        {
+          "raw_entry": "To fence, or make a fence. Paliſſer, hayer, munir.",
+          "headword_as_printed": "fence",
+          "headword_normalised": "fence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paliſſer, hayer, munir.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            560
+          ]
+        },
+        {
+          "raw_entry": "A fence. Haye, paliſſade, paliſſe.",
+          "headword_as_printed": "fence",
+          "headword_normalised": "fence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Haye, paliſſade, paliſſe.",
+          "cross_references": [],
+          "y_span": [
+            576,
+            587
+          ]
+        },
+        {
+          "raw_entry": "To fence. Eſcrimer, tirer aux armes.",
+          "headword_as_printed": "fence",
+          "headword_normalised": "fence",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcrimer, tirer aux armes.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            597
+          ]
+        },
+        {
+          "raw_entry": "Fenced. Muni, paliſſé, hayé.",
+          "headword_as_printed": "Fenced",
+          "headword_normalised": "Fenced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Muni, paliſſé, hayé.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            597
+          ]
+        },
+        {
+          "raw_entry": "A fencer, or maſter of fence. Eſcrimeur, gladiateur.",
+          "headword_as_printed": "fencer",
+          "headword_normalised": "fencer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcrimeur, gladiateur.",
+          "cross_references": [],
+          "y_span": [
+            594,
+            604
+          ]
+        },
+        {
+          "raw_entry": "A fencing. Eſcrime, eſcrimerie, gladiation.",
+          "headword_as_printed": "fencing",
+          "headword_normalised": "fencing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſcrime, eſcrimerie, gladiation.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            622
+          ]
+        },
+        {
+          "raw_entry": "A fenduck. Poule d'eau.",
+          "headword_as_printed": "fenduck",
+          "headword_normalised": "fenduck",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Poule d'eau.",
+          "cross_references": [],
+          "y_span": [
+            619,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Fenigreeke, or fenugreeke. Fenugrec. Voyez Fenugreeke.",
+          "headword_as_printed": "Fenigreeke",
+          "headword_normalised": "Fenigreeke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fenugrec. Voyez Fenugreeke.",
+          "cross_references": [
+            "Fenugreeke"
+          ],
+          "y_span": [
+            628,
+            649
+          ]
+        },
+        {
+          "raw_entry": "A Fenne. Marez, mareſcage, marais, marets, palu.",
+          "headword_as_printed": "Fenne",
+          "headword_normalised": "Fenne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Marez, mareſcage, marais, marets, palu.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            667
+          ]
+        },
+        {
+          "raw_entry": "Full of fennes. Paludeux.",
+          "headword_as_printed": "fennes",
+          "headword_normalised": "fennes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fenne",
+          "target_gloss": "Paludeux.",
+          "cross_references": [],
+          "y_span": [
+            665,
+            675
+          ]
+        },
+        {
+          "raw_entry": "Fennel. Fenouil, fenoil.",
+          "headword_as_printed": "Fennel",
+          "headword_normalised": "Fennel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fenouil, fenoil.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Fennel giant. Ferule.",
+          "headword_as_printed": "Fennel",
+          "headword_normalised": "Fennel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Fennel",
+          "target_gloss": "Ferule.",
+          "cross_references": [],
+          "y_span": [
+            684,
+            694
+          ]
+        },
+        {
+          "raw_entry": "Fennie, fen-like. Mareſcageux, paluſtré.",
+          "headword_as_printed": "Fennie, fen-like",
+          "headword_normalised": "Fennie, fen-like",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mareſcageux, paluſtré.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            712
+          ]
+        },
+        {
+          "raw_entry": "Fenugreeke (herbe.) Fenugrec.",
+          "headword_as_printed": "Fenugreeke",
+          "headword_normalised": "Fenugreeke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fenugrec.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            721
+          ]
+        },
+        {
+          "raw_entry": "A feodary. Feudal, feodal, feudataire.",
+          "headword_as_printed": "feodary",
+          "headword_normalised": "feodary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Feudal, feodal, feudataire.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            731
+          ]
+        },
+        {
+          "raw_entry": "A feoffer. Seigneur du fief.",
+          "headword_as_printed": "feoffer",
+          "headword_normalised": "feoffer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Seigneur du fief.",
+          "cross_references": [],
+          "y_span": [
+            728,
+            740
+          ]
+        },
+        {
+          "raw_entry": "A feoffment. Fiefvement.",
+          "headword_as_printed": "feoffment",
+          "headword_normalised": "feoffment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiefvement.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            748
+          ]
+        },
+        {
+          "raw_entry": "A feoffment in truſt. Fidei commis.",
+          "headword_as_printed": "feoffment",
+          "headword_normalised": "feoffment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "feoffment",
+          "target_gloss": "Fidei commis.",
+          "cross_references": [],
+          "y_span": [
+            744,
+            754
+          ]
+        },
+        {
+          "raw_entry": "A Ferret. Furet.",
+          "headword_as_printed": "Ferret",
+          "headword_normalised": "Ferret",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Furet.",
+          "cross_references": [],
+          "y_span": [
+            755,
+            765
+          ]
+        },
+        {
+          "raw_entry": "To ferret every corner of. Fuſiller.",
+          "headword_as_printed": "ferret",
+          "headword_normalised": "ferret",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ferret",
+          "target_gloss": "Fuſiller.",
+          "cross_references": [],
+          "y_span": [
+            773,
+            782
+          ]
+        },
+        {
+          "raw_entry": "To ferret. Fureter.",
+          "headword_as_printed": "ferret",
+          "headword_normalised": "ferret",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fureter.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Ferret-ſilk. Filoſelle.",
+          "headword_as_printed": "Ferret-ſilk",
+          "headword_normalised": "Ferret-silk",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Filoſelle.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Ferreted. Fureté, furlucqué.",
+          "headword_as_printed": "Ferreted",
+          "headword_normalised": "Ferreted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fureté, furlucqué.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            810
+          ]
+        },
+        {
+          "raw_entry": "A ferreter. Fureteur.",
+          "headword_as_printed": "ferreter",
+          "headword_normalised": "ferreter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fureteur.",
+          "cross_references": [],
+          "y_span": [
+            800,
+            810
+          ]
+        },
+        {
+          "raw_entry": "A ferry. Paſſage, traject.",
+          "headword_as_printed": "ferry",
+          "headword_normalised": "ferry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſſage, traject.",
+          "cross_references": [],
+          "y_span": [
+            808,
+            820
+          ]
+        },
+        {
+          "raw_entry": "To ferry. Trajecter, paſſer.",
+          "headword_as_printed": "ferry",
+          "headword_normalised": "ferry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trajecter, paſſer.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            829
+          ]
+        },
+        {
+          "raw_entry": "A ferry-boat. Ponton, bac de paſſage, bachot.",
+          "headword_as_printed": "ferry-boat",
+          "headword_normalised": "ferry-boat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ponton, bac de paſſage, bachot.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            838
+          ]
+        },
+        {
+          "raw_entry": "A ferry-man. Paſſageur, paſſager, paſſeur, pontonnier, riveran, trajectaire, paſſagier.",
+          "headword_as_printed": "ferry-man",
+          "headword_normalised": "ferry-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſſageur, paſſager, paſſeur, pontonnier, riveran, trajectaire, paſſagier.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            863
+          ]
+        },
+        {
+          "raw_entry": "A ferry-woman. Bateliere.",
+          "headword_as_printed": "ferry-woman",
+          "headword_normalised": "ferry-woman",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bateliere.",
+          "cross_references": [],
+          "y_span": [
+            862,
+            871
+          ]
+        },
+        {
+          "raw_entry": "Ferriage. Droict de bac, ou de paſſage.",
+          "headword_as_printed": "Ferriage",
+          "headword_normalised": "Ferriage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Droict de bac, ou de paſſage.",
+          "cross_references": [],
+          "y_span": [
+            868,
+            882
+          ]
+        },
+        {
+          "raw_entry": "Fertil. Fertile, gras.",
+          "headword_as_printed": "Fertil",
+          "headword_normalised": "Fertil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fertile, gras.",
+          "cross_references": [],
+          "y_span": [
+            879,
+            891
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "FIE",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To make fertil. Fertilizer, faire fertile, affertiler.",
+          "headword_as_printed": "fertil",
+          "headword_normalised": "fertil",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fertilizer, faire fertile, affertiler.",
+          "cross_references": [],
+          "y_span": [
+            116,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Made fertil, or fertillized. Fertilizé, affertillé.",
+          "headword_as_printed": "fertil, or fertillized",
+          "headword_normalised": "fertil, or fertillized",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fertilizé, affertillé.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            150
+          ]
+        },
+        {
+          "raw_entry": "Fertillity, or fertileneſſe. Fertilité.",
+          "headword_as_printed": "Fertillity, or fertileneſſe",
+          "headword_normalised": "Fertillity, or fertilenesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fertilité.",
+          "cross_references": [],
+          "y_span": [
+            163,
+            173
+          ]
+        },
+        {
+          "raw_entry": "Fertilly. Fertilement.",
+          "headword_as_printed": "Fertilly",
+          "headword_normalised": "Fertilly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fertilement.",
+          "cross_references": [],
+          "y_span": [
+            171,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Fervency. Ardeur, ferveur.",
+          "headword_as_printed": "Fervency",
+          "headword_normalised": "Fervency",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ardeur, ferveur.",
+          "cross_references": [],
+          "y_span": [
+            171,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Fervent. Fervent, ardent, ardant.",
+          "headword_as_printed": "Fervent",
+          "headword_normalised": "Fervent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fervent, ardent, ardant.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Fervently. Ardamment, fervemment, ardentement.",
+          "headword_as_printed": "Fervently",
+          "headword_normalised": "Fervently",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ardamment, fervemment, ardentement.",
+          "cross_references": [],
+          "y_span": [
+            189,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Ferventneſſe. Comme Fervency.",
+          "headword_as_printed": "Ferventneſſe",
+          "headword_normalised": "Ferventnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme Fervency.",
+          "cross_references": [
+            "Fervency"
+          ],
+          "y_span": [
+            207,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Ferula (herbe.) Voyez Fennel giant.",
+          "headword_as_printed": "Ferula",
+          "headword_normalised": "Ferula",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(herbe.) Voyez Fennel giant.",
+          "cross_references": [
+            "Fennel giant"
+          ],
+          "y_span": [
+            217,
+            227
+          ]
+        },
+        {
+          "raw_entry": "A ferula (uſed in Schools.) Ferule, verges.",
+          "headword_as_printed": "ferula",
+          "headword_normalised": "ferula",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(uſed in Schools.) Ferule, verges.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            246
+          ]
+        },
+        {
+          "raw_entry": "A feſcue. Touche.",
+          "headword_as_printed": "feſcue",
+          "headword_normalised": "fescue",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Touche.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            255
+          ]
+        },
+        {
+          "raw_entry": "A feſſe. Face. (Terme de blazon.)",
+          "headword_as_printed": "feſſe",
+          "headword_normalised": "fesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Face. (Terme de blazon.)",
+          "cross_references": [],
+          "y_span": [
+            251,
+            266
+          ]
+        },
+        {
+          "raw_entry": "Feſſed. Facé.",
+          "headword_as_printed": "Feſſed",
+          "headword_normalised": "Fessed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Facé.",
+          "cross_references": [],
+          "y_span": [
+            263,
+            271
+          ]
+        },
+        {
+          "raw_entry": "To feſter. Apoſtumer, putrifier.",
+          "headword_as_printed": "feſter",
+          "headword_normalised": "fester",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Apoſtumer, putrifier.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Feſtered. Apoſtumé.",
+          "headword_as_printed": "Feſtered",
+          "headword_normalised": "Festered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Apoſtumé.",
+          "cross_references": [],
+          "y_span": [
+            290,
+            302
+          ]
+        },
+        {
+          "raw_entry": "Feſtering with mattar, or corruption. Purulent.",
+          "headword_as_printed": "Feſtering",
+          "headword_normalised": "Festering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Purulent.",
+          "cross_references": [],
+          "y_span": [
+            299,
+            307
+          ]
+        },
+        {
+          "raw_entry": "A fetch. Voyez a Vetch.",
+          "headword_as_printed": "fetch",
+          "headword_normalised": "fetch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez a Vetch.",
+          "cross_references": [
+            "a Vetch"
+          ],
+          "y_span": [
+            307,
+            317
+          ]
+        },
+        {
+          "raw_entry": "A fetch, or cunning drift. Ruſe, menée.",
+          "headword_as_printed": "fetch",
+          "headword_normalised": "fetch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ruſe, menée.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            380
+          ]
+        },
+        {
+          "raw_entry": "To fetch. Mener, amener, admener; querir, querre.",
+          "headword_as_printed": "fetch",
+          "headword_normalised": "fetch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mener, amener, admener; querir, querre.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            390
+          ]
+        },
+        {
+          "raw_entry": "To fetch up (or overtake.) Attaindre, attrapper.",
+          "headword_as_printed": "fetch",
+          "headword_normalised": "fetch",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attaindre, attrapper.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            399
+          ]
+        },
+        {
+          "raw_entry": "Fetched. Quis, attrappé.",
+          "headword_as_printed": "Fetched",
+          "headword_normalised": "Fetched",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quis, attrappé.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            399
+          ]
+        },
+        {
+          "raw_entry": "Fetched in. Mené, amené.",
+          "headword_as_printed": "Fetched",
+          "headword_normalised": "Fetched",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mené, amené.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            399
+          ]
+        },
+        {
+          "raw_entry": "A fetcher in. Ameneur.",
+          "headword_as_printed": "fetcher",
+          "headword_normalised": "fetcher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ameneur.",
+          "cross_references": [],
+          "y_span": [
+            387,
+            399
+          ]
+        },
+        {
+          "raw_entry": "A fetching. Amenement.",
+          "headword_as_printed": "fetching",
+          "headword_normalised": "fetching",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Amenement.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Fetters. Fers, govions, enferges, empas.",
+          "headword_as_printed": "Fetters",
+          "headword_normalised": "Fetters",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fers, govions, enferges, empas.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            416
+          ]
+        },
+        {
+          "raw_entry": "To fetter. Enheuder, encheveſtrer; enferger, enferrer; encordeler.",
+          "headword_as_printed": "fetter",
+          "headword_normalised": "fetter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enheuder, encheveſtrer; enferger, enferrer; encordeler.",
+          "cross_references": [],
+          "y_span": [
+            414,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Fettered. Enheudé, encheveſtré; enferré; encordelé.",
+          "headword_as_printed": "Fettered",
+          "headword_normalised": "Fettered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enheudé, encheveſtré; enferré; encordelé.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            451
+          ]
+        },
+        {
+          "raw_entry": "A fettering. Encheveſtrement, encheveſtrure.",
+          "headword_as_printed": "fettering",
+          "headword_normalised": "fettering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encheveſtrement, encheveſtrure.",
+          "cross_references": [],
+          "y_span": [
+            450,
+            469
+          ]
+        },
+        {
+          "raw_entry": "Feude. Comme deadly feude. Voeu de ſe venger par la mort de ſes ennemis; hoſtilité.",
+          "headword_as_printed": "Feude",
+          "headword_normalised": "Feude",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme deadly feude. Voeu de ſe venger par la mort de ſes ennemis; hoſtilité.",
+          "cross_references": [
+            "deadly feude"
+          ],
+          "y_span": [
+            468,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Few. Peu.",
+          "headword_as_printed": "Few",
+          "headword_normalised": "Few",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peu.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Fewneſſe. Paucité.",
+          "headword_as_printed": "Fewneſſe",
+          "headword_normalised": "Fewnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paucité.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Fewel. Chauffage.",
+          "headword_as_printed": "Fewel",
+          "headword_normalised": "Fewel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chauffage.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            523
+          ]
+        },
+        {
+          "raw_entry": "Wood-fewel. Lignade.",
+          "headword_as_printed": "fewel",
+          "headword_normalised": "fewel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lignade.",
+          "cross_references": [],
+          "y_span": [
+            520,
+            532
+          ]
+        },
+        {
+          "raw_entry": "A fib, or fibbing. Fable; bourde, menſongne, menterie, baye, baliverne, ſornette.",
+          "headword_as_printed": "fib, or fibbing",
+          "headword_normalised": "fib, or fibbing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fable; bourde, menſongne, menterie, baye, baliverne, ſornette.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            560
+          ]
+        },
+        {
+          "raw_entry": "To fib. Mentir, menſongner.",
+          "headword_as_printed": "fib",
+          "headword_normalised": "fib",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mentir, menſongner.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            594
+          ]
+        },
+        {
+          "raw_entry": "A fibber. Menteur. Voyez Lie, and Lying.",
+          "headword_as_printed": "fibber",
+          "headword_normalised": "fibber",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Menteur. Voyez Lie, and Lying.",
+          "cross_references": [
+            "Lie",
+            "Lying"
+          ],
+          "y_span": [
+            592,
+            605
+          ]
+        },
+        {
+          "raw_entry": "The fibers of muſcles. Fibres.",
+          "headword_as_printed": "fibers",
+          "headword_normalised": "fibers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fibres.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Fibrous. Fibreux, filandré.",
+          "headword_as_printed": "Fibrous",
+          "headword_normalised": "Fibrous",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fibreux, filandré.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Fickle. Inconſtant, leger, muäble.",
+          "headword_as_printed": "Fickle",
+          "headword_normalised": "Fickle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inconſtant, leger, muäble.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            605
+          ]
+        },
+        {
+          "raw_entry": "Fickleneſſe. Inconſtance, mobilité, muäbleté.",
+          "headword_as_printed": "Fickleneſſe",
+          "headword_normalised": "Ficklenesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inconſtance, mobilité, muäbleté.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Fickly. Inconſtamment.",
+          "headword_as_printed": "Fickly",
+          "headword_normalised": "Fickly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inconſtamment.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            630
+          ]
+        },
+        {
+          "raw_entry": "A fiction. Fiction, feincte.",
+          "headword_as_printed": "fiction",
+          "headword_normalised": "fiction",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fiction, feincte.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            639
+          ]
+        },
+        {
+          "raw_entry": "To fidder, or pudder in. Frenouiller.",
+          "headword_as_printed": "fidder",
+          "headword_normalised": "fidder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Frenouiller.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            649
+          ]
+        },
+        {
+          "raw_entry": "A fiddle. Viole, rebec.",
+          "headword_as_printed": "fiddle",
+          "headword_normalised": "fiddle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Viole, rebec.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            657
+          ]
+        },
+        {
+          "raw_entry": "To fiddle. Jouer du rebec.",
+          "headword_as_printed": "fiddle",
+          "headword_normalised": "fiddle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jouer du rebec.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            665
+          ]
+        },
+        {
+          "raw_entry": "A fidler. Meneſtrier, violier.",
+          "headword_as_printed": "fidler",
+          "headword_normalised": "fidler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meneſtrier, violier.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            683
+          ]
+        },
+        {
+          "raw_entry": "To be fidling up and down to no purpoſe. Niveter.",
+          "headword_as_printed": "fidling",
+          "headword_normalised": "fidling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Niveter.",
+          "cross_references": [],
+          "y_span": [
+            698,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Fidelitie. Fidelité.",
+          "headword_as_printed": "Fidelitie",
+          "headword_normalised": "Fidelitie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fidelité.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            719
+          ]
+        },
+        {
+          "raw_entry": "To fidge here and there. Niveter.",
+          "headword_as_printed": "fidge",
+          "headword_normalised": "fidge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Niveter.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Fie. Fy, fi.",
+          "headword_as_printed": "Fie",
+          "headword_normalised": "Fie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fy, fi.",
+          "cross_references": [],
+          "y_span": [
+            708,
+            719
+          ]
+        },
+        {
+          "raw_entry": "A field. Champ, camp.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champ, camp.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            729
+          ]
+        },
+        {
+          "raw_entry": "A plaine field. Campagne, campaigne.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Campagne, campaigne.",
+          "cross_references": [],
+          "y_span": [
+            724,
+            737
+          ]
+        },
+        {
+          "raw_entry": "Of, or belonging to a field. Campal.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Campal.",
+          "cross_references": [],
+          "y_span": [
+            734,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Field-rent. Champar, champart, campart.",
+          "headword_as_printed": "Field-rent",
+          "headword_normalised": "Field-rent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champar, champart, campart.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            764
+          ]
+        },
+        {
+          "raw_entry": "A plaine or open field. Champ, ouvert.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champ, ouvert.",
+          "cross_references": [],
+          "y_span": [
+            761,
+            774
+          ]
+        },
+        {
+          "raw_entry": "A Corne field. Champ, bledier, terre bledier. Voyez Corne.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champ, bledier, terre bledier. Voyez Corne.",
+          "cross_references": [
+            "Corne"
+          ],
+          "y_span": [
+            761,
+            780
+          ]
+        },
+        {
+          "raw_entry": "A common field. Champ boſialle.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champ boſialle.",
+          "cross_references": [],
+          "y_span": [
+            779,
+            790
+          ]
+        },
+        {
+          "raw_entry": "To reſide in the fields. Campeger, campayer, campeyer, champoyer.",
+          "headword_as_printed": "fields",
+          "headword_normalised": "fields",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Campeger, campayer, campeyer, champoyer.",
+          "cross_references": [],
+          "y_span": [
+            788,
+            807
+          ]
+        },
+        {
+          "raw_entry": "A field that lies fallow. Champ de relais.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champ de relais.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            827
+          ]
+        },
+        {
+          "raw_entry": "To divide a a field, or the crop of it. Champarter, champartir.",
+          "headword_as_printed": "field",
+          "headword_normalised": "field",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champarter, champartir.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            880
+          ]
+        },
+        {
+          "raw_entry": "A divider of fields, or field-rents. Champarteur.",
+          "headword_as_printed": "fields, or field-rents",
+          "headword_normalised": "fields, or field-rents",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Champarteur.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            880
+          ]
+        },
+        {
+          "raw_entry": "A Field-fare, or feldifare. Grive, traſle, grive ſiſalle, tourd, tourdelle.",
+          "headword_as_printed": "Field-fare, or feldifare",
+          "headword_normalised": "Field-fare, or feldifare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grive, traſle, grive ſiſalle, tourd, tourdelle.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            880
+          ]
+        },
+        {
+          "raw_entry": "Fieldly, living in the fields. Campaignart, champeſtre.",
+          "headword_as_printed": "Fieldly",
+          "headword_normalised": "Fieldly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Campaignart, champeſtre.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            880
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n673/mode/1up",
+    "width": 6240,
+    "height": 10368,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 672,
+      "x_div1": 2364,
+      "x_div2": 4040,
+      "x_right": 5736,
+      "y_frame_top": 940,
+      "y_header_bot": 1188,
+      "y_frame_bot": 9316
+    },
+    "vision_col_lines": [
+      85,
+      85,
+      84
+    ]
+  }
+}

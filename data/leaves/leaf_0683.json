@@ -1,0 +1,3238 @@
+{
+  "leaf_num": 683,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "GIL",
+    "GIV",
+    "GLE"
+  ],
+  "signature": null,
+  "catchword": "Full",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "GIL",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A geſture. Geſte; maintien.",
+          "headword_as_printed": "geſture",
+          "headword_normalised": "gesture",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geſte; maintien.",
+          "cross_references": [],
+          "y_span": [
+            127,
+            137
+          ]
+        },
+        {
+          "raw_entry": "Uncomely, or ungraceful geſtures. Geſtes fols, & deſcontenancez.",
+          "headword_as_printed": "geſtures",
+          "headword_normalised": "gestures",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "geſture",
+          "target_gloss": "Geſtes fols, & deſcontenancez.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            155
+          ]
+        },
+        {
+          "raw_entry": "To Get. Gaigner; obtenir, acquerir, acqueſtir, attaindre.",
+          "headword_as_printed": "Get",
+          "headword_normalised": "Get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaigner; obtenir, acquerir, acqueſtir, attaindre.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            173
+          ]
+        },
+        {
+          "raw_entry": "To get aſide. S'oſter.",
+          "headword_as_printed": "get",
+          "headword_normalised": "get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Get",
+          "target_gloss": "S'oſter.",
+          "cross_references": [],
+          "y_span": [
+            169,
+            181
+          ]
+        },
+        {
+          "raw_entry": "The ſide whereon we get on. Montoir.",
+          "headword_as_printed": "get",
+          "headword_normalised": "get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Get",
+          "target_gloss": "Montoir.",
+          "cross_references": [],
+          "y_span": [
+            179,
+            189
+          ]
+        },
+        {
+          "raw_entry": "To get, or beget. Engendrer.",
+          "headword_as_printed": "get",
+          "headword_normalised": "get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Get",
+          "target_gloss": "Engendrer.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            199
+          ]
+        },
+        {
+          "raw_entry": "To get hardly with toil. Obtenir avec labeur.",
+          "headword_as_printed": "get",
+          "headword_normalised": "get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Get",
+          "target_gloss": "Obtenir avec labeur.",
+          "cross_references": [],
+          "y_span": [
+            196,
+            208
+          ]
+        },
+        {
+          "raw_entry": "To get upon. Monter, monter deſſus.",
+          "headword_as_printed": "get",
+          "headword_normalised": "get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Get",
+          "target_gloss": "Monter, monter deſſus.",
+          "cross_references": [],
+          "y_span": [
+            206,
+            217
+          ]
+        },
+        {
+          "raw_entry": "To get before. Anticiper.",
+          "headword_as_printed": "get",
+          "headword_normalised": "get",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Get",
+          "target_gloss": "Anticiper.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            225
+          ]
+        },
+        {
+          "raw_entry": "A Getter. Gaigneur, acquereur, acqueſteur.",
+          "headword_as_printed": "Getter",
+          "headword_normalised": "Getter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaigneur, acquereur, acqueſteur.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            242
+          ]
+        },
+        {
+          "raw_entry": "A getter, or begetter. Engendreur.",
+          "headword_as_printed": "getter",
+          "headword_normalised": "getter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Getter",
+          "target_gloss": "Engendreur.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            252
+          ]
+        },
+        {
+          "raw_entry": "A getting. Acquerement, acqueſt.",
+          "headword_as_printed": "getting",
+          "headword_normalised": "getting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Acquerement, acqueſt.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            262
+          ]
+        },
+        {
+          "raw_entry": "The getting of a thing by privy couſinage. Obreption.",
+          "headword_as_printed": "getting",
+          "headword_normalised": "getting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "getting",
+          "target_gloss": "Obreption.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            305
+          ]
+        },
+        {
+          "raw_entry": "A getting, or begetting. Engendrement, engendreure, engendrure.",
+          "headword_as_printed": "getting",
+          "headword_normalised": "getting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "getting",
+          "target_gloss": "Engendrement, engendreure, engendrure.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Getting up on. Montant.",
+          "headword_as_printed": "Getting",
+          "headword_normalised": "Getting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "getting",
+          "target_gloss": "Montant.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            314
+          ]
+        },
+        {
+          "raw_entry": "A Gewgaw. Babiole.",
+          "headword_as_printed": "Gewgaw",
+          "headword_normalised": "Gewgaw",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Babiole.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            314
+          ]
+        },
+        {
+          "raw_entry": "To Gheſſe. Conjecturer, diviner.",
+          "headword_as_printed": "Gheſſe",
+          "headword_normalised": "Ghesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conjecturer, diviner.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            325
+          ]
+        },
+        {
+          "raw_entry": "A gheſſe. Conjecture, opinion.",
+          "headword_as_printed": "gheſſe",
+          "headword_normalised": "ghesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conjecture, opinion.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            332
+          ]
+        },
+        {
+          "raw_entry": "Gheſſes. Divinailles, divinaiſes.",
+          "headword_as_printed": "Gheſſes",
+          "headword_normalised": "Ghesses",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divinailles, divinaiſes.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            342
+          ]
+        },
+        {
+          "raw_entry": "By gheſſe. Conjecturalement.",
+          "headword_as_printed": "gheſſe",
+          "headword_normalised": "ghesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "gheſſe",
+          "target_gloss": "Conjecturalement.",
+          "cross_references": [],
+          "y_span": [
+            340,
+            350
+          ]
+        },
+        {
+          "raw_entry": "Gheſſed. Deuine, conjecturé, diviné.",
+          "headword_as_printed": "Gheſſed",
+          "headword_normalised": "Ghessed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deuine, conjecturé, diviné.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            360
+          ]
+        },
+        {
+          "raw_entry": "A gheſſing. Divinance, divinement.",
+          "headword_as_printed": "gheſſing",
+          "headword_normalised": "ghessing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divinance, divinement.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Gheſſing. Conjecturant.",
+          "headword_as_printed": "Gheſſing",
+          "headword_normalised": "Ghessing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Conjecturant.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            378
+          ]
+        },
+        {
+          "raw_entry": "A Ghoſt. Eſprit.",
+          "headword_as_printed": "Ghoſt",
+          "headword_normalised": "Ghost",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſprit.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            385
+          ]
+        },
+        {
+          "raw_entry": "The Holy Ghoſt. Le Sainct Eſprit.",
+          "headword_as_printed": "Ghoſt",
+          "headword_normalised": "Ghost",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ghoſt",
+          "target_gloss": "Le Sainct Eſprit.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            395
+          ]
+        },
+        {
+          "raw_entry": "A ghoſt, or goblin. Maſſoret.",
+          "headword_as_printed": "ghoſt",
+          "headword_normalised": "ghost",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ghoſt",
+          "target_gloss": "Maſſoret.",
+          "cross_references": [],
+          "y_span": [
+            392,
+            405
+          ]
+        },
+        {
+          "raw_entry": "Ghoſt-like. Havé.",
+          "headword_as_printed": "Ghoſt-like",
+          "headword_normalised": "Ghost-like",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Havé.",
+          "cross_references": [],
+          "y_span": [
+            402,
+            413
+          ]
+        },
+        {
+          "raw_entry": "A Giant. Geant.",
+          "headword_as_printed": "Giant",
+          "headword_normalised": "Giant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geant.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            431
+          ]
+        },
+        {
+          "raw_entry": "A little or young giant. Geantin.",
+          "headword_as_printed": "giant",
+          "headword_normalised": "giant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giant",
+          "target_gloss": "Geantin.",
+          "cross_references": [],
+          "y_span": [
+            455,
+            466
+          ]
+        },
+        {
+          "raw_entry": "A Gianteſſe. Geante.",
+          "headword_as_printed": "Gianteſſe",
+          "headword_normalised": "Giantesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geante.",
+          "cross_references": [],
+          "y_span": [
+            474,
+            484
+          ]
+        },
+        {
+          "raw_entry": "To Giantize, or play the giant. Geantiſer.",
+          "headword_as_printed": "Giantize",
+          "headword_normalised": "Giantize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geantiſer.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Giantly, or giant-like. Geantin, gigantin, gigandal, gigantal.",
+          "headword_as_printed": "Giantly",
+          "headword_normalised": "Giantly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geantin, gigantin, gigandal, gigantal.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Giantry. Geanterie.",
+          "headword_as_printed": "Giantry",
+          "headword_normalised": "Giantry",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geanterie.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            492
+          ]
+        },
+        {
+          "raw_entry": "A gibbe (or old male cat.) Macou.",
+          "headword_as_printed": "gibbe",
+          "headword_normalised": "gibbe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Macou.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            492
+          ]
+        },
+        {
+          "raw_entry": "A Gibbet. Gibet, gibbet, fourche patibulaire.",
+          "headword_as_printed": "Gibbet",
+          "headword_normalised": "Gibbet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gibet, gibbet, fourche patibulaire.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Gibbridge. Jargonnois, patois, bagois, Jargon de galimatias.",
+          "headword_as_printed": "Gibbridge",
+          "headword_normalised": "Gibbridge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Jargonnois, patois, bagois, Jargon de galimatias.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            529
+          ]
+        },
+        {
+          "raw_entry": "A gibe. Goſſe, brocard, mocquerie.",
+          "headword_as_printed": "gibe",
+          "headword_normalised": "gibe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Goſſe, brocard, mocquerie.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            565
+          ]
+        },
+        {
+          "raw_entry": "To gibe. Gaber, gauſſer, ſe mocquer, gaudir, goſſer, brocarder.",
+          "headword_as_printed": "gibe",
+          "headword_normalised": "gibe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaber, gauſſer, ſe mocquer, gaudir, goſſer, brocarder.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Gibed. Gabé, gauſſé, mocqué, gaudi, goſſé, brocardé.",
+          "headword_as_printed": "Gibed",
+          "headword_normalised": "Gibed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gabé, gauſſé, mocqué, gaudi, goſſé, brocardé.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            591
+          ]
+        },
+        {
+          "raw_entry": "A Giber. Gauſſeur, gaudiſſeur, goſſeur, gabeloux, brocardeur, mocqueur.",
+          "headword_as_printed": "Giber",
+          "headword_normalised": "Giber",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gauſſeur, gaudiſſeur, goſſeur, gabeloux, brocardeur, mocqueur.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            609
+          ]
+        },
+        {
+          "raw_entry": "A Gibing. Gaberie, gaudiſſerie, goſſerie, brocarderie, mocquerie.",
+          "headword_as_printed": "Gibing",
+          "headword_normalised": "Gibing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaberie, gaudiſſerie, goſſerie, brocarderie, mocquerie.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            618
+          ]
+        },
+        {
+          "raw_entry": "Gibing. Gaudiſſant.",
+          "headword_as_printed": "Gibing",
+          "headword_normalised": "Gibing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaudiſſant.",
+          "cross_references": [],
+          "y_span": [
+            615,
+            627
+          ]
+        },
+        {
+          "raw_entry": "A Gible-gable. Barragoüin. Voyez Pedlers French.",
+          "headword_as_printed": "Gible-gable",
+          "headword_normalised": "Gible-gable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Barragoüin. Voyez Pedlers French.",
+          "cross_references": [
+            "Pedlers French"
+          ],
+          "y_span": [
+            615,
+            635
+          ]
+        },
+        {
+          "raw_entry": "Giblets, or gooſe giblets. La petite oye, requeſte d'un' oye.",
+          "headword_as_printed": "Giblets",
+          "headword_normalised": "Giblets",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "La petite oye, requeſte d'un' oye.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Giddy. Vertigieux, vertigineux; Gyrouëtteux, avertineux, ombrageux; paſſager, paſſagier, pelerin.",
+          "headword_as_printed": "Giddy",
+          "headword_normalised": "Giddy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vertigieux, vertigineux; Gyrouëtteux, avertineux, ombrageux; paſſager, paſſagier, pelerin.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Giddy-headed. Cabochard, cabocheux, capricieux, eſcervellé, cobochenu.",
+          "headword_as_printed": "Giddy-headed",
+          "headword_normalised": "Giddy-headed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cabochard, cabocheux, capricieux, eſcervellé, cobochenu.",
+          "cross_references": [],
+          "y_span": [
+            678,
+            698
+          ]
+        },
+        {
+          "raw_entry": "To be giddy. S'avertiner.",
+          "headword_as_printed": "giddy",
+          "headword_normalised": "giddy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giddy",
+          "target_gloss": "S'avertiner.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            707
+          ]
+        },
+        {
+          "raw_entry": "He is giddy-headed. Il a la teſte pleine de ſablon mouvant, il eſt capricieux, il a du mercure à la teſte, il a des moucherons en teſte.",
+          "headword_as_printed": "giddy-headed",
+          "headword_normalised": "giddy-headed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giddy-headed",
+          "target_gloss": "Il a la teſte pleine de ſablon mouvant, il eſt capricieux, il a du mercure à la teſte, il a des moucherons en teſte.",
+          "cross_references": [],
+          "y_span": [
+            704,
+            742
+          ]
+        },
+        {
+          "raw_entry": "A Giddy-headed wench. Chambriere bavoletée.",
+          "headword_as_printed": "Giddy-headed",
+          "headword_normalised": "Giddy-headed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giddy-headed",
+          "target_gloss": "Chambriere bavoletée.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            760
+          ]
+        },
+        {
+          "raw_entry": "Giddineſſe. Vertige, ſcotomie, vertiginoſité, avertin.",
+          "headword_as_printed": "Giddineſſe",
+          "headword_normalised": "Giddinesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vertige, ſcotomie, vertiginoſité, avertin.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            777
+          ]
+        },
+        {
+          "raw_entry": "A Gift. Don, preſent.",
+          "headword_as_printed": "Gift",
+          "headword_normalised": "Gift",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Don, preſent.",
+          "cross_references": [],
+          "y_span": [
+            776,
+            787
+          ]
+        },
+        {
+          "raw_entry": "A gift beſtowed above merit. Paſſedroict.",
+          "headword_as_printed": "gift",
+          "headword_normalised": "gift",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gift",
+          "target_gloss": "Paſſedroict.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            796
+          ]
+        },
+        {
+          "raw_entry": "A new years gift. Eſtreines.",
+          "headword_as_printed": "gift",
+          "headword_normalised": "gift",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gift",
+          "target_gloss": "Eſtreines.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            796
+          ]
+        },
+        {
+          "raw_entry": "A Gig. Sabot.",
+          "headword_as_printed": "Gig",
+          "headword_normalised": "Gig",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sabot.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            805
+          ]
+        },
+        {
+          "raw_entry": "A Giggle, or Gigglet. Gadrouillette.",
+          "headword_as_printed": "Giggle",
+          "headword_normalised": "Giggle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gadrouillette.",
+          "cross_references": [],
+          "y_span": [
+            802,
+            816
+          ]
+        },
+        {
+          "raw_entry": "To Giggle. Ricaner, ricaſſer.",
+          "headword_as_printed": "Giggle",
+          "headword_normalised": "Giggle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ricaner, ricaſſer.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Giggling. Ricaneux, ricanant.",
+          "headword_as_printed": "Giggling",
+          "headword_normalised": "Giggling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ricaneux, ricanant.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            840
+          ]
+        },
+        {
+          "raw_entry": "To Gild. Dorer.",
+          "headword_as_printed": "Gild",
+          "headword_normalised": "Gild",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dorer.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            840
+          ]
+        },
+        {
+          "raw_entry": "To gild over. Surdorer.",
+          "headword_as_printed": "gild",
+          "headword_normalised": "gild",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gild",
+          "target_gloss": "Surdorer.",
+          "cross_references": [],
+          "y_span": [
+            839,
+            849
+          ]
+        },
+        {
+          "raw_entry": "A Gilden-pole (fiſh.) Milan marin.",
+          "headword_as_printed": "Gilden-pole",
+          "headword_normalised": "Gilden-pole",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Milan marin.",
+          "cross_references": [],
+          "y_span": [
+            848,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Gilded. Doré; ſurdoré.",
+          "headword_as_printed": "Gilded",
+          "headword_normalised": "Gilded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Doré; ſurdoré.",
+          "cross_references": [],
+          "y_span": [
+            866,
+            877
+          ]
+        },
+        {
+          "raw_entry": "A Gilder. Doreur.",
+          "headword_as_printed": "Gilder",
+          "headword_normalised": "Gilder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Doreur.",
+          "cross_references": [],
+          "y_span": [
+            884,
+            896
+          ]
+        },
+        {
+          "raw_entry": "A gilder over. Surdoreur.",
+          "headword_as_printed": "gilder",
+          "headword_normalised": "gilder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilder",
+          "target_gloss": "Surdoreur.",
+          "cross_references": [],
+          "y_span": [
+            884,
+            896
+          ]
+        },
+        {
+          "raw_entry": "A Gilding. Dorure, doreure.",
+          "headword_as_printed": "Gilding",
+          "headword_normalised": "Gilding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dorure, doreure.",
+          "cross_references": [],
+          "y_span": [
+            884,
+            896
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "GIV",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "A gilding over. Surdoreure.",
+          "headword_as_printed": "gilding",
+          "headword_normalised": "gilding",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilding",
+          "target_gloss": "Surdoreure.",
+          "cross_references": [],
+          "y_span": [
+            124,
+            134
+          ]
+        },
+        {
+          "raw_entry": "A Gill, or gill-flirt. Gaultiere, ricalde. Voyez. Queane.",
+          "headword_as_printed": "Gill, or gill-flirt",
+          "headword_normalised": "Gill, or gill-flirt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gaultiere, ricalde. Voyez. Queane.",
+          "cross_references": [
+            "Queane"
+          ],
+          "y_span": [
+            130,
+            153
+          ]
+        },
+        {
+          "raw_entry": "Gill creep by the ground. Patte de chat. Voyez Ground-Ivy.",
+          "headword_as_printed": "Gill",
+          "headword_normalised": "Gill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gill",
+          "target_gloss": "Patte de chat. Voyez Ground-Ivy.",
+          "cross_references": [
+            "Ground-Ivy"
+          ],
+          "y_span": [
+            148,
+            170
+          ]
+        },
+        {
+          "raw_entry": "The Gills, or gills of fiſhes. Les ouyes des poiſſons, les battans d'un poiſſon.",
+          "headword_as_printed": "Gills, or gills",
+          "headword_normalised": "Gills, or gills",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Les ouyes des poiſſons, les battans d'un poiſſon.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            189
+          ]
+        },
+        {
+          "raw_entry": "A Gilloflower. Giroflée, gyroflée, oeillet, oillet.",
+          "headword_as_printed": "Gilloflower",
+          "headword_normalised": "Gilloflower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Giroflée, gyroflée, oeillet, oillet.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            206
+          ]
+        },
+        {
+          "raw_entry": "A ſmall Gilloflower. Oeilleton.",
+          "headword_as_printed": "Gilloflower",
+          "headword_normalised": "Gilloflower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilloflower",
+          "target_gloss": "Oeilleton.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            214
+          ]
+        },
+        {
+          "raw_entry": "A winter Gilloflower. Violette jaulne, violette de muraille, giroflée jaulne.",
+          "headword_as_printed": "Gilloflower",
+          "headword_normalised": "Gilloflower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilloflower",
+          "target_gloss": "Violette jaulne, violette de muraille, giroflée jaulne.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            234
+          ]
+        },
+        {
+          "raw_entry": "A clove Gilloflower. Betoine coronnaire, Giroflée, oeillet de Provence, oeillet de roſette.",
+          "headword_as_printed": "Gilloflower",
+          "headword_normalised": "Gilloflower",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilloflower",
+          "target_gloss": "Betoine coronnaire, Giroflée, oeillet de Provence, oeillet de roſette.",
+          "cross_references": [],
+          "y_span": [
+            228,
+            251
+          ]
+        },
+        {
+          "raw_entry": "Queenes Gilloflowers. Matrones.",
+          "headword_as_printed": "Gilloflowers",
+          "headword_normalised": "Gilloflowers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilloflower",
+          "target_gloss": "Matrones.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            259
+          ]
+        },
+        {
+          "raw_entry": "Marſh or cuckoe Gillovers. Barbaries ſauvages.",
+          "headword_as_printed": "Gillovers",
+          "headword_normalised": "Gillovers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilloflower",
+          "target_gloss": "Barbaries ſauvages.",
+          "cross_references": [],
+          "y_span": [
+            255,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Gilt. Doré; auſſi, doruré.",
+          "headword_as_printed": "Gilt",
+          "headword_normalised": "Gilt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Doré; auſſi, doruré.",
+          "cross_references": [],
+          "y_span": [
+            273,
+            286
+          ]
+        },
+        {
+          "raw_entry": "Gilt over. Surdoré.",
+          "headword_as_printed": "Gilt",
+          "headword_normalised": "Gilt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gilt",
+          "target_gloss": "Surdoré.",
+          "cross_references": [],
+          "y_span": [
+            283,
+            294
+          ]
+        },
+        {
+          "raw_entry": "A Gilt-head. Orade, dorade, ſargon, mejane (Poiſſon de mer.)",
+          "headword_as_printed": "Gilt-head",
+          "headword_normalised": "Gilt-head",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Orade, dorade, ſargon, mejane (Poiſſon de mer.)",
+          "cross_references": [],
+          "y_span": [
+            291,
+            305
+          ]
+        },
+        {
+          "raw_entry": "The Gimmewes (or joynts) of a ſpurre. Membre d'eſperon, membret d'eſperon.",
+          "headword_as_printed": "Gimmewes",
+          "headword_normalised": "Gimmewes",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Membre d'eſperon, membret d'eſperon.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            330
+          ]
+        },
+        {
+          "raw_entry": "A Gimlet. Giblet, Gimbelet, vrille.",
+          "headword_as_printed": "Gimlet",
+          "headword_normalised": "Gimlet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Giblet, Gimbelet, vrille.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            340
+          ]
+        },
+        {
+          "raw_entry": "Gimmoules, or gimoule-rings. Alliances.",
+          "headword_as_printed": "Gimmoules, or gimoule-rings",
+          "headword_normalised": "Gimmoules, or gimoule-rings",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Alliances.",
+          "cross_references": [],
+          "y_span": [
+            336,
+            357
+          ]
+        },
+        {
+          "raw_entry": "Ginger. Gingembre.",
+          "headword_as_printed": "Ginger",
+          "headword_normalised": "Ginger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gingembre.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            375
+          ]
+        },
+        {
+          "raw_entry": "Seaſoned with Ginger. Gingembré.",
+          "headword_as_printed": "Ginger",
+          "headword_normalised": "Ginger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ginger",
+          "target_gloss": "Gingembré.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            383
+          ]
+        },
+        {
+          "raw_entry": "To tread Gingerly. Aller à pas menu.",
+          "headword_as_printed": "Gingerly",
+          "headword_normalised": "Gingerly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aller à pas menu.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            383
+          ]
+        },
+        {
+          "raw_entry": "To Gingle (as hawks bells.) Dridiller.",
+          "headword_as_printed": "Gingle",
+          "headword_normalised": "Gingle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dridiller.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            393
+          ]
+        },
+        {
+          "raw_entry": "A Ginne. Laqs.",
+          "headword_as_printed": "Ginne",
+          "headword_normalised": "Ginne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Laqs.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            402
+          ]
+        },
+        {
+          "raw_entry": "A ginne to catch Woodcocks. Royzelet.",
+          "headword_as_printed": "ginne",
+          "headword_normalised": "ginne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ginne",
+          "target_gloss": "Royzelet.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            411
+          ]
+        },
+        {
+          "raw_entry": "A Ginny hen. Geline d'Afrique; Voyez Guinny hen.",
+          "headword_as_printed": "Ginny",
+          "headword_normalised": "Ginny",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geline d'Afrique; Voyez Guinny hen.",
+          "cross_references": [
+            "Guinny hen"
+          ],
+          "y_span": [
+            409,
+            419
+          ]
+        },
+        {
+          "raw_entry": "A Gipſie. Voyez Gypſie.",
+          "headword_as_printed": "Gipſie",
+          "headword_normalised": "Gipsie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez Gypſie.",
+          "cross_references": [
+            "Gypſie"
+          ],
+          "y_span": [
+            416,
+            431
+          ]
+        },
+        {
+          "raw_entry": "A Giraſole. Giraſole. (Pierre precieuſe.)",
+          "headword_as_printed": "Giraſole",
+          "headword_normalised": "Girasole",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Giraſole. (Pierre precieuſe.)",
+          "cross_references": [],
+          "y_span": [
+            426,
+            438
+          ]
+        },
+        {
+          "raw_entry": "To Gird. Ceindre, ceincturer.",
+          "headword_as_printed": "Gird",
+          "headword_normalised": "Gird",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ceindre, ceincturer.",
+          "cross_references": [],
+          "y_span": [
+            436,
+            447
+          ]
+        },
+        {
+          "raw_entry": "A gird (or twinge.) Strette; attainte, attaincte.",
+          "headword_as_printed": "gird",
+          "headword_normalised": "gird",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Strette; attainte, attaincte.",
+          "cross_references": [],
+          "y_span": [
+            480,
+            500
+          ]
+        },
+        {
+          "raw_entry": "To afflict with girds. Apiſtoler.",
+          "headword_as_printed": "girds",
+          "headword_normalised": "girds",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gird",
+          "target_gloss": "Apiſtoler.",
+          "cross_references": [],
+          "y_span": [
+            496,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Girded. Ceinct, ceincturé.",
+          "headword_as_printed": "Girded",
+          "headword_normalised": "Girded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ceinct, ceincturé.",
+          "cross_references": [],
+          "y_span": [
+            515,
+            527
+          ]
+        },
+        {
+          "raw_entry": "Girded looſely, girded backwards. Ceinct à l'antibuſt.",
+          "headword_as_printed": "Girded",
+          "headword_normalised": "Girded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girded",
+          "target_gloss": "Ceinct à l'antibuſt.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            537
+          ]
+        },
+        {
+          "raw_entry": "(The piece of timber called a) Girder. Soliveau.",
+          "headword_as_printed": "Girder",
+          "headword_normalised": "Girder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Soliveau.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            537
+          ]
+        },
+        {
+          "raw_entry": "A Girdle. Ceincture; ceinct; trouſſoire.",
+          "headword_as_printed": "Girdle",
+          "headword_normalised": "Girdle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ceincture; ceinct; trouſſoire.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            537
+          ]
+        },
+        {
+          "raw_entry": "A little girdle. Ceincturette, ceincturon, ceinturon.",
+          "headword_as_printed": "girdle",
+          "headword_normalised": "girdle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girdle",
+          "target_gloss": "Ceincturette, ceincturon, ceinturon.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            544
+          ]
+        },
+        {
+          "raw_entry": "An arming, or ſword girdle. Beaudrier, ceincture à croupiere, balthée.",
+          "headword_as_printed": "girdle",
+          "headword_normalised": "girdle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girdle",
+          "target_gloss": "Beaudrier, ceincture à croupiere, balthée.",
+          "cross_references": [],
+          "y_span": [
+            542,
+            563
+          ]
+        },
+        {
+          "raw_entry": "A maker of ſuch girdles. Baudroyeur, baudrayeur.",
+          "headword_as_printed": "girdles",
+          "headword_normalised": "girdles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girdle",
+          "target_gloss": "Baudroyeur, baudrayeur.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Without a girdle. Deceinct.",
+          "headword_as_printed": "girdle",
+          "headword_normalised": "girdle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girdle",
+          "target_gloss": "Deceinct.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            590
+          ]
+        },
+        {
+          "raw_entry": "To undo, or unlooſe a girdle. Deſceindre.",
+          "headword_as_printed": "girdle",
+          "headword_normalised": "girdle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girdle",
+          "target_gloss": "Deſceindre.",
+          "cross_references": [],
+          "y_span": [
+            586,
+            599
+          ]
+        },
+        {
+          "raw_entry": "A Girdler. Ceincturier, ceinturier.",
+          "headword_as_printed": "Girdler",
+          "headword_normalised": "Girdler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ceincturier, ceinturier.",
+          "cross_references": [],
+          "y_span": [
+            596,
+            607
+          ]
+        },
+        {
+          "raw_entry": "A Girle. Fillette, garſette, hardelle, meſchinon.",
+          "headword_as_printed": "Girle",
+          "headword_normalised": "Girle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fillette, garſette, hardelle, meſchinon.",
+          "cross_references": [],
+          "y_span": [
+            615,
+            624
+          ]
+        },
+        {
+          "raw_entry": "To Girne. Voyez to Grinne.",
+          "headword_as_printed": "Girne",
+          "headword_normalised": "Girne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez to Grinne.",
+          "cross_references": [
+            "to Grinne"
+          ],
+          "y_span": [
+            622,
+            633
+          ]
+        },
+        {
+          "raw_entry": "Girt. Ceinct; ou comme Girded.",
+          "headword_as_printed": "Girt",
+          "headword_normalised": "Girt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ceinct; ou comme Girded.",
+          "cross_references": [
+            "Girded"
+          ],
+          "y_span": [
+            630,
+            643
+          ]
+        },
+        {
+          "raw_entry": "A Girth. Cengle.",
+          "headword_as_printed": "Girth",
+          "headword_normalised": "Girth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cengle.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            660
+          ]
+        },
+        {
+          "raw_entry": "To Girth, or gird with a girth. Cengler.",
+          "headword_as_printed": "Girth",
+          "headword_normalised": "Girth",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Girth",
+          "target_gloss": "Cengler.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            670
+          ]
+        },
+        {
+          "raw_entry": "The Giſard, or giſarne of a bird. Geſier, jeſier, juſier.",
+          "headword_as_printed": "Giſard, or giſarne",
+          "headword_normalised": "Gisard, or gisarne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Geſier, jeſier, juſier.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            679
+          ]
+        },
+        {
+          "raw_entry": "The Giſerne of a hen. Prier de poule.",
+          "headword_as_printed": "Giſerne",
+          "headword_normalised": "Giserne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prier de poule.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Herbe Gith. Gith, nielle, nielle odorante, barbuë.",
+          "headword_as_printed": "Gith",
+          "headword_normalised": "Gith",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gith, nielle, nielle odorante, barbuë.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            704
+          ]
+        },
+        {
+          "raw_entry": "White Gith. Nielle blanche.",
+          "headword_as_printed": "Gith",
+          "headword_normalised": "Gith",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gith",
+          "target_gloss": "Nielle blanche.",
+          "cross_references": [],
+          "y_span": [
+            702,
+            714
+          ]
+        },
+        {
+          "raw_entry": "A Gitterne. Ciſtre, Quiterne, Giterne, Guiterre.",
+          "headword_as_printed": "Gitterne",
+          "headword_normalised": "Gitterne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ciſtre, Quiterne, Giterne, Guiterre.",
+          "cross_references": [],
+          "y_span": [
+            712,
+            731
+          ]
+        },
+        {
+          "raw_entry": "A ſmall Gitterne. Mandore.",
+          "headword_as_printed": "Gitterne",
+          "headword_normalised": "Gitterne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gitterne",
+          "target_gloss": "Mandore.",
+          "cross_references": [],
+          "y_span": [
+            730,
+            740
+          ]
+        },
+        {
+          "raw_entry": "To Give. Donner, bailler, rendre.",
+          "headword_as_printed": "Give",
+          "headword_normalised": "Give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Donner, bailler, rendre.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            751
+          ]
+        },
+        {
+          "raw_entry": "To give amiſſe. Meſdonner.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Meſdonner.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            760
+          ]
+        },
+        {
+          "raw_entry": "To give back. Redonner, rendre.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Redonner, rendre.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            767
+          ]
+        },
+        {
+          "raw_entry": "To give upon condition. Acconditionner.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Acconditionner.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            776
+          ]
+        },
+        {
+          "raw_entry": "To give eare. Eſcouter, preſter l'oreille.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Eſcouter, preſter l'oreille.",
+          "cross_references": [],
+          "y_span": [
+            773,
+            785
+          ]
+        },
+        {
+          "raw_entry": "To Give over. Deſiſter; abandonner, guerpir; ſurſeoir.",
+          "headword_as_printed": "Give",
+          "headword_normalised": "Give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Deſiſter; abandonner, guerpir; ſurſeoir.",
+          "cross_references": [],
+          "y_span": [
+            783,
+            805
+          ]
+        },
+        {
+          "raw_entry": "To Give place, or room. Ceder, faire place, reculer.",
+          "headword_as_printed": "Give",
+          "headword_normalised": "Give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Ceder, faire place, reculer.",
+          "cross_references": [],
+          "y_span": [
+            801,
+            821
+          ]
+        },
+        {
+          "raw_entry": "Give himſelf to. S'addonner à, s'appliquer à.",
+          "headword_as_printed": "Give",
+          "headword_normalised": "Give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "S'addonner à, s'appliquer à.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            839
+          ]
+        },
+        {
+          "raw_entry": "To give his mind unto. S'affectionner à.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "S'affectionner à.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            858
+          ]
+        },
+        {
+          "raw_entry": "To give as ſtones (againſt moiſt weather.) Suinter.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Suinter.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            866
+          ]
+        },
+        {
+          "raw_entry": "To give way unto. Ceder, conceder, paſſer.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Ceder, conceder, paſſer.",
+          "cross_references": [],
+          "y_span": [
+            864,
+            877
+          ]
+        },
+        {
+          "raw_entry": "To give to wit. Aſçavanter.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Aſçavanter.",
+          "cross_references": [],
+          "y_span": [
+            873,
+            884
+          ]
+        },
+        {
+          "raw_entry": "To give or yield. Ceder, rendre.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Give",
+          "target_gloss": "Ceder, rendre.",
+          "cross_references": [],
+          "y_span": [
+            882,
+            892
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "GLE",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To give unto. Attribuer.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "give",
+          "target_gloss": "Attribuer.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            131
+          ]
+        },
+        {
+          "raw_entry": "To give over his right. Paſſer ſon droict.",
+          "headword_as_printed": "give",
+          "headword_normalised": "give",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "give",
+          "target_gloss": "Paſſer ſon droict.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            166
+          ]
+        },
+        {
+          "raw_entry": "Given. Donné, rendu, baillé.",
+          "headword_as_printed": "Given",
+          "headword_normalised": "Given",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Donné, rendu, baillé.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Given back. Redonné, rendu.",
+          "headword_as_printed": "Given",
+          "headword_normalised": "Given",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Given",
+          "target_gloss": "Redonné, rendu.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Given upon condition. Acconditionné.",
+          "headword_as_printed": "Given",
+          "headword_normalised": "Given",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Given",
+          "target_gloss": "Acconditionné.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Given over. Abandonné, deſaccouſtumé, guerpi; ſurſis.",
+          "headword_as_printed": "Given",
+          "headword_normalised": "Given",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Given",
+          "target_gloss": "Abandonné, deſaccouſtumé, guerpi; ſurſis.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Given to. Addonné à.",
+          "headword_as_printed": "Given",
+          "headword_normalised": "Given",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Given",
+          "target_gloss": "Addonné à.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Given unto. Attribué.",
+          "headword_as_printed": "Given",
+          "headword_normalised": "Given",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Given",
+          "target_gloss": "Attribué.",
+          "cross_references": [],
+          "y_span": [
+            192,
+            202
+          ]
+        },
+        {
+          "raw_entry": "A Giver. Donneur, bailleur, donateur.",
+          "headword_as_printed": "Giver",
+          "headword_normalised": "Giver",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Donneur, bailleur, donateur.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Gives. Manicles, manottes, manette.",
+          "headword_as_printed": "Gives",
+          "headword_normalised": "Gives",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Manicles, manottes, manette.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            220
+          ]
+        },
+        {
+          "raw_entry": "A Giving. Donnement, donation, baillement.",
+          "headword_as_printed": "Giving",
+          "headword_normalised": "Giving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Donnement, donation, baillement.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            237
+          ]
+        },
+        {
+          "raw_entry": "Giving over. Surſeant.",
+          "headword_as_printed": "Giving",
+          "headword_normalised": "Giving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giving",
+          "target_gloss": "Surſeant.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            248
+          ]
+        },
+        {
+          "raw_entry": "A giving back, Pas d'eſcreviſſe.",
+          "headword_as_printed": "giving",
+          "headword_normalised": "giving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giving",
+          "target_gloss": "Pas d'eſcreviſſe.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            256
+          ]
+        },
+        {
+          "raw_entry": "A giving over. Surſeance.",
+          "headword_as_printed": "giving",
+          "headword_normalised": "giving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giving",
+          "target_gloss": "Surſeance.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Giving as ſtones in rainy weather. Moite.",
+          "headword_as_printed": "Giving",
+          "headword_normalised": "Giving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Giving",
+          "target_gloss": "Moite.",
+          "cross_references": [],
+          "y_span": [
+            261,
+            275
+          ]
+        },
+        {
+          "raw_entry": "A Gixie. Saffrette, goguenelle. Voyez a Punke.",
+          "headword_as_printed": "Gixie",
+          "headword_normalised": "Gixie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saffrette, goguenelle. Voyez a Punke.",
+          "cross_references": [
+            "a Punke"
+          ],
+          "y_span": [
+            272,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Glad. Joyeux, aiſe, alaigre, baude, baut, eſbaudi.",
+          "headword_as_printed": "Glad",
+          "headword_normalised": "Glad",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Joyeux, aiſe, alaigre, baude, baut, eſbaudi.",
+          "cross_references": [],
+          "y_span": [
+            289,
+            308
+          ]
+        },
+        {
+          "raw_entry": "To be glad. Se resjouir, s'esjouir, esbaudir.",
+          "headword_as_printed": "glad",
+          "headword_normalised": "glad",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glad",
+          "target_gloss": "Se resjouir, s'esjouir, esbaudir.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            320
+          ]
+        },
+        {
+          "raw_entry": "To make glad, or to gladden. Esjouir, esbaudir, resjouir.",
+          "headword_as_printed": "glad",
+          "headword_normalised": "glad",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glad",
+          "target_gloss": "Esjouir, esbaudir, resjouir.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            337
+          ]
+        },
+        {
+          "raw_entry": "I am glad of it. J'en ſuis bien aiſe.",
+          "headword_as_printed": "glad",
+          "headword_normalised": "glad",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glad",
+          "target_gloss": "J'en ſuis bien aiſe.",
+          "cross_references": [],
+          "y_span": [
+            333,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Gladded. Resjoui.",
+          "headword_as_printed": "Gladded",
+          "headword_normalised": "Gladded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Resjoui.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            355
+          ]
+        },
+        {
+          "raw_entry": "To gladden. Resjouir, esbaudir, baudir.",
+          "headword_as_printed": "gladden",
+          "headword_normalised": "gladden",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Resjouir, esbaudir, baudir.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Gladen. Glayeul.",
+          "headword_as_printed": "Gladen",
+          "headword_normalised": "Gladen",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glayeul.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Gladly. Alaigrement.",
+          "headword_as_printed": "Gladly",
+          "headword_normalised": "Gladly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Alaigrement.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Gladneſſe. Alaigreſſe, alaigreté, hait, haict, esjouiſſance, resjoueſſance.",
+          "headword_as_printed": "Gladneſſe",
+          "headword_normalised": "Gladnesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Alaigreſſe, alaigreté, hait, haict, esjouiſſance, resjoueſſance.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Gladſome. Esjouiſſant.",
+          "headword_as_printed": "Gladſome",
+          "headword_normalised": "Gladsome",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Esjouiſſant.",
+          "cross_references": [],
+          "y_span": [
+            389,
+            401
+          ]
+        },
+        {
+          "raw_entry": "A Glaine. Glaive.",
+          "headword_as_printed": "Glaine",
+          "headword_normalised": "Glaine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaive.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            418
+          ]
+        },
+        {
+          "raw_entry": "To glaſe. Vitrer.",
+          "headword_as_printed": "glaſe",
+          "headword_normalised": "glase",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrer.",
+          "cross_references": [],
+          "y_span": [
+            415,
+            429
+          ]
+        },
+        {
+          "raw_entry": "A glaſier. Voarrier, voirrier, voerrier, verrier, vitrier, voirrinier.",
+          "headword_as_printed": "glaſier",
+          "headword_normalised": "glasier",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voarrier, voirrier, voerrier, verrier, vitrier, voirrinier.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            454
+          ]
+        },
+        {
+          "raw_entry": "A glaſs (to drink in.) Verre.",
+          "headword_as_printed": "glaſs",
+          "headword_normalised": "glass",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verre.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            483
+          ]
+        },
+        {
+          "raw_entry": "Glaſſe. Voarre, voirre, verre, vitre.",
+          "headword_as_printed": "Glaſſe",
+          "headword_normalised": "Glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voarre, voirre, verre, vitre.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            490
+          ]
+        },
+        {
+          "raw_entry": "The glaſſe of a looking-glaſſe. Glace.",
+          "headword_as_printed": "glaſſe",
+          "headword_normalised": "glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glaſſe",
+          "target_gloss": "Glace.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            490
+          ]
+        },
+        {
+          "raw_entry": "A glaſſe-houſe. Verrerie, verriere.",
+          "headword_as_printed": "glaſſe-houſe",
+          "headword_normalised": "glasse-house",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verrerie, verriere.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Broken glaſſe. Groizil.",
+          "headword_as_printed": "glaſſe",
+          "headword_normalised": "glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glaſſe",
+          "target_gloss": "Groizil.",
+          "cross_references": [],
+          "y_span": [
+            478,
+            490
+          ]
+        },
+        {
+          "raw_entry": "A glaſſe-maker. Verrier, voirrinier.",
+          "headword_as_printed": "glaſſe-maker",
+          "headword_normalised": "glasse-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verrier, voirrinier.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            499
+          ]
+        },
+        {
+          "raw_entry": "To turn, or make into glaſſe. Vitrifier.",
+          "headword_as_printed": "glaſſe",
+          "headword_normalised": "glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glaſſe",
+          "target_gloss": "Vitrifier.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            509
+          ]
+        },
+        {
+          "raw_entry": "Glaſſe-work. Vitrage, voirriere.",
+          "headword_as_printed": "Glaſſe-work",
+          "headword_normalised": "Glasse-work",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrage, voirriere.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Glaſſe-making. Vitriere.",
+          "headword_as_printed": "Glaſſe-making",
+          "headword_normalised": "Glasse-making",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitriere.",
+          "cross_references": [],
+          "y_span": [
+            514,
+            525
+          ]
+        },
+        {
+          "raw_entry": "A glaſſe-furnace. Verriere.",
+          "headword_as_printed": "glaſſe-furnace",
+          "headword_normalised": "glasse-furnace",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verriere.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            534
+          ]
+        },
+        {
+          "raw_entry": "A glaſſe-window. Verrine, vitre, vitreau, verriere, Voirriere.",
+          "headword_as_printed": "glaſſe-window",
+          "headword_normalised": "glasse-window",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verrine, vitre, vitreau, verriere, Voirriere.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            551
+          ]
+        },
+        {
+          "raw_entry": "A looking-glaſſe. Miroir, mirouër.",
+          "headword_as_printed": "glaſſe",
+          "headword_normalised": "glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glaſſe",
+          "target_gloss": "Miroir, mirouër.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            562
+          ]
+        },
+        {
+          "raw_entry": "To glaſſe, or glaſe. Vitrer.",
+          "headword_as_printed": "glaſſe",
+          "headword_normalised": "glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrer.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            571
+          ]
+        },
+        {
+          "raw_entry": "To glaſſe, or glaſe a window. Envoirriner une feneſtre.",
+          "headword_as_printed": "glaſſe",
+          "headword_normalised": "glasse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "glaſſe",
+          "target_gloss": "Envoirriner une feneſtre.",
+          "cross_references": [],
+          "y_span": [
+            567,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Glaſſed, or glaſed. Vitré.",
+          "headword_as_printed": "Glaſſed",
+          "headword_normalised": "Glassed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitré.",
+          "cross_references": [],
+          "y_span": [
+            586,
+            598
+          ]
+        },
+        {
+          "raw_entry": "Glaſſie. Verrin, vitreux, voirré, voerrin.",
+          "headword_as_printed": "Glaſſie",
+          "headword_normalised": "Glassie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Verrin, vitreux, voirré, voerrin.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            606
+          ]
+        },
+        {
+          "raw_entry": "A glaſſing, or glaſing. Vitrerie.",
+          "headword_as_printed": "glaſſing",
+          "headword_normalised": "glassing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrerie.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Glaſſineſſe. Vitrification.",
+          "headword_as_printed": "Glaſſineſſe",
+          "headword_normalised": "Glassinesse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrification.",
+          "cross_references": [],
+          "y_span": [
+            613,
+            623
+          ]
+        },
+        {
+          "raw_entry": "A Glaunce. Oeillade.",
+          "headword_as_printed": "Glaunce",
+          "headword_normalised": "Glaunce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oeillade.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            667
+          ]
+        },
+        {
+          "raw_entry": "A glaunce at. Attouche.",
+          "headword_as_printed": "glaunce",
+          "headword_normalised": "glaunce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glaunce",
+          "target_gloss": "Attouche.",
+          "cross_references": [],
+          "y_span": [
+            665,
+            676
+          ]
+        },
+        {
+          "raw_entry": "To glaunce. Gliſſer.",
+          "headword_as_printed": "glaunce",
+          "headword_normalised": "glaunce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gliſſer.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            685
+          ]
+        },
+        {
+          "raw_entry": "To glaunce at. Attoucher.",
+          "headword_as_printed": "glaunce",
+          "headword_normalised": "glaunce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "glaunce",
+          "target_gloss": "Attoucher.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Glaunced at. Oeilladé.",
+          "headword_as_printed": "Glaunced",
+          "headword_normalised": "Glaunced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Glaunced",
+          "target_gloss": "Oeilladé.",
+          "cross_references": [],
+          "y_span": [
+            683,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Glaunced. Gliſſé.",
+          "headword_as_printed": "Glaunced",
+          "headword_normalised": "Glaunced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gliſſé.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            703
+          ]
+        },
+        {
+          "raw_entry": "A Glauncing. Gliſſement.",
+          "headword_as_printed": "Glauncing",
+          "headword_normalised": "Glauncing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gliſſement.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            703
+          ]
+        },
+        {
+          "raw_entry": "To glaze (the inſide of an earthen veſſel.) Vitrer, neller.",
+          "headword_as_printed": "glaze",
+          "headword_normalised": "glaze",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrer, neller.",
+          "cross_references": [],
+          "y_span": [
+            701,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Glazed. Vitré.",
+          "headword_as_printed": "Glazed",
+          "headword_normalised": "Glazed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitré.",
+          "cross_references": [],
+          "y_span": [
+            710,
+            722
+          ]
+        },
+        {
+          "raw_entry": "A glazing. Vitrerie, nelleure.",
+          "headword_as_printed": "glazing",
+          "headword_normalised": "glazing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vitrerie, nelleure.",
+          "cross_references": [],
+          "y_span": [
+            718,
+            730
+          ]
+        },
+        {
+          "raw_entry": "A glead. Milan. Voyez a Kite.",
+          "headword_as_printed": "glead",
+          "headword_normalised": "glead",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Milan. Voyez a Kite.",
+          "cross_references": [
+            "a Kite"
+          ],
+          "y_span": [
+            718,
+            730
+          ]
+        },
+        {
+          "raw_entry": "To Gleane. Glaner, glainer.",
+          "headword_as_printed": "Gleane",
+          "headword_normalised": "Gleane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaner, glainer.",
+          "cross_references": [],
+          "y_span": [
+            754,
+            767
+          ]
+        },
+        {
+          "raw_entry": "To gleane grapes. Halleboter, grapper, grappiller, hallebotter, allebouter.",
+          "headword_as_printed": "gleane",
+          "headword_normalised": "gleane",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gleane",
+          "target_gloss": "Halleboter, grapper, grappiller, hallebotter, allebouter.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Gleaned. Glané, glainé; grappeté.",
+          "headword_as_printed": "Gleaned",
+          "headword_normalised": "Gleaned",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glané, glainé; grappeté.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            838
+          ]
+        },
+        {
+          "raw_entry": "A Gleaner. Glaneur, Glaineur.",
+          "headword_as_printed": "Gleaner",
+          "headword_normalised": "Gleaner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaneur, Glaineur.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "A gleaner of grapes. Grappilleur, alleboteur.",
+          "headword_as_printed": "gleaner",
+          "headword_normalised": "gleaner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Gleaner",
+          "target_gloss": "Grappilleur, alleboteur.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "A gleanereſſe of grapes. Grappeuſe.",
+          "headword_as_printed": "gleanereſſe",
+          "headword_normalised": "gleaneresse",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grappeuſe.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "A gleaning. Glanement, glaneure, glane, glainage.",
+          "headword_as_printed": "gleaning",
+          "headword_normalised": "gleaning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glanement, glaneure, glane, glainage.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "A gleaning of grapes. Grappillage.",
+          "headword_as_printed": "gleaning",
+          "headword_normalised": "gleaning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "gleaning",
+          "target_gloss": "Grappillage.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Gleaning of grapes. Grappetant.",
+          "headword_as_printed": "Gleaning",
+          "headword_normalised": "Gleaning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "gleaning",
+          "target_gloss": "Grappetant.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "The gleare of an egge. L'aubain d'un œuf.",
+          "headword_as_printed": "gleare",
+          "headword_normalised": "gleare",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "L'aubain d'un œuf.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            848
+          ]
+        },
+        {
+          "raw_entry": "A Gleave. Glaive.",
+          "headword_as_printed": "Gleave",
+          "headword_normalised": "Gleave",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glaive.",
+          "cross_references": [],
+          "y_span": [
+            843,
+            855
+          ]
+        },
+        {
+          "raw_entry": "Glebe. Glebe.",
+          "headword_as_printed": "Glebe",
+          "headword_normalised": "Glebe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Glebe.",
+          "cross_references": [],
+          "y_span": [
+            853,
+            864
+          ]
+        },
+        {
+          "raw_entry": "Glee. Joyeuſeté, gallerie, gaillardiſe, gaillardeté, esjouiſſance; ou comme Gladneſſe, mirth.",
+          "headword_as_printed": "Glee",
+          "headword_normalised": "Glee",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Joyeuſeté, gallerie, gaillardiſe, gaillardeté, esjouiſſance; ou comme Gladneſſe, mirth.",
+          "cross_references": [
+            "Gladneſſe",
+            "mirth"
+          ],
+          "y_span": [
+            860,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n683/mode/1up",
+    "width": 6240,
+    "height": 10336,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 760,
+      "x_div1": 2440,
+      "x_div2": 4120,
+      "x_right": 5808,
+      "y_frame_top": 960,
+      "y_header_bot": 1208,
+      "y_frame_bot": 9292
+    },
+    "vision_col_lines": [
+      86,
+      85,
+      85
+    ]
+  }
+}

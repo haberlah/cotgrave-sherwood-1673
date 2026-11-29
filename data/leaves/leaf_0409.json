@@ -1,0 +1,1885 @@
+{
+  "leaf_num": 409,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "MOU",
+    "MOU",
+    "MOU"
+  ],
+  "signature": null,
+  "catchword": "about",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "MOU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Mouelle : as Moelle.",
+          "headword_as_printed": "Mouelle",
+          "headword_normalised": "Mouelle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moelle.",
+          "cross_references": [
+            "Moelle"
+          ],
+          "y_span": [
+            122,
+            133
+          ]
+        },
+        {
+          "raw_entry": "Mouette, & Mouettes; as Moette, & Moettes.",
+          "headword_as_printed": "Mouette, & Mouettes",
+          "headword_normalised": "Mouette, & Mouettes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moette, & Moettes.",
+          "cross_references": [
+            "Moette",
+            "Moettes"
+          ],
+          "y_span": [
+            129,
+            150
+          ]
+        },
+        {
+          "raw_entry": "Mouffle : f. A winter mittain; alſo, as Moufle; alſo, the vaulted cover, or lid of a Goldſmiths Crucible.",
+          "headword_as_printed": "Mouffle",
+          "headword_normalised": "Mouffle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A winter mittain; alſo, as Moufle; alſo, the vaulted cover, or lid of a Goldſmiths Crucible.",
+          "cross_references": [
+            "Moufle"
+          ],
+          "y_span": [
+            147,
+            176
+          ]
+        },
+        {
+          "raw_entry": "On ne prend pas tels chat ſans mouffles. Such places or people are not to be won without ſcratching, ſcuffling, ſtrugling.",
+          "headword_as_printed": "On ne prend pas tels chat ſans mouffles.",
+          "headword_normalised": "On ne prend pas tels chat sans mouffles.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouffle",
+          "target_gloss": "Such places or people are not to be won without ſcratching, ſcuffling, ſtrugling.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Moufflet : m. ette : f. Hanchets moufflettes. Plump, or full hips.",
+          "headword_as_printed": "Moufflet",
+          "headword_normalised": "Moufflet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hanchets moufflettes. Plump, or full hips.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            221
+          ]
+        },
+        {
+          "raw_entry": "Moufle : f. A truckle for a Pully; alſo, as Mouffle.",
+          "headword_as_printed": "Moufle",
+          "headword_normalised": "Moufle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A truckle for a Pully; alſo, as Mouffle.",
+          "cross_references": [
+            "Mouffle"
+          ],
+          "y_span": [
+            216,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Mougnon. See Moignon.",
+          "headword_as_printed": "Mougnon",
+          "headword_normalised": "Mougnon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Moignon.",
+          "cross_references": [
+            "Moignon"
+          ],
+          "y_span": [
+            235,
+            246
+          ]
+        },
+        {
+          "raw_entry": "Mouillé : m. ée : f. Wet, moiſtened, ſoaked, or ſteeped in liquor.",
+          "headword_as_printed": "Mouillé",
+          "headword_normalised": "Mouillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wet, moiſtened, ſoaked, or ſteeped in liquor.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Se couvrir d'un ſac mouillé. Fooliſhly to think he covers his hard dealing with his idle pretexts; or obſtinately to ſtand on proofs, or alledge excuſes, which rather convince, than clear, him.",
+          "headword_as_printed": "Se couvrir d'un ſac mouillé.",
+          "headword_normalised": "Se couvrir d'un sac mouillé.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouillé",
+          "target_gloss": "Fooliſhly to think he covers his hard dealing with his idle pretexts; or obſtinately to ſtand on proofs, or alledge excuſes, which rather convince, than clear, him.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Mouillement : m. A wetting, or moiſtening; a ſoaking, or ſteeping in moiſture.",
+          "headword_as_printed": "Mouillement",
+          "headword_normalised": "Mouillement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wetting, or moiſtening; a ſoaking, or ſteeping in moiſture.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            325
+          ]
+        },
+        {
+          "raw_entry": "Mouiller. To wet, moiſten, ſoak, or ſteep in moiſture.",
+          "headword_as_printed": "Mouiller",
+          "headword_normalised": "Mouiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wet, moiſten, ſoak, or ſteep in moiſture.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            341
+          ]
+        },
+        {
+          "raw_entry": "Mouiller l'ancre. To caſt anchor.",
+          "headword_as_printed": "Mouiller l'ancre.",
+          "headword_normalised": "Mouiller l'ancre.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouiller",
+          "target_gloss": "To caſt anchor.",
+          "cross_references": [],
+          "y_span": [
+            339,
+            349
+          ]
+        },
+        {
+          "raw_entry": "Qui ſe garre deſſous la fueille deux fois ſe mouille; Prov. See Fueille.",
+          "headword_as_printed": "Qui ſe garre deſſous la fueille deux fois ſe mouille",
+          "headword_normalised": "Qui se garre dessous la fueille deux fois se mouille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouiller",
+          "target_gloss": "See Fueille.",
+          "cross_references": [
+            "Fueille"
+          ],
+          "y_span": [
+            345,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Mouille-vent : m. A tipler, quaffer, bibber; one that often wets his winde-pipe. ¶ Rab.",
+          "headword_as_printed": "Mouille-vent",
+          "headword_normalised": "Mouille-vent",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A tipler, quaffer, bibber; one that often wets his winde-pipe. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            394
+          ]
+        },
+        {
+          "raw_entry": "Mouilleure : f. A wetting, or moiſtening; wetneſſe, moiſture.",
+          "headword_as_printed": "Mouilleure",
+          "headword_normalised": "Mouilleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wetting, or moiſtening; wetneſſe, moiſture.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Mouilloir : m. A certain little veſſel wherein Spinſters moiſten their fingers.",
+          "headword_as_printed": "Mouilloir",
+          "headword_normalised": "Mouilloir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain little veſſel wherein Spinſters moiſten their fingers.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            429
+          ]
+        },
+        {
+          "raw_entry": "Mouillure : as Mouilleure.",
+          "headword_as_printed": "Mouillure",
+          "headword_normalised": "Mouillure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouilleure.",
+          "cross_references": [
+            "Mouilleure"
+          ],
+          "y_span": [
+            426,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Mouiſſon : f. A Cows milking.",
+          "headword_as_printed": "Mouiſſon",
+          "headword_normalised": "Mouisson",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cows milking.",
+          "cross_references": [],
+          "y_span": [
+            433,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Moulage : m. Griſt, or a grinding; alſo, Multure, the fee, or toll that's due for grinding.",
+          "headword_as_printed": "Moulage",
+          "headword_normalised": "Moulage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Griſt, or a grinding; alſo, Multure, the fee, or toll that's due for grinding.",
+          "cross_references": [],
+          "y_span": [
+            443,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Moulaine : f. Mullein, Wooll-blade, Long-wort, Hares-beard, Hig-taper, Torches.",
+          "headword_as_printed": "Moulaine",
+          "headword_normalised": "Moulaine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mullein, Wooll-blade, Long-wort, Hares-beard, Hig-taper, Torches.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            490
+          ]
+        },
+        {
+          "raw_entry": "Moulaine blanche. White Mullein, or white-flowred Mullein.",
+          "headword_as_printed": "Moulaine blanche.",
+          "headword_normalised": "Moulaine blanche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulaine",
+          "target_gloss": "White Mullein, or white-flowred Mullein.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Mouldeur : m. A grinder.",
+          "headword_as_printed": "Mouldeur",
+          "headword_normalised": "Mouldeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A grinder.",
+          "cross_references": [],
+          "y_span": [
+            504,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Mouldre. To grind; alſo, to pownd, or ſtamp into pieces.",
+          "headword_as_printed": "Mouldre",
+          "headword_normalised": "Mouldre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To grind; alſo, to pownd, or ſtamp into pieces.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Qui ne peut mouldre à un moulin aille à l'autre; Prov. Let him that cannot fadge in one courſe fall to another.",
+          "headword_as_printed": "Qui ne peut mouldre à un moulin aille à l'autre",
+          "headword_normalised": "Qui ne peut mouldre à un moulin aille à l'autre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouldre",
+          "target_gloss": "Let him that cannot fadge in one courſe fall to another.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Qui premier arrive au moulin le premier doit mouldre; Prov. The firſt comer is to be ſerved firſt.",
+          "headword_as_printed": "Qui premier arrive au moulin le premier doit mouldre",
+          "headword_normalised": "Qui premier arrive au moulin le premier doit mouldre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouldre",
+          "target_gloss": "The firſt comer is to be ſerved firſt.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Mouldure : f. Multure, griſt, grinding; alſo, a pounding, or ſtamping into pieces.",
+          "headword_as_printed": "Mouldure",
+          "headword_normalised": "Mouldure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Multure, griſt, grinding; alſo, a pounding, or ſtamping into pieces.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            604
+          ]
+        },
+        {
+          "raw_entry": "Moule : m. A mould (wherein a thing is caſt, formed, or forged;) alſo, an high ſhore, or ſtrand by the Sea ſide; or, as Mole, a Peer, &c.",
+          "headword_as_printed": "Moule",
+          "headword_normalised": "Moule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mould (wherein a thing is caſt, formed, or forged;) alſo, an high ſhore, or ſtrand by the Sea ſide; or, as Mole, a Peer, &c.",
+          "cross_references": [
+            "Mole"
+          ],
+          "y_span": [
+            602,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Le moule à chaperon, ou du chaperon. The head (of a woman.)",
+          "headword_as_printed": "Le moule à chaperon, ou du chaperon.",
+          "headword_normalised": "Le moule à chaperon, ou du chaperon.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moule",
+          "target_gloss": "The head (of a woman.)",
+          "cross_references": [],
+          "y_span": [
+            659,
+            681
+          ]
+        },
+        {
+          "raw_entry": "Le moule du gippon. The bulk, belly, or body; whence Cotonner, ou doubler le moule du gippon. To feed exceſſively; or, as in Gippon.",
+          "headword_as_printed": "Le moule du gippon.",
+          "headword_normalised": "Le moule du gippon.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moule",
+          "target_gloss": "The bulk, belly, or body; whence Cotonner, ou doubler le moule du gippon. To feed exceſſively; or, as in Gippon.",
+          "cross_references": [
+            "Gippon"
+          ],
+          "y_span": [
+            694,
+            715
+          ]
+        },
+        {
+          "raw_entry": "Le moule du pourpoint. The bulk, or upper part of the body; whence Il y laiſſa le moule du pourpoint. He was killed, or left his carkaſſe, there.",
+          "headword_as_printed": "Le moule du pourpoint.",
+          "headword_normalised": "Le moule du pourpoint.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moule",
+          "target_gloss": "The bulk, or upper part of the body; whence Il y laiſſa le moule du pourpoint. He was killed, or left his carkaſſe, there.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            733
+          ]
+        },
+        {
+          "raw_entry": "Bois de moule. Billets, or logs, of a certain ſize; or which have been aſſized by the Mouleur.",
+          "headword_as_printed": "Bois de moule.",
+          "headword_normalised": "Bois de moule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moule",
+          "target_gloss": "Billets, or logs, of a certain ſize; or which have been aſſized by the Mouleur.",
+          "cross_references": [
+            "Mouleur"
+          ],
+          "y_span": [
+            728,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Chandelles de moule. Candles made in moulds; (great) Chriſtmas Candles.",
+          "headword_as_printed": "Chandelles de moule.",
+          "headword_normalised": "Chandelles de moule.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moule",
+          "target_gloss": "Candles made in moulds; (great) Chriſtmas Candles.",
+          "cross_references": [],
+          "y_span": [
+            755,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Moul de bois. A wood-ſtack, or pile of wood.",
+          "headword_as_printed": "Moul de bois.",
+          "headword_normalised": "Moul de bois.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wood-ſtack, or pile of wood.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Moule : f. A Muskle (fiſh.)",
+          "headword_as_printed": "Moule",
+          "headword_normalised": "Moule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Muskle (fiſh.)",
+          "cross_references": [],
+          "y_span": [
+            791,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Moulé : m. ée : f. Moulded, caſt, or framed in a mould.",
+          "headword_as_printed": "Moulé",
+          "headword_normalised": "Moulé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moulded, caſt, or framed in a mould.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            837
+          ]
+        },
+        {
+          "raw_entry": "Mouler. To mould, or caſt in a mould; to frame, or forge by mould; alſo, to appoint a mould for, preſcribe a ſize unto.",
+          "headword_as_printed": "Mouler",
+          "headword_normalised": "Mouler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To mould, or caſt in a mould; to frame, or forge by mould; alſo, to appoint a mould for, preſcribe a ſize unto.",
+          "cross_references": [],
+          "y_span": [
+            842,
+            855
+          ]
+        },
+        {
+          "raw_entry": "Mouler un viſage. To take the faſhion, or print of a face by covering it with plaiſter, &c.",
+          "headword_as_printed": "Mouler un viſage.",
+          "headword_normalised": "Mouler un visage.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouler",
+          "target_gloss": "To take the faſhion, or print of a face by covering it with plaiſter, &c.",
+          "cross_references": [],
+          "y_span": [
+            851,
+            864
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "MOU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Il m'en a faict mouler. He hath put me to a good deal of pains by it.",
+          "headword_as_printed": "Il m'en a faict mouler.",
+          "headword_normalised": "Il m'en a faict mouler.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mouler",
+          "target_gloss": "He hath put me to a good deal of pains by it.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            141
+          ]
+        },
+        {
+          "raw_entry": "Moulerie : f. A moulding; a forging by mould, a caſting in a mould.",
+          "headword_as_printed": "Moulerie",
+          "headword_normalised": "Moulerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A moulding; a forging by mould, a caſting in a mould.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Moulette : as Molette.",
+          "headword_as_printed": "Moulette",
+          "headword_normalised": "Moulette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Molette.",
+          "cross_references": [
+            "Molette"
+          ],
+          "y_span": [
+            153,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Mouleur : m. A moulder; a caſter, forger, or framer of things in moulds; alſo, as Moulleur; alſo, an aſſizer of wood (whether for building, or firing) an officer that looks it be ſufficient both in ſize, quantity, and quality.",
+          "headword_as_printed": "Mouleur",
+          "headword_normalised": "Mouleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A moulder; a caſter, forger, or framer of things in moulds; alſo, as Moulleur; alſo, an aſſizer of wood (whether for building, or firing) an officer that looks it be ſufficient both in ſize, quantity, and quality.",
+          "cross_references": [
+            "Moulleur"
+          ],
+          "y_span": [
+            161,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Moulhe; Ma moulhe. My wife. ¶ Gaſc.",
+          "headword_as_printed": "Moulhe; Ma moulhe.",
+          "headword_normalised": "Moulhe; Ma moulhe.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "My wife. ¶ Gaſc.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            225
+          ]
+        },
+        {
+          "raw_entry": "Moulin : m. A Mill.",
+          "headword_as_printed": "Moulin",
+          "headword_normalised": "Moulin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Mill.",
+          "cross_references": [],
+          "y_span": [
+            232,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Moulin à bras. A Quern, or Hand-mill.",
+          "headword_as_printed": "Moulin à bras.",
+          "headword_normalised": "Moulin à bras.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "A Quern, or Hand-mill.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Amener l'eau au moulin. To bring water to the Mill; viz. fees, or crowns to the purſe.",
+          "headword_as_printed": "Amener l'eau au moulin.",
+          "headword_normalised": "Amener l'eau au moulin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "To bring water to the Mill; viz. fees, or crowns to the purſe.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Laiſſer de l'eau en ſon moulin. Seek Eau.",
+          "headword_as_printed": "Laiſſer de l'eau en ſon moulin.",
+          "headword_normalised": "Laisser de l'eau en son moulin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Seek Eau.",
+          "cross_references": [
+            "Eau"
+          ],
+          "y_span": [
+            311,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Tirer l'eau en ſon moulin. To procure his own gain, without any reſpect of others juſt intereſt.",
+          "headword_as_printed": "Tirer l'eau en ſon moulin.",
+          "headword_normalised": "Tirer l'eau en son moulin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "To procure his own gain, without any reſpect of others juſt intereſt.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            322
+          ]
+        },
+        {
+          "raw_entry": "C'eſt la maiſtreſſe rouë qui tourne le moulin. This is a principal point, or doth all in all, in the matter.",
+          "headword_as_printed": "C'eſt la maiſtreſſe rouë qui tourne le moulin.",
+          "headword_normalised": "C'est la maistresse rouë qui tourne le moulin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "This is a principal point, or doth all in all, in the matter.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Il nous reſte quelque autre moulin à tourner. There is yet ſomewhat elſe for us to do.",
+          "headword_as_printed": "Il nous reſte quelque autre moulin à tourner.",
+          "headword_normalised": "Il nous reste quelque autre moulin à tourner.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "There is yet ſomewhat elſe for us to do.",
+          "cross_references": [],
+          "y_span": [
+            319,
+            348
+          ]
+        },
+        {
+          "raw_entry": "Aſſez va au moulin qui ſon aſne y envoye; Prov. He that ſends another, is as far ingaged as if he went himſelf.",
+          "headword_as_printed": "Aſſez va au moulin qui ſon aſne y envoye;",
+          "headword_normalised": "Assez va au moulin qui son asne y envoye;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. He that ſends another, is as far ingaged as if he went himſelf.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            383
+          ]
+        },
+        {
+          "raw_entry": "C'eſt au four, & au moulin ou l'on ſçait des nouvelles; Prov. An Oven, and Mill, are nurſeries of news.",
+          "headword_as_printed": "C'eſt au four, & au moulin ou l'on ſçait des nouvelles;",
+          "headword_normalised": "C'est au four, & au moulin ou l'on sçait des nouvelles;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. An Oven, and Mill, are nurſeries of news.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Chaſcun ira au moulin avec ſon propre ſac; Prov. Every one ſhall bear his own burden, or anſwer for himſelf.",
+          "headword_as_printed": "Chaſcun ira au moulin avec ſon propre ſac;",
+          "headword_normalised": "Chascun ira au moulin avec son propre sac;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. Every one ſhall bear his own burden, or anſwer for himſelf.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Le four appelle le moulin bruſlé; Prov. The guilty accuſes the innocent.",
+          "headword_as_printed": "Le four appelle le moulin bruſlé;",
+          "headword_normalised": "Le four appelle le moulin bruslé;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. The guilty accuſes the innocent.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            443
+          ]
+        },
+        {
+          "raw_entry": "On ne peut eſtre enſemble au four, & au moulin; Prov. One cannot be in two places, or follow two buſineſſes, at once.",
+          "headword_as_printed": "On ne peut eſtre enſemble au four, & au moulin;",
+          "headword_normalised": "On ne peut estre ensemble au four, & au moulin;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. One cannot be in two places, or follow two buſineſſes, at once.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Prodigue, & grand beuveur de vin, n'a du ſien ne four, ne moulin; Prov. The quaffing waſte-good quickly rids his hands of royalties, poſſeſſions, goods, and lands.",
+          "headword_as_printed": "Prodigue, & grand beuveur de vin, n'a du ſien ne four, ne moulin;",
+          "headword_normalised": "Prodigue, & grand beuveur de vin, n'a du sien ne four, ne moulin;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. The quaffing waſte-good quickly rids his hands of royalties, poſſeſſions, goods, and lands.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Que je ſois Officier au moins d'un moulin; Prov. Look Officier.",
+          "headword_as_printed": "Que je ſois Officier au moins d'un moulin;",
+          "headword_normalised": "Que je sois Officier au moins d'un moulin;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. Look Officier.",
+          "cross_references": [
+            "Officier"
+          ],
+          "y_span": [
+            500,
+            520
+          ]
+        },
+        {
+          "raw_entry": "Qui entre dans un moulin il convient de neceſſité qu'il s'enfarine; Prov. He that goes into a mill cannot avoid bemealing.",
+          "headword_as_printed": "Qui entre dans un moulin il convient de neceſſité qu'il s'enfarine;",
+          "headword_normalised": "Qui entre dans un moulin il convient de necessité qu'il s'enfarine;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. He that goes into a mill cannot avoid bemealing.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            548
+          ]
+        },
+        {
+          "raw_entry": "Qui mieux aime autruy que ſoy au moulin il meurt de ſoif; Prov. He that hurts himſelf to help others, will die of thirſt at the mill-tail.",
+          "headword_as_printed": "Qui mieux aime autruy que ſoy au moulin il meurt de ſoif;",
+          "headword_normalised": "Qui mieux aime autruy que soy au moulin il meurt de soif;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. He that hurts himſelf to help others, will die of thirſt at the mill-tail.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            581
+          ]
+        },
+        {
+          "raw_entry": "Qui ne peut mouldre à un moulin aille à l'autre; Prov. What one will not (or if one will not) another will.",
+          "headword_as_printed": "Qui ne peut mouldre à un moulin aille à l'autre;",
+          "headword_normalised": "Qui ne peut mouldre à un moulin aille à l'autre;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. What one will not (or if one will not) another will.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            607
+          ]
+        },
+        {
+          "raw_entry": "Qui premier arrive au moulin le premier doit mouldre; Prov. Firſt come firſt ſerved.",
+          "headword_as_printed": "Qui premier arrive au moulin le premier doit mouldre;",
+          "headword_normalised": "Qui premier arrive au moulin le premier doit mouldre;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. Firſt come firſt ſerved.",
+          "cross_references": [],
+          "y_span": [
+            604,
+            633
+          ]
+        },
+        {
+          "raw_entry": "Raiſon eſt au moulin; Prov. (Belike becauſe Griſt is taken in, and delivered out, by meaſure.)",
+          "headword_as_printed": "Raiſon eſt au moulin;",
+          "headword_normalised": "Raison est au moulin;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. (Belike becauſe Griſt is taken in, and delivered out, by meaſure.)",
+          "cross_references": [],
+          "y_span": [
+            632,
+            660
+          ]
+        },
+        {
+          "raw_entry": "Sous ombre d'aſne entre chien au moulin; Prov. Seek Aſne, or Chien.",
+          "headword_as_printed": "Sous ombre d'aſne entre chien au moulin;",
+          "headword_normalised": "Sous ombre d'asne entre chien au moulin;",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulin",
+          "target_gloss": "Prov. Seek Aſne, or Chien.",
+          "cross_references": [
+            "Aſne",
+            "Chien"
+          ],
+          "y_span": [
+            657,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Mouliner : as Mouldre.",
+          "headword_as_printed": "Mouliner",
+          "headword_normalised": "Mouliner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mouldre.",
+          "cross_references": [
+            "Mouldre"
+          ],
+          "y_span": [
+            675,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Moulinet : m. A little mill; alſo, a Moriſ-dancers Gambolt; alſo, a round feather on any part of an horſe; alſo, a Fencer-like round flouriſh with a two-hand ſword.",
+          "headword_as_printed": "Moulinet",
+          "headword_normalised": "Moulinet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little mill; alſo, a Moriſ-dancers Gambolt; alſo, a round feather on any part of an horſe; alſo, a Fencer-like round flouriſh with a two-hand ſword.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Moulinet à aſle : as Ventail.",
+          "headword_as_printed": "Moulinet à aſle",
+          "headword_normalised": "Moulinet à asle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulinet",
+          "target_gloss": "as Ventail.",
+          "cross_references": [
+            "Ventail"
+          ],
+          "y_span": [
+            719,
+            727
+          ]
+        },
+        {
+          "raw_entry": "Moulinet à bras (pour monter arbaleſtes.) A Rack for a Croſſe-bow.",
+          "headword_as_printed": "Moulinet à bras (pour monter arbaleſtes.)",
+          "headword_normalised": "Moulinet à bras (pour monter arbalestes.)",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulinet",
+          "target_gloss": "A Rack for a Croſſe-bow.",
+          "cross_references": [],
+          "y_span": [
+            727,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Moulinet à braſſieres. The barrel of a windleſſe, or Fearn.",
+          "headword_as_printed": "Moulinet à braſſieres.",
+          "headword_normalised": "Moulinet à brassieres.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulinet",
+          "target_gloss": "The barrel of a windleſſe, or Fearn.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Moulinier : m. A Miller, a Milner.",
+          "headword_as_printed": "Moulinier",
+          "headword_normalised": "Moulinier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Miller, a Milner.",
+          "cross_references": [],
+          "y_span": [
+            762,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Moulle : as Moule.",
+          "headword_as_printed": "Moulle",
+          "headword_normalised": "Moulle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moule.",
+          "cross_references": [
+            "Moule"
+          ],
+          "y_span": [
+            771,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Moulleur : m. A Grinder; alſo, as Mouleur.",
+          "headword_as_printed": "Moulleur",
+          "headword_normalised": "Moulleur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Grinder; alſo, as Mouleur.",
+          "cross_references": [
+            "Mouleur"
+          ],
+          "y_span": [
+            779,
+            799
+          ]
+        },
+        {
+          "raw_entry": "Moullon : as Moulon.",
+          "headword_as_printed": "Moullon",
+          "headword_normalised": "Moullon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moulon.",
+          "cross_references": [
+            "Moulon"
+          ],
+          "y_span": [
+            797,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Moulon : m. A dry wall made with lime, or morter; alſo, an heap, or maſſe, of any ſuch thing.",
+          "headword_as_printed": "Moulon",
+          "headword_normalised": "Moulon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dry wall made with lime, or morter; alſo, an heap, or maſſe, of any ſuch thing.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Moulon d'eau. A great billow of water.",
+          "headword_as_printed": "Moulon d'eau.",
+          "headword_normalised": "Moulon d'eau.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulon",
+          "target_gloss": "A great billow of water.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Moulon de foin. A ſtack, or great cock of Hay.",
+          "headword_as_printed": "Moulon de foin.",
+          "headword_normalised": "Moulon de foin.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulon",
+          "target_gloss": "A ſtack, or great cock of Hay.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            859
+          ]
+        },
+        {
+          "raw_entry": "Mouloter. To ſeek, or hunt after field-mice.",
+          "headword_as_printed": "Mouloter",
+          "headword_normalised": "Mouloter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſeek, or hunt after field-mice.",
+          "cross_references": [],
+          "y_span": [
+            858,
+            870
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "MOU",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Moult. Much, greatly, paſſing, exceedingly.",
+          "headword_as_printed": "Moult",
+          "headword_normalised": "Moult",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Much, greatly, paſſing, exceedingly.",
+          "cross_references": [],
+          "y_span": [
+            116,
+            136
+          ]
+        },
+        {
+          "raw_entry": "Moulture f. Multure; a griſt, or grinding; the corn ground; alſo, the toll, or fee that's due for grinding. Look Mouſture.",
+          "headword_as_printed": "Moulture",
+          "headword_normalised": "Moulture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Multure; a griſt, or grinding; the corn ground; alſo, the toll, or fee that's due for grinding. Look Mouſture.",
+          "cross_references": [
+            "Mouſture"
+          ],
+          "y_span": [
+            132,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Bled moulture. Moulture Corn, or Meſlin; Wheat, Rye, and Barley mingled together.",
+          "headword_as_printed": "Bled moulture",
+          "headword_normalised": "Bled moulture",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulture",
+          "target_gloss": "Moulture Corn, or Meſlin; Wheat, Rye, and Barley mingled together.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Moulu : m. uë : f. Ground; pounded, or broken into ſmall pieces.",
+          "headword_as_printed": "Moulu",
+          "headword_normalised": "Moulu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ground; pounded, or broken into ſmall pieces.",
+          "cross_references": [],
+          "y_span": [
+            174,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Or, & argent moulu. Aſçavoir; deſtrempé, & meſlé avec vif argent, ou quelque liqueur, pour dorer.",
+          "headword_as_printed": "Or, & argent moulu",
+          "headword_normalised": "Or, & argent moulu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulu",
+          "target_gloss": "Aſçavoir; deſtrempé, & meſlé avec vif argent, ou quelque liqueur, pour dorer.",
+          "cross_references": [],
+          "y_span": [
+            194,
+            224
+          ]
+        },
+        {
+          "raw_entry": "J'ay le corps tout moulu. My body is all broken, lamed, or maimed.",
+          "headword_as_printed": "J'ay le corps tout moulu",
+          "headword_normalised": "J'ay le corps tout moulu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulu",
+          "target_gloss": "My body is all broken, lamed, or maimed.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Mouluë : as Moluë.",
+          "headword_as_printed": "Mouluë",
+          "headword_normalised": "Mouluë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Moluë.",
+          "cross_references": [
+            "Moluë"
+          ],
+          "y_span": [
+            238,
+            249
+          ]
+        },
+        {
+          "raw_entry": "Moulure : f. A moulding; alſo, a mould; alſo, a moulding, an edge, or member ſtanding out from a piece of timber, ſeeling, or ſtone-work, and diſtinguiſhed from the reſt by a line on either ſide of it.",
+          "headword_as_printed": "Moulure",
+          "headword_normalised": "Moulure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A moulding; alſo, a mould; alſo, a moulding, an edge, or member ſtanding out from a piece of timber, ſeeling, or ſtone-work, and diſtinguiſhed from the reſt by a line on either ſide of it.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            293
+          ]
+        },
+        {
+          "raw_entry": "Droict de moulure. Seek Droict.",
+          "headword_as_printed": "Droict de moulure",
+          "headword_normalised": "Droict de moulure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Moulure",
+          "target_gloss": "Seek Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            291,
+            301
+          ]
+        },
+        {
+          "raw_entry": "Mounier : m. as Muſnier; alſo, the Bird called a Kings-fiſher; alſo, the little, long-tailed, and black-headed Titmouſe.",
+          "headword_as_printed": "Mounier",
+          "headword_normalised": "Mounier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Muſnier; alſo, the Bird called a Kings-fiſher; alſo, the little, long-tailed, and black-headed Titmouſe.",
+          "cross_references": [
+            "Muſnier"
+          ],
+          "y_span": [
+            300,
+            327
+          ]
+        },
+        {
+          "raw_entry": "Mourable : com. Mortal, ready, or likely, to die; ſubject, or near, unto death.",
+          "headword_as_printed": "Mourable",
+          "headword_normalised": "Mourable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mortal, ready, or likely, to die; ſubject, or near, unto death.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Mourant. Dying, deceaſing; decaying, periſhing.",
+          "headword_as_printed": "Mourant",
+          "headword_normalised": "Mourant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dying, deceaſing; decaying, periſhing.",
+          "cross_references": [],
+          "y_span": [
+            344,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Homme vivant mourant. Look Homme.",
+          "headword_as_printed": "Homme vivant mourant",
+          "headword_normalised": "Homme vivant mourant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourant",
+          "target_gloss": "Look Homme.",
+          "cross_references": [
+            "Homme"
+          ],
+          "y_span": [
+            361,
+            371
+          ]
+        },
+        {
+          "raw_entry": "On s'adviſe tard en mourant; Prov. Too late one takes advice when he muſt leave the world.",
+          "headword_as_printed": "On s'adviſe tard en mourant",
+          "headword_normalised": "On s'advise tard en mourant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourant",
+          "target_gloss": "Too late one takes advice when he muſt leave the world.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            397
+          ]
+        },
+        {
+          "raw_entry": "Mourene : f. A Lamprey; or, as Murene.",
+          "headword_as_printed": "Mourene",
+          "headword_normalised": "Mourene",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lamprey; or, as Murene.",
+          "cross_references": [
+            "Murene"
+          ],
+          "y_span": [
+            396,
+            414
+          ]
+        },
+        {
+          "raw_entry": "Mourin : m. The Corn-devouring vermine, called a weevel.",
+          "headword_as_printed": "Mourin",
+          "headword_normalised": "Mourin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Corn-devouring vermine, called a weevel.",
+          "cross_references": [],
+          "y_span": [
+            410,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Mourir. To die, deceaſe, depart this life; to periſh; to decay.",
+          "headword_as_printed": "Mourir",
+          "headword_normalised": "Mourir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To die, deceaſe, depart this life; to periſh; to decay.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Te me fais mourir. Thou vexeſt, or troubleſt me exceedingly.",
+          "headword_as_printed": "Te me fais mourir",
+          "headword_normalised": "Te me fais mourir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "Thou vexeſt, or troubleſt me exceedingly.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            466
+          ]
+        },
+        {
+          "raw_entry": "Mourir ſur les coffres. To die following the Court, or never to leave the Court; (where poor waiters, and ſuters uſually ſit, and reſt themſelves on their Patrons Trunks, and Coffers.)",
+          "headword_as_printed": "Mourir ſur les coffres",
+          "headword_normalised": "Mourir sur les coffres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "To die following the Court, or never to leave the Court; (where poor waiters, and ſuters uſually ſit, and reſt themſelves on their Patrons Trunks, and Coffers.)",
+          "cross_references": [],
+          "y_span": [
+            464,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Mourir de faim pres le meſtier. To work faſt, and thrive but ſlowly; or, to ſtarve in an abundant place, or Age.",
+          "headword_as_printed": "Mourir de faim pres le meſtier",
+          "headword_normalised": "Mourir de faim pres le mestier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "To work faſt, and thrive but ſlowly; or, to ſtarve in an abundant place, or Age.",
+          "cross_references": [],
+          "y_span": [
+            508,
+            544
+          ]
+        },
+        {
+          "raw_entry": "Auſſi toſt meurt veau comme vache (& le hardi comme le laſche;) Prov. As ſoon dies the young as the old; (the coward as the bold.)",
+          "headword_as_printed": "Auſſi toſt meurt veau comme vache (& le hardi comme le laſche;)",
+          "headword_normalised": "Aussi tost meurt veau comme vache (& le hardi comme le lasche;)",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "As ſoon dies the young as the old; (the coward as the bold.)",
+          "cross_references": [],
+          "y_span": [
+            542,
+            580
+          ]
+        },
+        {
+          "raw_entry": "C'eſt trop aimer quand on en meurt; Prov. He loves too much that dies for love.",
+          "headword_as_printed": "C'eſt trop aimer quand on en meurt",
+          "headword_normalised": "C'est trop aimer quand on en meurt",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "He loves too much that dies for love.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            587
+          ]
+        },
+        {
+          "raw_entry": "En la peau ou le loup eſt luy convient mourir; Prov. See Loup.",
+          "headword_as_printed": "En la peau ou le loup eſt luy convient mourir",
+          "headword_normalised": "En la peau ou le loup est luy convient mourir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "See Loup.",
+          "cross_references": [
+            "Loup"
+          ],
+          "y_span": [
+            587,
+            606
+          ]
+        },
+        {
+          "raw_entry": "Le loup mourra en ſa peau qui ne l'eſcorchera vif; Prov. A knave will ſleep in a knaves skin, untill he either loſe it, or his life.",
+          "headword_as_printed": "Le loup mourra en ſa peau qui ne l'eſcorchera vif",
+          "headword_normalised": "Le loup mourra en sa peau qui ne l'escorchera vif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "A knave will ſleep in a knaves skin, untill he either loſe it, or his life.",
+          "cross_references": [],
+          "y_span": [
+            602,
+            650
+          ]
+        },
+        {
+          "raw_entry": "Envieux meurent, mais envie ne mourra jamais; Prov. The envious are mortal, but envie eternal.",
+          "headword_as_printed": "Envieux meurent, mais envie ne mourra jamais",
+          "headword_normalised": "Envieux meurent, mais envie ne mourra jamais",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "The envious are mortal, but envie eternal.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            666
+          ]
+        },
+        {
+          "raw_entry": "Envis meurt qui appris ne l'a; Prov. He that hath not well learnt, is loath, to die.",
+          "headword_as_printed": "Envis meurt qui appris ne l'a",
+          "headword_normalised": "Envis meurt qui appris ne l'a",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "He that hath not well learnt, is loath, to die.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            685
+          ]
+        },
+        {
+          "raw_entry": "Il commence bien à mourir qui abandonne ſon deſir; Prov. Who quits what he deſires, begins to die in earneſt.",
+          "headword_as_printed": "Il commence bien à mourir qui abandonne ſon deſir",
+          "headword_normalised": "Il commence bien à mourir qui abandonne son desir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "Who quits what he deſires, begins to die in earneſt.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            717
+          ]
+        },
+        {
+          "raw_entry": "L'un meurt dont l'autre vit; Prov. That whereof one dies, another lives; that which is beneficial to one, is baneful to another.",
+          "headword_as_printed": "L'un meurt dont l'autre vit",
+          "headword_normalised": "L'un meurt dont l'autre vit",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "That whereof one dies, another lives; that which is beneficial to one, is baneful to another.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Qui bien veut mourir bien vive; Prov. He that would die well muſt live well; an honeſt life ends in a peaceful death.",
+          "headword_as_printed": "Qui bien veut mourir bien vive",
+          "headword_normalised": "Qui bien veut mourir bien vive",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "He that would die well muſt live well; an honeſt life ends in a peaceful death.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Qui mieux aime autruy que ſoy au moulin il meurt de ſoif; Prov. Look Moulin.",
+          "headword_as_printed": "Qui mieux aime autruy que ſoy au moulin il meurt de ſoif",
+          "headword_normalised": "Qui mieux aime autruy que soy au moulin il meurt de soif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "Look Moulin.",
+          "cross_references": [
+            "Moulin"
+          ],
+          "y_span": [
+            769,
+            790
+          ]
+        },
+        {
+          "raw_entry": "Va ou tu peux, meurs ou tu dois; Prov. Go whither thou canſt, but die where thou ſhouldeſt; go any whither ſo thou die at home.",
+          "headword_as_printed": "Va ou tu peux, meurs ou tu dois",
+          "headword_normalised": "Va ou tu peux, meurs ou tu dois",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mourir",
+          "target_gloss": "Go whither thou canſt, but die where thou ſhouldeſt; go any whither ſo thou die at home.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Mourlon : m. The name of a fertile Vine.",
+          "headword_as_printed": "Mourlon",
+          "headword_normalised": "Mourlon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a fertile Vine.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Mouron : as Mourron.",
+          "headword_as_printed": "Mouron",
+          "headword_normalised": "Mouron",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mourron.",
+          "cross_references": [
+            "Mourron"
+          ],
+          "y_span": [
+            830,
+            840
+          ]
+        },
+        {
+          "raw_entry": "Mourrailles : f. Barnacles for an horſes noſe.",
+          "headword_as_printed": "Mourrailles",
+          "headword_normalised": "Mourrailles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Barnacles for an horſes noſe.",
+          "cross_references": [],
+          "y_span": [
+            837,
+            858
+          ]
+        },
+        {
+          "raw_entry": "Mourre : m. The face, or part of the face",
+          "headword_as_printed": "Mourre",
+          "headword_normalised": "Mourre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The face, or part of the face",
+          "cross_references": [],
+          "y_span": [
+            854,
+            871
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n409/mode/1up",
+    "width": 6162,
+    "height": 10336,
+    "deskew_deg": 0.48,
+    "frame": {
+      "x_left": 904,
+      "x_div1": 2496,
+      "x_div2": 4120,
+      "x_right": 5728,
+      "y_frame_top": 904,
+      "y_header_bot": 1164,
+      "y_frame_bot": 9068
+    },
+    "vision_col_lines": [
+      83,
+      86,
+      83
+    ]
+  }
+}

@@ -1,0 +1,2094 @@
+{
+  "leaf_num": 115,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "CAT",
+    "CAT",
+    "CAV"
+  ],
+  "signature": null,
+  "catchword": "hollow",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "CAT",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Caſtillan : m. A Spaniſh weight proportionable unto the Peſo, which in gold comes to viijs. ſterling ; in ſilver, to iiijs. or thereabouts.",
+          "headword_as_printed": "Caſtillan",
+          "headword_normalised": "Castillan",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Spaniſh weight proportionable unto the Peſo, which in gold comes to viijs. ſterling ; in ſilver, to iiijs. or thereabouts.",
+          "cross_references": [],
+          "y_span": [
+            124,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Caſtillaniſer. To imitate, or affect Spaniſh faſhions, or humours ; to play the Spaniard ; (hence) alſo, to ſpeak big, ſtand on proud tearms, take very much upon him.",
+          "headword_as_printed": "Caſtillaniſer",
+          "headword_normalised": "Castillaniser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To imitate, or affect Spaniſh faſhions, or humours ; to play the Spaniard ; (hence) alſo, to ſpeak big, ſtand on proud tearms, take very much upon him.",
+          "cross_references": [],
+          "y_span": [
+            158,
+            197
+          ]
+        },
+        {
+          "raw_entry": "Caſtille : f. Caſtile (the nobleſt part of Spain;) alſo, contention, debate, brabling, altercation ; whence ; Ils ſont en Caſtille. There is a jarr betwixt them ; and,",
+          "headword_as_printed": "Caſtille",
+          "headword_normalised": "Castille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſtile (the nobleſt part of Spain;) alſo, contention, debate, brabling, altercation ; whence ; Ils ſont en Caſtille. There is a jarr betwixt them ; and,",
+          "cross_references": [],
+          "y_span": [
+            193,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Prendre la caſtille pour autruy. To undertake another mans quarrel.",
+          "headword_as_printed": "Prendre la caſtille pour autruy",
+          "headword_normalised": "Prendre la castille pour autruy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caſtille",
+          "target_gloss": "To undertake another mans quarrel.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            248
+          ]
+        },
+        {
+          "raw_entry": "Pierre de caſtille. Lime-ſtone.",
+          "headword_as_printed": "Pierre de caſtille",
+          "headword_normalised": "Pierre de castille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caſtille",
+          "target_gloss": "Lime-ſtone.",
+          "cross_references": [],
+          "y_span": [
+            247,
+            258
+          ]
+        },
+        {
+          "raw_entry": "Caſtillier : m. The wild gooſeberry ſhrub.",
+          "headword_as_printed": "Caſtillier",
+          "headword_normalised": "Castillier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The wild gooſeberry ſhrub.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            267
+          ]
+        },
+        {
+          "raw_entry": "Caſton : m. The beazil, collet, or head of a ring, &c. wherein the ſtone is enchaced.",
+          "headword_as_printed": "Caſton",
+          "headword_normalised": "Caston",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The beazil, collet, or head of a ring, &c. wherein the ſtone is enchaced.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Caſtor : m. The Beaſt called a Bever.",
+          "headword_as_printed": "Caſtor",
+          "headword_normalised": "Castor",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Beaſt called a Bever.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            291
+          ]
+        },
+        {
+          "raw_entry": "Caſtorée : m. as Caſtoreum.",
+          "headword_as_printed": "Caſtorée",
+          "headword_normalised": "Castorée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Caſtoreum.",
+          "cross_references": [
+            "Caſtoreum"
+          ],
+          "y_span": [
+            290,
+            299
+          ]
+        },
+        {
+          "raw_entry": "Caſtoreum. The ſtinking oyle of Bevers ſtones ; or, rather an oiley liquor, contained in two pouches, which cleave unto either ſide of the groine of both male and female Bevers ; (each of thoſe pouches being as big as a large henne egge, whereas the ſtones of the male are no bigger than a cocks ſtones, and one faſtened unto his back-bone.)",
+          "headword_as_printed": "Caſtoreum",
+          "headword_normalised": "Castoreum",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſtinking oyle of Bevers ſtones ; or, rather an oiley liquor, contained in two pouches, which cleave unto either ſide of the groine of both male and female Bevers ; (each of thoſe pouches being as big as a large henne egge, whereas the ſtones of the male are no bigger than a cocks ſtones, and one faſtened unto his back-bone.)",
+          "cross_references": [],
+          "y_span": [
+            297,
+            369
+          ]
+        },
+        {
+          "raw_entry": "† Caſtrametation. The pitching, or meaſuring out of a camp.",
+          "headword_as_printed": "Caſtrametation",
+          "headword_normalised": "Castrametation",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pitching, or meaſuring out of a camp.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            387
+          ]
+        },
+        {
+          "raw_entry": "Caſtromantie, Read Gaſtromantie. ¶ Rab.",
+          "headword_as_printed": "Caſtromantie",
+          "headword_normalised": "Castromantie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Read Gaſtromantie. ¶ Rab.",
+          "cross_references": [
+            "Gaſtromantie"
+          ],
+          "y_span": [
+            383,
+            397
+          ]
+        },
+        {
+          "raw_entry": "Caſuel : m. elle : f. Caſual, accidental, uncertain, tranſitory ; happening by chance.",
+          "headword_as_printed": "Caſuel",
+          "headword_normalised": "Casuel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. elle : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caſual, accidental, uncertain, tranſitory ; happening by chance.",
+          "cross_references": [],
+          "y_span": [
+            392,
+            414
+          ]
+        },
+        {
+          "raw_entry": "Parties caſuelles. The ſeal of Offices, or, the revenue which the King makes thereof. Seek Partie.",
+          "headword_as_printed": "Parties caſuelles",
+          "headword_normalised": "Parties casuelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Caſuel",
+          "target_gloss": "The ſeal of Offices, or, the revenue which the King makes thereof. Seek Partie.",
+          "cross_references": [
+            "Partie"
+          ],
+          "y_span": [
+            410,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Caſuellement. Accidentally, caſually, by hap, or hap-nab ; uncertainly, tranſitorily.",
+          "headword_as_printed": "Caſuellement",
+          "headword_normalised": "Casuellement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accidentally, caſually, by hap, or hap-nab ; uncertainly, tranſitorily.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            458
+          ]
+        },
+        {
+          "raw_entry": "Caſuiſte : m. A caſuiſt ; one that writes of the caſes of conſcience.",
+          "headword_as_printed": "Caſuiſte",
+          "headword_normalised": "Casuiste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A caſuiſt ; one that writes of the caſes of conſcience.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            474
+          ]
+        },
+        {
+          "raw_entry": "† Catachreſe : f. The abuſe, or neceſſary uſe of one word for lack of another more proper.",
+          "headword_as_printed": "Catachreſe",
+          "headword_normalised": "Catachrese",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The abuſe, or neceſſary uſe of one word for lack of another more proper.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            491
+          ]
+        },
+        {
+          "raw_entry": "† Catachreſtique. Abuſive, or, uſed, though improper, for want of that which would be more proper.",
+          "headword_as_printed": "Catachreſtique",
+          "headword_normalised": "Catachrestique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Abuſive, or, uſed, though improper, for want of that which would be more proper.",
+          "cross_references": [],
+          "y_span": [
+            490,
+            518
+          ]
+        },
+        {
+          "raw_entry": "† Catadoupes : as Catadupes.",
+          "headword_as_printed": "Catadoupes",
+          "headword_normalised": "Catadoupes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Catadupes.",
+          "cross_references": [
+            "Catadupes"
+          ],
+          "y_span": [
+            516,
+            526
+          ]
+        },
+        {
+          "raw_entry": "Catadupes. The falls of Nilus ; or certain high places where that river violently falling, makes a roaring, or horrible noiſe.",
+          "headword_as_printed": "Catadupes",
+          "headword_normalised": "Catadupes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The falls of Nilus ; or certain high places where that river violently falling, makes a roaring, or horrible noiſe.",
+          "cross_references": [],
+          "y_span": [
+            524,
+            561
+          ]
+        },
+        {
+          "raw_entry": "† Cataglottiſer. To kiſſe with the tongue.",
+          "headword_as_printed": "Cataglottiſer",
+          "headword_normalised": "Cataglottiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To kiſſe with the tongue.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Cataglottiſme. A kiſſe, or kiſſing with the tongue.",
+          "headword_as_printed": "Cataglottiſme",
+          "headword_normalised": "Cataglottisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kiſſe, or kiſſing with the tongue.",
+          "cross_references": [],
+          "y_span": [
+            569,
+            589
+          ]
+        },
+        {
+          "raw_entry": "† Catagmatique : com. Of, or belonging to broken bones, or the breaking of bones ; alſo, healing, or cloſing ſuch breaches.",
+          "headword_as_printed": "Catagmatique",
+          "headword_normalised": "Catagmatique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to broken bones, or the breaking of bones ; alſo, healing, or cloſing ſuch breaches.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            604
+          ]
+        },
+        {
+          "raw_entry": "Catalepſie : f. A diſeaſe coming of the brain, diſtempered with drineſſe and cold.",
+          "headword_as_printed": "Catalepſie",
+          "headword_normalised": "Catalepsie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A diſeaſe coming of the brain, diſtempered with drineſſe and cold.",
+          "cross_references": [],
+          "y_span": [
+            601,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Catalogue : m. A catalogue, liſt, rowl, regiſter, kalender, enumeration, recenſion, recital of names, matters, &c.",
+          "headword_as_printed": "Catalogue",
+          "headword_normalised": "Catalogue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A catalogue, liſt, rowl, regiſter, kalender, enumeration, recenſion, recital of names, matters, &c.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Catalongne : f. A (white) Spaniſh rug ; or, a courſe coverlet of Catalogna.",
+          "headword_as_printed": "Catalongne",
+          "headword_normalised": "Catalongne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A (white) Spaniſh rug ; or, a courſe coverlet of Catalogna.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            664
+          ]
+        },
+        {
+          "raw_entry": "† Cataminy. Womens flowers.",
+          "headword_as_printed": "Cataminy",
+          "headword_normalised": "Cataminy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Womens flowers.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Cataplaſme : m. A cataplaſme, or poultis ; a (ſoft, or moiſt) plaiſter.",
+          "headword_as_printed": "Cataplaſme",
+          "headword_normalised": "Cataplasme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cataplaſme, or poultis ; a (ſoft, or moiſt) plaiſter.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Cataplaſme de chair de vautour avec les vifs. We ſay, a plaiſter of warm guts (wherein leachery is meant.)",
+          "headword_as_printed": "Cataplaſme de chair de vautour avec les vifs",
+          "headword_normalised": "Cataplasme de chair de vautour avec les vifs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cataplaſme",
+          "target_gloss": "We ſay, a plaiſter of warm guts (wherein leachery is meant.)",
+          "cross_references": [],
+          "y_span": [
+            686,
+            716
+          ]
+        },
+        {
+          "raw_entry": "Catapuce grande. The herb Kick ; or Tick ; Recinus, Palma Chriſti.",
+          "headword_as_printed": "Catapuce grande",
+          "headword_normalised": "Catapuce grande",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Kick ; or Tick ; Recinus, Palma Chriſti.",
+          "cross_references": [],
+          "y_span": [
+            713,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Catapuce petite. Garden Spurge.",
+          "headword_as_printed": "Catapuce petite",
+          "headword_normalised": "Catapuce petite",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Garden Spurge.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            742
+          ]
+        },
+        {
+          "raw_entry": "Catapulte: f. A ſling, or warlike engine, whereout great arrows or darts were ſhot.",
+          "headword_as_printed": "Catapulte",
+          "headword_normalised": "Catapulte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſling, or warlike engine, whereout great arrows or darts were ſhot.",
+          "cross_references": [],
+          "y_span": [
+            739,
+            759
+          ]
+        },
+        {
+          "raw_entry": "Cataracte : f. A violent fall of waters from a high and ſteep place ; alſo, a ſtrong iron-bound cheſt, open in the top, and ſet with pikes in the bottom, thereby to ſtick faſt and ſteadily where it is to ſtand ; (uſed eſpecially in water works ;) alſo, a Catarack, or web in the eye.",
+          "headword_as_printed": "Cataracte",
+          "headword_normalised": "Cataracte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A violent fall of waters from a high and ſteep place ; alſo, a ſtrong iron-bound cheſt, open in the top, and ſet with pikes in the bottom, thereby to ſtick faſt and ſteadily where it is to ſtand ; (uſed eſpecially in water works ;) alſo, a Catarack, or web in the eye.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            811
+          ]
+        },
+        {
+          "raw_entry": "Catarré. See Catarrhe.",
+          "headword_as_printed": "Catarré",
+          "headword_normalised": "Catarré",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Catarrhe.",
+          "cross_references": [
+            "Catarrhe"
+          ],
+          "y_span": [
+            809,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Catarrhé : m. A rhewme, or catarre.",
+          "headword_as_printed": "Catarrhé",
+          "headword_normalised": "Catarrhé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rhewme, or catarre.",
+          "cross_references": [],
+          "y_span": [
+            816,
+            829
+          ]
+        },
+        {
+          "raw_entry": "Catarrhé : m. ée : f. Troubled with rhewme.",
+          "headword_as_printed": "Catarrhé",
+          "headword_normalised": "Catarrhé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Troubled with rhewme.",
+          "cross_references": [],
+          "y_span": [
+            825,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Catarrheux : m. euſe : f. Rhewmatick, full of catarres, or, of the rhewme.",
+          "headword_as_printed": "Catarrheux",
+          "headword_normalised": "Catarrheux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rhewmatick, full of catarres, or, of the rhewme.",
+          "cross_references": [],
+          "y_span": [
+            834,
+            854
+          ]
+        },
+        {
+          "raw_entry": "† Cataſtre : as Cadaſtre.",
+          "headword_as_printed": "Cataſtre",
+          "headword_normalised": "Catastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cadaſtre.",
+          "cross_references": [
+            "Cadaſtre"
+          ],
+          "y_span": [
+            852,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Cataſtrophe. A Cataſtrophe, concluſion, laſt",
+          "headword_as_printed": "Cataſtrophe",
+          "headword_normalised": "Catastrophe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cataſtrophe, concluſion, laſt",
+          "cross_references": [],
+          "y_span": [
+            860,
+            872
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "CAT",
+      "printed_line_count": 86,
+      "leading_continuation_text": "act, or part of a play; the ſhutting up of a matter; alſo, the utter ruine, ſubverſion, deſtruction, fatal, or final end of.",
+      "entries": [
+        {
+          "raw_entry": "† Catecliſme. A deluge, illuvion, or inundation. ¶ Rab.",
+          "headword_as_printed": "Catecliſme",
+          "headword_normalised": "Cateclisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A deluge, illuvion, or inundation. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            166
+          ]
+        },
+        {
+          "raw_entry": "† Catefique : com. Sad, heavy, ſorrowful, in melancholy, full of penſiveneſſe, and hanging down the head withal; (uſed in my Author (by one that would have ſpoken learnedly) for ſhort winded, or troubled with the Ptyſick.)",
+          "headword_as_printed": "Catefique",
+          "headword_normalised": "Catefique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sad, heavy, ſorrowful, in melancholy, full of penſiveneſſe, and hanging down the head withal; (uſed in my Author (by one that would have ſpoken learnedly) for ſhort winded, or troubled with the Ptyſick.)",
+          "cross_references": [],
+          "y_span": [
+            164,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Catagide. An airey inflammation. ¶ Rab.",
+          "headword_as_printed": "Catagide",
+          "headword_normalised": "Catagide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An airey inflammation. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Categorique : com. Cathegorical; plain, authentical, already reſolved on.",
+          "headword_as_printed": "Categorique",
+          "headword_normalised": "Categorique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cathegorical; plain, authentical, already reſolved on.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Categoriquement. Cathegorically; plainly, roundly, without wrangling, to the purpoſe.",
+          "headword_as_printed": "Categoriquement",
+          "headword_normalised": "Categoriquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cathegorically; plainly, roundly, without wrangling, to the purpoſe.",
+          "cross_references": [],
+          "y_span": [
+            233,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Catel. A chattel; or, a thing, which (though of it ſelf it be immovable) is divided, deviſed, and held, as a movable; or, as Cateud.",
+          "headword_as_printed": "Catel",
+          "headword_normalised": "Catel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A chattel; or, a thing, which (though of it ſelf it be immovable) is divided, deviſed, and held, as a movable; or, as Cateud.",
+          "cross_references": [
+            "Cateud"
+          ],
+          "y_span": [
+            286,
+            296
+          ]
+        },
+        {
+          "raw_entry": "Catelongne : f. as Catelonne.",
+          "headword_as_printed": "Catelongne",
+          "headword_normalised": "Catelongne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Catelonne.",
+          "cross_references": [
+            "Catelonne"
+          ],
+          "y_span": [
+            290,
+            309
+          ]
+        },
+        {
+          "raw_entry": "Catelonne : f. A white Spaniſh rug; or, a courſe, and rough coverlet of Catalogna (in Spain.)",
+          "headword_as_printed": "Catelonne",
+          "headword_normalised": "Catelonne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A white Spaniſh rug; or, a courſe, and rough coverlet of Catalogna (in Spain.)",
+          "cross_references": [],
+          "y_span": [
+            304,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Catepleure : f. A croſſe ſail; (ſuch as is uſed in Caravells, Galleys, Hoyes, &c.) a ſmack, or mizzen ſayle.",
+          "headword_as_printed": "Catepleure",
+          "headword_normalised": "Catepleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A croſſe ſail; (ſuch as is uſed in Caravells, Galleys, Hoyes, &c.) a ſmack, or mizzen ſayle.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            340
+          ]
+        },
+        {
+          "raw_entry": "Caterolle : f. A rabbets neſt; or, the hole wherein a (Doe) coney keeps, and feeds her young ones.",
+          "headword_as_printed": "Caterolle",
+          "headword_normalised": "Caterolle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rabbets neſt; or, the hole wherein a (Doe) coney keeps, and feeds her young ones.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Caterve : f. A rout, crue, band, troop, uncertain number, confuſed multitude.",
+          "headword_as_printed": "Caterve",
+          "headword_normalised": "Caterve",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A rout, crue, band, troop, uncertain number, confuſed multitude.",
+          "cross_references": [],
+          "y_span": [
+            363,
+            386
+          ]
+        },
+        {
+          "raw_entry": "† Cateud. A chattel; or, not only a moveable, (which may follow a body, and be removed from place to place) but alſo, any immoveable, that is no inheritance.",
+          "headword_as_printed": "Cateud",
+          "headword_normalised": "Cateud",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A chattel; or, not only a moveable, (which may follow a body, and be removed from place to place) but alſo, any immoveable, that is no inheritance.",
+          "cross_references": [],
+          "y_span": [
+            382,
+            417
+          ]
+        },
+        {
+          "raw_entry": "† Cateul : as Catel.",
+          "headword_as_printed": "Cateul",
+          "headword_normalised": "Cateul",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Catel.",
+          "cross_references": [
+            "Catel"
+          ],
+          "y_span": [
+            417,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Cathartique. A purgative, or evacuative; a purging medicine.",
+          "headword_as_printed": "Cathartique",
+          "headword_normalised": "Cathartique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A purgative, or evacuative; a purging medicine.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Cathechiſer. To catechiſe.",
+          "headword_as_printed": "Cathechiſer",
+          "headword_normalised": "Cathechiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To catechiſe.",
+          "cross_references": [],
+          "y_span": [
+            442,
+            453
+          ]
+        },
+        {
+          "raw_entry": "Cathedral : m. ale : f. Cathedral; of, or belonging to a Cathedral Church; and hence,",
+          "headword_as_printed": "Cathedral",
+          "headword_normalised": "Cathedral",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cathedral; of, or belonging to a Cathedral Church; and hence,",
+          "cross_references": [],
+          "y_span": [
+            448,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Eſgliſe cathedrale. A Miniſter, or Cathedral Church.",
+          "headword_as_printed": "Eſgliſe cathedrale",
+          "headword_normalised": "Esglise cathedrale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cathedral",
+          "target_gloss": "A Miniſter, or Cathedral Church.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Cathedrant : m. ante : f. Sitting as Judge, or moderator.",
+          "headword_as_printed": "Cathedrant",
+          "headword_normalised": "Cathedrant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sitting as Judge, or moderator.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            505
+          ]
+        },
+        {
+          "raw_entry": "† Cathedratique. A certain fee, or duty, belonging to a Biſhop when he is firſt inveſted into his See.",
+          "headword_as_printed": "Cathedratique",
+          "headword_normalised": "Cathedratique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain fee, or duty, belonging to a Biſhop when he is firſt inveſted into his See.",
+          "cross_references": [],
+          "y_span": [
+            505,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Cathegorie : f. A predicament.",
+          "headword_as_printed": "Cathegorie",
+          "headword_normalised": "Cathegorie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A predicament.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            540
+          ]
+        },
+        {
+          "raw_entry": "Cathelane. The name of an excellent plum; whereof there are three kinds, the green, white one, and violet one.",
+          "headword_as_printed": "Cathelane",
+          "headword_normalised": "Cathelane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of an excellent plum; whereof there are three kinds, the green, white one, and violet one.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            567
+          ]
+        },
+        {
+          "raw_entry": "Cathene : f. A chain, whence; Mat de cathene. A furious, or enraged fool.",
+          "headword_as_printed": "Cathene",
+          "headword_normalised": "Cathene",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A chain, whence; Mat de cathene. A furious, or enraged fool.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            584
+          ]
+        },
+        {
+          "raw_entry": "Catheretique : com. Eating, or gnawing away ſuperfluous, and over-eminent fleſh, or skin.",
+          "headword_as_printed": "Catheretique",
+          "headword_normalised": "Catheretique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eating, or gnawing away ſuperfluous, and over-eminent fleſh, or skin.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            609
+          ]
+        },
+        {
+          "raw_entry": "† Catherinaire. The herb Tobacco.",
+          "headword_as_printed": "Catherinaire",
+          "headword_normalised": "Catherinaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb Tobacco.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            618
+          ]
+        },
+        {
+          "raw_entry": "Catherine. The bramble-berry, black-berry, dew-berry; the berry of the hair bramble, or heath bramble.",
+          "headword_as_printed": "Catherine",
+          "headword_normalised": "Catherine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bramble-berry, black-berry, dew-berry; the berry of the hair bramble, or heath bramble.",
+          "cross_references": [],
+          "y_span": [
+            617,
+            643
+          ]
+        },
+        {
+          "raw_entry": "Catherinettes : f. Certain pretty flowers (leſs than pinks) growing in cluſters, or many together on one ſtalk.",
+          "headword_as_printed": "Catherinettes",
+          "headword_normalised": "Catherinettes",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Certain pretty flowers (leſs than pinks) growing in cluſters, or many together on one ſtalk.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            671
+          ]
+        },
+        {
+          "raw_entry": "† Cathet : m. Cathete : f. Perpendicular, plum down.",
+          "headword_as_printed": "Cathet",
+          "headword_normalised": "Cathet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. Cathete : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Perpendicular, plum down.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            688
+          ]
+        },
+        {
+          "raw_entry": "† Catheux. A kind of moveables, although they adhere to the ſoyle, or be faſtened to a houſe.",
+          "headword_as_printed": "Catheux",
+          "headword_normalised": "Catheux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of moveables, although they adhere to the ſoyle, or be faſtened to a houſe.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            714
+          ]
+        },
+        {
+          "raw_entry": "Catholicon. A certain compoſition in Phyſick, ſo tearmed, becauſe it purges all kind of humours.",
+          "headword_as_printed": "Catholicon",
+          "headword_normalised": "Catholicon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain compoſition in Phyſick, ſo tearmed, becauſe it purges all kind of humours.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            739
+          ]
+        },
+        {
+          "raw_entry": "Catholique : com. Catholick, univerſal, general.",
+          "headword_as_printed": "Catholique",
+          "headword_normalised": "Catholique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Catholick, univerſal, general.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Catholiſation : f. The being, or becoming a Catholick.",
+          "headword_as_printed": "Catholiſation",
+          "headword_normalised": "Catholisation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The being, or becoming a Catholick.",
+          "cross_references": [],
+          "y_span": [
+            753,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Catholizer. To catholize it, play the Catholick, become a Catholick.",
+          "headword_as_printed": "Catholizer",
+          "headword_normalised": "Catholizer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To catholize it, play the Catholick, become a Catholick.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            793
+          ]
+        },
+        {
+          "raw_entry": "Cati : m. ie : f. Clapped cloſe unto, thruſt hard together; hard, or cloſe woven; (for it is a weavers tearm.)",
+          "headword_as_printed": "Cati",
+          "headword_normalised": "Cati",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Clapped cloſe unto, thruſt hard together; hard, or cloſe woven; (for it is a weavers tearm.)",
+          "cross_references": [],
+          "y_span": [
+            790,
+            816
+          ]
+        },
+        {
+          "raw_entry": "Catiliniſme. Catiliniſme, conſpiracy.",
+          "headword_as_printed": "Catiliniſme",
+          "headword_normalised": "Catilinisme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Catiliniſme, conſpiracy.",
+          "cross_references": [],
+          "y_span": [
+            815,
+            825
+          ]
+        },
+        {
+          "raw_entry": "Catinimi. In corners, under-hand, in hugger-mugger.",
+          "headword_as_printed": "Catinimi",
+          "headword_normalised": "Catinimi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "In corners, under-hand, in hugger-mugger.",
+          "cross_references": [],
+          "y_span": [
+            822,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Catir. To cloſe, to ſettle, to thruſt hard together, in weaving; (for it is a weavers tearm.)",
+          "headword_as_printed": "Catir",
+          "headword_normalised": "Catir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cloſe, to ſettle, to thruſt hard together, in weaving; (for it is a weavers tearm.)",
+          "cross_references": [],
+          "y_span": [
+            836,
+            869
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "CAV",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Catoblepe: f. A kind of Baſilisk, or venomous worm, which, with her ſight, kills a mile off.",
+          "headword_as_printed": "Catoblepe",
+          "headword_normalised": "Catoblepe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Baſilisk, or venomous worm, which, with her ſight, kills a mile off.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            142
+          ]
+        },
+        {
+          "raw_entry": "Catoire : f. A bee-hive.",
+          "headword_as_printed": "Catoire",
+          "headword_normalised": "Catoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bee-hive.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Catonien : m. enne : f. Grave, ſevere, grim, auſtere, cenſuring every body.",
+          "headword_as_printed": "Catonien",
+          "headword_normalised": "Catonien",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. enne : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grave, ſevere, grim, auſtere, cenſuring every body.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            175
+          ]
+        },
+        {
+          "raw_entry": "Catons des ca. Caskins, cattails, aglets, or aglet-like blowings of nut-trees, &c.",
+          "headword_as_printed": "Catons des ca.",
+          "headword_normalised": "Catons des ca.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caskins, cattails, aglets, or aglet-like blowings of nut-trees, &c.",
+          "cross_references": [],
+          "y_span": [
+            169,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Catopromantie : f. Divination by a looking-glaſſe.",
+          "headword_as_printed": "Catopromantie",
+          "headword_normalised": "Catopromantie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Divination by a looking-glaſſe.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            201
+          ]
+        },
+        {
+          "raw_entry": "† Catouiller : as Chatouiller ; To tickle. ¶ Pic.",
+          "headword_as_printed": "Catouiller",
+          "headword_normalised": "Catouiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Chatouiller ; To tickle. ¶ Pic.",
+          "cross_references": [
+            "Chatouiller"
+          ],
+          "y_span": [
+            199,
+            226
+          ]
+        },
+        {
+          "raw_entry": "Cattel. A chattel, or moveable. ¶ Wallon.",
+          "headword_as_printed": "Cattel",
+          "headword_normalised": "Cattel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A chattel, or moveable. ¶ Wallon.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Droict du meilleur cattel. A Heriot ; the beſt beaſt a Tenant hath, at the time of his death due unto his Landlord.",
+          "headword_as_printed": "Droict du meilleur cattel",
+          "headword_normalised": "Droict du meilleur cattel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cattel",
+          "target_gloss": "A Heriot ; the beſt beaſt a Tenant hath, at the time of his death due unto his Landlord.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            269
+          ]
+        },
+        {
+          "raw_entry": "Cavailler : as Cavallier.",
+          "headword_as_printed": "Cavailler",
+          "headword_normalised": "Cavailler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cavallier.",
+          "cross_references": [
+            "Cavallier"
+          ],
+          "y_span": [
+            267,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Cavain : m. A hole, cave, hollowneſſe, hollow place, hollow way.",
+          "headword_as_printed": "Cavain",
+          "headword_normalised": "Cavain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hole, cave, hollowneſſe, hollow place, hollow way.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            297
+          ]
+        },
+        {
+          "raw_entry": "Cavalcade : f. A riding, or, a road of horſe ; whence,",
+          "headword_as_printed": "Cavalcade",
+          "headword_normalised": "Cavalcade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A riding, or, a road of horſe ; whence,",
+          "cross_references": [],
+          "y_span": [
+            291,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Faire la cavalcade. To courſe, or range up and down on horſeback.",
+          "headword_as_printed": "Faire la cavalcade",
+          "headword_normalised": "Faire la cavalcade",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cavalcade",
+          "target_gloss": "To courſe, or range up and down on horſeback.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Cavalcador. A horſeman, a rider.",
+          "headword_as_printed": "Cavalcador",
+          "headword_normalised": "Cavalcador",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A horſeman, a rider.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            341
+          ]
+        },
+        {
+          "raw_entry": "Cavale : f. A mare.",
+          "headword_as_printed": "Cavale",
+          "headword_normalised": "Cavale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mare.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            348
+          ]
+        },
+        {
+          "raw_entry": "Cavaler. To ſtaulk, to dog. See Cavaller.",
+          "headword_as_printed": "Cavaler",
+          "headword_normalised": "Cavaler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſtaulk, to dog. See Cavaller.",
+          "cross_references": [
+            "Cavaller"
+          ],
+          "y_span": [
+            345,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Cavalet : m. A long hollow ſtick, through which they uſe, in ſome places, to blow the fire, inſtead of bellows.",
+          "headword_as_printed": "Cavalet",
+          "headword_normalised": "Cavalet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A long hollow ſtick, through which they uſe, in ſome places, to blow the fire, inſtead of bellows.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Cavalier : m. A horſeman, or man of arms ; a Cavalier ; alſo, a gallant, a noble, or worthy fellow.",
+          "headword_as_printed": "Cavalier",
+          "headword_normalised": "Cavalier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A horſeman, or man of arms ; a Cavalier ; alſo, a gallant, a noble, or worthy fellow.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Cavalin : m. A little horſe.",
+          "headword_as_printed": "Cavalin",
+          "headword_normalised": "Cavalin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little horſe.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Cavalle : f. A mare.",
+          "headword_as_printed": "Cavalle",
+          "headword_normalised": "Cavalle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mare.",
+          "cross_references": [],
+          "y_span": [
+            415,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Cavallé : m. ée : f. Ridden , travelled on , toyled ; alſo, ſtaulked, or dogged.",
+          "headword_as_printed": "Cavallé",
+          "headword_normalised": "Cavallé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ridden , travelled on , toyled ; alſo, ſtaulked, or dogged.",
+          "cross_references": [],
+          "y_span": [
+            425,
+            445
+          ]
+        },
+        {
+          "raw_entry": "Cavaller. To ride ; alſo, to travel, toyle , uſe like, or as, a horſe ; alſo, to ſtaulk, or dog.",
+          "headword_as_printed": "Cavaller",
+          "headword_normalised": "Cavaller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ride ; alſo, to travel, toyle , uſe like, or as, a horſe ; alſo, to ſtaulk, or dog.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Cavallerie : f. Horſemanſhip ; alſo , horſemen.",
+          "headword_as_printed": "Cavallerie",
+          "headword_normalised": "Cavallerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Horſemanſhip ; alſo , horſemen.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Cavallet des planches. The higheſt, or moſt raiſed part of garden beds.",
+          "headword_as_printed": "Cavallet des planches",
+          "headword_normalised": "Cavallet des planches",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The higheſt, or moſt raiſed part of garden beds.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            488
+          ]
+        },
+        {
+          "raw_entry": "Cavallette. A kind of Locuſt.",
+          "headword_as_printed": "Cavallette",
+          "headword_normalised": "Cavallette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Locuſt.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Cavallier : m. A high platform in a fortreſſe, to plant great peeces on ; alſo, as Cavalier.",
+          "headword_as_printed": "Cavallier",
+          "headword_normalised": "Cavallier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A high platform in a fortreſſe, to plant great peeces on ; alſo, as Cavalier.",
+          "cross_references": [
+            "Cavalier"
+          ],
+          "y_span": [
+            495,
+            521
+          ]
+        },
+        {
+          "raw_entry": "Cavallin : as Cavalin.",
+          "headword_as_printed": "Cavallin",
+          "headword_normalised": "Cavallin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cavalin.",
+          "cross_references": [
+            "Cavalin"
+          ],
+          "y_span": [
+            520,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Cavalot : m. A certain coyn worth about iii s. alſo, a nag, or little horſe.",
+          "headword_as_printed": "Cavalot",
+          "headword_normalised": "Cavalot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain coyn worth about iii s. alſo, a nag, or little horſe.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Caubare : m. A ſandy coloured, and very venomous ſerpent, of a cubits length.",
+          "headword_as_printed": "Caubare",
+          "headword_normalised": "Caubare",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſandy coloured, and very venomous ſerpent, of a cubits length.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Caucheaux. Taxes payed unto Lords in Henault towards the maintaining of common banks, or cauſeys.",
+          "headword_as_printed": "Caucheaux",
+          "headword_normalised": "Caucheaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Taxes payed unto Lords in Henault towards the maintaining of common banks, or cauſeys.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Cauchemare. The diſeaſe called the night-mare.",
+          "headword_as_printed": "Cauchemare",
+          "headword_normalised": "Cauchemare",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The diſeaſe called the night-mare.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            593
+          ]
+        },
+        {
+          "raw_entry": "Cauche-poulet, or, Cauche-vieille, as Cauchemare.",
+          "headword_as_printed": "Cauche-poulet, or, Cauche-vieille",
+          "headword_normalised": "Cauche-poulet, or, Cauche-vieille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cauchemare.",
+          "cross_references": [
+            "Cauchemare"
+          ],
+          "y_span": [
+            590,
+            608
+          ]
+        },
+        {
+          "raw_entry": "Caucher. To hatch, or ſit on ; to brood, or ſit over, as hens do their chickens ; or, as Cauquer ; to tread a hen ; or, to put on ſtockins, Jerzie.",
+          "headword_as_printed": "Caucher",
+          "headword_normalised": "Caucher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To hatch, or ſit on ; to brood, or ſit over, as hens do their chickens ; or, as Cauquer ; to tread a hen ; or, to put on ſtockins, Jerzie.",
+          "cross_references": [
+            "Cauquer"
+          ],
+          "y_span": [
+            606,
+            643
+          ]
+        },
+        {
+          "raw_entry": "Cauciage : as Caucheaux.",
+          "headword_as_printed": "Cauciage",
+          "headword_normalised": "Cauciage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Caucheaux.",
+          "cross_references": [
+            "Caucheaux"
+          ],
+          "y_span": [
+            642,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Caudataire : com. A train bearer ; one that bears up the train of a great perſon.",
+          "headword_as_printed": "Caudataire",
+          "headword_normalised": "Caudataire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A train bearer ; one that bears up the train of a great perſon.",
+          "cross_references": [],
+          "y_span": [
+            650,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Caudelée : f. A cawdel : (en la Beauſſe.)",
+          "headword_as_printed": "Caudelée",
+          "headword_normalised": "Caudelée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cawdel : (en la Beauſſe.)",
+          "cross_references": [],
+          "y_span": [
+            667,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Cauderet : m. A hot bath ; called ſo in the Countrey of Bearn, where Chaude is pronounced Caude.",
+          "headword_as_printed": "Cauderet",
+          "headword_normalised": "Cauderet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hot bath ; called ſo in the Countrey of Bearn, where Chaude is pronounced Caude.",
+          "cross_references": [
+            "Chaude"
+          ],
+          "y_span": [
+            677,
+            703
+          ]
+        },
+        {
+          "raw_entry": "† Caudice : m. The ſtock, ſtump, or body of a tree, or ſhrub.",
+          "headword_as_printed": "Caudice",
+          "headword_normalised": "Caudice",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſtock, ſtump, or body of a tree, or ſhrub.",
+          "cross_references": [],
+          "y_span": [
+            701,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Cave : f. A cave, ſeller, vault, or hollow place in the ground.",
+          "headword_as_printed": "Cave",
+          "headword_normalised": "Cave",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cave, ſeller, vault, or hollow place in the ground.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            739
+          ]
+        },
+        {
+          "raw_entry": "Eau beniſte de cave. Wine, ſtrong drink.",
+          "headword_as_printed": "Eau beniſte de cave",
+          "headword_normalised": "Eau beniste de cave",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cave",
+          "target_gloss": "Wine, ſtrong drink.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Marier la cave & le puis. To mingle wine and water together.",
+          "headword_as_printed": "Marier la cave & le puis",
+          "headword_normalised": "Marier la cave & le puis",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cave",
+          "target_gloss": "To mingle wine and water together.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            765
+          ]
+        },
+        {
+          "raw_entry": "Cauë : f. A Chough, or Jack-daw. ¶ Pic.",
+          "headword_as_printed": "Cauë",
+          "headword_normalised": "Cauë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Chough, or Jack-daw. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            763,
+            775
+          ]
+        },
+        {
+          "raw_entry": "Cavé. Hollowed, made hollow ; digged into.",
+          "headword_as_printed": "Cavé",
+          "headword_normalised": "Cavé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hollowed, made hollow ; digged into.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            784
+          ]
+        },
+        {
+          "raw_entry": "Caveau : m. A little cave, or ſeller.",
+          "headword_as_printed": "Caveau",
+          "headword_normalised": "Caveau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little cave, or ſeller.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            791
+          ]
+        },
+        {
+          "raw_entry": "Cavechure : f. A halter ; or, thing to halter with. ¶ Pic.",
+          "headword_as_printed": "Cavechure",
+          "headword_normalised": "Cavechure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A halter ; or, thing to halter with. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            808
+          ]
+        },
+        {
+          "raw_entry": "Caveçon : f. A cavechine, or cavaſſon for a horſes noſe.",
+          "headword_as_printed": "Caveçon",
+          "headword_normalised": "Caveçon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cavechine, or cavaſſon for a horſes noſe.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Cavedal : m. The principal ſum lent out to uſe.",
+          "headword_as_printed": "Cavedal",
+          "headword_normalised": "Cavedal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The principal ſum lent out to uſe.",
+          "cross_references": [],
+          "y_span": [
+            823,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Cavelade : f. A kind of ray-fiſh of a very hard ſubſtance (and therefore none of the daintieſt.)",
+          "headword_as_printed": "Cavelade",
+          "headword_normalised": "Cavelade",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of ray-fiſh of a very hard ſubſtance (and therefore none of the daintieſt.)",
+          "cross_references": [],
+          "y_span": [
+            832,
+            852
+          ]
+        },
+        {
+          "raw_entry": "Cavelot : m. A prop, ſtay, or treſſle. ¶ Pic.",
+          "headword_as_printed": "Cavelot",
+          "headword_normalised": "Cavelot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A prop, ſtay, or treſſle. ¶ Pic.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            862
+          ]
+        },
+        {
+          "raw_entry": "Cavement : m. A hollowing , or making hollow",
+          "headword_as_printed": "Cavement",
+          "headword_normalised": "Cavement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hollowing , or making hollow",
+          "cross_references": [],
+          "y_span": [
+            858,
+            871
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Cataſtrophe",
+      "headword_normalised": "Catastrophe",
+      "merged_raw_entry": "Cataſtrophe. A Cataſtrophe, concluſion, laſt act, or part of a play; the ſhutting up of a matter; alſo, the utter ruine, ſubverſion, deſtruction, fatal, or final end of.",
+      "merged_target_gloss": "A Cataſtrophe, concluſion, laſt act, or part of a play; the ſhutting up of a matter; alſo, the utter ruine, ſubverſion, deſtruction, fatal, or final end of."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n115/mode/1up",
+    "width": 6209,
+    "height": 10336,
+    "deskew_deg": 0.22,
+    "frame": {
+      "x_left": 828,
+      "x_div1": 2496,
+      "x_div2": 4168,
+      "x_right": 5844,
+      "y_frame_top": 932,
+      "y_header_bot": 1196,
+      "y_frame_bot": 9076
+    },
+    "vision_col_lines": [
+      85,
+      84,
+      85
+    ]
+  }
+}

@@ -1,0 +1,2271 @@
+{
+  "leaf_num": 142,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "COC",
+    "COC",
+    "COE"
+  ],
+  "signature": null,
+  "catchword": "deavour",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "COC",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Vn clou ſert à pouſſer l'autre ; Prov. One Nail ſerves to drive out another; one friend imployed to ſupplant the other.",
+          "headword_as_printed": "Vn clou ſert à pouſſer l'autre",
+          "headword_normalised": "Vn clou sert à pousser l'autre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Clou",
+          "target_gloss": "One Nail ſerves to drive out another; one friend imployed to ſupplant the other.",
+          "cross_references": [],
+          "y_span": [
+            126,
+            157
+          ]
+        },
+        {
+          "raw_entry": "Cloüage : m. A nailing.",
+          "headword_as_printed": "Cloüage",
+          "headword_normalised": "Cloüage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A nailing.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            166
+          ]
+        },
+        {
+          "raw_entry": "† Clouclouquer. To clock, as a Hen, that hath, (or would have) Chickens.",
+          "headword_as_printed": "Clouclouquer",
+          "headword_normalised": "Clouclouquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To clock, as a Hen, that hath, (or would have) Chickens.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            184
+          ]
+        },
+        {
+          "raw_entry": "† Clouë : f. A Block. See Bloc.",
+          "headword_as_printed": "Clouë",
+          "headword_normalised": "Clouë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Block. See Bloc.",
+          "cross_references": [
+            "Bloc"
+          ],
+          "y_span": [
+            180,
+            191
+          ]
+        },
+        {
+          "raw_entry": "Cloüé : m. ée : f. Nailed, faſtened, joyned, ſet on with Nails.",
+          "headword_as_printed": "Cloüé",
+          "headword_normalised": "Cloüé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nailed, faſtened, joyned, ſet on with Nails.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Raye cloüée. The rock Ray, or buckled Ray.",
+          "headword_as_printed": "Raye cloüée",
+          "headword_normalised": "Raye cloüée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cloüé",
+          "target_gloss": "The rock Ray, or buckled Ray.",
+          "cross_references": [],
+          "y_span": [
+            267,
+            287
+          ]
+        },
+        {
+          "raw_entry": "Clouëment : m. A nailing.",
+          "headword_as_printed": "Clouëment",
+          "headword_normalised": "Clouëment",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A nailing.",
+          "cross_references": [],
+          "y_span": [
+            292,
+            303
+          ]
+        },
+        {
+          "raw_entry": "Clouer. To nail ; to faſten, joyn, or ſet on, with nails.",
+          "headword_as_printed": "Clouer",
+          "headword_normalised": "Clouer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To nail ; to faſten, joyn, or ſet on, with nails.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Clouër à cloux de diamant. See Clou.",
+          "headword_as_printed": "Clouër à cloux de diamant",
+          "headword_normalised": "Clouër à cloux de diamant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Clouer",
+          "target_gloss": "See Clou.",
+          "cross_references": [
+            "Clou"
+          ],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "† Cloueſtre : m. A Cloiſter in an Abbey, &c. or, as Cloiſtre.",
+          "headword_as_printed": "Cloueſtre",
+          "headword_normalised": "Clouestre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cloiſter in an Abbey, &c. or, as Cloiſtre.",
+          "cross_references": [
+            "Cloiſtre"
+          ],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Clouët : m. A little Nail ; a Tack-Nail.",
+          "headword_as_printed": "Clouët",
+          "headword_normalised": "Clouët",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little Nail ; a Tack-Nail.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Clouëur : m. A Nailer.",
+          "headword_as_printed": "Clouëur",
+          "headword_normalised": "Clouëur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Nailer.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "Clouëure : f. A Nailing.",
+          "headword_as_printed": "Clouëure",
+          "headword_normalised": "Clouëure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Nailing.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            314
+          ]
+        },
+        {
+          "raw_entry": "† Clouïr. To open, and produce young ones, as eggs that have been ſitten on their full time.",
+          "headword_as_printed": "Clouïr",
+          "headword_normalised": "Clouïr",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To open, and produce young ones, as eggs that have been ſitten on their full time.",
+          "cross_references": [],
+          "y_span": [
+            301,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Clouïſſe : f. as Pelarde. ¶ Marſeillos.",
+          "headword_as_printed": "Clouïſſe",
+          "headword_normalised": "Clouïsse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pelarde. ¶ Marſeillos.",
+          "cross_references": [
+            "Pelarde"
+          ],
+          "y_span": [
+            319,
+            329
+          ]
+        },
+        {
+          "raw_entry": "† Clouſſer : as Cloſſer.",
+          "headword_as_printed": "Clouſſer",
+          "headword_normalised": "Clousser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cloſſer.",
+          "cross_references": [
+            "Cloſſer"
+          ],
+          "y_span": [
+            329,
+            336
+          ]
+        },
+        {
+          "raw_entry": "† Clouſſeuſe : f. A clocking Hen, or Hen that uſes to clock much.",
+          "headword_as_printed": "Clouſſeuſe",
+          "headword_normalised": "Clousseuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A clocking Hen, or Hen that uſes to clock much.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            356
+          ]
+        },
+        {
+          "raw_entry": "Cloutier : m. A Nailer, a Nail-ſmith ; a ſeller or maker of Nails.",
+          "headword_as_printed": "Cloutier",
+          "headword_normalised": "Cloutier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Nailer, a Nail-ſmith ; a ſeller or maker of Nails.",
+          "cross_references": [],
+          "y_span": [
+            353,
+            374
+          ]
+        },
+        {
+          "raw_entry": "Cloye : as Claye. A hurdle, &c.",
+          "headword_as_printed": "Cloye",
+          "headword_normalised": "Cloye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Claye. A hurdle, &c.",
+          "cross_references": [
+            "Claye"
+          ],
+          "y_span": [
+            371,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Clucher : as Cloſſer. To clock.",
+          "headword_as_printed": "Clucher",
+          "headword_normalised": "Clucher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cloſſer. To clock.",
+          "cross_references": [
+            "Cloſſer"
+          ],
+          "y_span": [
+            379,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Clye : as Claye ; a hurdle, or lattice of wicker, &c.",
+          "headword_as_printed": "Clye",
+          "headword_normalised": "Clye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Claye ; a hurdle, or lattice of wicker, &c.",
+          "cross_references": [
+            "Claye"
+          ],
+          "y_span": [
+            387,
+            414
+          ]
+        },
+        {
+          "raw_entry": "Clypſedrie. Look Clepſydre.",
+          "headword_as_printed": "Clypſedrie",
+          "headword_normalised": "Clypsedrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Clepſydre.",
+          "cross_references": [
+            "Clepſydre"
+          ],
+          "y_span": [
+            405,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Clyſtere : m. A Gliſter.",
+          "headword_as_printed": "Clyſtere",
+          "headword_normalised": "Clystere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Gliſter.",
+          "cross_references": [],
+          "y_span": [
+            414,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Je luy appreſteray vn cliſtere barbarin. I will provide for her belly a plaiſter of warm guts. ¶ Rab.",
+          "headword_as_printed": "Je luy appreſteray vn cliſtere barbarin",
+          "headword_normalised": "Je luy appresteray vn clistere barbarin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Clyſtere",
+          "target_gloss": "I will provide for her belly a plaiſter of warm guts. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            423,
+            450
+          ]
+        },
+        {
+          "raw_entry": "Clyſteriſé : m. ée : f. Cliſterized ; applyed as, or, made into a Gliſter ; conveyed by a Gliſter up into the guts.",
+          "headword_as_printed": "Clyſteriſé",
+          "headword_normalised": "Clysterisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cliſterized ; applyed as, or, made into a Gliſter ; conveyed by a Gliſter up into the guts.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            476
+          ]
+        },
+        {
+          "raw_entry": "Clyſteriſer. To apply a Gliſter ; to convey by Gliſter up into the guts ; alſo, to make, or put a thing into a Gliſter.",
+          "headword_as_printed": "Clyſteriſer",
+          "headword_normalised": "Clysteriser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To apply a Gliſter ; to convey by Gliſter up into the guts ; alſo, to make, or put a thing into a Gliſter.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            503
+          ]
+        },
+        {
+          "raw_entry": "Clytoris : m. as Clitoris.",
+          "headword_as_printed": "Clytoris",
+          "headword_normalised": "Clytoris",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Clitoris.",
+          "cross_references": [
+            "Clitoris"
+          ],
+          "y_span": [
+            502,
+            511
+          ]
+        },
+        {
+          "raw_entry": "Coäc : m. The croaking, or cry of frogs.",
+          "headword_as_printed": "Coäc",
+          "headword_normalised": "Coäc",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The croaking, or cry of frogs.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            522
+          ]
+        },
+        {
+          "raw_entry": "† Coäcervation : f. A coacervation, or heaping together.",
+          "headword_as_printed": "Coäcervation",
+          "headword_normalised": "Coäcervation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A coacervation, or heaping together.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            539
+          ]
+        },
+        {
+          "raw_entry": "Coädjuteur : m. A coadjutor, helping fellow, or fellow-helper.",
+          "headword_as_printed": "Coädjuteur",
+          "headword_normalised": "Coädjuteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A coadjutor, helping fellow, or fellow-helper.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            556
+          ]
+        },
+        {
+          "raw_entry": "† Coädunation : f. A coadunation, gathering, aſſembling, uniting, joyning together.",
+          "headword_as_printed": "Coädunation",
+          "headword_normalised": "Coädunation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A coadunation, gathering, aſſembling, uniting, joyning together.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            584
+          ]
+        },
+        {
+          "raw_entry": "† Coägulation : f. A coagulation, congealing, or curding ; a turning into curd.",
+          "headword_as_printed": "Coägulation",
+          "headword_normalised": "Coägulation",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A coagulation, congealing, or curding ; a turning into curd.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            599
+          ]
+        },
+        {
+          "raw_entry": "† Coäguler. To coagulate ; curd, or congeal into a curd ; to joyn together , or make to joyn.",
+          "headword_as_printed": "Coäguler",
+          "headword_normalised": "Coäguler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To coagulate ; curd, or congeal into a curd ; to joyn together , or make to joyn.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Coäille : f. Courſe wool ; mot Berruyer.",
+          "headword_as_printed": "Coäille",
+          "headword_normalised": "Coäille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Courſe wool ; mot Berruyer.",
+          "cross_references": [],
+          "y_span": [
+            614,
+            626
+          ]
+        },
+        {
+          "raw_entry": "† Coäine : as Coenne.",
+          "headword_as_printed": "Coäine",
+          "headword_normalised": "Coäine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Coenne.",
+          "cross_references": [
+            "Coenne"
+          ],
+          "y_span": [
+            623,
+            633
+          ]
+        },
+        {
+          "raw_entry": "† Coäleſcer. To cloſe, joyn, or grow together again.",
+          "headword_as_printed": "Coäleſcer",
+          "headword_normalised": "Coälescer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To cloſe, joyn, or grow together again.",
+          "cross_references": [],
+          "y_span": [
+            632,
+            651
+          ]
+        },
+        {
+          "raw_entry": "† Coärcté : m. ée : f. Strained, preſſed, or thruſt hard together ; reſtrained, or brought within a narrow compaſs.",
+          "headword_as_printed": "Coärcté",
+          "headword_normalised": "Coärcté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Strained, preſſed, or thruſt hard together ; reſtrained, or brought within a narrow compaſs.",
+          "cross_references": [],
+          "y_span": [
+            649,
+            677
+          ]
+        },
+        {
+          "raw_entry": "† Coärcter. To ſtrain, preſs, or thruſt hard together ; to reſtrain, or bring within a narrow compaſs.",
+          "headword_as_printed": "Coärcter",
+          "headword_normalised": "Coärcter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſtrain, preſs, or thruſt hard together ; to reſtrain, or bring within a narrow compaſs.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            703
+          ]
+        },
+        {
+          "raw_entry": "Coäſſer. To croak, or cry as a Toad, or Frog.",
+          "headword_as_printed": "Coäſſer",
+          "headword_normalised": "Coässer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To croak, or cry as a Toad, or Frog.",
+          "cross_references": [],
+          "y_span": [
+            701,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Coät : m. The underling, ſtarveling, or writling of a beaſt ; the wrecking, or neſt-cockle of birds.",
+          "headword_as_printed": "Coät",
+          "headword_normalised": "Coät",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The underling, ſtarveling, or writling of a beaſt ; the wrecking, or neſt-cockle of birds.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            745
+          ]
+        },
+        {
+          "raw_entry": "Coägumenté : m. ée : f. Increaſed together ; or, much increaſed.",
+          "headword_as_printed": "Coägumenté",
+          "headword_normalised": "Coägumenté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Increaſed together ; or, much increaſed.",
+          "cross_references": [],
+          "y_span": [
+            743,
+            764
+          ]
+        },
+        {
+          "raw_entry": "† Coäxer : as Coaſſer.",
+          "headword_as_printed": "Coäxer",
+          "headword_normalised": "Coäxer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Coaſſer.",
+          "cross_references": [
+            "Coaſſer"
+          ],
+          "y_span": [
+            762,
+            773
+          ]
+        },
+        {
+          "raw_entry": "Cobbir. To bruiſe, or break into pieces. ¶ Rab.",
+          "headword_as_printed": "Cobbir",
+          "headword_normalised": "Cobbir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bruiſe, or break into pieces. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            789
+          ]
+        },
+        {
+          "raw_entry": "Cobeter vne cloche. To toul a Bell ; or, to ring it not full out, but ſo, as it ſtrikes only the one ſide.",
+          "headword_as_printed": "Cobeter vne cloche",
+          "headword_normalised": "Cobeter vne cloche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To toul a Bell ; or, to ring it not full out, but ſo, as it ſtrikes only the one ſide.",
+          "cross_references": [],
+          "y_span": [
+            787,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Cobter : as Cobeter, or Copter.",
+          "headword_as_printed": "Cobter",
+          "headword_normalised": "Cobter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cobeter, or Copter.",
+          "cross_references": [
+            "Cobeter",
+            "Copter"
+          ],
+          "y_span": [
+            813,
+            828
+          ]
+        },
+        {
+          "raw_entry": "Coc : m. See Coq.",
+          "headword_as_printed": "Coc",
+          "headword_normalised": "Coc",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Coq.",
+          "cross_references": [
+            "Coq"
+          ],
+          "y_span": [
+            824,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Cocard : m. A noice Doult, quaint Gooſe, fond or ſaucy Cokes, proud, or forward Meacock. See Coquard.",
+          "headword_as_printed": "Cocard",
+          "headword_normalised": "Cocard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A noice Doult, quaint Gooſe, fond or ſaucy Cokes, proud, or forward Meacock. See Coquard.",
+          "cross_references": [
+            "Coquard"
+          ],
+          "y_span": [
+            831,
+            861
+          ]
+        },
+        {
+          "raw_entry": "Cocarde. bonnet à la cocarde. A Spaniſh cap ; or cap made after the old faſhion. See Coquarde.",
+          "headword_as_printed": "Cocarde",
+          "headword_normalised": "Cocarde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "bonnet à la cocarde. A Spaniſh cap ; or cap made after the old faſhion. See Coquarde.",
+          "cross_references": [
+            "Coquarde"
+          ],
+          "y_span": [
+            859,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "COC",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Cocardeau : m. A proud aß, pert Gull, ſhitten Sauce-box ; one that hath better ſtore of cloaths on his back, than of wit in his head.",
+          "headword_as_printed": "Cocardeau",
+          "headword_normalised": "Cocardeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A proud aß, pert Gull, ſhitten Sauce-box ; one that hath better ſtore of cloaths on his back, than of wit in his head.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Coccognide. The black Cameleon thiſtle.",
+          "headword_as_printed": "Coccognide",
+          "headword_normalised": "Coccognide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The black Cameleon thiſtle.",
+          "cross_references": [],
+          "y_span": [
+            163,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Coche : m. A Coach.",
+          "headword_as_printed": "Coche",
+          "headword_normalised": "Coche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Coach.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            195
+          ]
+        },
+        {
+          "raw_entry": "Coche : f. A nock, notch, nick, ſnip, or neb ; (and hence) alſo, the Nut-hole of a Croß-bow ; alſo, a young Sow, or Sow-pig ; alſo, a fuſtilugs ; a woman grown fat by eaſe, and lazineß ; alſo, a ſpell, or ſplint.",
+          "headword_as_printed": "Coche",
+          "headword_normalised": "Coche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A nock, notch, nick, ſnip, or neb ; (and hence) alſo, the Nut-hole of a Croß-bow ; alſo, a young Sow, or Sow-pig ; alſo, a fuſtilugs ; a woman grown fat by eaſe, and lazineß ; alſo, a ſpell, or ſplint.",
+          "cross_references": [],
+          "y_span": [
+            222,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Coché : m. ée : f. Nooked, notched, nicked, ſnipped ; furrowed.",
+          "headword_as_printed": "Coché",
+          "headword_normalised": "Coché",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Nooked, notched, nicked, ſnipped ; furrowed.",
+          "cross_references": [],
+          "y_span": [
+            276,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Front bien coché. That is high on both ſides of the fore-top.",
+          "headword_as_printed": "Front bien coché",
+          "headword_normalised": "Front bien coché",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Coché",
+          "target_gloss": "That is high on both ſides of the fore-top.",
+          "cross_references": [],
+          "y_span": [
+            292,
+            312
+          ]
+        },
+        {
+          "raw_entry": "Pillules cochées. A certain compoſition of Pills, which purge the head very ſtrongly.",
+          "headword_as_printed": "Pillules cochées",
+          "headword_normalised": "Pillules cochées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Coché",
+          "target_gloss": "A certain compoſition of Pills, which purge the head very ſtrongly.",
+          "cross_references": [],
+          "y_span": [
+            326,
+            356
+          ]
+        },
+        {
+          "raw_entry": "Cochelin : m. A kind of Cake full of notches, and given in ſome parts of France (as about Blois) unto children for New-years-gifts.",
+          "headword_as_printed": "Cochelin",
+          "headword_normalised": "Cochelin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of Cake full of notches, and given in ſome parts of France (as about Blois) unto children for New-years-gifts.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            383
+          ]
+        },
+        {
+          "raw_entry": "Cochenille. Cutchaneal, wherewith Skarlet is died.",
+          "headword_as_printed": "Cochenille",
+          "headword_normalised": "Cochenille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cutchaneal, wherewith Skarlet is died.",
+          "cross_references": [],
+          "y_span": [
+            380,
+            403
+          ]
+        },
+        {
+          "raw_entry": "Cochepierre. A bird like a Bull-finch, that feeds moſt on the kernels of Cherriſtones.",
+          "headword_as_printed": "Cochepierre",
+          "headword_normalised": "Cochepierre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bird like a Bull-finch, that feeds moſt on the kernels of Cherriſtones.",
+          "cross_references": [],
+          "y_span": [
+            407,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Cocher : m. A Coachman.",
+          "headword_as_printed": "Cocher",
+          "headword_normalised": "Cocher",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Coachman.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            435
+          ]
+        },
+        {
+          "raw_entry": "Cocher : m. ere : f. Of a Coach, or Coach-houſe ; whence ;",
+          "headword_as_printed": "Cocher",
+          "headword_normalised": "Cocher",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of a Coach, or Coach-houſe ; whence ;",
+          "cross_references": [],
+          "y_span": [
+            432,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Porte cochere. A Coach-houſe door.",
+          "headword_as_printed": "Porte cochere",
+          "headword_normalised": "Porte cochere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocher",
+          "target_gloss": "A Coach-houſe door.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Cocher. To nick, nock, or make notches, as on a Tally ; (alſo, to have to do with a woman. ¶ Pic.)",
+          "headword_as_printed": "Cocher",
+          "headword_normalised": "Cocher",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To nick, nock, or make notches, as on a Tally ; (alſo, to have to do with a woman. ¶ Pic.)",
+          "cross_references": [],
+          "y_span": [
+            432,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Cochet : m. A Cockerel, or Cock-Chick ; alſo, a ſhote, or ſhete, Pig.",
+          "headword_as_printed": "Cochet",
+          "headword_normalised": "Cochet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cockerel, or Cock-Chick ; alſo, a ſhote, or ſhete, Pig.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            452
+          ]
+        },
+        {
+          "raw_entry": "Cochevis : m. The copped Lark ; the Lark that hath a little tuft ſtanding on her head.",
+          "headword_as_printed": "Cochevis",
+          "headword_normalised": "Cochevis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The copped Lark ; the Lark that hath a little tuft ſtanding on her head.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            452
+          ]
+        },
+        {
+          "raw_entry": "Cochier : m. A Coachman.",
+          "headword_as_printed": "Cochier",
+          "headword_normalised": "Cochier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Coachman.",
+          "cross_references": [],
+          "y_span": [
+            450,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Cochiere : f. A Coach-woman ; a woman that drives a Coach.",
+          "headword_as_printed": "Cochiere",
+          "headword_normalised": "Cochiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Coach-woman ; a woman that drives a Coach.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            469
+          ]
+        },
+        {
+          "raw_entry": "† Cochin : m. A Pig.",
+          "headword_as_printed": "Cochin",
+          "headword_normalised": "Cochin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pig.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Poiſſon, gortet;& cochin, vie en l'eau, & mort en vin. Wateriſh Acates require much wine, both for their dreſſing and diſgeſtion.",
+          "headword_as_printed": "Poiſſon, gortet;& cochin, vie en l'eau, & mort en vin",
+          "headword_normalised": "Poisson, gortet;& cochin, vie en l'eau, & mort en vin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cochin",
+          "target_gloss": "Wateriſh Acates require much wine, both for their dreſſing and diſgeſtion.",
+          "cross_references": [],
+          "y_span": [
+            477,
+            505
+          ]
+        },
+        {
+          "raw_entry": "Cochon : m. A Pig.",
+          "headword_as_printed": "Cochon",
+          "headword_normalised": "Cochon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pig.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Gras comme vn cochon. (We ſay the ſame) as fat as a Pig.",
+          "headword_as_printed": "Gras comme vn cochon",
+          "headword_normalised": "Gras comme vn cochon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cochon",
+          "target_gloss": "(We ſay the ſame) as fat as a Pig.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Manger le cochon enſemble. To complot, agree in a plot, joyn in a conſpiracy together ; (belike in old time, when conſpirators met to confer, and conclude, their principal Diſh was a Pig.)",
+          "headword_as_printed": "Manger le cochon enſemble",
+          "headword_normalised": "Manger le cochon ensemble",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cochon",
+          "target_gloss": "To complot, agree in a plot, joyn in a conſpiracy together ; (belike in old time, when conſpirators met to confer, and conclude, their principal Diſh was a Pig.)",
+          "cross_references": [],
+          "y_span": [
+            528,
+            574
+          ]
+        },
+        {
+          "raw_entry": "Rappeler le cochon. To repeat the words wherewith he began ; to come to the matter again.",
+          "headword_as_printed": "Rappeler le cochon",
+          "headword_normalised": "Rappeler le cochon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cochon",
+          "target_gloss": "To repeat the words wherewith he began ; to come to the matter again.",
+          "cross_references": [],
+          "y_span": [
+            572,
+            600
+          ]
+        },
+        {
+          "raw_entry": "Cochonné : m. ée : f. Pigged, farrowed.",
+          "headword_as_printed": "Cochonné",
+          "headword_normalised": "Cochonné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigged, farrowed.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            611
+          ]
+        },
+        {
+          "raw_entry": "Cochonner. To farrow, to pig ; to breed, or bring forth piggs, as a Sow ; alſo, to cocker, cheriſh, nouriſh daintily, make a fedle of.",
+          "headword_as_printed": "Cochonner",
+          "headword_normalised": "Cochonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To farrow, to pig ; to breed, or bring forth piggs, as a Sow ; alſo, to cocker, cheriſh, nouriſh daintily, make a fedle of.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Cochonnet : m. A ſhote, or ſhete pig, a pretty big pig.",
+          "headword_as_printed": "Cochonnet",
+          "headword_normalised": "Cochonnet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſhote, or ſhete pig, a pretty big pig.",
+          "cross_references": [],
+          "y_span": [
+            649,
+            662
+          ]
+        },
+        {
+          "raw_entry": "Cochonniere : f. A Sow ; or Sow-pig.",
+          "headword_as_printed": "Cochonniere",
+          "headword_normalised": "Cochonniere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Sow ; or Sow-pig.",
+          "cross_references": [],
+          "y_span": [
+            659,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Cocles. des c. as Coquelourdes.",
+          "headword_as_printed": "Cocles",
+          "headword_normalised": "Cocles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "des c. as Coquelourdes.",
+          "cross_references": [
+            "Coquelourdes"
+          ],
+          "y_span": [
+            659,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Cocluchon : as Coqueluchon.",
+          "headword_as_printed": "Cocluchon",
+          "headword_normalised": "Cocluchon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Coqueluchon.",
+          "cross_references": [
+            "Coqueluchon"
+          ],
+          "y_span": [
+            668,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Cocodrille : m. See Crocodile ; a Crocodile.",
+          "headword_as_printed": "Cocodrille",
+          "headword_normalised": "Cocodrille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Crocodile ; a Crocodile.",
+          "cross_references": [
+            "Crocodile"
+          ],
+          "y_span": [
+            677,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Cocque : f. A Cockle.",
+          "headword_as_printed": "Cocque",
+          "headword_normalised": "Cocque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cockle.",
+          "cross_references": [],
+          "y_span": [
+            694,
+            705
+          ]
+        },
+        {
+          "raw_entry": "Cocque de Cyprés. A Nut, or Clog, of the Cypres tree.",
+          "headword_as_printed": "Cocque de Cyprés",
+          "headword_normalised": "Cocque de Cyprés",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocque",
+          "target_gloss": "A Nut, or Clog, of the Cypres tree.",
+          "cross_references": [],
+          "y_span": [
+            703,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Cocque d'œuf. An egg-ſhell.",
+          "headword_as_printed": "Cocque d'œuf",
+          "headword_normalised": "Cocque d'œuf",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocque",
+          "target_gloss": "An egg-ſhell.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            732
+          ]
+        },
+        {
+          "raw_entry": "Cocqueter : as Coqueter.",
+          "headword_as_printed": "Cocqueter",
+          "headword_normalised": "Cocqueter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Coqueter.",
+          "cross_references": [
+            "Coqueter"
+          ],
+          "y_span": [
+            731,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Cocquillé : m. ée : f. Shelly, ſhell-like ; or as Coquillé.",
+          "headword_as_printed": "Cocquillé",
+          "headword_normalised": "Cocquillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Shelly, ſhell-like ; or as Coquillé.",
+          "cross_references": [
+            "Coquillé"
+          ],
+          "y_span": [
+            738,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Cocu : m. A Cuckoe, alſo, a Gurnard, or Curre-fiſh ; alſo, a Cuckold. (See Coucou.)",
+          "headword_as_printed": "Cocu",
+          "headword_normalised": "Cocu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Cuckoe, alſo, a Gurnard, or Curre-fiſh ; alſo, a Cuckold. (See Coucou.)",
+          "cross_references": [
+            "Coucou"
+          ],
+          "y_span": [
+            755,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Cocu cocuant. A Cuckold-maker, a Graffe-horn.",
+          "headword_as_printed": "Cocu cocuant",
+          "headword_normalised": "Cocu cocuant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "A Cuckold-maker, a Graffe-horn.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Cocu cocuë. A Cuckold, or wittal.",
+          "headword_as_printed": "Cocu cocuë",
+          "headword_normalised": "Cocu cocuë",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "A Cuckold, or wittal.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            804
+          ]
+        },
+        {
+          "raw_entry": "Brayes de cocu. Cowſlips, petty Mulleines, Palſieworts.",
+          "headword_as_printed": "Brayes de cocu",
+          "headword_normalised": "Brayes de cocu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "Cowſlips, petty Mulleines, Palſieworts.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Pain à cocu. The ſmalleſt, and daintieſt red Muſhroom.",
+          "headword_as_printed": "Pain à cocu",
+          "headword_normalised": "Pain à cocu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "The ſmalleſt, and daintieſt red Muſhroom.",
+          "cross_references": [],
+          "y_span": [
+            817,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Pain de cocu. Cuckoe-bread, Alleluya, Stubwort, ſower Trefoil, wood-ſorrel, Wood-ſower.",
+          "headword_as_printed": "Pain de cocu",
+          "headword_normalised": "Pain de cocu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "Cuckoe-bread, Alleluya, Stubwort, ſower Trefoil, wood-ſorrel, Wood-ſower.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Il vaut mieux eſtre cocu que coquin ; Prov. See Coquin.",
+          "headword_as_printed": "Il vaut mieux eſtre cocu que coquin",
+          "headword_normalised": "Il vaut mieux estre cocu que coquin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "See Coquin.",
+          "cross_references": [
+            "Coquin"
+          ],
+          "y_span": [
+            852,
+            870
+          ]
+        },
+        {
+          "raw_entry": "Cocu : m. cocuë : f. Cuckolded, made a",
+          "headword_as_printed": "Cocu",
+          "headword_normalised": "Cocu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. cocuë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cuckolded, made a",
+          "cross_references": [],
+          "y_span": [
+            867,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "COE",
+      "printed_line_count": 78,
+      "leading_continuation_text": "Cuckold, or crooked.",
+      "entries": [
+        {
+          "raw_entry": "Mary cocu. The hedge-Sparrow; called ſo, be-cauſe ſhe hatches, and feeds the Cuckoes young ones, eſteeming them her own.",
+          "headword_as_printed": "Mary cocu",
+          "headword_normalised": "Mary cocu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "The hedge-Sparrow; called ſo, be-cauſe ſhe hatches, and feeds the Cuckoes young ones, eſteeming them her own.",
+          "cross_references": [],
+          "y_span": [
+            139,
+            167
+          ]
+        },
+        {
+          "raw_entry": "A l'enfourner on fait les pains cocus; Prov. Loaves get their crookedneſs at the ſetting in. Look Pain.",
+          "headword_as_printed": "A l'enfourner on fait les pains cocus",
+          "headword_normalised": "A l'enfourner on fait les pains cocus",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cocu",
+          "target_gloss": "Loaves get their crookedneſs at the ſetting in. Look Pain.",
+          "cross_references": [
+            "Pain"
+          ],
+          "y_span": [
+            165,
+            193
+          ]
+        },
+        {
+          "raw_entry": "Cocuäge: m. A cuckoldſhip; the being a cuckold.",
+          "headword_as_printed": "Cocuäge",
+          "headword_normalised": "Cocuäge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cuckoldſhip; the being a cuckold.",
+          "cross_references": [],
+          "y_span": [
+            191,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Cocuant. Cuckolding, cuckold-making, horn-graffing.",
+          "headword_as_printed": "Cocuant",
+          "headword_normalised": "Cocuant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cuckolding, cuckold-making, horn-graffing.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Cocuë: f. Hemlock, homlock, herb-bennet, kex.",
+          "headword_as_printed": "Cocuë",
+          "headword_normalised": "Cocuë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hemlock, homlock, herb-bennet, kex.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Cocuye. See Cucuye.",
+          "headword_as_printed": "Cocuye",
+          "headword_normalised": "Cocuye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "See Cucuye.",
+          "cross_references": [
+            "Cucuye"
+          ],
+          "y_span": [
+            244,
+            256
+          ]
+        },
+        {
+          "raw_entry": "† Cocytide. homme cocytide: A limb of the devil; a moſt fell, cruel, or helliſh fel-low.",
+          "headword_as_printed": "Cocytide",
+          "headword_normalised": "Cocytide",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "homme cocytide: A limb of the devil; a moſt fell, cruel, or helliſh fel-low.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            280
+          ]
+        },
+        {
+          "raw_entry": "† Codicilaire: com. One that is elected un-to, or inſtituted into, a benefice, &c. by Codi-cile.",
+          "headword_as_printed": "Codicilaire",
+          "headword_normalised": "Codicilaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One that is elected un-to, or inſtituted into, a benefice, &c. by Codi-cile.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            306
+          ]
+        },
+        {
+          "raw_entry": "† Codicile: m. A Codicile, ſcedule, bill an-nexed.",
+          "headword_as_printed": "Codicile",
+          "headword_normalised": "Codicile",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Codicile, ſcedule, bill an-nexed.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            322
+          ]
+        },
+        {
+          "raw_entry": "Codicillaire: as Codicilaire.",
+          "headword_as_printed": "Codicillaire",
+          "headword_normalised": "Codicillaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Codicilaire.",
+          "cross_references": [
+            "Codicilaire"
+          ],
+          "y_span": [
+            321,
+            333
+          ]
+        },
+        {
+          "raw_entry": "Codignat: m. Codiniack, or Marmalade of Quinces.",
+          "headword_as_printed": "Codignat",
+          "headword_normalised": "Codignat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Codiniack, or Marmalade of Quinces.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            349
+          ]
+        },
+        {
+          "raw_entry": "Codignat de four. Bread.",
+          "headword_as_printed": "Codignat de four",
+          "headword_normalised": "Codignat de four",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Codignat",
+          "target_gloss": "Bread.",
+          "cross_references": [],
+          "y_span": [
+            347,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Cœffe: f. A quif, or coif; alſo, a night-cap; See Coiffe.",
+          "headword_as_printed": "Cœffe",
+          "headword_normalised": "Cœffe",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A quif, or coif; alſo, a night-cap; See Coiffe.",
+          "cross_references": [
+            "Coiffe"
+          ],
+          "y_span": [
+            382,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Cœffé. Coifed; See Coiffé.",
+          "headword_as_printed": "Cœffé",
+          "headword_normalised": "Cœffé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coifed; See Coiffé.",
+          "cross_references": [
+            "Coiffé"
+          ],
+          "y_span": [
+            398,
+            414
+          ]
+        },
+        {
+          "raw_entry": "Cœffer. To coyf, wear a coif, put on a coif; See Coiffer.",
+          "headword_as_printed": "Cœffer",
+          "headword_normalised": "Cœffer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To coyf, wear a coif, put on a coif; See Coiffer.",
+          "cross_references": [
+            "Coiffer"
+          ],
+          "y_span": [
+            408,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Cœffure: f. as Cœffe.",
+          "headword_as_printed": "Cœffure",
+          "headword_normalised": "Cœffure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Cœffe.",
+          "cross_references": [
+            "Cœffe"
+          ],
+          "y_span": [
+            408,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Cœgal: m. A fellow, or match unto, one that's in all points equal to another.",
+          "headword_as_printed": "Cœgal",
+          "headword_normalised": "Cœgal",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fellow, or match unto, one that's in all points equal to another.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Cœliaque: com. as Celiaque.",
+          "headword_as_printed": "Cœliaque",
+          "headword_normalised": "Cœliaque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Celiaque.",
+          "cross_references": [
+            "Celiaque"
+          ],
+          "y_span": [
+            426,
+            439
+          ]
+        },
+        {
+          "raw_entry": "Artere cœliaque. A main branch of the great Artery, from which it deſcends unto the Mi-driff and intrails.",
+          "headword_as_printed": "Artere cœliaque",
+          "headword_normalised": "Artere cœliaque",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœliaque",
+          "target_gloss": "A main branch of the great Artery, from which it deſcends unto the Mi-driff and intrails.",
+          "cross_references": [],
+          "y_span": [
+            435,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Cœlibat. Look Celibat.",
+          "headword_as_printed": "Cœlibat",
+          "headword_normalised": "Cœlibat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Celibat.",
+          "cross_references": [
+            "Celibat"
+          ],
+          "y_span": [
+            461,
+            473
+          ]
+        },
+        {
+          "raw_entry": "† Cœneux: m. euſe: f. Miry, dirty, fil-thy.",
+          "headword_as_printed": "Cœneux",
+          "headword_normalised": "Cœneux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe: f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Miry, dirty, fil-thy.",
+          "cross_references": [],
+          "y_span": [
+            468,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Coënne de lard: f. The skin of bacon. Se Coiſne.",
+          "headword_as_printed": "Coënne de lard",
+          "headword_normalised": "Coënne de lard",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The skin of bacon. Se Coiſne.",
+          "cross_references": [
+            "Coiſne"
+          ],
+          "y_span": [
+            487,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Coëpeller: To chip wood. (v. m.)",
+          "headword_as_printed": "Coëpeller",
+          "headword_normalised": "Coëpeller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To chip wood. (v. m.)",
+          "cross_references": [],
+          "y_span": [
+            505,
+            518
+          ]
+        },
+        {
+          "raw_entry": "†Coëque: m. A copartner, or coparce-ner.",
+          "headword_as_printed": "Coëque",
+          "headword_normalised": "Coëque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A copartner, or coparce-ner.",
+          "cross_references": [],
+          "y_span": [
+            513,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Coërtion, ou Coërction. A reſtraint, com-pulſion, conſtraining; a keeping in ſubjection.",
+          "headword_as_printed": "Coërtion, ou Coërction",
+          "headword_normalised": "Coërtion, ou Coërction",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A reſtraint, com-pulſion, conſtraining; a keeping in ſubjection.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            554
+          ]
+        },
+        {
+          "raw_entry": "† Cœſte: m. A very thick, and great glove, uſed by the ancient Grecians in their Theater combats.",
+          "headword_as_printed": "Cœſte",
+          "headword_normalised": "Cœste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A very thick, and great glove, uſed by the ancient Grecians in their Theater combats.",
+          "cross_references": [],
+          "y_span": [
+            549,
+            575
+          ]
+        },
+        {
+          "raw_entry": "† Cœſton. The ſame.",
+          "headword_as_printed": "Cœſton",
+          "headword_normalised": "Cœston",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſame.",
+          "cross_references": [
+            "Cœſte"
+          ],
+          "y_span": [
+            575,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Coëternel: m. elle: f. Coeternal.",
+          "headword_as_printed": "Coëternel",
+          "headword_normalised": "Coëternel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. elle: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coeternal.",
+          "cross_references": [],
+          "y_span": [
+            583,
+            596
+          ]
+        },
+        {
+          "raw_entry": "† Coétivé: m. ée: f. Fomented, cheriſhed, kept warm.",
+          "headword_as_printed": "Coétivé",
+          "headword_normalised": "Coétivé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fomented, cheriſhed, kept warm.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            612
+          ]
+        },
+        {
+          "raw_entry": "† Coétivement: m. A keeping warm, a cheriſhing, fomenting, or preſerving in natural heat.",
+          "headword_as_printed": "Coétivement",
+          "headword_normalised": "Coétivement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A keeping warm, a cheriſhing, fomenting, or preſerving in natural heat.",
+          "cross_references": [],
+          "y_span": [
+            609,
+            638
+          ]
+        },
+        {
+          "raw_entry": "†Coétiver. To foment, or keep warm; to cheriſh, or preſerve, in natural heat.",
+          "headword_as_printed": "Coétiver",
+          "headword_normalised": "Coétiver",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To foment, or keep warm; to cheriſh, or preſerve, in natural heat.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            658
+          ]
+        },
+        {
+          "raw_entry": "† Coëval ſes coëvaux. His equals in age; thoſe that be as old as he.",
+          "headword_as_printed": "Coëval",
+          "headword_normalised": "Coëval",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "ſes coëvaux. His equals in age; thoſe that be as old as he.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            673
+          ]
+        },
+        {
+          "raw_entry": "Cœur: m. A heart; alſo, the heart, mind, thought, affection; inward conceit, fancy, or opi-nion; alſo, courage, metal, ſtomack; alſo, the cone of fruit; alſo, the Queer of a Church; alſo, the heart-reſembling cherry, called, the French, or Spaniſh cherry; alſo, the upper, larger, and more ſenſible, orifice of the ſtomack.",
+          "headword_as_printed": "Cœur",
+          "headword_normalised": "Cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A heart; alſo, the heart, mind, thought, affection; inward conceit, fancy, or opi-nion; alſo, courage, metal, ſtomack; alſo, the cone of fruit; alſo, the Queer of a Church; alſo, the heart-reſembling cherry, called, the French, or Spaniſh cherry; alſo, the upper, larger, and more ſenſible, orifice of the ſtomack.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Cœur d'hyuer: au fin cœur d'hyuer. In the depth, or midſt, of winter.",
+          "headword_as_printed": "Cœur d'hyuer",
+          "headword_normalised": "Cœur d'hyuer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "au fin cœur d'hyuer. In the depth, or midſt, of winter.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Enfant de cœur. A Quireſter, or ſinging boy.",
+          "headword_as_printed": "Enfant de cœur",
+          "headword_normalised": "Enfant de cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "A Quireſter, or ſinging boy.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Herbe de cœur. Heart-wort, or Heart-mint; The Picards call Sage, and Cowſlip of Jeruſalem, ſo.",
+          "headword_as_printed": "Herbe de cœur",
+          "headword_normalised": "Herbe de cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "Heart-wort, or Heart-mint; The Picards call Sage, and Cowſlip of Jeruſalem, ſo.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Par cœur. By heart, by rote, readily, without book, without miſſing.",
+          "headword_as_printed": "Par cœur",
+          "headword_normalised": "Par cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "By heart, by rote, readily, without book, without miſſing.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            814
+          ]
+        },
+        {
+          "raw_entry": "Mon cœur luy eſt, ou fait, mal. I bear him a grudge, I like him not, I cannot abide him.",
+          "headword_as_printed": "Mon cœur luy eſt, ou fait, mal",
+          "headword_normalised": "Mon cœur luy est, ou fait, mal",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "I bear him a grudge, I like him not, I cannot abide him.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Avoir le cœur. Il a le cœur aſſis en bonne part. He is an honeſt, gallant, valiant, worthy, fellow.",
+          "headword_as_printed": "Avoir le cœur",
+          "headword_normalised": "Avoir le cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "Il a le cœur aſſis en bonne part. He is an honeſt, gallant, valiant, worthy, fellow.",
+          "cross_references": [],
+          "y_span": [
+            828,
+            855
+          ]
+        },
+        {
+          "raw_entry": "Il en aura le cœur net. He will be fully ſatis-fied in, reſolved of the matter.",
+          "headword_as_printed": "Il en aura le cœur net",
+          "headword_normalised": "Il en aura le cœur net",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "He will be fully ſatis-fied in, reſolved of the matter.",
+          "cross_references": [],
+          "y_span": [
+            854,
+            872
+          ]
+        },
+        {
+          "raw_entry": "Mettre corps, & cœur. To labour, ſtrive, in-",
+          "headword_as_printed": "Mettre corps, & cœur",
+          "headword_normalised": "Mettre corps, & cœur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Cœur",
+          "target_gloss": "To labour, ſtrive, in-",
+          "cross_references": [],
+          "y_span": [
+            873,
+            883
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Cocu",
+      "headword_normalised": "Cocu",
+      "merged_raw_entry": "Cocu : m. cocuë : f. Cuckolded, made a Cuckold, or crooked.",
+      "merged_target_gloss": "Cuckolded, made a Cuckold, or crooked."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n142/mode/1up",
+    "width": 6177,
+    "height": 10288,
+    "deskew_deg": -0.6,
+    "frame": {
+      "x_left": 384,
+      "x_div1": 2044,
+      "x_div2": 3712,
+      "x_right": 5384,
+      "y_frame_top": 1004,
+      "y_header_bot": 1260,
+      "y_frame_bot": 9152
+    },
+    "vision_col_lines": [
+      86,
+      83,
+      78
+    ]
+  }
+}

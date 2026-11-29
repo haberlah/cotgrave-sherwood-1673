@@ -1,0 +1,20 @@
+[project]
+name = "cotgrave-sherwood-1673"
+version = "1.0.0"
+description = "Digitised 1673 Cotgrave & Sherwood French-English dictionary corpus, SQLite FTS5 database, Excel workbook, and offline Paper browser application."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT (code) / CC0-1.0 (1673 corpus)" }
+authors = [
+  { name = "David Haberlah" }
+]
+dependencies = [
+  "openpyxl>=3.1.2",
+  "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+ocr = [
+  "opencv-python-headless>=4.9.0",
+  "numpy>=1.26.0",
+]

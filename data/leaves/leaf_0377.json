@@ -1,0 +1,1877 @@
+{
+  "leaf_num": 377,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "MAG",
+    "MAI",
+    "MAI"
+  ],
+  "signature": null,
+  "catchword": "Faire",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "MAG",
+      "printed_line_count": 85,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Macrobe. Of old life; of long continuance, or that hath had a long time in this life. ¶ Rab.",
+          "headword_as_printed": "Macrobe",
+          "headword_normalised": "Macrobe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of old life; of long continuance, or that hath had a long time in this life. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            165
+          ]
+        },
+        {
+          "raw_entry": "Macroule : f. A ſea-Coot, or Scottiſh Moor-hen.",
+          "headword_as_printed": "Macroule",
+          "headword_normalised": "Macroule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſea-Coot, or Scottiſh Moor-hen.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            182
+          ]
+        },
+        {
+          "raw_entry": "Maculatures : f. Blotting, or waſte, papers.",
+          "headword_as_printed": "Maculatures",
+          "headword_normalised": "Maculatures",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blotting, or waſte, papers.",
+          "cross_references": [],
+          "y_span": [
+            178,
+            200
+          ]
+        },
+        {
+          "raw_entry": "Macule : f. A ſpot, blot; ſpeck, ſpeckle; ſtain, blemiſh.",
+          "headword_as_printed": "Macule",
+          "headword_normalised": "Macule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſpot, blot; ſpeck, ſpeckle; ſtain, blemiſh.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            228
+          ]
+        },
+        {
+          "raw_entry": "Maculer. To ſpot, blot; ſpeck, ſpeckle, beſpatter; beſmear, diſtain, blemiſh, bewray.",
+          "headword_as_printed": "Maculer",
+          "headword_normalised": "Maculer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſpot, blot; ſpeck, ſpeckle, beſpatter; beſmear, diſtain, blemiſh, bewray.",
+          "cross_references": [],
+          "y_span": [
+            221,
+            237
+          ]
+        },
+        {
+          "raw_entry": "Madame : f. Madam. (The title, or ſtile of a Lady.)",
+          "headword_as_printed": "Madame",
+          "headword_normalised": "Madame",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Madam. (The title, or ſtile of a Lady.)",
+          "cross_references": [],
+          "y_span": [
+            239,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Madame de guichet. The Lady of the wicket; (a by-word for a Midwife.)",
+          "headword_as_printed": "Madame de guichet",
+          "headword_normalised": "Madame de guichet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madame",
+          "target_gloss": "The Lady of the wicket; (a by-word for a Midwife.)",
+          "cross_references": [],
+          "y_span": [
+            256,
+            279
+          ]
+        },
+        {
+          "raw_entry": "Monſieur vaut bien Madame; Prov. Look Monſieur.",
+          "headword_as_printed": "Monſieur vaut bien Madame",
+          "headword_normalised": "Monsieur vaut bien Madame",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madame",
+          "target_gloss": "Look Monſieur.",
+          "cross_references": [
+            "Monſieur"
+          ],
+          "y_span": [
+            273,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Madamoiſelle : f. (The title, or ſtile of a Gentlewoman;) Miſtreſſe.",
+          "headword_as_printed": "Madamoiſelle",
+          "headword_normalised": "Madamoiselle",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(The title, or ſtile of a Gentlewoman;) Miſtreſſe.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            313
+          ]
+        },
+        {
+          "raw_entry": "Madamoiſelle d'un'aulne de velours. A mechanical, or upſtart Gentlewoman; the proud wife of a ſhop-keeper that will needs be a Gentlewoman.",
+          "headword_as_printed": "Madamoiſelle d'un'aulne de velours",
+          "headword_normalised": "Madamoiselle d'un'aulne de velours",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madamoiſelle",
+          "target_gloss": "A mechanical, or upſtart Gentlewoman; the proud wife of a ſhop-keeper that will needs be a Gentlewoman.",
+          "cross_references": [],
+          "y_span": [
+            308,
+            346
+          ]
+        },
+        {
+          "raw_entry": "Madamoiſelle de la boutique. (Of the ſame rank, and ambition.)",
+          "headword_as_printed": "Madamoiſelle de la boutique",
+          "headword_normalised": "Madamoiselle de la boutique",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madamoiſelle",
+          "target_gloss": "(Of the ſame rank, and ambition.)",
+          "cross_references": [],
+          "y_span": [
+            344,
+            366
+          ]
+        },
+        {
+          "raw_entry": "Madamoiſelle de cinquante pour cent. The ſame; or may be applied to the lofty-humoured wife of an extorting uſurer.",
+          "headword_as_printed": "Madamoiſelle de cinquante pour cent",
+          "headword_normalised": "Madamoiselle de cinquante pour cent",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madamoiſelle",
+          "target_gloss": "The ſame; or may be applied to the lofty-humoured wife of an extorting uſurer.",
+          "cross_references": [],
+          "y_span": [
+            362,
+            392
+          ]
+        },
+        {
+          "raw_entry": "† Madant. Wet, moiſt; flowing; alſo, drunken with.",
+          "headword_as_printed": "Madant",
+          "headword_normalised": "Madant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wet, moiſt; flowing; alſo, drunken with.",
+          "cross_references": [],
+          "y_span": [
+            386,
+            409
+          ]
+        },
+        {
+          "raw_entry": "Madefier. To wet, moiſten, liquifie.",
+          "headword_as_printed": "Madefier",
+          "headword_normalised": "Madefier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wet, moiſten, liquifie.",
+          "cross_references": [],
+          "y_span": [
+            405,
+            420
+          ]
+        },
+        {
+          "raw_entry": "Madia. In good ſooth; as true as I live; or (in ſtead of Ce m'ait Dieu) ſo God help me.",
+          "headword_as_printed": "Madia",
+          "headword_normalised": "Madia",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "In good ſooth; as true as I live; or (in ſtead of Ce m'ait Dieu) ſo God help me.",
+          "cross_references": [],
+          "y_span": [
+            415,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Madia nò. No forſooth, or, in ſooth ſir no; you ſhall be ſo good as to pardon me.",
+          "headword_as_printed": "Madia nò",
+          "headword_normalised": "Madia nò",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madia",
+          "target_gloss": "No forſooth, or, in ſooth ſir no; you ſhall be ſo good as to pardon me.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            462
+          ]
+        },
+        {
+          "raw_entry": "Madiene, ou Madienne. A cholerick old wives oath importing as much as, Mon Dieu, or, par mon Dieu.",
+          "headword_as_printed": "Madiene, ou Madienne",
+          "headword_normalised": "Madiene, ou Madienne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A cholerick old wives oath importing as much as, Mon Dieu, or, par mon Dieu.",
+          "cross_references": [],
+          "y_span": [
+            457,
+            489
+          ]
+        },
+        {
+          "raw_entry": "† Madier : m. Timber.",
+          "headword_as_printed": "Madier",
+          "headword_normalised": "Madier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Timber.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Madoure : m. A dull, or ſenceleſs loggar-head.",
+          "headword_as_printed": "Madoure",
+          "headword_normalised": "Madoure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A dull, or ſenceleſs loggar-head.",
+          "cross_references": [],
+          "y_span": [
+            492,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Madre : f. A thick-ſtreaked grain in wood.",
+          "headword_as_printed": "Madre",
+          "headword_normalised": "Madre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thick-ſtreaked grain in wood.",
+          "cross_references": [],
+          "y_span": [
+            510,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Madré : m. ée : f. (Of wood) whoſe grain is full of crooked, and ſpeckled ſtreaks; (of a man) ſubtil, crafty, ſhifting, full of fetches; whence;",
+          "headword_as_printed": "Madré",
+          "headword_normalised": "Madré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Of wood) whoſe grain is full of crooked, and ſpeckled ſtreaks; (of a man) ſubtil, crafty, ſhifting, full of fetches; whence;",
+          "cross_references": [],
+          "y_span": [
+            519,
+            556
+          ]
+        },
+        {
+          "raw_entry": "Je ſuis plus Madré en ces affaires. I am better experienced in theſe buſineſſes.",
+          "headword_as_printed": "Je ſuis plus Madré en ces affaires",
+          "headword_normalised": "Je suis plus Madré en ces affaires",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madré",
+          "target_gloss": "I am better experienced in theſe buſineſſes.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            575
+          ]
+        },
+        {
+          "raw_entry": "Madrer. The grains of wood to be full of crooked, and ſpeckled ſtreaks, or veins.",
+          "headword_as_printed": "Madrer",
+          "headword_normalised": "Madrer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The grains of wood to be full of crooked, and ſpeckled ſtreaks, or veins.",
+          "cross_references": [],
+          "y_span": [
+            570,
+            593
+          ]
+        },
+        {
+          "raw_entry": "Madreure : as Madrure.",
+          "headword_as_printed": "Madreure",
+          "headword_normalised": "Madreure",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Madrure.",
+          "cross_references": [
+            "Madrure"
+          ],
+          "y_span": [
+            589,
+            598
+          ]
+        },
+        {
+          "raw_entry": "Madrier : m. A plank, or piece of timber, whoſe grain is full of crooked, and ſpeckled ſtreaks.",
+          "headword_as_printed": "Madrier",
+          "headword_normalised": "Madrier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A plank, or piece of timber, whoſe grain is full of crooked, and ſpeckled ſtreaks.",
+          "cross_references": [],
+          "y_span": [
+            597,
+            626
+          ]
+        },
+        {
+          "raw_entry": "Madrure : f. as Madre, or Madrier; alſo, a ſpeckled, or diverſified ſtreaking; whence;",
+          "headword_as_printed": "Madrure",
+          "headword_normalised": "Madrure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Madre, or Madrier; alſo, a ſpeckled, or diverſified ſtreaking; whence;",
+          "cross_references": [
+            "Madre",
+            "Madrier"
+          ],
+          "y_span": [
+            623,
+            644
+          ]
+        },
+        {
+          "raw_entry": "Madrures. Speckled ſtreaks in the grain of cut wood; or the menild coat of ſome Hawks.",
+          "headword_as_printed": "Madrures",
+          "headword_normalised": "Madrures",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Madrure",
+          "target_gloss": "Speckled ſtreaks in the grain of cut wood; or the menild coat of ſome Hawks.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Maeut. A maker of ſallads, or May-ſawces. ¶ Rab.",
+          "headword_as_printed": "Maeut",
+          "headword_normalised": "Maeut",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A maker of ſallads, or May-ſawces. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            658,
+            677
+          ]
+        },
+        {
+          "raw_entry": "Mafé, or Mafi. Much uſed inſtead of, Par ma foy.",
+          "headword_as_printed": "Mafé, or Mafi",
+          "headword_normalised": "Mafé, or Mafi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Much uſed inſtead of, Par ma foy.",
+          "cross_references": [],
+          "y_span": [
+            675,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Magagnat. Maimed, &c. as Mehaigné. ¶ Langued.",
+          "headword_as_printed": "Magagnat",
+          "headword_normalised": "Magagnat",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maimed, &c. as Mehaigné. ¶ Langued.",
+          "cross_references": [
+            "Mehaigné"
+          ],
+          "y_span": [
+            692,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Magaigne : as Mehaing. ¶ Langued; or, as the Italian Magagna (whence it comes) defect, imperfection, want, fault, corruption, putrifaction.",
+          "headword_as_printed": "Magaigne",
+          "headword_normalised": "Magaigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mehaing. ¶ Langued; or, as the Italian Magagna (whence it comes) defect, imperfection, want, fault, corruption, putrifaction.",
+          "cross_references": [
+            "Mehaing"
+          ],
+          "y_span": [
+            711,
+            747
+          ]
+        },
+        {
+          "raw_entry": "† Magault : as Macault.",
+          "headword_as_printed": "Magault",
+          "headword_normalised": "Magault",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Macault.",
+          "cross_references": [
+            "Macault"
+          ],
+          "y_span": [
+            743,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Magazin : m. A Magazine, publick ſtore-houſe, or warehouſe.",
+          "headword_as_printed": "Magazin",
+          "headword_normalised": "Magazin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Magazine, publick ſtore-houſe, or warehouſe.",
+          "cross_references": [],
+          "y_span": [
+            752,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Magdaleon : m. A Langate, a rowler.",
+          "headword_as_printed": "Magdaleon",
+          "headword_normalised": "Magdaleon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Langate, a rowler.",
+          "cross_references": [],
+          "y_span": [
+            772,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Magdaleon d'entract. A ſalve ſpred upon leather, or linnen, and hard rowled up.",
+          "headword_as_printed": "Magdaleon d'entract",
+          "headword_normalised": "Magdaleon d'entract",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Magdaleon",
+          "target_gloss": "A ſalve ſpred upon leather, or linnen, and hard rowled up.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            802
+          ]
+        },
+        {
+          "raw_entry": "Mage. Chief, or principal; whence, Iuge Mage, A chief Juſtice.",
+          "headword_as_printed": "Mage",
+          "headword_normalised": "Mage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chief, or principal; whence, Iuge Mage, A chief Juſtice.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Place Mage. The chiefeſt, or moſt frequented place, as the Market-ſtead in a Town.",
+          "headword_as_printed": "Place Mage",
+          "headword_normalised": "Place Mage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mage",
+          "target_gloss": "The chiefeſt, or moſt frequented place, as the Market-ſtead in a Town.",
+          "cross_references": [],
+          "y_span": [
+            814,
+            836
+          ]
+        },
+        {
+          "raw_entry": "Magicien : m. A Magician, or Negromancer; one that practices the black Art; a Conjurer.",
+          "headword_as_printed": "Magicien",
+          "headword_normalised": "Magicien",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Magician, or Negromancer; one that practices the black Art; a Conjurer.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            860
+          ]
+        },
+        {
+          "raw_entry": "Magie : f. Magick, Negromancy; Conjuring, the black Art.",
+          "headword_as_printed": "Magie",
+          "headword_normalised": "Magie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magick, Negromancy; Conjuring, the black Art.",
+          "cross_references": [],
+          "y_span": [
+            857,
+            879
+          ]
+        },
+        {
+          "raw_entry": "Magique : com. Magical; conjuring; of,",
+          "headword_as_printed": "Magique",
+          "headword_normalised": "Magique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magical; conjuring; of,",
+          "cross_references": [],
+          "y_span": [
+            875,
+            888
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "MAI",
+      "printed_line_count": 86,
+      "leading_continuation_text": "or belonging to, the black Art.",
+      "entries": [
+        {
+          "raw_entry": "Magiſtere : m. Maſterſhip, authority, ſway, chief rule ; alſo, maſtery, a maſters part, or maſter-piece.",
+          "headword_as_printed": "Magiſtere",
+          "headword_normalised": "Magistere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maſterſhip, authority, ſway, chief rule ; alſo, maſtery, a maſters part, or maſter-piece.",
+          "cross_references": [],
+          "y_span": [
+            195,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Magiſtral : m. ale : f. Magiſtral ; of a maſter, or magiſtrate ; done by a magiſtrate, or maſter ; alſo, maſter-like ; artificial, skilful, cunning.",
+          "headword_as_printed": "Magiſtral",
+          "headword_normalised": "Magistral",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magiſtral ; of a maſter, or magiſtrate ; done by a magiſtrate, or maſter ; alſo, maſter-like ; artificial, skilful, cunning.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            241
+          ]
+        },
+        {
+          "raw_entry": "Magiſtralement. Maſter-like, expertly, artificially, cunningly.",
+          "headword_as_printed": "Magiſtralement",
+          "headword_normalised": "Magistralement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Maſter-like, expertly, artificially, cunningly.",
+          "cross_references": [],
+          "y_span": [
+            238,
+            247
+          ]
+        },
+        {
+          "raw_entry": "Magiſtrat : m. A Magiſtrate ; Ruler, Governour, Judge, or principal Officer in the Commonwealth.",
+          "headword_as_printed": "Magiſtrat",
+          "headword_normalised": "Magistrat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Magiſtrate ; Ruler, Governour, Judge, or principal Officer in the Commonwealth.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            267
+          ]
+        },
+        {
+          "raw_entry": "Magiſtrature : f. Magiſtracy ; government, ſway, rule, authority ; the bearing of office in the Commonwealth.",
+          "headword_as_printed": "Magiſtrature",
+          "headword_normalised": "Magistrature",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magiſtracy ; government, ſway, rule, authority ; the bearing of office in the Commonwealth.",
+          "cross_references": [],
+          "y_span": [
+            265,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Magiſtronoſtralement. Dunſically. ¶ Rab.",
+          "headword_as_printed": "Magiſtronoſtralement",
+          "headword_normalised": "Magistronostralement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Dunſically. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Magna gna. Marry gip ſir ; true Roger. ¶ Rab.",
+          "headword_as_printed": "Magna gna",
+          "headword_normalised": "Magna gna",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Marry gip ſir ; true Roger. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            279,
+            300
+          ]
+        },
+        {
+          "raw_entry": "Magnan : m. A boor, clown, hind, yeoman, country fellow.",
+          "headword_as_printed": "Magnan",
+          "headword_normalised": "Magnan",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A boor, clown, hind, yeoman, country fellow.",
+          "cross_references": [],
+          "y_span": [
+            297,
+            318
+          ]
+        },
+        {
+          "raw_entry": "Magnanime : com. Magnanimous, generous, of a great mind, ſtout-hearted, gallant-humoured, of a lofty ſpirit, of a noble ſtomach.",
+          "headword_as_printed": "Magnanime",
+          "headword_normalised": "Magnanime",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnanimous, generous, of a great mind, ſtout-hearted, gallant-humoured, of a lofty ſpirit, of a noble ſtomach.",
+          "cross_references": [],
+          "y_span": [
+            368,
+            379
+          ]
+        },
+        {
+          "raw_entry": "Magnanimement. Magnanimouſly, generouſly, gallantly, valiantly.",
+          "headword_as_printed": "Magnanimement",
+          "headword_normalised": "Magnanimement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnanimouſly, generouſly, gallantly, valiantly.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            389
+          ]
+        },
+        {
+          "raw_entry": "Magnanimité : f. Magnanimity, generoſity, greatneſs of mind ; gallantneſs of humour, nobleneſs of ſpirit, ſtoutneſs of heart.",
+          "headword_as_printed": "Magnanimité",
+          "headword_normalised": "Magnanimité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnanimity, generoſity, greatneſs of mind ; gallantneſs of humour, nobleneſs of ſpirit, ſtoutneſs of heart.",
+          "cross_references": [],
+          "y_span": [
+            379,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Magniaux : m. Silkworms. ¶ Langued.",
+          "headword_as_printed": "Magniaux",
+          "headword_normalised": "Magniaux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Silkworms. ¶ Langued.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            407
+          ]
+        },
+        {
+          "raw_entry": "Magnie : f. A many, company, number of people. ¶ Bourg.",
+          "headword_as_printed": "Magnie",
+          "headword_normalised": "Magnie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A many, company, number of people. ¶ Bourg.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            423
+          ]
+        },
+        {
+          "raw_entry": "Magnificat : m. The Magnificat ; (part of the Even-ſong ; whence ;)",
+          "headword_as_printed": "Magnificat",
+          "headword_normalised": "Magnificat",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Magnificat ; (part of the Even-ſong ; whence ;)",
+          "cross_references": [],
+          "y_span": [
+            420,
+            441
+          ]
+        },
+        {
+          "raw_entry": "Chanter Magnificat à matines. To do things diſorderly, or uſe a thing unſeaſonably.",
+          "headword_as_printed": "Chanter Magnificat à matines",
+          "headword_normalised": "Chanter Magnificat à matines",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Magnificat",
+          "target_gloss": "To do things diſorderly, or uſe a thing unſeaſonably.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            459
+          ]
+        },
+        {
+          "raw_entry": "Magnificence : f. Magnificence ; ſtatelineſs, gorgeouſneſs, ſumptuouſneſs ; high atchievement, great performance ; noble proviſion.",
+          "headword_as_printed": "Magnificence",
+          "headword_normalised": "Magnificence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnificence ; ſtatelineſs, gorgeouſneſs, ſumptuouſneſs ; high atchievement, great performance ; noble proviſion.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            492
+          ]
+        },
+        {
+          "raw_entry": "Magnifié : m. ée : f. Magnified ; highly commended, mightily praiſed, much honoured.",
+          "headword_as_printed": "Magnifié",
+          "headword_normalised": "Magnifié",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnified ; highly commended, mightily praiſed, much honoured.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            518
+          ]
+        },
+        {
+          "raw_entry": "Magnifier. To magnifie ; exalt, extol ; commend highly, praiſe mightily, honour much.",
+          "headword_as_printed": "Magnifier",
+          "headword_normalised": "Magnifier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To magnifie ; exalt, extol ; commend highly, praiſe mightily, honour much.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            544
+          ]
+        },
+        {
+          "raw_entry": "Magnifique : com. Magnificence, of high atchievement, acting great matters, performing worthy acts ; haughty, lofty, ſtately, ſumptuous, majeſtical, ſolemn, grave,",
+          "headword_as_printed": "Magnifique",
+          "headword_normalised": "Magnifique",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnificence, of high atchievement, acting great matters, performing worthy acts ; haughty, lofty, ſtately, ſumptuous, majeſtical, ſolemn, grave,",
+          "cross_references": [],
+          "y_span": [
+            542,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Magnifiquement. Magnificently, magnifico-like ; worthily, honourably, haughtily, ſumptuouſly ; ſolemnly, with a majeſty, with much gravity, with great ſtate.",
+          "headword_as_printed": "Magnifiquement",
+          "headword_normalised": "Magnifiquement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Magnificently, magnifico-like ; worthily, honourably, haughtily, ſumptuouſly ; ſolemnly, with a majeſty, with much gravity, with great ſtate.",
+          "cross_references": [],
+          "y_span": [
+            577,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Magnigoules : m. Wide-mouthed knaves. ¶ Norm.",
+          "headword_as_printed": "Magnigoules",
+          "headword_normalised": "Magnigoules",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wide-mouthed knaves. ¶ Norm.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Magny Magna. Twittle twattle ; or, as in Magna.",
+          "headword_as_printed": "Magny Magna",
+          "headword_normalised": "Magny Magna",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Twittle twattle ; or, as in Magna.",
+          "cross_references": [
+            "Magna"
+          ],
+          "y_span": [
+            628,
+            642
+          ]
+        },
+        {
+          "raw_entry": "Magot : m. A Baboon, or Ape, that's faced like a dog ; alſo, the (Scottiſh) Coot, or Moor-hen.",
+          "headword_as_printed": "Magot",
+          "headword_normalised": "Magot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Baboon, or Ape, that's faced like a dog ; alſo, the (Scottiſh) Coot, or Moor-hen.",
+          "cross_references": [],
+          "y_span": [
+            638,
+            665
+          ]
+        },
+        {
+          "raw_entry": "Maguelet : as Macaleb.",
+          "headword_as_printed": "Maguelet",
+          "headword_normalised": "Maguelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Macaleb.",
+          "cross_references": [
+            "Macaleb"
+          ],
+          "y_span": [
+            672,
+            684
+          ]
+        },
+        {
+          "raw_entry": "Mahaleb : as Macaleb.",
+          "headword_as_printed": "Mahaleb",
+          "headword_normalised": "Mahaleb",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Macaleb.",
+          "cross_references": [
+            "Macaleb"
+          ],
+          "y_span": [
+            681,
+            690
+          ]
+        },
+        {
+          "raw_entry": "Maheuſtre : m. A ſwaggerer, ſwaſh-buckler, deſperate or careleſſe yonker.",
+          "headword_as_printed": "Maheuſtre",
+          "headword_normalised": "Maheustre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſwaggerer, ſwaſh-buckler, deſperate or careleſſe yonker.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Mahonne : f. A kind of great ſhip ſomewhat reſembling the galliaſſe.",
+          "headword_as_printed": "Mahonne",
+          "headword_normalised": "Mahonne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of great ſhip ſomewhat reſembling the galliaſſe.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Mahutte : f. The pinion of a (birds) wing.",
+          "headword_as_printed": "Mahutte",
+          "headword_normalised": "Mahutte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pinion of a (birds) wing.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            735
+          ]
+        },
+        {
+          "raw_entry": "Mai : as May.",
+          "headword_as_printed": "Mai",
+          "headword_normalised": "Mai",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as May.",
+          "cross_references": [
+            "May"
+          ],
+          "y_span": [
+            733,
+            744
+          ]
+        },
+        {
+          "raw_entry": "† Maict : f. A hutch, kneading trough ; ſalting tub.",
+          "headword_as_printed": "Maict",
+          "headword_normalised": "Maict",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A hutch, kneading trough ; ſalting tub.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            762
+          ]
+        },
+        {
+          "raw_entry": "Maidin : m. A Turkiſh coin worth about a penny.",
+          "headword_as_printed": "Maidin",
+          "headword_normalised": "Maidin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Turkiſh coin worth about a penny.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            780
+          ]
+        },
+        {
+          "raw_entry": "Maie : f. The greateſt kind of ſea-crab ; round, long-leg'd, and very rough-ſhelled ; ſome call her, a Frill.",
+          "headword_as_printed": "Maie",
+          "headword_normalised": "Maie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The greateſt kind of ſea-crab ; round, long-leg'd, and very rough-ſhelled ; ſome call her, a Frill.",
+          "cross_references": [],
+          "y_span": [
+            776,
+            806
+          ]
+        },
+        {
+          "raw_entry": "Maïens : m. Timely Hay ; called ſo, becauſe 'tis commonly gotten in May.",
+          "headword_as_printed": "Maïens",
+          "headword_normalised": "Maïens",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Timely Hay ; called ſo, becauſe 'tis commonly gotten in May.",
+          "cross_references": [],
+          "y_span": [
+            802,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Majeſté : f. Majeſty ; royalty, ſoveraignty, princelineſſe, high dignity, higheſt authority ; a kingly preſence or prerogative ; a moſt honourable gravity ; alſo, (in Painting) ſuch a radiant circle, or ſhadow, as is made about the head of a Saint.",
+          "headword_as_printed": "Majeſté",
+          "headword_normalised": "Majesté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Majeſty ; royalty, ſoveraignty, princelineſſe, high dignity, higheſt authority ; a kingly preſence or prerogative ; a moſt honourable gravity ; alſo, (in Painting) ſuch a radiant circle, or ſhadow, as is made about the head of a Saint.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            873
+          ]
+        },
+        {
+          "raw_entry": "Majeſteux : m. euſe : f. Majeſtical, king-",
+          "headword_as_printed": "Majeſteux",
+          "headword_normalised": "Majesteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Majeſtical, king-",
+          "cross_references": [],
+          "y_span": [
+            873,
+            884
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "MAI",
+      "printed_line_count": 83,
+      "leading_continuation_text": "ly, princely, imperious, royal, ſoveraign, ſu-pream; of great gravity, full of majeſty.",
+      "entries": [
+        {
+          "raw_entry": "Majeul de rouë : m. The nave of a wheel.",
+          "headword_as_printed": "Majeul de rouë",
+          "headword_normalised": "Majeul de rouë",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The nave of a wheel.",
+          "cross_references": [],
+          "y_span": [
+            146,
+            159
+          ]
+        },
+        {
+          "raw_entry": "Maieur : m. The Mayor of a Town ; or, as Maire ; alſo, the Major, or firſt propoſition of a Syllogiſm ; alſo, one that is of full years.",
+          "headword_as_printed": "Maieur",
+          "headword_normalised": "Maieur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Mayor of a Town ; or, as Maire ; alſo, the Major, or firſt propoſition of a Syllogiſm ; alſo, one that is of full years.",
+          "cross_references": [
+            "Maire"
+          ],
+          "y_span": [
+            155,
+            192
+          ]
+        },
+        {
+          "raw_entry": "Nos maieurs. Our anceſtors, or forefathers.",
+          "headword_as_printed": "Nos maieurs.",
+          "headword_normalised": "Nos maieurs.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maieur",
+          "target_gloss": "Our anceſtors, or forefathers.",
+          "cross_references": [],
+          "y_span": [
+            190,
+            201
+          ]
+        },
+        {
+          "raw_entry": "Le maieur d'un meſtier. The maſter of a company of Artificers.",
+          "headword_as_printed": "Le maieur d'un meſtier.",
+          "headword_normalised": "Le maieur d'un mestier.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maieur",
+          "target_gloss": "The maſter of a company of Artificers.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            220
+          ]
+        },
+        {
+          "raw_entry": "Majeur : as La majeur partie ; the more ; the greater part, or ſide.",
+          "headword_as_printed": "Majeur",
+          "headword_normalised": "Majeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as La majeur partie ; the more ; the greater part, or ſide.",
+          "cross_references": [],
+          "y_span": [
+            217,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Maignan : as Magnan. ¶ Rab.",
+          "headword_as_printed": "Maignan",
+          "headword_normalised": "Maignan",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Magnan. ¶ Rab.",
+          "cross_references": [
+            "Magnan"
+          ],
+          "y_span": [
+            234,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Maigne : com. Great ; as, Charles le maigne.",
+          "headword_as_printed": "Maigne",
+          "headword_normalised": "Maigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Great ; as, Charles le maigne.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            261
+          ]
+        },
+        {
+          "raw_entry": "Maignen : m. A Copper-ſmith, or Kettle-maker.",
+          "headword_as_printed": "Maignen",
+          "headword_normalised": "Maignen",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Copper-ſmith, or Kettle-maker.",
+          "cross_references": [],
+          "y_span": [
+            260,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Maigre : m. A great, and skaly fiſh, having a wattle on his chin ; two holes on the top of his beak, near his eyes ; and two ſtones within his head, of ſome vertue (as is ſuppoſed) againſt the Cholick : The French do tearm him thus, not becauſe he is lean, but becauſe by the whiteneſſe of his fleſh he ſeems ſo ; howſoever, and howſoever he be dreſſed, he is reaſonable good meat.",
+          "headword_as_printed": "Maigre",
+          "headword_normalised": "Maigre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A great, and skaly fiſh, having a wattle on his chin ; two holes on the top of his beak, near his eyes ; and two ſtones within his head, of ſome vertue (as is ſuppoſed) againſt the Cholick : The French do tearm him thus, not becauſe he is lean, but becauſe by the whiteneſſe of his fleſh he ſeems ſo ; howſoever, and howſoever he be dreſſed, he is reaſonable good meat.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Maigre : com. Meager, lean, ſcraggy, fleſhleſſe ; thin, ſlender, gant, lank ; hungry, barren ; poor.",
+          "headword_as_printed": "Maigre",
+          "headword_normalised": "Maigre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meager, lean, ſcraggy, fleſhleſſe ; thin, ſlender, gant, lank ; hungry, barren ; poor.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Maigre chere. Cold, or heartleſſe entertainment.",
+          "headword_as_printed": "Maigre chere.",
+          "headword_normalised": "Maigre chere.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maigre",
+          "target_gloss": "Cold, or heartleſſe entertainment.",
+          "cross_references": [],
+          "y_span": [
+            382,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Maigre mine. Small countenance, a reſpectleſſe look, or ſcarce a good look.",
+          "headword_as_printed": "Maigre mine.",
+          "headword_normalised": "Maigre mine.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maigre",
+          "target_gloss": "Small countenance, a reſpectleſſe look, or ſcarce a good look.",
+          "cross_references": [],
+          "y_span": [
+            400,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Maigre propos. Dry, barren, faint, ſhallow, or careleſſe diſcourſe ; talk whereby the hearer can profit but little.",
+          "headword_as_printed": "Maigre propos.",
+          "headword_normalised": "Maigre propos.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maigre",
+          "target_gloss": "Dry, barren, faint, ſhallow, or careleſſe diſcourſe ; talk whereby the hearer can profit but little.",
+          "cross_references": [],
+          "y_span": [
+            418,
+            456
+          ]
+        },
+        {
+          "raw_entry": "Iour maigre. A fiſh, or faſting, day.",
+          "headword_as_printed": "Iour maigre.",
+          "headword_normalised": "Iour maigre.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maigre",
+          "target_gloss": "A fiſh, or faſting, day.",
+          "cross_references": [],
+          "y_span": [
+            453,
+            464
+          ]
+        },
+        {
+          "raw_entry": "Maigre en cuiſſe d'heron ; &, Maigres comme pies. As lean as Rakes (we ſay.)",
+          "headword_as_printed": "Maigre en cuiſſe d'heron ; &, Maigres comme pies.",
+          "headword_normalised": "Maigre en cuisse d'heron ; &, Maigres comme pies.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maigre",
+          "target_gloss": "As lean as Rakes (we ſay.)",
+          "cross_references": [],
+          "y_span": [
+            461,
+            474
+          ]
+        },
+        {
+          "raw_entry": "Maigrelet : m. ette : f. Somewhat meager, thin, ſlender, ſomewhat lean.",
+          "headword_as_printed": "Maigrelet",
+          "headword_normalised": "Maigrelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Somewhat meager, thin, ſlender, ſomewhat lean.",
+          "cross_references": [],
+          "y_span": [
+            479,
+            500
+          ]
+        },
+        {
+          "raw_entry": "Maigrement. Meagerly, leanly, ſcraggily ; thinly, lankly, ſlenderly ; hungrily ; barrenly ; drily ; poorly.",
+          "headword_as_printed": "Maigrement.",
+          "headword_normalised": "Maigrement.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meagerly, leanly, ſcraggily ; thinly, lankly, ſlenderly ; hungrily ; barrenly ; drily ; poorly.",
+          "cross_references": [],
+          "y_span": [
+            497,
+            525
+          ]
+        },
+        {
+          "raw_entry": "Maigret : as Maigrelet.",
+          "headword_as_printed": "Maigret",
+          "headword_normalised": "Maigret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Maigrelet.",
+          "cross_references": [
+            "Maigrelet"
+          ],
+          "y_span": [
+            525,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Maigreté : f. Meagarneſſe, leanneſſe ; thinneſſe, lankneſſe ; hungrineſſe, barrenneſſe ; dryneſſe ; poorneſſe.",
+          "headword_as_printed": "Maigreté",
+          "headword_normalised": "Maigreté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Meagarneſſe, leanneſſe ; thinneſſe, lankneſſe ; hungrineſſe, barrenneſſe ; dryneſſe ; poorneſſe.",
+          "cross_references": [],
+          "y_span": [
+            532,
+            561
+          ]
+        },
+        {
+          "raw_entry": "Maigue : m. Whey.",
+          "headword_as_printed": "Maigue",
+          "headword_normalised": "Maigue",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Whey.",
+          "cross_references": [],
+          "y_span": [
+            558,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Mail : m. A Mall, Mallet, or Beetle ; alſo, as Marne.",
+          "headword_as_printed": "Mail",
+          "headword_normalised": "Mail",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Mall, Mallet, or Beetle ; alſo, as Marne.",
+          "cross_references": [
+            "Marne"
+          ],
+          "y_span": [
+            566,
+            585
+          ]
+        },
+        {
+          "raw_entry": "Maille : f. A (French) half-penny ; the half of a penny (in weight, or money ;) alſo, look the next marginal word.",
+          "headword_as_printed": "Maille",
+          "headword_normalised": "Maille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A (French) half-penny ; the half of a penny (in weight, or money ;) alſo, look the next marginal word.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            612
+          ]
+        },
+        {
+          "raw_entry": "La maille Billeron. A toll taken of every one that ſells wares at certain Fairs.",
+          "headword_as_printed": "La maille Billeron.",
+          "headword_normalised": "La maille Billeron.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "A toll taken of every one that ſells wares at certain Fairs.",
+          "cross_references": [],
+          "y_span": [
+            609,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Maille de Lorrain. A coin worth about 3 s. Tour.",
+          "headword_as_printed": "Maille de Lorrain.",
+          "headword_normalised": "Maille de Lorrain.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "A coin worth about 3 s. Tour.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Droict de maille d'or. Look Droict.",
+          "headword_as_printed": "Droict de maille d'or.",
+          "headword_normalised": "Droict de maille d'or.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "Look Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            643,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Faire la maille bonne de. To warrant, undertake or anſwer for, make good.",
+          "headword_as_printed": "Faire la maille bonne de.",
+          "headword_normalised": "Faire la maille bonne de.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "To warrant, undertake or anſwer for, make good.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            674
+          ]
+        },
+        {
+          "raw_entry": "Bonne la maille qui ſauve le denier ; Prov. Well is the half-penny (ſpent) that ſaves a penny.",
+          "headword_as_printed": "Bonne la maille qui ſauve le denier ; Prov.",
+          "headword_normalised": "Bonne la maille qui sauve le denier ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "Well is the half-penny (ſpent) that ſaves a penny.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Maille : f. Mail, or a link of mail (whereof coats of mail be made ;) alſo, a Hauther ; or, any little ring of metal reſembling a link of mail ; alſo, a maſh of a net, the ſquare hole that is between thread and thread ; alſo, a web in the eye.",
+          "headword_as_printed": "Maille",
+          "headword_normalised": "Maille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mail, or a link of mail (whereof coats of mail be made ;) alſo, a Hauther ; or, any little ring of metal reſembling a link of mail ; alſo, a maſh of a net, the ſquare hole that is between thread and thread ; alſo, a web in the eye.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            750
+          ]
+        },
+        {
+          "raw_entry": "Maille de boucle. The loop of a buckle ; (through which the latchet paſſes.)",
+          "headword_as_printed": "Maille de boucle.",
+          "headword_normalised": "Maille de boucle.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "The loop of a buckle ; (through which the latchet paſſes.)",
+          "cross_references": [],
+          "y_span": [
+            749,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Maille à maille on fait les haubergeons ; Prov. Look Haubergeon.",
+          "headword_as_printed": "Maille à maille on fait les haubergeons ; Prov.",
+          "headword_normalised": "Maille à maille on fait les haubergeons ; Prov.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maille",
+          "target_gloss": "Look Haubergeon.",
+          "cross_references": [
+            "Haubergeon"
+          ],
+          "y_span": [
+            766,
+            787
+          ]
+        },
+        {
+          "raw_entry": "Maillé : m. ée : f. Armed with a coat of mail, or privy coat ; alſo, marled, as ground.",
+          "headword_as_printed": "Maillé",
+          "headword_normalised": "Maillé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Armed with a coat of mail, or privy coat ; alſo, marled, as ground.",
+          "cross_references": [],
+          "y_span": [
+            784,
+            812
+          ]
+        },
+        {
+          "raw_entry": "Perdrix maillée. A maild, menild, or ſpotted Partridge.",
+          "headword_as_printed": "Perdrix maillée.",
+          "headword_normalised": "Perdrix maillée.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Maillé",
+          "target_gloss": "A maild, menild, or ſpotted Partridge.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            830
+          ]
+        },
+        {
+          "raw_entry": "Mailler. To arm, or furniſh with a coat of mail ; alſo, to marl a piece of ground.",
+          "headword_as_printed": "Mailler.",
+          "headword_normalised": "Mailler.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To arm, or furniſh with a coat of mail ; alſo, to marl a piece of ground.",
+          "cross_references": [],
+          "y_span": [
+            826,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Maillerie : f. A marl pit, or marly ſoyl ; the place wherein marl is gotten.",
+          "headword_as_printed": "Maillerie",
+          "headword_normalised": "Maillerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A marl pit, or marly ſoyl ; the place wherein marl is gotten.",
+          "cross_references": [],
+          "y_span": [
+            844,
+            865
+          ]
+        },
+        {
+          "raw_entry": "Maillet : m. A mallet, or hammer ; alſo, a battle-ax ; alſo, as Encueur.",
+          "headword_as_printed": "Maillet",
+          "headword_normalised": "Maillet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mallet, or hammer ; alſo, a battle-ax ; alſo, as Encueur.",
+          "cross_references": [
+            "Encueur"
+          ],
+          "y_span": [
+            861,
+            875
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Magique",
+      "headword_normalised": "Magique",
+      "merged_raw_entry": "Magique : com. Magical; conjuring; of, or belonging to, the black Art.",
+      "merged_target_gloss": "Magical; conjuring; of, or belonging to, the black Art."
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Majeſteux",
+      "headword_normalised": "Majesteux",
+      "merged_raw_entry": "Majeſteux : m. euſe : f. Majeſtical, kingly, princely, imperious, royal, ſoveraign, ſu-pream; of great gravity, full of majeſty.",
+      "merged_target_gloss": "Majeſtical, kingly, princely, imperious, royal, ſoveraign, ſu-pream; of great gravity, full of majeſty."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n377/mode/1up",
+    "width": 6113,
+    "height": 10320,
+    "deskew_deg": 0.52,
+    "frame": {
+      "x_left": 752,
+      "x_div1": 2400,
+      "x_div2": 4040,
+      "x_right": 5688,
+      "y_frame_top": 1032,
+      "y_header_bot": 1312,
+      "y_frame_bot": 9196
+    },
+    "vision_col_lines": [
+      85,
+      84,
+      83
+    ]
+  }
+}

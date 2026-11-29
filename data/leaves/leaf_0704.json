@@ -1,0 +1,2933 @@
+{
+  "leaf_num": 704,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "INT",
+    "INV",
+    "INW"
+  ],
+  "signature": "T t t t",
+  "catchword": "Made",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "INT",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Internally. Internement.",
+          "headword_as_printed": "Internally",
+          "headword_normalised": "Internally",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Internement.",
+          "cross_references": [],
+          "y_span": [
+            110,
+            121
+          ]
+        },
+        {
+          "raw_entry": "To interpoſe. Interpoſer, entrepoſer, entre-jecter.",
+          "headword_as_printed": "interpoſe",
+          "headword_normalised": "interpose",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpoſer, entrepoſer, entre-jecter.",
+          "cross_references": [],
+          "y_span": [
+            118,
+            139
+          ]
+        },
+        {
+          "raw_entry": "Interpoſed. Interpoſé, entrejecté.",
+          "headword_as_printed": "Interpoſed",
+          "headword_normalised": "Interposed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpoſé, entrejecté.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            148
+          ]
+        },
+        {
+          "raw_entry": "An interpoſing. Entrelaſſement.",
+          "headword_as_printed": "interpoſing",
+          "headword_normalised": "interposing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entrelaſſement.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Interpoſing. Entrejectant.",
+          "headword_as_printed": "Interpoſing",
+          "headword_normalised": "Interposing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entrejectant.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            166
+          ]
+        },
+        {
+          "raw_entry": "An interpoſition. Interpoſition, entrepoſition, interpoſement, entreject, entrepos.",
+          "headword_as_printed": "interpoſition",
+          "headword_normalised": "interposition",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpoſition, entrepoſition, interpoſement, entreject, entrepos.",
+          "cross_references": [],
+          "y_span": [
+            172,
+            199
+          ]
+        },
+        {
+          "raw_entry": "An interpretation. Interpretation, expoſiti-on.",
+          "headword_as_printed": "interpretation",
+          "headword_normalised": "interpretation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpretation, expoſiti-on.",
+          "cross_references": [],
+          "y_span": [
+            217,
+            228
+          ]
+        },
+        {
+          "raw_entry": "A full interpretation. Enucleation.",
+          "headword_as_printed": "interpretation",
+          "headword_normalised": "interpretation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "interpretation",
+          "target_gloss": "Enucleation.",
+          "cross_references": [],
+          "y_span": [
+            224,
+            238
+          ]
+        },
+        {
+          "raw_entry": "To interpret. Interpreter.",
+          "headword_as_printed": "interpret",
+          "headword_normalised": "interpret",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpreter.",
+          "cross_references": [],
+          "y_span": [
+            244,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Interpreted. Interpreté.",
+          "headword_as_printed": "Interpreted",
+          "headword_normalised": "Interpreted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpreté.",
+          "cross_references": [],
+          "y_span": [
+            280,
+            289
+          ]
+        },
+        {
+          "raw_entry": "An interpretor. Interprete, interpretateur, trucheman, truchement.",
+          "headword_as_printed": "interpretor",
+          "headword_normalised": "interpretor",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interprete, interpretateur, trucheman, truchement.",
+          "cross_references": [],
+          "y_span": [
+            306,
+            325
+          ]
+        },
+        {
+          "raw_entry": "An interraigne. Interregne.",
+          "headword_as_printed": "interraigne",
+          "headword_normalised": "interraigne",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interregne.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            334
+          ]
+        },
+        {
+          "raw_entry": "To interre. Enterrer, inhumer, enſevelir; en-fouir, enfouyr, mettre en terre.",
+          "headword_as_printed": "interre",
+          "headword_normalised": "interre",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enterrer, inhumer, enſevelir; en-fouir, enfouyr, mettre en terre.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            343
+          ]
+        },
+        {
+          "raw_entry": "Interred. Enterré, inhumé, enſeveli.",
+          "headword_as_printed": "Interred",
+          "headword_normalised": "Interred",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enterré, inhumé, enſeveli.",
+          "cross_references": [],
+          "y_span": [
+            340,
+            350
+          ]
+        },
+        {
+          "raw_entry": "An interrer. Enterreur.",
+          "headword_as_printed": "interrer",
+          "headword_normalised": "interrer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enterreur.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            360
+          ]
+        },
+        {
+          "raw_entry": "An interment. Enterrement, inhumation, en-terrage.",
+          "headword_as_printed": "interment",
+          "headword_normalised": "interment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enterrement, inhumation, en-terrage.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            378
+          ]
+        },
+        {
+          "raw_entry": "To interrogate. Interroguer.",
+          "headword_as_printed": "interrogate",
+          "headword_normalised": "interrogate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interroguer.",
+          "cross_references": [],
+          "y_span": [
+            376,
+            386
+          ]
+        },
+        {
+          "raw_entry": "Interrogated. Interrogué.",
+          "headword_as_printed": "Interrogated",
+          "headword_normalised": "Interrogated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interrogué.",
+          "cross_references": [],
+          "y_span": [
+            383,
+            396
+          ]
+        },
+        {
+          "raw_entry": "An interrogation. Interrogation.",
+          "headword_as_printed": "interrogation",
+          "headword_normalised": "interrogation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interrogation.",
+          "cross_references": [],
+          "y_span": [
+            401,
+            412
+          ]
+        },
+        {
+          "raw_entry": "The interrogative point. Interrogant (faict ainſi ?)",
+          "headword_as_printed": "interrogative",
+          "headword_normalised": "interrogative",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interrogant (faict ainſi ?)",
+          "cross_references": [],
+          "y_span": [
+            419,
+            439
+          ]
+        },
+        {
+          "raw_entry": "An interrogatory. Interrogatoire.",
+          "headword_as_printed": "interrogatory",
+          "headword_normalised": "interrogatory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interrogatoire.",
+          "cross_references": [],
+          "y_span": [
+            437,
+            448
+          ]
+        },
+        {
+          "raw_entry": "To examine upon interrogatories. Interro-guer.",
+          "headword_as_printed": "interrogatories",
+          "headword_normalised": "interrogatories",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "interrogatory",
+          "target_gloss": "Interro-guer.",
+          "cross_references": [],
+          "y_span": [
+            454,
+            465
+          ]
+        },
+        {
+          "raw_entry": "To interrupt. Interrompre, entrerompre, entrecouper, faire le hola, interpeller, obtur-ber.",
+          "headword_as_printed": "interrupt",
+          "headword_normalised": "interrupt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interrompre, entrerompre, entrecouper, faire le hola, interpeller, obtur-ber.",
+          "cross_references": [],
+          "y_span": [
+            462,
+            476
+          ]
+        },
+        {
+          "raw_entry": "To interrupt ones ſpeech. Entreparler, inter-loquer.",
+          "headword_as_printed": "interrupt",
+          "headword_normalised": "interrupt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "interrupt",
+          "target_gloss": "Entreparler, inter-loquer.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            493
+          ]
+        },
+        {
+          "raw_entry": "To interrupt the proceeding of. Fermer le pas à.",
+          "headword_as_printed": "interrupt",
+          "headword_normalised": "interrupt",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "interrupt",
+          "target_gloss": "Fermer le pas à.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            519
+          ]
+        },
+        {
+          "raw_entry": "Interrupted. Interrompu, entrecoupé, inter-pellé.",
+          "headword_as_printed": "Interrupted",
+          "headword_normalised": "Interrupted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interrompu, entrecoupé, inter-pellé.",
+          "cross_references": [],
+          "y_span": [
+            515,
+            528
+          ]
+        },
+        {
+          "raw_entry": "An interrupter. Interpellateur.",
+          "headword_as_printed": "interrupter",
+          "headword_normalised": "interrupter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interpellateur.",
+          "cross_references": [],
+          "y_span": [
+            526,
+            537
+          ]
+        },
+        {
+          "raw_entry": "An interrupting, or interruption. Inter-pellation, interruption, entrecoupeuſe.",
+          "headword_as_printed": "interrupting, or interruption",
+          "headword_normalised": "interrupting, or interruption",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inter-pellation, interruption, entrecoupeuſe.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            545
+          ]
+        },
+        {
+          "raw_entry": "An interrupting one in ſpeaking. Entreparle-ment, interlocution.",
+          "headword_as_printed": "interrupting",
+          "headword_normalised": "interrupting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "interrupting, or interruption",
+          "target_gloss": "Entreparle-ment, interlocution.",
+          "cross_references": [],
+          "y_span": [
+            543,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Interrupting Entrerompant.",
+          "headword_as_printed": "Interrupting",
+          "headword_normalised": "Interrupting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entrerompant.",
+          "cross_references": [],
+          "y_span": [
+            579,
+            592
+          ]
+        },
+        {
+          "raw_entry": "Interſawings. Entreſcieures.",
+          "headword_as_printed": "Interſawings",
+          "headword_normalised": "Intersawings",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entreſcieures.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            598
+          ]
+        },
+        {
+          "raw_entry": "An interſhocke ( a mutual ruſhing one againſt another.) Entrechoc, entreheurt, entre-heurtement.",
+          "headword_as_printed": "interſhocke",
+          "headword_normalised": "intershocke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entrechoc, entreheurt, entre-heurtement.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            627
+          ]
+        },
+        {
+          "raw_entry": "To interſhocke. S'entreheurter, s'entrecho-quer.",
+          "headword_as_printed": "interſhocke",
+          "headword_normalised": "intershocke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S'entreheurter, s'entrecho-quer.",
+          "cross_references": [],
+          "y_span": [
+            624,
+            635
+          ]
+        },
+        {
+          "raw_entry": "To intertaine. Entretenir, accueillir, recueil-ler, accepter, admettre.",
+          "headword_as_printed": "intertaine",
+          "headword_normalised": "intertaine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entretenir, accueillir, recueil-ler, accepter, admettre.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            653
+          ]
+        },
+        {
+          "raw_entry": "Intertained. Entretenu, accueilli, accepté, admis.",
+          "headword_as_printed": "Intertained",
+          "headword_normalised": "Intertained",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entretenu, accueilli, accepté, admis.",
+          "cross_references": [],
+          "y_span": [
+            651,
+            663
+          ]
+        },
+        {
+          "raw_entry": "Intertainment. Entretien, accueil ¶ Nicot. Recueil, acception.",
+          "headword_as_printed": "Intertainment",
+          "headword_normalised": "Intertainment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entretien, accueil ¶ Nicot. Recueil, acception.",
+          "cross_references": [],
+          "y_span": [
+            660,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Cold or bad intertainment. Maigre chere; maltraictement.",
+          "headword_as_printed": "intertainment",
+          "headword_normalised": "intertainment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Intertainment",
+          "target_gloss": "Maigre chere; maltraictement.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Intertainment given by, or to, a paſſenger. Paſſade.",
+          "headword_as_printed": "Intertainment",
+          "headword_normalised": "Intertainment",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Intertainment",
+          "target_gloss": "Paſſade.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            680
+          ]
+        },
+        {
+          "raw_entry": "An intertaining. Entretenement.",
+          "headword_as_printed": "intertaining",
+          "headword_normalised": "intertaining",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entretenement.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Intertaining. Recueillant.",
+          "headword_as_printed": "Intertaining",
+          "headword_normalised": "Intertaining",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Recueillant.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            680
+          ]
+        },
+        {
+          "raw_entry": "An inveſting, or inveſture. Entraveſtiſſe-ment.",
+          "headword_as_printed": "inveſting, or inveſture",
+          "headword_normalised": "investing, or investure",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entraveſtiſſe-ment.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Inteſtate ( that dies without a will.) In-teſtat Quand quelqu'un meurt ſans faire ſon te-ſtament.",
+          "headword_as_printed": "Inteſtate",
+          "headword_normalised": "Intestate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "In-teſtat Quand quelqu'un meurt ſans faire ſon te-ſtament.",
+          "cross_references": [],
+          "y_span": [
+            686,
+            714
+          ]
+        },
+        {
+          "raw_entry": "An inteſtine. Inteſtin, entraille. Voyez Gut.",
+          "headword_as_printed": "inteſtine",
+          "headword_normalised": "intestine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inteſtin, entraille. Voyez Gut.",
+          "cross_references": [
+            "Gut"
+          ],
+          "y_span": [
+            714,
+            725
+          ]
+        },
+        {
+          "raw_entry": "Of, or belonging to, the inteſtines. Inteſti-nal.",
+          "headword_as_printed": "inteſtines",
+          "headword_normalised": "intestines",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "inteſtine",
+          "target_gloss": "Inteſti-nal.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Inteſtine (or inward.) Inteſtin.",
+          "headword_as_printed": "Inteſtine",
+          "headword_normalised": "Intestine",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inteſtin.",
+          "cross_references": [],
+          "y_span": [
+            740,
+            752
+          ]
+        },
+        {
+          "raw_entry": "To inthrall Eſclaver, captiver; angeoler, en-jauler, enjeoler, aſſervagir, aſſervir.",
+          "headword_as_printed": "inthrall",
+          "headword_normalised": "inthrall",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſclaver, captiver; angeoler, en-jauler, enjeoler, aſſervagir, aſſervir.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Inthralled. Captivé, ingeolé enjaulé, ennaſſé, aſſervagi, aſſervi.",
+          "headword_as_printed": "Inthralled",
+          "headword_normalised": "Inthralled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Captivé, ingeolé enjaulé, ennaſſé, aſſervagi, aſſervi.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            786
+          ]
+        },
+        {
+          "raw_entry": "To be inthralled. S'ennaſſer.",
+          "headword_as_printed": "inthralled",
+          "headword_normalised": "inthralled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Inthralled",
+          "target_gloss": "S'ennaſſer.",
+          "cross_references": [],
+          "y_span": [
+            781,
+            798
+          ]
+        },
+        {
+          "raw_entry": "An inthralling. Captivé, aſſerviſage, aſſer-viſſement.",
+          "headword_as_printed": "inthralling",
+          "headword_normalised": "inthralling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Captivé, aſſerviſage, aſſer-viſſement.",
+          "cross_references": [],
+          "y_span": [
+            793,
+            812
+          ]
+        },
+        {
+          "raw_entry": "To inthrone, or inthronize. Inthronizer, en-throner, introniſer.",
+          "headword_as_printed": "inthrone, or inthronize",
+          "headword_normalised": "inthrone, or inthronize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inthronizer, en-throner, introniſer.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Inthroned, or inthronized. Enthroné, in-thronizé, introniſé.",
+          "headword_as_printed": "Inthroned, or inthronized",
+          "headword_normalised": "Inthroned, or inthronized",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enthroné, in-thronizé, introniſé.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            849
+          ]
+        },
+        {
+          "raw_entry": "An inthroning, or inthronization. Inthroni-zation, introniſation.",
+          "headword_as_printed": "inthroning, or inthronization",
+          "headword_normalised": "inthroning, or inthronization",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inthroni-zation, introniſation.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            866
+          ]
+        },
+        {
+          "raw_entry": "To intice. Allicher, attraire, emmieller, en-",
+          "headword_as_printed": "intice",
+          "headword_normalised": "intice",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Allicher, attraire, emmieller, en-",
+          "cross_references": [],
+          "y_span": [
+            862,
+            878
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "INV",
+      "printed_line_count": 86,
+      "leading_continuation_text": "jauler, enjeoler, mouvoir, afflater, affriander, affrioler, allecher, amadoüer, amieller, amorcer, appaſter, attirer.",
+      "entries": [
+        {
+          "raw_entry": "Inticed. Alliché, emiellé, enjaulé, affriandé, affriolé, amorcé, appaſté, attiré.",
+          "headword_as_printed": "Inticed",
+          "headword_normalised": "Inticed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Alliché, emiellé, enjaulé, affriandé, affriolé, amorcé, appaſté, attiré.",
+          "cross_references": [],
+          "y_span": [
+            135,
+            158
+          ]
+        },
+        {
+          "raw_entry": "An inticement. Allichoir, attraict, emmiellement, motif, allichement, amorcement, appaſt, attirement.",
+          "headword_as_printed": "inticement",
+          "headword_normalised": "inticement",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Allichoir, attraict, emmiellement, motif, allichement, amorcement, appaſt, attirement.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Full of inticement. Appaſteux.",
+          "headword_as_printed": "inticement",
+          "headword_normalised": "inticement",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "inticement",
+          "target_gloss": "Appaſteux.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            191
+          ]
+        },
+        {
+          "raw_entry": "An inticing. Allichement, attrayement, attraiement, attraict, affriandement, affriolement.",
+          "headword_as_printed": "inticing",
+          "headword_normalised": "inticing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Allichement, attrayement, attraiement, attraict, affriandement, affriolement.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            254
+          ]
+        },
+        {
+          "raw_entry": "An inticing huſwife. Enjauleuſe.",
+          "headword_as_printed": "inticing",
+          "headword_normalised": "inticing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "inticing",
+          "target_gloss": "Enjauleuſe.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Inticing. Attraictif, allechant, appaſtant, appaſteux.",
+          "headword_as_printed": "Inticing",
+          "headword_normalised": "Inticing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attraictif, allechant, appaſtant, appaſteux.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Inticingly. Attrayamment.",
+          "headword_as_printed": "Inticingly",
+          "headword_normalised": "Inticingly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attrayamment.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            262
+          ]
+        },
+        {
+          "raw_entry": "Intimate (or inward.) Intime. Voyez Inward.",
+          "headword_as_printed": "Intimate",
+          "headword_normalised": "Intimate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intime. Voyez Inward.",
+          "cross_references": [
+            "Inward"
+          ],
+          "y_span": [
+            251,
+            270
+          ]
+        },
+        {
+          "raw_entry": "To intimate (ſignifie, ſhew.) Intimer.",
+          "headword_as_printed": "intimate",
+          "headword_normalised": "intimate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intimer.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            287
+          ]
+        },
+        {
+          "raw_entry": "Intimated. Intimé.",
+          "headword_as_printed": "Intimated",
+          "headword_normalised": "Intimated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intimé.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            297
+          ]
+        },
+        {
+          "raw_entry": "An intimation. Intimation.",
+          "headword_as_printed": "intimation",
+          "headword_normalised": "intimation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intimation.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            307
+          ]
+        },
+        {
+          "raw_entry": "Intire. Entier.",
+          "headword_as_printed": "Intire",
+          "headword_normalised": "Intire",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entier.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            307
+          ]
+        },
+        {
+          "raw_entry": "Intirely Entirement.",
+          "headword_as_printed": "Intirely",
+          "headword_normalised": "Intirely",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entirement.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            316
+          ]
+        },
+        {
+          "raw_entry": "Intireneſs. Entiereté.",
+          "headword_as_printed": "Intireneſs",
+          "headword_normalised": "Intireness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entiereté.",
+          "cross_references": [],
+          "y_span": [
+            315,
+            323
+          ]
+        },
+        {
+          "raw_entry": "To intitle Entituler, intituler ; nommer, annoter.",
+          "headword_as_printed": "intitle",
+          "headword_normalised": "intitle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entituler, intituler ; nommer, annoter.",
+          "cross_references": [],
+          "y_span": [
+            338,
+            351
+          ]
+        },
+        {
+          "raw_entry": "Intitled Intitulé ; nommé, annoté.",
+          "headword_as_printed": "Intitled",
+          "headword_normalised": "Intitled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intitulé ; nommé, annoté.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            359
+          ]
+        },
+        {
+          "raw_entry": "An intitling. Annotation.",
+          "headword_as_printed": "intitling",
+          "headword_normalised": "intitling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Annotation.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            369
+          ]
+        },
+        {
+          "raw_entry": "Intollerable. Intollerable, inſupportable.",
+          "headword_as_printed": "Intollerable",
+          "headword_normalised": "Intollerable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intollerable, inſupportable.",
+          "cross_references": [],
+          "y_span": [
+            357,
+            369
+          ]
+        },
+        {
+          "raw_entry": "Intollerably. Intollerablement.",
+          "headword_as_printed": "Intollerably",
+          "headword_normalised": "Intollerably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intollerablement.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            377
+          ]
+        },
+        {
+          "raw_entry": "To intombe. Enſepulturer, enſevelir, entomber.",
+          "headword_as_printed": "intombe",
+          "headword_normalised": "intombe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enſepulturer, enſevelir, entomber.",
+          "cross_references": [],
+          "y_span": [
+            393,
+            404
+          ]
+        },
+        {
+          "raw_entry": "Intombed. Enſepulturé, enſeveli, entombé.",
+          "headword_as_printed": "Intombed",
+          "headword_normalised": "Intombed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enſepulturé, enſeveli, entombé.",
+          "cross_references": [],
+          "y_span": [
+            400,
+            412
+          ]
+        },
+        {
+          "raw_entry": "To intoxicate. Embrouiller l'eſprit à quelqu'un.",
+          "headword_as_printed": "intoxicate",
+          "headword_normalised": "intoxicate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Embrouiller l'eſprit à quelqu'un.",
+          "cross_references": [],
+          "y_span": [
+            409,
+            421
+          ]
+        },
+        {
+          "raw_entry": "Intractable. Intractable.",
+          "headword_as_printed": "Intractable",
+          "headword_normalised": "Intractable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intractable.",
+          "cross_references": [],
+          "y_span": [
+            419,
+            430
+          ]
+        },
+        {
+          "raw_entry": "The intralls. Entrailles, freſſure, freſure.",
+          "headword_as_printed": "intralls",
+          "headword_normalised": "intralls",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entrailles, freſſure, freſure.",
+          "cross_references": [],
+          "y_span": [
+            438,
+            457
+          ]
+        },
+        {
+          "raw_entry": "To intrap. Attrapper, entraper.",
+          "headword_as_printed": "intrap",
+          "headword_normalised": "intrap",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attrapper, entraper.",
+          "cross_references": [],
+          "y_span": [
+            452,
+            465
+          ]
+        },
+        {
+          "raw_entry": "Intrapped. Attrappé, ennaſſé, entrapé.",
+          "headword_as_printed": "Intrapped",
+          "headword_normalised": "Intrapped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attrappé, ennaſſé, entrapé.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            474
+          ]
+        },
+        {
+          "raw_entry": "To be intrapped. S'ennaſer.",
+          "headword_as_printed": "intrapped",
+          "headword_normalised": "intrapped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Intrapped",
+          "target_gloss": "S'ennaſer.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            474
+          ]
+        },
+        {
+          "raw_entry": "An intrapping. Attrapoire, attraperie.",
+          "headword_as_printed": "intrapping",
+          "headword_normalised": "intrapping",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Attrapoire, attraperie.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            474
+          ]
+        },
+        {
+          "raw_entry": "To intreat. Prier, ſupplier.",
+          "headword_as_printed": "intreat",
+          "headword_normalised": "intreat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prier, ſupplier.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            484
+          ]
+        },
+        {
+          "raw_entry": "To intreat hardly. Pelauder.",
+          "headword_as_printed": "intreat",
+          "headword_normalised": "intreat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "intreat",
+          "target_gloss": "Pelauder.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            491
+          ]
+        },
+        {
+          "raw_entry": "Intreated. Prié, ſupplié.",
+          "headword_as_printed": "Intreated",
+          "headword_normalised": "Intreated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Prié, ſupplié.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            502
+          ]
+        },
+        {
+          "raw_entry": "Intreated hardly. Pelaudé.",
+          "headword_as_printed": "Intreated",
+          "headword_normalised": "Intreated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Intreated",
+          "target_gloss": "Pelaudé.",
+          "cross_references": [],
+          "y_span": [
+            499,
+            510
+          ]
+        },
+        {
+          "raw_entry": "An intreaty. Priere.",
+          "headword_as_printed": "intreaty",
+          "headword_normalised": "intreaty",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Priere.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            519
+          ]
+        },
+        {
+          "raw_entry": "An earneſt intreaty. Obſecration.",
+          "headword_as_printed": "intreaty",
+          "headword_normalised": "intreaty",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "intreaty",
+          "target_gloss": "Obſecration.",
+          "cross_references": [],
+          "y_span": [
+            517,
+            528
+          ]
+        },
+        {
+          "raw_entry": "A rough intreaty of. Pelauderie.",
+          "headword_as_printed": "intreaty",
+          "headword_normalised": "intreaty",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "intreaty",
+          "target_gloss": "Pelauderie.",
+          "cross_references": [],
+          "y_span": [
+            525,
+            537
+          ]
+        },
+        {
+          "raw_entry": "An intreating Priement.",
+          "headword_as_printed": "intreating",
+          "headword_normalised": "intreating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Priement.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            546
+          ]
+        },
+        {
+          "raw_entry": "To intrench. Fortifier un champ, ou, ſe retirer dedans les trenchées, ſe parquer.",
+          "headword_as_printed": "intrench",
+          "headword_normalised": "intrench",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Fortifier un champ, ou, ſe retirer dedans les trenchées, ſe parquer.",
+          "cross_references": [],
+          "y_span": [
+            544,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Intrenched. Parqué dedans les trenchées, fortifié de trenchées",
+          "headword_as_printed": "Intrenched",
+          "headword_normalised": "Intrenched",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Parqué dedans les trenchées, fortifié de trenchées",
+          "cross_references": [],
+          "y_span": [
+            563,
+            582
+          ]
+        },
+        {
+          "raw_entry": "Intricacy. Intrique.",
+          "headword_as_printed": "Intricacy",
+          "headword_normalised": "Intricacy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intrique.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            591
+          ]
+        },
+        {
+          "raw_entry": "Intricate. Intrique, infractueux, malaiſé a deſmeſler.",
+          "headword_as_printed": "Intricate",
+          "headword_normalised": "Intricate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intrique, infractueux, malaiſé a deſmeſler.",
+          "cross_references": [],
+          "y_span": [
+            588,
+            609
+          ]
+        },
+        {
+          "raw_entry": "An intricate matter. Labyrinthe, entrelas.",
+          "headword_as_printed": "intricate",
+          "headword_normalised": "intricate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Intricate",
+          "target_gloss": "Labyrinthe, entrelas.",
+          "cross_references": [],
+          "y_span": [
+            606,
+            618
+          ]
+        },
+        {
+          "raw_entry": "To intricate. Entraper, entrevecher entreveſcher, intriquer, intrinquer.",
+          "headword_as_printed": "intricate",
+          "headword_normalised": "intricate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entraper, entrevecher entreveſcher, intriquer, intrinquer.",
+          "cross_references": [],
+          "y_span": [
+            615,
+            637
+          ]
+        },
+        {
+          "raw_entry": "Intricated. Entrapé, entreveché, entreveſché, intrinqué, intriqué.",
+          "headword_as_printed": "Intricated",
+          "headword_normalised": "Intricated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entrapé, entreveché, entreveſché, intrinqué, intriqué.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            646
+          ]
+        },
+        {
+          "raw_entry": "Intricately. Envelopément, intriquémemt, intrinquement.",
+          "headword_as_printed": "Intricately",
+          "headword_normalised": "Intricately",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Envelopément, intriquémemt, intrinquement.",
+          "cross_references": [],
+          "y_span": [
+            643,
+            665
+          ]
+        },
+        {
+          "raw_entry": "An intrication, or intricating. Intrication",
+          "headword_as_printed": "intrication, or intricating",
+          "headword_normalised": "intrication, or intricating",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intrication",
+          "cross_references": [],
+          "y_span": [
+            663,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Intrinſecal. Intrinſeque.",
+          "headword_as_printed": "Intrinſecal",
+          "headword_normalised": "Intrinsecal",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intrinſeque.",
+          "cross_references": [],
+          "y_span": [
+            669,
+            683
+          ]
+        },
+        {
+          "raw_entry": "Intrinſecally. Intrinſequement.",
+          "headword_as_printed": "Intrinſecally",
+          "headword_normalised": "Intrinsecally",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intrinſequement.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            699
+          ]
+        },
+        {
+          "raw_entry": "To introduce. Introduire ; mettre en train.",
+          "headword_as_printed": "introduce",
+          "headword_normalised": "introduce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Introduire ; mettre en train.",
+          "cross_references": [],
+          "y_span": [
+            705,
+            717
+          ]
+        },
+        {
+          "raw_entry": "Introduced. Introduit.",
+          "headword_as_printed": "Introduced",
+          "headword_normalised": "Introduced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Introduit.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            725
+          ]
+        },
+        {
+          "raw_entry": "An introduction Introduction.",
+          "headword_as_printed": "introduction",
+          "headword_normalised": "introduction",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Introduction.",
+          "cross_references": [],
+          "y_span": [
+            723,
+            733
+          ]
+        },
+        {
+          "raw_entry": "To intrude. S'ingerer ; enjamber ſus.",
+          "headword_as_printed": "intrude",
+          "headword_normalised": "intrude",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S'ingerer ; enjamber ſus.",
+          "cross_references": [],
+          "y_span": [
+            731,
+            743
+          ]
+        },
+        {
+          "raw_entry": "Intruded. Intrus ingeré ; enjambé ſus.",
+          "headword_as_printed": "Intruded",
+          "headword_normalised": "Intruded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intrus ingeré ; enjambé ſus.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            752
+          ]
+        },
+        {
+          "raw_entry": "An intruder. Intruz.",
+          "headword_as_printed": "intruder",
+          "headword_normalised": "intruder",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intruz.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            760
+          ]
+        },
+        {
+          "raw_entry": "An intruſion. Intruſion.",
+          "headword_as_printed": "intruſion",
+          "headword_normalised": "intrusion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intruſion.",
+          "cross_references": [],
+          "y_span": [
+            759,
+            769
+          ]
+        },
+        {
+          "raw_entry": "Intuitive. Intuitif.",
+          "headword_as_printed": "Intuitive",
+          "headword_normalised": "Intuitive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Intuitif.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            779
+          ]
+        },
+        {
+          "raw_entry": "To invade. Invader, envahir.",
+          "headword_as_printed": "invade",
+          "headword_normalised": "invade",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invader, envahir.",
+          "cross_references": [],
+          "y_span": [
+            776,
+            789
+          ]
+        },
+        {
+          "raw_entry": "Invaded. Invadé, envahi.",
+          "headword_as_printed": "Invaded",
+          "headword_normalised": "Invaded",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invadé, envahi.",
+          "cross_references": [],
+          "y_span": [
+            786,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Invaſible. Invaſible.",
+          "headword_as_printed": "Invaſible",
+          "headword_normalised": "Invasible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invaſible.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            805
+          ]
+        },
+        {
+          "raw_entry": "An invaſion. Invaſion, envahie.",
+          "headword_as_printed": "invaſion",
+          "headword_normalised": "invasion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invaſion, envahie.",
+          "cross_references": [],
+          "y_span": [
+            802,
+            815
+          ]
+        },
+        {
+          "raw_entry": "A ſudden invaſion (or aſſault.) Vacarme.",
+          "headword_as_printed": "invaſion",
+          "headword_normalised": "invasion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "invaſion",
+          "target_gloss": "Vacarme.",
+          "cross_references": [],
+          "y_span": [
+            811,
+            822
+          ]
+        },
+        {
+          "raw_entry": "To inveagle. Encheveſtrer, attraire, enjauler, encordeler, enjeoler, allicher, amieller, engeoler, emorcer, amorcer, affriander, affrioler, allecher, amadoüer.",
+          "headword_as_printed": "inveagle",
+          "headword_normalised": "inveagle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encheveſtrer, attraire, enjauler, encordeler, enjeoler, allicher, amieller, engeoler, emorcer, amorcer, affriander, affrioler, allecher, amadoüer.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            857
+          ]
+        },
+        {
+          "raw_entry": "Inveagled. Encheveſtré engeolé, enjaulé, emmiellé, affriandé, affriolé, alliché, amadoüé.",
+          "headword_as_printed": "Inveagled",
+          "headword_normalised": "Inveagled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encheveſtré engeolé, enjaulé, emmiellé, affriandé, affriolé, alliché, amadoüé.",
+          "cross_references": [],
+          "y_span": [
+            856,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "INW",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "An inveagler. Enjauleur.",
+          "headword_as_printed": "inveagler",
+          "headword_normalised": "inveagler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enjauleur.",
+          "cross_references": [],
+          "y_span": [
+            109,
+            120
+          ]
+        },
+        {
+          "raw_entry": "An inveagling. Encheveſtrement, emmiellement, affriandement, affriolement, allichement, amadoüement, attraicment, attraiſt.",
+          "headword_as_printed": "inveagling",
+          "headword_normalised": "inveagling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encheveſtrement, emmiellement, affriandement, affriolement, allichement, amadoüement, attraicment, attraiſt.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            147
+          ]
+        },
+        {
+          "raw_entry": "An invective. Invective.",
+          "headword_as_printed": "invective",
+          "headword_normalised": "invective",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invective.",
+          "cross_references": [],
+          "y_span": [
+            144,
+            154
+          ]
+        },
+        {
+          "raw_entry": "Invecked (a term of blazon.) Engreſlé. (En blazon.)",
+          "headword_as_printed": "Invecked",
+          "headword_normalised": "Invecked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Engreſlé. (En blazon.)",
+          "cross_references": [],
+          "y_span": [
+            153,
+            173
+          ]
+        },
+        {
+          "raw_entry": "An invecking. Engreſlure.",
+          "headword_as_printed": "invecking",
+          "headword_normalised": "invecking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Engreſlure.",
+          "cross_references": [],
+          "y_span": [
+            171,
+            183
+          ]
+        },
+        {
+          "raw_entry": "To inveigh againſt. Invectiver, aller de cholere contre quelqu'un, detracter, meſdire.",
+          "headword_as_printed": "inveigh",
+          "headword_normalised": "inveigh",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invectiver, aller de cholere contre quelqu'un, detracter, meſdire.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            211
+          ]
+        },
+        {
+          "raw_entry": "To invelop. Enveloper. Voyez to Infold, Inwrap.",
+          "headword_as_printed": "invelop",
+          "headword_normalised": "invelop",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enveloper. Voyez to Infold, Inwrap.",
+          "cross_references": [
+            "to Infold",
+            "Inwrap"
+          ],
+          "y_span": [
+            208,
+            216
+          ]
+        },
+        {
+          "raw_entry": "Inveloped. Envelopé.",
+          "headword_as_printed": "Inveloped",
+          "headword_normalised": "Inveloped",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Envelopé.",
+          "cross_references": [],
+          "y_span": [
+            216,
+            227
+          ]
+        },
+        {
+          "raw_entry": "To invent. Inventer, ourdir.",
+          "headword_as_printed": "invent",
+          "headword_normalised": "invent",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventer, ourdir.",
+          "cross_references": [],
+          "y_span": [
+            225,
+            236
+          ]
+        },
+        {
+          "raw_entry": "Invented. Inventé, ourdi.",
+          "headword_as_printed": "Invented",
+          "headword_normalised": "Invented",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventé, ourdi.",
+          "cross_references": [],
+          "y_span": [
+            240,
+            257
+          ]
+        },
+        {
+          "raw_entry": "An inventer. Inventeur, ourdiſſeur, ouvrier.",
+          "headword_as_printed": "inventer",
+          "headword_normalised": "inventer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventeur, ourdiſſeur, ouvrier.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            298
+          ]
+        },
+        {
+          "raw_entry": "The original inventer. Autheur.",
+          "headword_as_printed": "inventer",
+          "headword_normalised": "inventer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "inventer",
+          "target_gloss": "Autheur.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            306
+          ]
+        },
+        {
+          "raw_entry": "An inventing. Ourdiſſcure.",
+          "headword_as_printed": "inventing",
+          "headword_normalised": "inventing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ourdiſſcure.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            315
+          ]
+        },
+        {
+          "raw_entry": "An invention. Invention; machine, machination.",
+          "headword_as_printed": "invention",
+          "headword_normalised": "invention",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invention; machine, machination.",
+          "cross_references": [],
+          "y_span": [
+            313,
+            334
+          ]
+        },
+        {
+          "raw_entry": "Inventive. Inventif.",
+          "headword_as_printed": "Inventive",
+          "headword_normalised": "Inventive",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventif.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            342
+          ]
+        },
+        {
+          "raw_entry": "Inventing. Ourdiſſant.",
+          "headword_as_printed": "Inventing",
+          "headword_normalised": "Inventing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ourdiſſant.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            377
+          ]
+        },
+        {
+          "raw_entry": "An inventory. Inventaire.",
+          "headword_as_printed": "inventory",
+          "headword_normalised": "inventory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventaire.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            388
+          ]
+        },
+        {
+          "raw_entry": "To inventory, or take inventory of. Inventorier, inventorizer.",
+          "headword_as_printed": "inventory",
+          "headword_normalised": "inventory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventorier, inventorizer.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            388
+          ]
+        },
+        {
+          "raw_entry": "Inventoried (or ſet in an Inventory.) Inventorie.",
+          "headword_as_printed": "Inventoried",
+          "headword_normalised": "Inventoried",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventorie.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            388
+          ]
+        },
+        {
+          "raw_entry": "An inventreſs, or inventrix. Inventereſſe, inventrice.",
+          "headword_as_printed": "inventreſs",
+          "headword_normalised": "inventress",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inventereſſe, inventrice.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            388
+          ]
+        },
+        {
+          "raw_entry": "And inverſion. Inverſion, reverſement.",
+          "headword_as_printed": "inverſion",
+          "headword_normalised": "inversion",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inverſion, reverſement.",
+          "cross_references": [],
+          "y_span": [
+            374,
+            388
+          ]
+        },
+        {
+          "raw_entry": "To invert. Enverſer.",
+          "headword_as_printed": "invert",
+          "headword_normalised": "invert",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enverſer.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            396
+          ]
+        },
+        {
+          "raw_entry": "Inverted. Invers, enverſé.",
+          "headword_as_printed": "Inverted",
+          "headword_normalised": "Inverted",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invers, enverſé.",
+          "cross_references": [],
+          "y_span": [
+            394,
+            403
+          ]
+        },
+        {
+          "raw_entry": "To inveſt. Inveſtir, enveſtir, adveſtir.",
+          "headword_as_printed": "inveſt",
+          "headword_normalised": "invest",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inveſtir, enveſtir, adveſtir.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            412
+          ]
+        },
+        {
+          "raw_entry": "Inveſted. Inveſti.",
+          "headword_as_printed": "Inveſted",
+          "headword_normalised": "Invested",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inveſti.",
+          "cross_references": [],
+          "y_span": [
+            411,
+            421
+          ]
+        },
+        {
+          "raw_entry": "An inveſting, or inveſture. Inveſtiſon.",
+          "headword_as_printed": "inveſting",
+          "headword_normalised": "investing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inveſtiſon.",
+          "cross_references": [],
+          "y_span": [
+            420,
+            431
+          ]
+        },
+        {
+          "raw_entry": "An inveſtiture, or inveſture. Inveſtiture, adveſt, adveſture.",
+          "headword_as_printed": "inveſtiture",
+          "headword_normalised": "investiture",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inveſtiture, adveſt, adveſture.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            448
+          ]
+        },
+        {
+          "raw_entry": "To inveſtigate. Enquerir, s'enqueſter; cercher, ſuivre à la trace, trouver. ¶ Calep.",
+          "headword_as_printed": "inveſtigate",
+          "headword_normalised": "investigate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Enquerir, s'enqueſter; cercher, ſuivre à la trace, trouver. ¶ Calep.",
+          "cross_references": [],
+          "y_span": [
+            446,
+            475
+          ]
+        },
+        {
+          "raw_entry": "Inveterate. Inveteré.",
+          "headword_as_printed": "Inveterate",
+          "headword_normalised": "Inveterate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inveteré.",
+          "cross_references": [],
+          "y_span": [
+            471,
+            485
+          ]
+        },
+        {
+          "raw_entry": "To inveterate. S'inveterer.",
+          "headword_as_printed": "inveterate",
+          "headword_normalised": "inveterate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "S'inveterer.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Invigilancy (drowſineſs.) Invigilance.",
+          "headword_as_printed": "Invigilancy",
+          "headword_normalised": "Invigilancy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invigilance.",
+          "cross_references": [],
+          "y_span": [
+            482,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Invincible. Invincible.",
+          "headword_as_printed": "Invincible",
+          "headword_normalised": "Invincible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invincible.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            502
+          ]
+        },
+        {
+          "raw_entry": "Inviolable. Inviolable, irrefragable.",
+          "headword_as_printed": "Inviolable",
+          "headword_normalised": "Inviolable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inviolable, irrefragable.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            530
+          ]
+        },
+        {
+          "raw_entry": "Inviolably. Inviolablement.",
+          "headword_as_printed": "Inviolably",
+          "headword_normalised": "Inviolably",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inviolablement.",
+          "cross_references": [],
+          "y_span": [
+            528,
+            538
+          ]
+        },
+        {
+          "raw_entry": "Inviolableneſs. Inviolableté.",
+          "headword_as_printed": "Inviolableneſs",
+          "headword_normalised": "Inviolableness",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inviolableté.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Inviolate. Inviolé.",
+          "headword_as_printed": "Inviolate",
+          "headword_normalised": "Inviolate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inviolé.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            550
+          ]
+        },
+        {
+          "raw_entry": "To inviron. Environner, engyronner, entourer, entourner, circonder, encerner.",
+          "headword_as_printed": "inviron",
+          "headword_normalised": "inviron",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Environner, engyronner, entourer, entourner, circonder, encerner.",
+          "cross_references": [],
+          "y_span": [
+            535,
+            556
+          ]
+        },
+        {
+          "raw_entry": "Invironed. Environné, entouré, entourné, encerné, enceinct, enclos, encercelé, encerclé, circondé.",
+          "headword_as_printed": "Invironed",
+          "headword_normalised": "Invironed",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Environné, entouré, entourné, encerné, enceinct, enclos, encercelé, encerclé, circondé.",
+          "cross_references": [],
+          "y_span": [
+            553,
+            582
+          ]
+        },
+        {
+          "raw_entry": "An invironning. Environnement, entourement.",
+          "headword_as_printed": "invironning",
+          "headword_normalised": "invironning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Environnement, entourement.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            600
+          ]
+        },
+        {
+          "raw_entry": "Invironning. Encernant.",
+          "headword_as_printed": "Invironning",
+          "headword_normalised": "Invironning",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Encernant.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Inviſible. Inviſible.",
+          "headword_as_printed": "Inviſible",
+          "headword_normalised": "Invisible",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inviſible.",
+          "cross_references": [],
+          "y_span": [
+            616,
+            630
+          ]
+        },
+        {
+          "raw_entry": "An invitation, or inviting. Invitation, invitement, conviement; attirement.",
+          "headword_as_printed": "invitation",
+          "headword_normalised": "invitation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invitation, invitement, conviement; attirement.",
+          "cross_references": [],
+          "y_span": [
+            635,
+            645
+          ]
+        },
+        {
+          "raw_entry": "To invite. Inviter, convier; attirer.",
+          "headword_as_printed": "invite",
+          "headword_normalised": "invite",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inviter, convier; attirer.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            654
+          ]
+        },
+        {
+          "raw_entry": "Invited. Invité, convié, attiré.",
+          "headword_as_printed": "Invited",
+          "headword_normalised": "Invited",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invité, convié, attiré.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            664
+          ]
+        },
+        {
+          "raw_entry": "An inviting. Comme Invitation.",
+          "headword_as_printed": "inviting",
+          "headword_normalised": "inviting",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Comme Invitation.",
+          "cross_references": [
+            "Invitation"
+          ],
+          "y_span": [
+            662,
+            673
+          ]
+        },
+        {
+          "raw_entry": "To invocate. Invoquer.",
+          "headword_as_printed": "invocate",
+          "headword_normalised": "invocate",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invoquer.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Invocated. Invoqué.",
+          "headword_as_printed": "Invocated",
+          "headword_normalised": "Invocated",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invoqué.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            690
+          ]
+        },
+        {
+          "raw_entry": "An invocation. Invocation.",
+          "headword_as_printed": "invocation",
+          "headword_normalised": "invocation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invocation.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            700
+          ]
+        },
+        {
+          "raw_entry": "To involve (enwrap.) Involver, enveloper, envelopper, impliquer.",
+          "headword_as_printed": "involve",
+          "headword_normalised": "involve",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Involver, enveloper, envelopper, impliquer.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            709
+          ]
+        },
+        {
+          "raw_entry": "Involved. Invelopé.",
+          "headword_as_printed": "Involved",
+          "headword_normalised": "Involved",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invelopé.",
+          "cross_references": [],
+          "y_span": [
+            707,
+            718
+          ]
+        },
+        {
+          "raw_entry": "An involving, or involution. Involution, envelopement.",
+          "headword_as_printed": "involving",
+          "headword_normalised": "involving",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Involution, envelopement.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            734
+          ]
+        },
+        {
+          "raw_entry": "Involution. Anfractuoſité.",
+          "headword_as_printed": "Involution",
+          "headword_normalised": "Involution",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Anfractuoſité.",
+          "cross_references": [],
+          "y_span": [
+            733,
+            744
+          ]
+        },
+        {
+          "raw_entry": "Full of involutions. Anfractueux.",
+          "headword_as_printed": "involutions",
+          "headword_normalised": "involutions",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Involution",
+          "target_gloss": "Anfractueux.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            754
+          ]
+        },
+        {
+          "raw_entry": "Involuntary (againſt the will of.) Involuntaire, contre le vouloir de.",
+          "headword_as_printed": "Involuntary",
+          "headword_normalised": "Involuntary",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Involuntaire, contre le vouloir de.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            772
+          ]
+        },
+        {
+          "raw_entry": "An inundation of waters. Inondation, deluge, maſcaret d'eaux, lavace d'eaux.",
+          "headword_as_printed": "inundation",
+          "headword_normalised": "inundation",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inondation, deluge, maſcaret d'eaux, lavace d'eaux.",
+          "cross_references": [],
+          "y_span": [
+            769,
+            791
+          ]
+        },
+        {
+          "raw_entry": "To inure. Accouſtumer. Voyez to Enure.",
+          "headword_as_printed": "inure",
+          "headword_normalised": "inure",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Accouſtumer. Voyez to Enure.",
+          "cross_references": [
+            "to Enure"
+          ],
+          "y_span": [
+            787,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Inutilitie (unprofitableneſs.) Inutilité.",
+          "headword_as_printed": "Inutilitie",
+          "headword_normalised": "Inutilitie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Inutilité.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            807
+          ]
+        },
+        {
+          "raw_entry": "Invulnerable. Invulnerable.",
+          "headword_as_printed": "Invulnerable",
+          "headword_normalised": "Invulnerable",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Invulnerable.",
+          "cross_references": [],
+          "y_span": [
+            804,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Inward. Interne, interieur.",
+          "headword_as_printed": "Inward",
+          "headword_normalised": "Inward",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Interne, interieur.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            825
+          ]
+        },
+        {
+          "raw_entry": "Moſt inward. Intime.",
+          "headword_as_printed": "inward",
+          "headword_normalised": "inward",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Inward",
+          "target_gloss": "Intime.",
+          "cross_references": [],
+          "y_span": [
+            820,
+            834
+          ]
+        },
+        {
+          "raw_entry": "A making inward. Apprivoiſement.",
+          "headword_as_printed": "inward",
+          "headword_normalised": "inward",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Inward",
+          "target_gloss": "Apprivoiſement.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            843
+          ]
+        },
+        {
+          "raw_entry": "To make inward. Familiariſer, accoquiner, adomeſtiquer, affaicter, apprivoiſer.",
+          "headword_as_printed": "inward",
+          "headword_normalised": "inward",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Inward",
+          "target_gloss": "Familiariſer, accoquiner, adomeſtiquer, affaicter, apprivoiſer.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            860
+          ]
+        },
+        {
+          "raw_entry": "The inwards of beaſts. Les entrailles; freſſure, freſure, haſtilles.",
+          "headword_as_printed": "inwards",
+          "headword_normalised": "inwards",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Les entrailles; freſſure, freſure, haſtilles.",
+          "cross_references": [],
+          "y_span": [
+            857,
+            877
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "intice",
+      "headword_normalised": "intice",
+      "merged_raw_entry": "To intice. Allicher, attraire, emmieller, enjauler, enjeoler, mouvoir, afflater, affriander, affrioler, allecher, amadoüer, amieller, amorcer, appaſter, attirer.",
+      "merged_target_gloss": "Allicher, attraire, emmieller, enjauler, enjeoler, mouvoir, afflater, affriander, affrioler, allecher, amadoüer, amieller, amorcer, appaſter, attirer."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n704/mode/1up",
+    "width": 6257,
+    "height": 10368,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 484,
+      "x_div1": 2160,
+      "x_div2": 3824,
+      "x_right": 5524,
+      "y_frame_top": 848,
+      "y_header_bot": 1084,
+      "y_frame_bot": 9160
+    },
+    "vision_col_lines": [
+      86,
+      86,
+      87
+    ]
+  }
+}

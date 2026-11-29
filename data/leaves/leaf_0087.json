@@ -1,0 +1,1994 @@
+{
+  "leaf_num": 87,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "BLA",
+    "BLE",
+    "BLO"
+  ],
+  "signature": null,
+  "catchword": "a pear",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "BLA",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Blanquet. A kind of the beſt white wine of Languedoc.",
+          "headword_as_printed": "Blanquet",
+          "headword_normalised": "Blanquet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A kind of the beſt white wine of Languedoc.",
+          "cross_references": [],
+          "y_span": [
+            119,
+            140
+          ]
+        },
+        {
+          "raw_entry": "Blanquette. The name of a delicate white Summer pear.",
+          "headword_as_printed": "Blanquette",
+          "headword_normalised": "Blanquette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a delicate white Summer pear.",
+          "cross_references": [],
+          "y_span": [
+            137,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Plaphard ; & Blaphaſtre : as Blaffard ; & Blaffaſtre.",
+          "headword_as_printed": "Plaphard ; & Blaphaſtre",
+          "headword_normalised": "Plaphard ; & Blaphastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blaffard ; & Blaffaſtre.",
+          "cross_references": [
+            "Blaffard",
+            "Blaffaſtre"
+          ],
+          "y_span": [
+            155,
+            174
+          ]
+        },
+        {
+          "raw_entry": "Blareau : as Blaireau.",
+          "headword_as_printed": "Blareau",
+          "headword_normalised": "Blareau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blaireau.",
+          "cross_references": [
+            "Blaireau"
+          ],
+          "y_span": [
+            173,
+            183
+          ]
+        },
+        {
+          "raw_entry": "Blaſmable com. Blamable, rebukable, reprovable, worthy to be cenſured, or found fault with.",
+          "headword_as_printed": "Blaſmable",
+          "headword_normalised": "Blasmable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blamable, rebukable, reprovable, worthy to be cenſured, or found fault with.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            210
+          ]
+        },
+        {
+          "raw_entry": "Blaſme : m. Blame, rebuke, a check, a cenſure ; a reproof, chiding, reprehenſion, redargution ; alſo, an imputation, ill report, or diſcommendation.",
+          "headword_as_printed": "Blaſme",
+          "headword_normalised": "Blasme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blame, rebuke, a check, a cenſure ; a reproof, chiding, reprehenſion, redargution ; alſo, an imputation, ill report, or diſcommendation.",
+          "cross_references": [],
+          "y_span": [
+            207,
+            244
+          ]
+        },
+        {
+          "raw_entry": "Blaſme d'Adveu. The faults, omiſſions, errors, abuſes found, or quoted by a Lord in the Survey delivered him by his tenant.",
+          "headword_as_printed": "Blaſme d'Adveu",
+          "headword_normalised": "Blasme d'Adveu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blaſme",
+          "target_gloss": "The faults, omiſſions, errors, abuſes found, or quoted by a Lord in the Survey delivered him by his tenant.",
+          "cross_references": [],
+          "y_span": [
+            242,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Blaſmé : m. ée : f. Blamed, rebuked, chidden, taxed, ſhent, reproved, cenſured, condemned, diſallowed, diſcommended, accuſed, found fault with.",
+          "headword_as_printed": "Blaſmé",
+          "headword_normalised": "Blasmé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blamed, rebuked, chidden, taxed, ſhent, reproved, cenſured, condemned, diſallowed, diſcommended, accuſed, found fault with.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Blaſmer : To blame, reubuke, check, tax, chide, reprove, reprehend ; cenſure, accuſe, diſallow, diſcommend, condemn, find fault with.",
+          "headword_as_printed": "Blaſmer",
+          "headword_normalised": "Blasmer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To blame, reubuke, check, tax, chide, reprove, reprehend ; cenſure, accuſe, diſallow, diſcommend, condemn, find fault with.",
+          "cross_references": [],
+          "y_span": [
+            295,
+            332
+          ]
+        },
+        {
+          "raw_entry": "Blaſmer l'advev. A Lord to diſallow of, wrangle about, or, utterly to refuſe, as faulty, or defective, the ſervey delivered him by his tenant.",
+          "headword_as_printed": "Blaſmer l'advev",
+          "headword_normalised": "Blasmer l'advev",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blaſmer",
+          "target_gloss": "A Lord to diſallow of, wrangle about, or, utterly to refuſe, as faulty, or defective, the ſervey delivered him by his tenant.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            358
+          ]
+        },
+        {
+          "raw_entry": "Blaſon : m. Arms, or a Coat of Arms ; alſo, the ſcutchion, or ſhield wherein Arms are painted, or figured ; alſo, Blaſon, or the blazing of Arms ; alſo, praiſe, commendation, &c.",
+          "headword_as_printed": "Blaſon",
+          "headword_normalised": "Blason",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Arms, or a Coat of Arms ; alſo, the ſcutchion, or ſhield wherein Arms are painted, or figured ; alſo, Blaſon, or the blazing of Arms ; alſo, praiſe, commendation, &c.",
+          "cross_references": [],
+          "y_span": [
+            356,
+            393
+          ]
+        },
+        {
+          "raw_entry": "Blaſon funebre. A funeral Oration.",
+          "headword_as_printed": "Blaſon funebre",
+          "headword_normalised": "Blason funebre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blaſon",
+          "target_gloss": "A funeral Oration.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Blaſonnant : m. ante : f. Blazing Arms ; alſo, praiſing, extolling, commending ; alſo, (the contrary) reproaching, diſpraiſing, detracting from.",
+          "headword_as_printed": "Blaſonnant",
+          "headword_normalised": "Blasonnant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blazing Arms ; alſo, praiſing, extolling, commending ; alſo, (the contrary) reproaching, diſpraiſing, detracting from.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Blaſonné : m. ée : f. Blazed, as a Coat, or Scutchion of Arms ; alſo, praiſed, extolled, commended ; alſo, (the contrary) diſpraiſed, reproached, detracted from.",
+          "headword_as_printed": "Blaſonné",
+          "headword_normalised": "Blasonné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blazed, as a Coat, or Scutchion of Arms ; alſo, praiſed, extolled, commended ; alſo, (the contrary) diſpraiſed, reproached, detracted from.",
+          "cross_references": [],
+          "y_span": [
+            431,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Blaſonner. To blaze Arms ; alſo, to praiſe, extoll, commend ; or to publiſh the praiſes, divulge the perfections, proclaim the vertues of ; alſo, (the contrary) to reprove, diſpraiſe, derogate, or detract from ; (In which ſenſe we alſo uſe the word blaze.)",
+          "headword_as_printed": "Blaſonner",
+          "headword_normalised": "Blasonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To blaze Arms ; alſo, to praiſe, extoll, commend ; or to publiſh the praiſes, divulge the perfections, proclaim the vertues of ; alſo, (the contrary) to reprove, diſpraiſe, derogate, or detract from ; (In which ſenſe we alſo uſe the word blaze.)",
+          "cross_references": [],
+          "y_span": [
+            467,
+            522
+          ]
+        },
+        {
+          "raw_entry": "Blaſonneur : m. A Herauld ; a skilful blazer of Arms ; alſo, a reviler, detracter, evil-ſpeaker, foul-mouthed fellow.",
+          "headword_as_printed": "Blaſonneur",
+          "headword_normalised": "Blasonneur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Herauld ; a skilful blazer of Arms ; alſo, a reviler, detracter, evil-ſpeaker, foul-mouthed fellow.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            558
+          ]
+        },
+        {
+          "raw_entry": "Blaſphemateur : m. A blaſphemer, a reviler of God ; a railer on goodneſſe.",
+          "headword_as_printed": "Blaſphemateur",
+          "headword_normalised": "Blasphemateur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A blaſphemer, a reviler of God ; a railer on goodneſſe.",
+          "cross_references": [],
+          "y_span": [
+            589,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Blaſphematoire : com. Blaſphematory, blaſphemous.",
+          "headword_as_printed": "Blaſphematoire",
+          "headword_normalised": "Blasphematoire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blaſphematory, blaſphemous.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Blaſpheme : m. Blaſphemy, an opprobrious reviling of God, or goodneſs, any horrible execration, or great and cauſeleſs oath, wherein Gods name is abuſed.",
+          "headword_as_printed": "Blaſpheme",
+          "headword_normalised": "Blaspheme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blaſphemy, an opprobrious reviling of God, or goodneſs, any horrible execration, or great and cauſeleſs oath, wherein Gods name is abuſed.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Blaſphemé : m. ée : f. Blaſphemed.",
+          "headword_as_printed": "Blaſphemé",
+          "headword_normalised": "Blasphemé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blaſphemed.",
+          "cross_references": [],
+          "y_span": [
+            623,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Blaſphemer. To blaſpheme, curſe, revile God, or his works, (as they be his.)",
+          "headword_as_printed": "Blaſphemer",
+          "headword_normalised": "Blasphemer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To blaſpheme, curſe, revile God, or his works, (as they be his.)",
+          "cross_references": [],
+          "y_span": [
+            633,
+            645
+          ]
+        },
+        {
+          "raw_entry": "† Blaſſer. To foment, moiſten, or bath gently with the hand a hurt (eſpecially about a horſe.)",
+          "headword_as_printed": "Blaſſer",
+          "headword_normalised": "Blasser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To foment, moiſten, or bath gently with the hand a hurt (eſpecially about a horſe.)",
+          "cross_references": [],
+          "y_span": [
+            641,
+            662
+          ]
+        },
+        {
+          "raw_entry": "Blatir. To knit, contract, gather up, draw, or ſhrink in himſelf.",
+          "headword_as_printed": "Blatir",
+          "headword_normalised": "Blatir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To knit, contract, gather up, draw, or ſhrink in himſelf.",
+          "cross_references": [],
+          "y_span": [
+            658,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Blattaire. Moth-mulleyn, (an herb.)",
+          "headword_as_printed": "Blattaire",
+          "headword_normalised": "Blattaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moth-mulleyn, (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            677,
+            687
+          ]
+        },
+        {
+          "raw_entry": "Blatte : f. A certain moath, which gnaweth both cloath and books ; alſo, a beetle ; alſo, a kind of red wheat ; alſo, a ſilkworm ; alſo, as Belette.",
+          "headword_as_printed": "Blatte",
+          "headword_normalised": "Blatte",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A certain moath, which gnaweth both cloath and books ; alſo, a beetle ; alſo, a kind of red wheat ; alſo, a ſilkworm ; alſo, as Belette.",
+          "cross_references": [
+            "Belette"
+          ],
+          "y_span": [
+            686,
+            720
+          ]
+        },
+        {
+          "raw_entry": "Blatte byſance. The ſmall, ſmooth, and long ſhell of a certain fiſh, uſed in perfumes, and called in ſhops, Onyx & unguis odoratus.",
+          "headword_as_printed": "Blatte byſance",
+          "headword_normalised": "Blatte bysance",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blatte",
+          "target_gloss": "The ſmall, ſmooth, and long ſhell of a certain fiſh, uſed in perfumes, and called in ſhops, Onyx & unguis odoratus.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            749
+          ]
+        },
+        {
+          "raw_entry": "† Blattier : m. A Merchant, or Ingroſſer of corn.",
+          "headword_as_printed": "Blattier",
+          "headword_normalised": "Blattier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Merchant, or Ingroſſer of corn.",
+          "cross_references": [],
+          "y_span": [
+            745,
+            764
+          ]
+        },
+        {
+          "raw_entry": "† Blavée : f. Corn-land, or land which hath corn growing on it.",
+          "headword_as_printed": "Blavée",
+          "headword_normalised": "Blavée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corn-land, or land which hath corn growing on it.",
+          "cross_references": [],
+          "y_span": [
+            763,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Blavelles : as Blaveoles.",
+          "headword_as_printed": "Blavelles",
+          "headword_normalised": "Blavelles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blaveoles.",
+          "cross_references": [
+            "Blaveoles"
+          ],
+          "y_span": [
+            788,
+            801
+          ]
+        },
+        {
+          "raw_entry": "Blaveoles : f. Blew-bottles, blew-blaws, corn-flowers.",
+          "headword_as_printed": "Blaveoles",
+          "headword_normalised": "Blaveoles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blew-bottles, blew-blaws, corn-flowers.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Blaves : as Blaveoles ; Or, wild Poppie.",
+          "headword_as_printed": "Blaves",
+          "headword_normalised": "Blaves",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blaveoles ; Or, wild Poppie.",
+          "cross_references": [
+            "Blaveoles"
+          ],
+          "y_span": [
+            815,
+            825
+          ]
+        },
+        {
+          "raw_entry": "† Blavier : m. ée : f. Of, or belonging to corn, or corn land.",
+          "headword_as_printed": "Blavier",
+          "headword_normalised": "Blavier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to corn, or corn land.",
+          "cross_references": [],
+          "y_span": [
+            815,
+            833
+          ]
+        },
+        {
+          "raw_entry": "Sergent blavier. An Officer that watches, and looks unto corn grounds untill they be reaped, or cut.",
+          "headword_as_printed": "Sergent blavier",
+          "headword_normalised": "Sergent blavier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blavier",
+          "target_gloss": "An Officer that watches, and looks unto corn grounds untill they be reaped, or cut.",
+          "cross_references": [],
+          "y_span": [
+            832,
+            859
+          ]
+        },
+        {
+          "raw_entry": "Blaureau : as Blaireau.",
+          "headword_as_printed": "Blaureau",
+          "headword_normalised": "Blaureau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blaireau.",
+          "cross_references": [
+            "Blaireau"
+          ],
+          "y_span": [
+            857,
+            867
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "BLE",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Blayer, Seigneur blayes. A Lord that hath Droict de blayrie.",
+          "headword_as_printed": "Blayer, Seigneur blayes",
+          "headword_normalised": "Blayer, Seigneur blayes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Lord that hath Droict de blayrie.",
+          "cross_references": [
+            "Droict de blayrie"
+          ],
+          "y_span": [
+            118,
+            138
+          ]
+        },
+        {
+          "raw_entry": "Blayeries : f. A corn ground, or corn Countrey ; alſo, the feeding of Cattel upon corn lands, a raking with cattel over corn lands ; alſo, the ſeaſon (from th' Annunciation to the end of harveſt) wherein cattel may, in ſome places, be turned by ſome priviledged perſons, into common corn grounds.",
+          "headword_as_printed": "Blayeries",
+          "headword_normalised": "Blayeries",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A corn ground, or corn Countrey ; alſo, the feeding of Cattel upon corn lands, a raking with cattel over corn lands ; alſo, the ſeaſon (from th' Annunciation to the end of harveſt) wherein cattel may, in ſome places, be turned by ſome priviledged perſons, into common corn grounds.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Droict de blayrie. Liberty to turn his cattel a grazing into common corn grounds ; or, as in Blairie.",
+          "headword_as_printed": "Droict de blayrie",
+          "headword_normalised": "Droict de blayrie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blayeries",
+          "target_gloss": "Liberty to turn his cattel a grazing into common corn grounds ; or, as in Blairie.",
+          "cross_references": [
+            "Blairie"
+          ],
+          "y_span": [
+            197,
+            223
+          ]
+        },
+        {
+          "raw_entry": "Blé : as Bled.",
+          "headword_as_printed": "Blé",
+          "headword_normalised": "Blé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bled.",
+          "cross_references": [
+            "Bled"
+          ],
+          "y_span": [
+            223,
+            233
+          ]
+        },
+        {
+          "raw_entry": "Blece-eſprit. (For Bleſſe-eſprit) ſoul-hurting, ſpirit-wounding.",
+          "headword_as_printed": "Blece-eſprit",
+          "headword_normalised": "Blece-esprit",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(For Bleſſe-eſprit) ſoul-hurting, ſpirit-wounding.",
+          "cross_references": [
+            "Bleſſe-eſprit"
+          ],
+          "y_span": [
+            231,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Bleceurer : f. as Bleſſure.",
+          "headword_as_printed": "Bleceurer",
+          "headword_normalised": "Bleceurer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bleſſure.",
+          "cross_references": [
+            "Bleſſure"
+          ],
+          "y_span": [
+            249,
+            260
+          ]
+        },
+        {
+          "raw_entry": "Bleche : com. Flaggy, over ſoft, puft up with unſound fulneſſe.",
+          "headword_as_printed": "Bleche",
+          "headword_normalised": "Bleche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Flaggy, over ſoft, puft up with unſound fulneſſe.",
+          "cross_references": [],
+          "y_span": [
+            258,
+            278
+          ]
+        },
+        {
+          "raw_entry": "Blecque, pomme blecque. An apple that's too ripe, or too mellow.",
+          "headword_as_printed": "Blecque, pomme blecque",
+          "headword_normalised": "Blecque, pomme blecque",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An apple that's too ripe, or too mellow.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            295
+          ]
+        },
+        {
+          "raw_entry": "Bled : m. (Any manner of) corn ; and particularly (or when it is uſed without addition) wheat.",
+          "headword_as_printed": "Bled",
+          "headword_normalised": "Bled",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Any manner of) corn ; and particularly (or when it is uſed without addition) wheat.",
+          "cross_references": [],
+          "y_span": [
+            294,
+            321
+          ]
+        },
+        {
+          "raw_entry": "Bled barbu. A kind of Panick, tearmed by ſome, Turkie Hirſe, by others, Outlandiſh Panick, or bearded wheat ; alſo, the ordinary bearded wheat.",
+          "headword_as_printed": "Bled barbu",
+          "headword_normalised": "Bled barbu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "A kind of Panick, tearmed by ſome, Turkie Hirſe, by others, Outlandiſh Panick, or bearded wheat ; alſo, the ordinary bearded wheat.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            354
+          ]
+        },
+        {
+          "raw_entry": "Bled Bernage. Meſlin, or moulture corn, Wheat, Rye, and Barley mingled ; alſo, corn that grew on a mans own land, or in his own ſoyl ; corn of that countrey, or of a certain countrey.",
+          "headword_as_printed": "Bled Bernage",
+          "headword_normalised": "Bled Bernage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Meſlin, or moulture corn, Wheat, Rye, and Barley mingled ; alſo, corn that grew on a mans own land, or in his own ſoyl ; corn of that countrey, or of a certain countrey.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            408
+          ]
+        },
+        {
+          "raw_entry": "Bled frime. Horſe flower, Oxe Wheat, Cow Wheat, Black Wheat.",
+          "headword_as_printed": "Bled frime",
+          "headword_normalised": "Bled frime",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Horſe flower, Oxe Wheat, Cow Wheat, Black Wheat.",
+          "cross_references": [],
+          "y_span": [
+            404,
+            415
+          ]
+        },
+        {
+          "raw_entry": "Bled d'Inde : as Bled de Turquie.",
+          "headword_as_printed": "Bled d'Inde",
+          "headword_normalised": "Bled d'Inde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "as Bled de Turquie.",
+          "cross_references": [
+            "Bled de Turquie"
+          ],
+          "y_span": [
+            414,
+            426
+          ]
+        },
+        {
+          "raw_entry": "Bled legar. Spelt, or Zea ; a corn which makes light, and ſavoury, but not very nouriſhing bread.",
+          "headword_as_printed": "Bled legar",
+          "headword_normalised": "Bled legar",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Spelt, or Zea ; a corn which makes light, and ſavoury, but not very nouriſhing bread.",
+          "cross_references": [],
+          "y_span": [
+            473,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Bled locar. Saint Peter's cord ; (a kind of wall Barley.)",
+          "headword_as_printed": "Bled locar",
+          "headword_normalised": "Bled locar",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Saint Peter's cord ; (a kind of wall Barley.)",
+          "cross_references": [],
+          "y_span": [
+            491,
+            513
+          ]
+        },
+        {
+          "raw_entry": "Bled meſtail. Meſlin, Wheat, Rye, and Barley mingled.",
+          "headword_as_printed": "Bled meſtail",
+          "headword_normalised": "Bled mestail",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Meſlin, Wheat, Rye, and Barley mingled.",
+          "cross_references": [],
+          "y_span": [
+            518,
+            537
+          ]
+        },
+        {
+          "raw_entry": "Bled marſes. March corn, any corn that's uſually ſowed in March ; alſo, as Excourgeon.",
+          "headword_as_printed": "Bled marſes",
+          "headword_normalised": "Bled marses",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "March corn, any corn that's uſually ſowed in March ; alſo, as Excourgeon.",
+          "cross_references": [
+            "Excourgeon"
+          ],
+          "y_span": [
+            534,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Bled mouture Moulter corn, or Meſlin.",
+          "headword_as_printed": "Bled mouture",
+          "headword_normalised": "Bled mouture",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Moulter corn, or Meſlin.",
+          "cross_references": [],
+          "y_span": [
+            552,
+            564
+          ]
+        },
+        {
+          "raw_entry": "Bled noir. Black Wheat, Cow Wheat, Oxe Wheat.",
+          "headword_as_printed": "Bled noir",
+          "headword_normalised": "Bled noir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Black Wheat, Cow Wheat, Oxe Wheat.",
+          "cross_references": [],
+          "y_span": [
+            560,
+            572
+          ]
+        },
+        {
+          "raw_entry": "Bled Poullart, & poullé : as Bled locar.",
+          "headword_as_printed": "Bled Poullart, & poullé",
+          "headword_normalised": "Bled Poullart, & poullé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "as Bled locar.",
+          "cross_references": [
+            "Bled locar"
+          ],
+          "y_span": [
+            570,
+            580
+          ]
+        },
+        {
+          "raw_entry": "Bled rouge. Ordinary red Wheat ; called by ſome Kentiſh-men, Duck Wheat, and Normandy Wheat.",
+          "headword_as_printed": "Bled rouge",
+          "headword_normalised": "Bled rouge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Ordinary red Wheat ; called by ſome Kentiſh-men, Duck Wheat, and Normandy Wheat.",
+          "cross_references": [],
+          "y_span": [
+            579,
+            606
+          ]
+        },
+        {
+          "raw_entry": "Bled ſarraſin. French Wheat, Buck Wheat, Bolymong (a very courſe grain ; alſo,) as Bled de Turquie.",
+          "headword_as_printed": "Bled ſarraſin",
+          "headword_normalised": "Bled sarrasin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "French Wheat, Buck Wheat, Bolymong (a very courſe grain ; alſo,) as Bled de Turquie.",
+          "cross_references": [
+            "Bled de Turquie"
+          ],
+          "y_span": [
+            605,
+            617
+          ]
+        },
+        {
+          "raw_entry": "Bled tremés. March corn, Summer corn ; ſuch corn that is ripe within three moneths after it is ſown.",
+          "headword_as_printed": "Bled tremés",
+          "headword_normalised": "Bled tremés",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "March corn, Summer corn ; ſuch corn that is ripe within three moneths after it is ſown.",
+          "cross_references": [],
+          "y_span": [
+            612,
+            625
+          ]
+        },
+        {
+          "raw_entry": "Bled turguet. Amel corn, Starch corn.",
+          "headword_as_printed": "Bled turguet",
+          "headword_normalised": "Bled turguet",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Amel corn, Starch corn.",
+          "cross_references": [],
+          "y_span": [
+            621,
+            634
+          ]
+        },
+        {
+          "raw_entry": "Bled de Turquie. Turkie corn, Turkie wheat ; (whereof there be divers kinds, differing in colour.)",
+          "headword_as_printed": "Bled de Turquie",
+          "headword_normalised": "Bled de Turquie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Turkie corn, Turkie wheat ; (whereof there be divers kinds, differing in colour.)",
+          "cross_references": [],
+          "y_span": [
+            631,
+            640
+          ]
+        },
+        {
+          "raw_entry": "Traite de bleds. An impoſition of three pounds ten ſhillings Tour, upon every tun of wheat (and ratably, upon all ſorts of grain) tranſported.",
+          "headword_as_printed": "Traite de bleds",
+          "headword_normalised": "Traite de bleds",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "An impoſition of three pounds ten ſhillings Tour, upon every tun of wheat (and ratably, upon all ſorts of grain) tranſported.",
+          "cross_references": [],
+          "y_span": [
+            639,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Manger ſon bled en herbe. To turn his cattel into his corn before it is eared ; or, to ſell his corn on the ground, and ſpend the money before it is ripe ; to ſpend his rents before they be due, his revenue before it come in ; waſtfully to conſume, or ſend packing his patrimony.",
+          "headword_as_printed": "Manger ſon bled en herbe",
+          "headword_normalised": "Manger son bled en herbe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "To turn his cattel into his corn before it is eared ; or, to ſell his corn on the ground, and ſpend the money before it is ripe ; to ſpend his rents before they be due, his revenue before it come in ; waſtfully to conſume, or ſend packing his patrimony.",
+          "cross_references": [],
+          "y_span": [
+            673,
+            730
+          ]
+        },
+        {
+          "raw_entry": "Prendre entre la haye, & le bled. To ſurpriſe, or take unprovided.",
+          "headword_as_printed": "Prendre entre la haye, & le bled",
+          "headword_normalised": "Prendre entre la haye, & le bled",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "To ſurpriſe, or take unprovided.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            746
+          ]
+        },
+        {
+          "raw_entry": "A quelque pris qu'eſt le bred. How dear ſoever it coſt me, how hardly ſoever I come by it, what price ſoever I give for it.",
+          "headword_as_printed": "A quelque pris qu'eſt le bred",
+          "headword_normalised": "A quelque pris qu'est le bred",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "How dear ſoever it coſt me, how hardly ſoever I come by it, what price ſoever I give for it.",
+          "cross_references": [],
+          "y_span": [
+            741,
+            773
+          ]
+        },
+        {
+          "raw_entry": "En petit champ croiſt bien bon blé ; Prov. Small fields have great corn growing in them.",
+          "headword_as_printed": "En petit champ croiſt bien bon blé",
+          "headword_normalised": "En petit champ croist bien bon blé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "Small fields have great corn growing in them.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            798
+          ]
+        },
+        {
+          "raw_entry": "On ſemeles bleds à l'avanture ; Prov. viz. Not knowing whether they will come up or no.",
+          "headword_as_printed": "On ſemeles bleds à l'avanture",
+          "headword_normalised": "On semeles bleds à l'avanture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bled",
+          "target_gloss": "viz. Not knowing whether they will come up or no.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            823
+          ]
+        },
+        {
+          "raw_entry": "† Bledier : m. ere : f. Of, or belonging to corn. Terre blediere. Corn ground ; land that bears corn, or abounds therein.",
+          "headword_as_printed": "Bledier",
+          "headword_normalised": "Bledier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to corn. Terre blediere. Corn ground ; land that bears corn, or abounds therein.",
+          "cross_references": [],
+          "y_span": [
+            821,
+            832
+          ]
+        },
+        {
+          "raw_entry": "Terre blediere. Corn ground ; land that bears corn, or abounds therein.",
+          "headword_as_printed": "Terre blediere",
+          "headword_normalised": "Terre blediere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bledier",
+          "target_gloss": "Corn ground ; land that bears corn, or abounds therein.",
+          "cross_references": [],
+          "y_span": [
+            830,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Bleme : as Bleſme.",
+          "headword_as_printed": "Bleme",
+          "headword_normalised": "Bleme",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bleſme.",
+          "cross_references": [
+            "Bleſme"
+          ],
+          "y_span": [
+            847,
+            857
+          ]
+        },
+        {
+          "raw_entry": "Blemy. Grown pale, wan, bleak, white.",
+          "headword_as_printed": "Blemy",
+          "headword_normalised": "Blemy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grown pale, wan, bleak, white.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            869
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "BLO",
+      "printed_line_count": 84,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Blepharoïde, Tunique bleph. One of the eyes little tunicles, whereby the watery humour is diſtinguiſhed from the glaſſie one.",
+          "headword_as_printed": "Blepharoïde, Tunique bleph.",
+          "headword_normalised": "Blepharoïde, Tunique bleph.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "One of the eyes little tunicles, whereby the watery humour is diſtinguiſhed from the glaſſie one.",
+          "cross_references": [],
+          "y_span": [
+            117,
+            146
+          ]
+        },
+        {
+          "raw_entry": "Blereau: as Blaireau. A Badger.",
+          "headword_as_printed": "Blereau",
+          "headword_normalised": "Blereau",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blaireau. A Badger.",
+          "cross_references": [
+            "Blaireau"
+          ],
+          "y_span": [
+            143,
+            154
+          ]
+        },
+        {
+          "raw_entry": "Bleſme: com. Pale, wan, bleak, whitiſh, dead coloured.",
+          "headword_as_printed": "Bleſme",
+          "headword_normalised": "Blesme",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pale, wan, bleak, whitiſh, dead coloured.",
+          "cross_references": [],
+          "y_span": [
+            152,
+            166
+          ]
+        },
+        {
+          "raw_entry": "Se loger ſur le bleſme. Seek Loger.",
+          "headword_as_printed": "Se loger ſur le bleſme.",
+          "headword_normalised": "Se loger sur le blesme.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bleſme",
+          "target_gloss": "Seek Loger.",
+          "cross_references": [
+            "Loger"
+          ],
+          "y_span": [
+            161,
+            171
+          ]
+        },
+        {
+          "raw_entry": "Bleſmet: m. ette: f. Somewhat pale, a little wan.",
+          "headword_as_printed": "Bleſmet",
+          "headword_normalised": "Blesmet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Somewhat pale, a little wan.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            196
+          ]
+        },
+        {
+          "raw_entry": "Bleſmi: m. ie: f. Grown pale, wan, bleak.",
+          "headword_as_printed": "Bleſmi",
+          "headword_normalised": "Blesmi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Grown pale, wan, bleak.",
+          "cross_references": [],
+          "y_span": [
+            195,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Bleſmer. To look pale, grow wan, wax bleak, whitiſh, dead coloured.",
+          "headword_as_printed": "Bleſmer",
+          "headword_normalised": "Blesmer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To look pale, grow wan, wax bleak, whitiſh, dead coloured.",
+          "cross_references": [],
+          "y_span": [
+            203,
+            225
+          ]
+        },
+        {
+          "raw_entry": "† Bleſmiſſement: m. Paleneß, wanneſſe, bleakneſſe; alſo, a looking, or waxing pale, wan, bleak.",
+          "headword_as_printed": "Bleſmiſſement",
+          "headword_normalised": "Blesmissement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paleneß, wanneſſe, bleakneſſe; alſo, a looking, or waxing pale, wan, bleak.",
+          "cross_references": [],
+          "y_span": [
+            220,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Bleſmiſſeure: f. as Bleſmiſſement.",
+          "headword_as_printed": "Bleſmiſſeure",
+          "headword_normalised": "Blesmisseure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bleſmiſſement.",
+          "cross_references": [
+            "Bleſmiſſement"
+          ],
+          "y_span": [
+            248,
+            259
+          ]
+        },
+        {
+          "raw_entry": "Bleſſable: com. Woundable.",
+          "headword_as_printed": "Bleſſable",
+          "headword_normalised": "Blessable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Woundable.",
+          "cross_references": [],
+          "y_span": [
+            266,
+            277
+          ]
+        },
+        {
+          "raw_entry": "Bleſſé: m. ée: f. Hurt, wounded, ulcerated; whoſe fleſh is cut, or bruiſed; whoſe skin is fretted off.",
+          "headword_as_printed": "Bleſſé",
+          "headword_normalised": "Blessé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hurt, wounded, ulcerated; whoſe fleſh is cut, or bruiſed; whoſe skin is fretted off.",
+          "cross_references": [],
+          "y_span": [
+            291,
+            319
+          ]
+        },
+        {
+          "raw_entry": "Bleſſer. To wound; or hurt, (whereby a blood-wipe, dry-blow, or bruiſe) to ulcerate, or fret off the skin.",
+          "headword_as_printed": "Bleſſer",
+          "headword_normalised": "Blesser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To wound; or hurt, (whereby a blood-wipe, dry-blow, or bruiſe) to ulcerate, or fret off the skin.",
+          "cross_references": [],
+          "y_span": [
+            352,
+            363
+          ]
+        },
+        {
+          "raw_entry": "Bleſſer l'honneur de. To deprave, or detract from; to blemiſh the reputation of.",
+          "headword_as_printed": "Bleſſer l'honneur de.",
+          "headword_normalised": "Blesser l'honneur de.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bleſſer",
+          "target_gloss": "To deprave, or detract from; to blemiſh the reputation of.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Tel tue qui ne penſe que bleſſer; Prov. Some kill ſuch as they would but hurt.",
+          "headword_as_printed": "Tel tue qui ne penſe que bleſſer",
+          "headword_normalised": "Tel tue qui ne pense que blesser",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bleſſer",
+          "target_gloss": "Some kill ſuch as they would but hurt.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            373
+          ]
+        },
+        {
+          "raw_entry": "Bleſſure: f. A wound, or hurt; an (offenſive or painful) blow, cut, bruiſe, or skar; alſo, a wounding, or hurting.",
+          "headword_as_printed": "Bleſſure",
+          "headword_normalised": "Blessure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A wound, or hurt; an (offenſive or painful) blow, cut, bruiſe, or skar; alſo, a wounding, or hurting.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            381
+          ]
+        },
+        {
+          "raw_entry": "† Blet: m. A block, doult, lusk, ſot, hoydon, lobcock.",
+          "headword_as_printed": "Blet",
+          "headword_normalised": "Blet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A block, doult, lusk, ſot, hoydon, lobcock.",
+          "cross_references": [],
+          "y_span": [
+            377,
+            398
+          ]
+        },
+        {
+          "raw_entry": "Blete: f. A turf, or Peat. ¶ Norm.",
+          "headword_as_printed": "Blete",
+          "headword_normalised": "Blete",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A turf, or Peat. ¶ Norm.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Blette: f. The herb called Blite, and Blits; alſo, as Belette.",
+          "headword_as_printed": "Blette",
+          "headword_normalised": "Blette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The herb called Blite, and Blits; alſo, as Belette.",
+          "cross_references": [
+            "Belette"
+          ],
+          "y_span": [
+            394,
+            424
+          ]
+        },
+        {
+          "raw_entry": "Blette blanche. The great, or ordinary (white) Blite.",
+          "headword_as_printed": "Blette blanche.",
+          "headword_normalised": "Blette blanche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blette",
+          "target_gloss": "The great, or ordinary (white) Blite.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            440
+          ]
+        },
+        {
+          "raw_entry": "Blette d'Eſpaigne. Spaniſh Beets; or, the ordinary Blites; (an herb that hath neither ſavour, taſte, nor ſtore of qualities.)",
+          "headword_as_printed": "Blette d'Eſpaigne.",
+          "headword_normalised": "Blette d'Espaigne.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blette",
+          "target_gloss": "Spaniſh Beets; or, the ordinary Blites; (an herb that hath neither ſavour, taſte, nor ſtore of qualities.)",
+          "cross_references": [],
+          "y_span": [
+            439,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Blette grande. The great red Beet, or Blite.",
+          "headword_as_printed": "Blette grande.",
+          "headword_normalised": "Blette grande.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blette",
+          "target_gloss": "The great red Beet, or Blite.",
+          "cross_references": [],
+          "y_span": [
+            464,
+            477
+          ]
+        },
+        {
+          "raw_entry": "Blette noire: as Blette rouge.",
+          "headword_as_printed": "Blette noire",
+          "headword_normalised": "Blette noire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blette",
+          "target_gloss": "as Blette rouge.",
+          "cross_references": [
+            "Blette rouge"
+          ],
+          "y_span": [
+            473,
+            484
+          ]
+        },
+        {
+          "raw_entry": "Blette rouge. The ordinary red blite.",
+          "headword_as_printed": "Blette rouge.",
+          "headword_normalised": "Blette rouge.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Blette",
+          "target_gloss": "The ordinary red blite.",
+          "cross_references": [],
+          "y_span": [
+            481,
+            494
+          ]
+        },
+        {
+          "raw_entry": "Blette, poire blette. An over-ripe pear, a pear that is rotten, or unſound at the heart.",
+          "headword_as_printed": "Blette, poire blette.",
+          "headword_normalised": "Blette, poire blette.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An over-ripe pear, a pear that is rotten, or unſound at the heart.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            510
+          ]
+        },
+        {
+          "raw_entry": "Bleu: m. bleuë: f. Blue.",
+          "headword_as_printed": "Bleu",
+          "headword_normalised": "Bleu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. bleuë: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blue.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            517
+          ]
+        },
+        {
+          "raw_entry": "Bleaüſtre: com. Blewiſh, or ſomewhat blue.",
+          "headword_as_printed": "Bleaüſtre",
+          "headword_normalised": "Bleaüstre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blewiſh, or ſomewhat blue.",
+          "cross_references": [],
+          "y_span": [
+            516,
+            534
+          ]
+        },
+        {
+          "raw_entry": "Blüet: m. Blew-bottle, blew-blaw, corn-flower, Hurt-ſickle.",
+          "headword_as_printed": "Blüet",
+          "headword_normalised": "Blüet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blew-bottle, blew-blaw, corn-flower, Hurt-ſickle.",
+          "cross_references": [],
+          "y_span": [
+            533,
+            552
+          ]
+        },
+        {
+          "raw_entry": "Bliſtres: as Beliſtres; Alſo, the herb called bleets.",
+          "headword_as_printed": "Bliſtres",
+          "headword_normalised": "Blistres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Beliſtres; Alſo, the herb called bleets.",
+          "cross_references": [
+            "Beliſtres"
+          ],
+          "y_span": [
+            560,
+            590
+          ]
+        },
+        {
+          "raw_entry": "Bloc: m. A groſs, great, or generality; the whole of, or a heap of divers wares hudled together; alſo, a block, or log.",
+          "headword_as_printed": "Bloc",
+          "headword_normalised": "Bloc",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A groſs, great, or generality; the whole of, or a heap of divers wares hudled together; alſo, a block, or log.",
+          "cross_references": [],
+          "y_span": [
+            595,
+            623
+          ]
+        },
+        {
+          "raw_entry": "En bloc. Summarily, by great, in the whole.",
+          "headword_as_printed": "En bloc.",
+          "headword_normalised": "En bloc.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bloc",
+          "target_gloss": "Summarily, by great, in the whole.",
+          "cross_references": [],
+          "y_span": [
+            620,
+            641
+          ]
+        },
+        {
+          "raw_entry": "En bloc, & en taſche. One with another, tag and rag, altogether.",
+          "headword_as_printed": "En bloc, & en taſche.",
+          "headword_normalised": "En bloc, & en tasche.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Bloc",
+          "target_gloss": "One with another, tag and rag, altogether.",
+          "cross_references": [],
+          "y_span": [
+            647,
+            657
+          ]
+        },
+        {
+          "raw_entry": "Blocaille: f. Rubbiſh, ſhards, ragged ſtones; any große ſtuff, whereof rude walls (or morter for ſtone-walls) are made.",
+          "headword_as_printed": "Blocaille",
+          "headword_normalised": "Blocaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Rubbiſh, ſhards, ragged ſtones; any große ſtuff, whereof rude walls (or morter for ſtone-walls) are made.",
+          "cross_references": [],
+          "y_span": [
+            654,
+            676
+          ]
+        },
+        {
+          "raw_entry": "Bloccage: m. as Blocaille.",
+          "headword_as_printed": "Bloccage",
+          "headword_normalised": "Bloccage",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blocaille.",
+          "cross_references": [
+            "Blocaille"
+          ],
+          "y_span": [
+            673,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Bloccageux: m. euſe: f. Full of ſhards, rubbiſh, &c.",
+          "headword_as_printed": "Bloccageux",
+          "headword_normalised": "Bloccageux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of ſhards, rubbiſh, &c.",
+          "cross_references": [],
+          "y_span": [
+            682,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Bloccaille: as Blocaille.",
+          "headword_as_printed": "Bloccaille",
+          "headword_normalised": "Bloccaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blocaille.",
+          "cross_references": [
+            "Blocaille"
+          ],
+          "y_span": [
+            689,
+            701
+          ]
+        },
+        {
+          "raw_entry": "Bloccailleux: as Bloccageux.",
+          "headword_as_printed": "Bloccailleux",
+          "headword_normalised": "Bloccailleux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Bloccageux.",
+          "cross_references": [
+            "Bloccageux"
+          ],
+          "y_span": [
+            689,
+            701
+          ]
+        },
+        {
+          "raw_entry": "Blocul: m. The chiefeſt pole that upholdeth a tent; alſo, a little fort, or blockhouſe.",
+          "headword_as_printed": "Blocul",
+          "headword_normalised": "Blocul",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The chiefeſt pole that upholdeth a tent; alſo, a little fort, or blockhouſe.",
+          "cross_references": [],
+          "y_span": [
+            689,
+            731
+          ]
+        },
+        {
+          "raw_entry": "Blond: m. blonde: f. Light, yellow, ſtraw coloured, flaxen; alſo, (in hawks, or ſtags,) bright tawney, or deer-coloured.",
+          "headword_as_printed": "Blond",
+          "headword_normalised": "Blond",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. blonde: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Light, yellow, ſtraw coloured, flaxen; alſo, (in hawks, or ſtags,) bright tawney, or deer-coloured.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            770
+          ]
+        },
+        {
+          "raw_entry": "Blondelet: m. ette: f. Yellowiſh, pale yellow, ſomewhat flaxen haired.",
+          "headword_as_printed": "Blondelet",
+          "headword_normalised": "Blondelet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Yellowiſh, pale yellow, ſomewhat flaxen haired.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            797
+          ]
+        },
+        {
+          "raw_entry": "Blondir. To grow light yellow, flaxen, or ſtraw coloured.",
+          "headword_as_printed": "Blondir",
+          "headword_normalised": "Blondir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To grow light yellow, flaxen, or ſtraw coloured.",
+          "cross_references": [],
+          "y_span": [
+            794,
+            805
+          ]
+        },
+        {
+          "raw_entry": "Blondoré: m. ée: f. Of a golden yellow.",
+          "headword_as_printed": "Blondoré",
+          "headword_normalised": "Blondoré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of a golden yellow.",
+          "cross_references": [],
+          "y_span": [
+            803,
+            813
+          ]
+        },
+        {
+          "raw_entry": "Blandoyement: m. A making, or becoming light yellow.",
+          "headword_as_printed": "Blandoyement",
+          "headword_normalised": "Blandoyement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A making, or becoming light yellow.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Blondoyer: as Blondir.",
+          "headword_as_printed": "Blondoyer",
+          "headword_normalised": "Blondoyer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blondir.",
+          "cross_references": [
+            "Blondir"
+          ],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Blondurel. The blaundrel apple.",
+          "headword_as_printed": "Blondurel",
+          "headword_normalised": "Blondurel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The blaundrel apple.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Bloquaille: as Blocaille.",
+          "headword_as_printed": "Bloquaille",
+          "headword_normalised": "Bloquaille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blocaille.",
+          "cross_references": [
+            "Blocaille"
+          ],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Bloquer. To ſhut in, or block up; to beſiege, beſet, or compaß on all ſides; alſo, to conclude, or make up a bargain.",
+          "headword_as_printed": "Bloquer",
+          "headword_normalised": "Bloquer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſhut in, or block up; to beſiege, beſet, or compaß on all ſides; alſo, to conclude, or make up a bargain.",
+          "cross_references": [],
+          "y_span": [
+            818,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Bloquil: as Blocul. (In the firſt ſenſe.)",
+          "headword_as_printed": "Bloquil",
+          "headword_normalised": "Bloquil",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Blocul. (In the firſt ſenſe.)",
+          "cross_references": [
+            "Blocul"
+          ],
+          "y_span": [
+            845,
+            857
+          ]
+        },
+        {
+          "raw_entry": "Bloſſe poire bloſſe. An over-mellow pear;",
+          "headword_as_printed": "Bloſſe poire bloſſe.",
+          "headword_normalised": "Blosse poire blosse.",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An over-mellow pear;",
+          "cross_references": [],
+          "y_span": [
+            853,
+            865
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n87/mode/1up",
+    "width": 6161,
+    "height": 10337,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 712,
+      "x_div1": 2372,
+      "x_div2": 4028,
+      "x_right": 5704,
+      "y_frame_top": 900,
+      "y_header_bot": 1168,
+      "y_frame_bot": 9044
+    },
+    "vision_col_lines": [
+      85,
+      84,
+      84
+    ]
+  }
+}

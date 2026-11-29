@@ -1,0 +1,18 @@
+# Generated build, release, and local OCR working artifacts
+dist/
+release/
+share/
+work/
+output/
+raw_archive/
+bin/
+
+# Python & macOS
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+*.egg-info/

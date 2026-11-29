@@ -1,0 +1,1707 @@
+{
+  "leaf_num": 44,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "AME",
+    "AMI",
+    "AMI"
+  ],
+  "signature": null,
+  "catchword": "Amiot.",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "AME",
+      "printed_line_count": 85,
+      "leading_continuation_text": "deſerves to be fined, or may be amerced; alſo, mendable, amendable.",
+      "entries": [
+        {
+          "raw_entry": "Amendaye: f. A grove, or orchard of Almond-trees.",
+          "headword_as_printed": "Amendaye",
+          "headword_normalised": "Amendaye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A grove, or orchard of Almond-trees.",
+          "cross_references": [],
+          "y_span": [
+            136,
+            155
+          ]
+        },
+        {
+          "raw_entry": "Amende: f. A penalty, a fine, mulct, amerciament; an amends made by an offender to the law violated, or party wronged; alſo, a certain engine, or net to catch fiſh with.",
+          "headword_as_printed": "Amende",
+          "headword_normalised": "Amende",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A penalty, a fine, mulct, amerciament; an amends made by an offender to the law violated, or party wronged; alſo, a certain engine, or net to catch fiſh with.",
+          "cross_references": [],
+          "y_span": [
+            154,
+            199
+          ]
+        },
+        {
+          "raw_entry": "Amendes arbitraires. Fines impoſed at the pleaſure of the Court, and different from Amendes couſtumieres, which are limited by the peculiar laws and cuſtoms of every Country and Court.",
+          "headword_as_printed": "Amendes arbitraires",
+          "headword_normalised": "Amendes arbitraires",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Fines impoſed at the pleaſure of the Court, and different from Amendes couſtumieres, which are limited by the peculiar laws and cuſtoms of every Country and Court.",
+          "cross_references": [
+            "Amendes couſtumieres"
+          ],
+          "y_span": [
+            224,
+            250
+          ]
+        },
+        {
+          "raw_entry": "Amende du cas de Nouvelleté, 60 l. Tour, due unto the King upon every writ or action of Novel diſſeiſin.",
+          "headword_as_printed": "Amende du cas de Nouvelleté",
+          "headword_normalised": "Amende du cas de Nouvelleté",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "60 l. Tour, due unto the King upon every writ or action of Novel diſſeiſin.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            285
+          ]
+        },
+        {
+          "raw_entry": "Amende de la Cour. Is in ſome places 7 s. 6 d. Tour, in others but 5 s.",
+          "headword_as_printed": "Amende de la Cour",
+          "headword_normalised": "Amende de la Cour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Is in ſome places 7 s. 6 d. Tour, in others but 5 s.",
+          "cross_references": [],
+          "y_span": [
+            300,
+            329
+          ]
+        },
+        {
+          "raw_entry": "Amender couſtumieres. Look Amendes arbitraires.",
+          "headword_as_printed": "Amender couſtumieres",
+          "headword_normalised": "Amender coustumieres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Look Amendes arbitraires.",
+          "cross_references": [
+            "Amendes arbitraires"
+          ],
+          "y_span": [
+            326,
+            347
+          ]
+        },
+        {
+          "raw_entry": "Amende curiale. An amercement of an inferiour Court; or, as Amende de la Cour.",
+          "headword_as_printed": "Amende curiale",
+          "headword_normalised": "Amende curiale",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "An amercement of an inferiour Court; or, as Amende de la Cour.",
+          "cross_references": [
+            "Amende de la Cour"
+          ],
+          "y_span": [
+            344,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Amende enflambée. Whereby an offendor is enjoyned to hold a burning torch in his hand while he asketh forgiveneſs.",
+          "headword_as_printed": "Amende enflambée",
+          "headword_normalised": "Amende enflambée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Whereby an offendor is enjoyned to hold a burning torch in his hand while he asketh forgiveneſs.",
+          "cross_references": [],
+          "y_span": [
+            370,
+            381
+          ]
+        },
+        {
+          "raw_entry": "Amende de fol appel. is 20 l. Pariſis, after a judgement given, and before 10 l. or more, if need be, at the diſcretion of the Judges, and in recompence to the party intereſſed by the delaying of the ſuit.",
+          "headword_as_printed": "Amende de fol appel",
+          "headword_normalised": "Amende de fol appel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "is 20 l. Pariſis, after a judgement given, and before 10 l. or more, if need be, at the diſcretion of the Judges, and in recompence to the party intereſſed by the delaying of the ſuit.",
+          "cross_references": [],
+          "y_span": [
+            378,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Amende de gage. Is 7 s. 6. d. Tour. due by every vaſſal that hath not delivered unto his Lord a ſufficient ſurvey of the pieces he holds, (by the cuſtoms of la Perche.)",
+          "headword_as_printed": "Amende de gage",
+          "headword_normalised": "Amende de gage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Is 7 s. 6. d. Tour. due by every vaſſal that hath not delivered unto his Lord a ſufficient ſurvey of the pieces he holds, (by the cuſtoms of la Perche.)",
+          "cross_references": [],
+          "y_span": [
+            405,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Amende groſſe. Is 6 s. ſterling, or a greater ſum, rated according to the quality of the offence, or omiſſion for which it is inflicted.",
+          "headword_as_printed": "Amende groſſe",
+          "headword_normalised": "Amende grosse",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Is 6 s. ſterling, or a greater ſum, rated according to the quality of the offence, or omiſſion for which it is inflicted.",
+          "cross_references": [],
+          "y_span": [
+            429,
+            467
+          ]
+        },
+        {
+          "raw_entry": "Amende honorable. A moſt ignominious puniſhment inflicted upon an extream offendor; who muſt go through the ſtreets bare-foot, and bare-headed (with a burning link in his hand) unto the ſeat of Juſtice, or ſome ſuch publick place; and there confeſs his offence, and ask forgiveneſs of the party he hath wronged.",
+          "headword_as_printed": "Amende honorable",
+          "headword_normalised": "Amende honorable",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "A moſt ignominious puniſhment inflicted upon an extream offendor; who muſt go through the ſtreets bare-foot, and bare-headed (with a burning link in his hand) unto the ſeat of Juſtice, or ſome ſuch publick place; and there confeſs his offence, and ask forgiveneſs of the party he hath wronged.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            554
+          ]
+        },
+        {
+          "raw_entry": "Amende le loy. is 7 s. 6 d. Tour.",
+          "headword_as_printed": "Amende le loy",
+          "headword_normalised": "Amende le loy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "is 7 s. 6 d. Tour.",
+          "cross_references": [],
+          "y_span": [
+            552,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Amende ordinaire: as, Amende groſſe.",
+          "headword_as_printed": "Amende ordinaire",
+          "headword_normalised": "Amende ordinaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "as, Amende groſſe.",
+          "cross_references": [
+            "Amende groſſe"
+          ],
+          "y_span": [
+            561,
+            571
+          ]
+        },
+        {
+          "raw_entry": "Amende ſimple, 6 d. or at moſt, 9 d. ſterl. the uſual fine or amerciament, for ſmall faults, or ſlight omiſſions.",
+          "headword_as_printed": "Amende ſimple",
+          "headword_normalised": "Amende simple",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "6 d. or at moſt, 9 d. ſterl. the uſual fine or amerciament, for ſmall faults, or ſlight omiſſions.",
+          "cross_references": [],
+          "y_span": [
+            578,
+            614
+          ]
+        },
+        {
+          "raw_entry": "Amende ſtatutaire: as, Amende couſtumiere; for which look Amende arbitraire.",
+          "headword_as_printed": "Amende ſtatutaire",
+          "headword_normalised": "Amende statutaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "as, Amende couſtumiere; for which look Amende arbitraire.",
+          "cross_references": [
+            "Amende couſtumiere",
+            "Amende arbitraire"
+          ],
+          "y_span": [
+            613,
+            624
+          ]
+        },
+        {
+          "raw_entry": "Amende de toſt entrée, is a fine of 6 s. Pariſ. ſet on the head of every new Lord of an inheritance Roturier, or Allodial; if he enter into it before he have been orderly inveſted, and put into poſſeſſion by ſuch as have juriſdiction in the place, or territory, wherein it lyes (by the cuſtoms of Rheims.)",
+          "headword_as_printed": "Amende de toſt entrée",
+          "headword_normalised": "Amende de tost entrée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "is a fine of 6 s. Pariſ. ſet on the head of every new Lord of an inheritance Roturier, or Allodial; if he enter into it before he have been orderly inveſted, and put into poſſeſſion by ſuch as have juriſdiction in the place, or territory, wherein it lyes (by the cuſtoms of Rheims.)",
+          "cross_references": [],
+          "y_span": [
+            621,
+            633
+          ]
+        },
+        {
+          "raw_entry": "La grand amende, is 6 s. ſterl.",
+          "headword_as_printed": "La grand amende",
+          "headword_normalised": "La grand amende",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "is 6 s. ſterl.",
+          "cross_references": [],
+          "y_span": [
+            630,
+            639
+          ]
+        },
+        {
+          "raw_entry": "La petite amende, is in ſome places 9 d. others, but 6 d. ſterl.",
+          "headword_as_printed": "La petite amende",
+          "headword_normalised": "La petite amende",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "is in ſome places 9 d. others, but 6 d. ſterl.",
+          "cross_references": [],
+          "y_span": [
+            630,
+            639
+          ]
+        },
+        {
+          "raw_entry": "Droict d'aménde: Look Droict.",
+          "headword_as_printed": "Droict d'aménde",
+          "headword_normalised": "Droict d'aménde",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "Look Droict.",
+          "cross_references": [
+            "Droict"
+          ],
+          "y_span": [
+            639,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Il eſt de Lorry, ou le battu paye l'amende; (&, C'eſt la loy du païs de Bearn, que le battu paye l'amende; Prov.) He bears away the blows, and yet muſt pay for the bloud whip.",
+          "headword_as_printed": "Il eſt de Lorry, ou le battu paye l'amende",
+          "headword_normalised": "Il est de Lorry, ou le battu paye l'amende",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amende",
+          "target_gloss": "He bears away the blows, and yet muſt pay for the bloud whip.",
+          "cross_references": [],
+          "y_span": [
+            647,
+            692
+          ]
+        },
+        {
+          "raw_entry": "Amendé: m. ée: f. Mended, amended, bettered, ſatisfied, made amends for.",
+          "headword_as_printed": "Amendé",
+          "headword_normalised": "Amendé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mended, amended, bettered, ſatisfied, made amends for.",
+          "cross_references": [],
+          "y_span": [
+            690,
+            711
+          ]
+        },
+        {
+          "raw_entry": "Amendement: m. A mending, amendment; amends, recompence.",
+          "headword_as_printed": "Amendement",
+          "headword_normalised": "Amendement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mending, amendment; amends, recompence.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            729
+          ]
+        },
+        {
+          "raw_entry": "Amender. To correct, amend, better; alſo, to ſatisfie, recompence, make amends for.",
+          "headword_as_printed": "Amender",
+          "headword_normalised": "Amender",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To correct, amend, better; alſo, to ſatisfie, recompence, make amends for.",
+          "cross_references": [],
+          "y_span": [
+            725,
+            746
+          ]
+        },
+        {
+          "raw_entry": "Je le vous amende. I cry you mercy. Look Ployer.",
+          "headword_as_printed": "Je le vous amende",
+          "headword_normalised": "Je le vous amende",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amender",
+          "target_gloss": "I cry you mercy. Look Ployer.",
+          "cross_references": [
+            "Ployer"
+          ],
+          "y_span": [
+            742,
+            761
+          ]
+        },
+        {
+          "raw_entry": "Amendeur. A mender, amender, corrector.",
+          "headword_as_printed": "Amendeur",
+          "headword_normalised": "Amendeur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mender, amender, corrector.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            771
+          ]
+        },
+        {
+          "raw_entry": "Amené: m. ée: f. Brought, led, fetched in, or unto.",
+          "headword_as_printed": "Amené",
+          "headword_normalised": "Amené",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brought, led, fetched in, or unto.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            785
+          ]
+        },
+        {
+          "raw_entry": "Amenée: f. The walk or circuit of a Sergeant or Bayliff, wherein he may arreſt, ſummon, or adjourn; alſo, an arreſt, ſummons, or adjournment, executed by him.",
+          "headword_as_printed": "Amenée",
+          "headword_normalised": "Amenée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The walk or circuit of a Sergeant or Bayliff, wherein he may arreſt, ſummon, or adjourn; alſo, an arreſt, ſummons, or adjournment, executed by him.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            823
+          ]
+        },
+        {
+          "raw_entry": "Amenement: m. A leading or bringing unto.",
+          "headword_as_printed": "Amenement",
+          "headword_normalised": "Amenement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A leading or bringing unto.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            837
+          ]
+        },
+        {
+          "raw_entry": "Amener. To bring, or lead unto; to fetch in, or to.",
+          "headword_as_printed": "Amener",
+          "headword_normalised": "Amener",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To bring, or lead unto; to fetch in, or to.",
+          "cross_references": [],
+          "y_span": [
+            835,
+            854
+          ]
+        },
+        {
+          "raw_entry": "Amener l'eau au moulin. To draw in gain, to",
+          "headword_as_printed": "Amener l'eau au moulin",
+          "headword_normalised": "Amener l'eau au moulin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amener",
+          "target_gloss": "To draw in gain, to",
+          "cross_references": [],
+          "y_span": [
+            850,
+            868
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "AMI",
+      "printed_line_count": 82,
+      "leading_continuation_text": "bring in commodity; to furniſh with needful and profitable things.",
+      "entries": [
+        {
+          "raw_entry": "Amener les voiles. To ſtrike ſail, or to take in the ſails.",
+          "headword_as_printed": "Amener les voiles",
+          "headword_normalised": "Amener les voiles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amener",
+          "target_gloss": "To ſtrike ſail, or to take in the ſails.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            156
+          ]
+        },
+        {
+          "raw_entry": "Ameneur. A bringer, or fetcher unto; alſo, a kind of Sergeant or Bayliff in ſome parts of France, belonging to particular Lords.",
+          "headword_as_printed": "Ameneur",
+          "headword_normalised": "Ameneur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bringer, or fetcher unto; alſo, a kind of Sergeant or Bayliff in ſome parts of France, belonging to particular Lords.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            185
+          ]
+        },
+        {
+          "raw_entry": "Amenité: f. Amenity; pleaſantneſs, delectableneſs, delightfulneſs.",
+          "headword_as_printed": "Amenité",
+          "headword_normalised": "Amenité",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Amenity; pleaſantneſs, delectableneſs, delightfulneſs.",
+          "cross_references": [],
+          "y_span": [
+            181,
+            201
+          ]
+        },
+        {
+          "raw_entry": "Amenuiſant. Leſſening by ſcraping, or making little.",
+          "headword_as_printed": "Amenuiſant",
+          "headword_normalised": "Amenuisant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Leſſening by ſcraping, or making little.",
+          "cross_references": [],
+          "y_span": [
+            198,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Amenuiſé: m. ée: f. Leſſened, made little; grown leſs and leſs.",
+          "headword_as_printed": "Amenuiſé",
+          "headword_normalised": "Amenuisé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Leſſened, made little; grown leſs and leſs.",
+          "cross_references": [],
+          "y_span": [
+            214,
+            235
+          ]
+        },
+        {
+          "raw_entry": "Amenuiſement: m. A leſſening, a making little.",
+          "headword_as_printed": "Amenuiſement",
+          "headword_normalised": "Amenuisement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A leſſening, a making little.",
+          "cross_references": [],
+          "y_span": [
+            232,
+            252
+          ]
+        },
+        {
+          "raw_entry": "Amenuiſer. To leſſen, to make little; alſo, to grow little, or leſs and leſs.",
+          "headword_as_printed": "Amenuiſer",
+          "headword_normalised": "Amenuiser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To leſſen, to make little; alſo, to grow little, or leſs and leſs.",
+          "cross_references": [],
+          "y_span": [
+            249,
+            271
+          ]
+        },
+        {
+          "raw_entry": "Ameos: m. Herb-William, Ameos, Ammi, Bull-wort, Biſhops-weed.",
+          "headword_as_printed": "Ameos",
+          "headword_normalised": "Ameos",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Herb-William, Ameos, Ammi, Bull-wort, Biſhops-weed.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            288
+          ]
+        },
+        {
+          "raw_entry": "Amer: m. The gall of a beaſt, &c.",
+          "headword_as_printed": "Amer",
+          "headword_normalised": "Amer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The gall of a beaſt, &c.",
+          "cross_references": [],
+          "y_span": [
+            282,
+            298
+          ]
+        },
+        {
+          "raw_entry": "Amer: m. ere: f. Bitter; alſo, full of anguiſh, or harſhneſs; alſo, moſt deſpightful.",
+          "headword_as_printed": "Amer",
+          "headword_normalised": "Amer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bitter; alſo, full of anguiſh, or harſhneſs; alſo, moſt deſpightful.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            315
+          ]
+        },
+        {
+          "raw_entry": "Amer-doux. A bitter-ſweet Apple.",
+          "headword_as_printed": "Amer-doux",
+          "headword_normalised": "Amer-doux",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A bitter-ſweet Apple.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Amerement. Bitterly, moſt harſhly, moſt deſpightfully.",
+          "headword_as_printed": "Amerement",
+          "headword_normalised": "Amerement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bitterly, moſt harſhly, moſt deſpightfully.",
+          "cross_references": [],
+          "y_span": [
+            320,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Ameret. Cyder made of bitter Apples.",
+          "headword_as_printed": "Ameret",
+          "headword_normalised": "Ameret",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cyder made of bitter Apples.",
+          "cross_references": [],
+          "y_span": [
+            337,
+            349
+          ]
+        },
+        {
+          "raw_entry": "Ameril: m. Corruptly for Emeril; an Emrod.",
+          "headword_as_printed": "Ameril",
+          "headword_normalised": "Ameril",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Corruptly for Emeril; an Emrod.",
+          "cross_references": [
+            "Emeril"
+          ],
+          "y_span": [
+            346,
+            364
+          ]
+        },
+        {
+          "raw_entry": "Amerine: f. Agnus caſtus. Abrahams balm, chaſte or hemp-tree, Park-leaves.",
+          "headword_as_printed": "Amerine",
+          "headword_normalised": "Amerine",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agnus caſtus. Abrahams balm, chaſte or hemp-tree, Park-leaves.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            402
+          ]
+        },
+        {
+          "raw_entry": "Ameriquain: m. The Neapolitane, or French diſeaſe; called ſo, becauſe it firſt came from America.",
+          "headword_as_printed": "Ameriquain",
+          "headword_normalised": "Ameriquain",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Neapolitane, or French diſeaſe; called ſo, becauſe it firſt came from America.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Amertume: f. Bitterneſs; alſo, anguiſh of mind; alſo, extream deſpightfulneſs.",
+          "headword_as_printed": "Amertume",
+          "headword_normalised": "Amertume",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bitterneſs; alſo, anguiſh of mind; alſo, extream deſpightfulneſs.",
+          "cross_references": [],
+          "y_span": [
+            406,
+            428
+          ]
+        },
+        {
+          "raw_entry": "Amertumer. To make bitter.",
+          "headword_as_printed": "Amertumer",
+          "headword_normalised": "Amertumer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To make bitter.",
+          "cross_references": [],
+          "y_span": [
+            424,
+            434
+          ]
+        },
+        {
+          "raw_entry": "Ameſnagé: m. ée: f. Managed, governed, ordered, ſetled, as a houſhold; husbanded, or well-handled, as an eſtate.",
+          "headword_as_printed": "Ameſnagé",
+          "headword_normalised": "Amesnagé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Managed, governed, ordered, ſetled, as a houſhold; husbanded, or well-handled, as an eſtate.",
+          "cross_references": [],
+          "y_span": [
+            431,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Ameſnager. To govern, rule, order, ſettle, a houſhold; to manage, handle, husband, or diſpoſe of an eſtate.",
+          "headword_as_printed": "Ameſnager",
+          "headword_normalised": "Amesnager",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To govern, rule, order, ſettle, a houſhold; to manage, handle, husband, or diſpoſe of an eſtate.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Ameſſon: as, Hameçon; A hook.",
+          "headword_as_printed": "Ameſſon",
+          "headword_normalised": "Amesson",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as, Hameçon; A hook.",
+          "cross_references": [
+            "Hameçon"
+          ],
+          "y_span": [
+            484,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Ameſſonné: m. ée: f. Hooked, hookie, like a hook.",
+          "headword_as_printed": "Ameſſonné",
+          "headword_normalised": "Amessonné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Hooked, hookie, like a hook.",
+          "cross_references": [],
+          "y_span": [
+            491,
+            513
+          ]
+        },
+        {
+          "raw_entry": "† Ameſſures. cas d'am. The reviling, ſlandering, ſtriking, or fetching blood of a man; or, the ſuſpition of an offence, whoſe puniſhment is but pecuniary.",
+          "headword_as_printed": "Ameſſures",
+          "headword_normalised": "Amessures",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "cas d'am. The reviling, ſlandering, ſtriking, or fetching blood of a man; or, the ſuſpition of an offence, whoſe puniſhment is but pecuniary.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            557
+          ]
+        },
+        {
+          "raw_entry": "s'Amuſerer. To keep within his bounds; to live within his compaſs; to hold an even meaſure in his actions; to be ſober.",
+          "headword_as_printed": "s'Amuſerer",
+          "headword_normalised": "Amuserer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To keep within his bounds; to live within his compaſs; to hold an even meaſure in his actions; to be ſober.",
+          "cross_references": [],
+          "y_span": [
+            554,
+            574
+          ]
+        },
+        {
+          "raw_entry": "† Ameté m. ée: f. Bounded, limited; meted, or meaſured out.",
+          "headword_as_printed": "Ameté",
+          "headword_normalised": "Ameté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bounded, limited; meted, or meaſured out.",
+          "cross_references": [],
+          "y_span": [
+            571,
+            590
+          ]
+        },
+        {
+          "raw_entry": "Ametiſte. The pretious ſtone called an Amethiſt.",
+          "headword_as_printed": "Ametiſte",
+          "headword_normalised": "Ametiste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pretious ſtone called an Amethiſt.",
+          "cross_references": [],
+          "y_span": [
+            588,
+            607
+          ]
+        },
+        {
+          "raw_entry": "Amette. A little ſoul, ſpirit, or ghoſt.",
+          "headword_as_printed": "Amette",
+          "headword_normalised": "Amette",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little ſoul, ſpirit, or ghoſt.",
+          "cross_references": [],
+          "y_span": [
+            605,
+            619
+          ]
+        },
+        {
+          "raw_entry": "Amettre: as, Admettre.",
+          "headword_as_printed": "Amettre",
+          "headword_normalised": "Amettre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as, Admettre.",
+          "cross_references": [
+            "Admettre"
+          ],
+          "y_span": [
+            612,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Ameubler: as, Ammeubler; and as, Emmeubler.",
+          "headword_as_printed": "Ameubler",
+          "headword_normalised": "Ameubler",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as, Ammeubler; and as, Emmeubler.",
+          "cross_references": [
+            "Ammeubler",
+            "Emmeubler"
+          ],
+          "y_span": [
+            622,
+            641
+          ]
+        },
+        {
+          "raw_entry": "Ameubli: m. ie: f. Moveable; or, which may be removed.",
+          "headword_as_printed": "Ameubli",
+          "headword_normalised": "Ameubli",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moveable; or, which may be removed.",
+          "cross_references": [],
+          "y_span": [
+            640,
+            658
+          ]
+        },
+        {
+          "raw_entry": "Ameuri: m. Ripened, made ripe.",
+          "headword_as_printed": "Ameuri",
+          "headword_normalised": "Ameuri",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ripened, made ripe.",
+          "cross_references": [],
+          "y_span": [
+            657,
+            671
+          ]
+        },
+        {
+          "raw_entry": "Ameurir. To ripen, to make ripe.",
+          "headword_as_printed": "Ameurir",
+          "headword_normalised": "Ameurir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ripen, to make ripe.",
+          "cross_references": [],
+          "y_span": [
+            667,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Ameute. Chaſſe amentée. A cloſe running, or hunting of dogs together; Look Amuté.",
+          "headword_as_printed": "Ameute",
+          "headword_normalised": "Ameute",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chaſſe amentée. A cloſe running, or hunting of dogs together; Look Amuté.",
+          "cross_references": [
+            "Amuté"
+          ],
+          "y_span": [
+            675,
+            706
+          ]
+        },
+        {
+          "raw_entry": "Ameuter. To ſemble dogs in hunting; to hold them up cloſe together; alſo, to agree together, as well-ſorted dogs in hunting; alſo, to run and hunt very cloſe together.",
+          "headword_as_printed": "Ameuter",
+          "headword_normalised": "Ameuter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſemble dogs in hunting; to hold them up cloſe together; alſo, to agree together, as well-ſorted dogs in hunting; alſo, to run and hunt very cloſe together.",
+          "cross_references": [],
+          "y_span": [
+            709,
+            729
+          ]
+        },
+        {
+          "raw_entry": "Amezeau: m. A Trunk, or pipe of wood, through which the ſea-water (whereof ſalt is made) paſſes, either from the receptacles, tearmed Conches (or Couchas) unto another, that is cal-ed Forans; or, from the firſt, and greateſt re-ceptacle, tearmed Jard, into the ſaid Conches.",
+          "headword_as_printed": "Amezeau",
+          "headword_normalised": "Amezeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Trunk, or pipe of wood, through which the ſea-water (whereof ſalt is made) paſſes, either from the receptacles, tearmed Conches (or Couchas) unto another, that is cal-ed Forans; or, from the firſt, and greateſt re-ceptacle, tearmed Jard, into the ſaid Conches.",
+          "cross_references": [
+            "Conches",
+            "Couchas",
+            "Forans",
+            "Jard"
+          ],
+          "y_span": [
+            727,
+            782
+          ]
+        },
+        {
+          "raw_entry": "Ami: m. A friend, a lover, a Paramour, a loving mate, a dear companion.",
+          "headword_as_printed": "Ami",
+          "headword_normalised": "Ami",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A friend, a lover, a Paramour, a loving mate, a dear companion.",
+          "cross_references": [],
+          "y_span": [
+            778,
+            798
+          ]
+        },
+        {
+          "raw_entry": "Une beauté faict à l'ami; & Cheveux friſotez à l'ami. Daintily, quaintly, curiouſly.",
+          "headword_as_printed": "Une beauté faict à l'ami; & Cheveux friſotez à l'ami",
+          "headword_normalised": "Une beauté faict à l'ami; & Cheveux frisotez à l'ami",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "Daintily, quaintly, curiouſly.",
+          "cross_references": [],
+          "y_span": [
+            796,
+            818
+          ]
+        },
+        {
+          "raw_entry": "Il en eſt bien mon bel ami. He is far in love with all, he likes it paſſing well; and, he would fain have it, or be owner of it.",
+          "headword_as_printed": "Il en eſt bien mon bel ami",
+          "headword_normalised": "Il en est bien mon bel ami",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "He is far in love with all, he likes it paſſing well; and, he would fain have it, or be owner of it.",
+          "cross_references": [],
+          "y_span": [
+            813,
+            842
+          ]
+        },
+        {
+          "raw_entry": "Un ami veille pour l'autre; Prov. One friend ever watches, or cares for another.",
+          "headword_as_printed": "Un ami veille pour l'autre",
+          "headword_normalised": "Un ami veille pour l'autre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "One friend ever watches, or cares for another.",
+          "cross_references": [],
+          "y_span": [
+            838,
+            860
+          ]
+        },
+        {
+          "raw_entry": "à riche homme n'en chaut qui ami luy ſoit;",
+          "headword_as_printed": "à riche homme n'en chaut qui ami luy ſoit",
+          "headword_normalised": "à riche homme n'en chaut qui ami luy soit",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            858,
+            869
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "AMI",
+      "printed_line_count": 78,
+      "leading_continuation_text": "Prov. The rich man needs no friends ; or needs not care who he takes to friend ; or (which is moſt ordinary, and the moſt true) reſpecteth no mans friendſhip.",
+      "entries": [
+        {
+          "raw_entry": "Bien part de ſa place qui ſon ami y laiſſe ; Prov. He fitly leaves his place, that leaves his friend to keep it ; or, (if it was good) that helps his friend unto it.",
+          "headword_as_printed": "Bien part de ſa place qui ſon ami y laiſſe",
+          "headword_normalised": "Bien part de sa place qui son ami y laisse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "He fitly leaves his place, that leaves his friend to keep it ; or, (if it was good) that helps his friend unto it.",
+          "cross_references": [],
+          "y_span": [
+            157,
+            196
+          ]
+        },
+        {
+          "raw_entry": "Il n'y à meilleur miroir que le vieil ami ; Prov. Seek Miroir.",
+          "headword_as_printed": "Il n'y à meilleur miroir que le vieil ami",
+          "headword_normalised": "Il n'y à meilleur miroir que le vieil ami",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "Seek Miroir.",
+          "cross_references": [
+            "Miroir"
+          ],
+          "y_span": [
+            192,
+            213
+          ]
+        },
+        {
+          "raw_entry": "La mort n'a point d'ami, le malade n'a qu'un demi : Prov. The dead have no friends, the ſick but faint ones ; or, when a man is dead his friends forſake him, and while he is ſick they care not greatly for him ; or, no man loves death, or fully loves the diſeaſed.",
+          "headword_as_printed": "La mort n'a point d'ami, le malade n'a qu'un demi",
+          "headword_normalised": "La mort n'a point d'ami, le malade n'a qu'un demi",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "The dead have no friends, the ſick but faint ones ; or, when a man is dead his friends forſake him, and while he is ſick they care not greatly for him ; or, no man loves death, or fully loves the diſeaſed.",
+          "cross_references": [],
+          "y_span": [
+            208,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Longue demeure fait changer ami ; Prov. Long abſence alters affection, breeds forgetfulneſs, weakens conſtancy, brings in change.",
+          "headword_as_printed": "Longue demeure fait changer ami",
+          "headword_normalised": "Longue demeure fait changer ami",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "Long abſence alters affection, breeds forgetfulneſs, weakens conſtancy, brings in change.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            294
+          ]
+        },
+        {
+          "raw_entry": "Mieux vaut avoir ami en voye qu'or ny argent en courroye ; Prov. We ſay (but with ſome difference) better a friend in a Court than a penny in the purſe.",
+          "headword_as_printed": "Mieux vaut avoir ami en voye qu'or ny argent en courroye",
+          "headword_normalised": "Mieux vaut avoir ami en voye qu'or ny argent en courroye",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "We ſay (but with ſome difference) better a friend in a Court than a penny in the purſe.",
+          "cross_references": [],
+          "y_span": [
+            287,
+            326
+          ]
+        },
+        {
+          "raw_entry": "On ne peut avoir trop d'amis ; Prov. One cannot have too many (faithful, and diſcreet) friends.",
+          "headword_as_printed": "On ne peut avoir trop d'amis",
+          "headword_normalised": "On ne peut avoir trop d'amis",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "One cannot have too many (faithful, and diſcreet) friends.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            350
+          ]
+        },
+        {
+          "raw_entry": "Parens ſans amis, amis ſans pouvoir, pouvoir ſans vouloir, vouloir ſans effect, effect ſans profit, profit ſans vertu, ne vaut un feſtu ; Prov. Kindred without friends, friends without power, power without will, will without effect, effect without profit, profit without vertue, is not worth a feſcue.",
+          "headword_as_printed": "Parens ſans amis, amis ſans pouvoir, pouvoir ſans vouloir, vouloir ſans effect, effect ſans profit, profit ſans vertu, ne vaut un feſtu",
+          "headword_normalised": "Parens sans amis, amis sans pouvoir, pouvoir sans vouloir, vouloir sans effect, effect sans profit, profit sans vertu, ne vaut un festu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "Kindred without friends, friends without power, power without will, will without effect, effect without profit, profit without vertue, is not worth a feſcue.",
+          "cross_references": [],
+          "y_span": [
+            346,
+            410
+          ]
+        },
+        {
+          "raw_entry": "Qui preſte à l'ami perd au double ; Prov. viz. both friend and money ; to which purpoſe we have a certain (trivial, but true meaning) Ryme, which begins with, I lent my money to my friend, and ends with, I loſt my money and my friend.",
+          "headword_as_printed": "Qui preſte à l'ami perd au double",
+          "headword_normalised": "Qui preste à l'ami perd au double",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "viz. both friend and money ; to which purpoſe we have a certain (trivial, but true meaning) Ryme, which begins with, I lent my money to my friend, and ends with, I loſt my money and my friend.",
+          "cross_references": [],
+          "y_span": [
+            408,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Qui veut entretenir ſon ami n'ait nuls affaires avec luy ; Prov. Look Affaire.",
+          "headword_as_printed": "Qui veut entretenir ſon ami n'ait nuls affaires avec luy",
+          "headword_normalised": "Qui veut entretenir son ami n'ait nuls affaires avec luy",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "Look Affaire.",
+          "cross_references": [
+            "Affaire"
+          ],
+          "y_span": [
+            460,
+            481
+          ]
+        },
+        {
+          "raw_entry": "Tenir ne faut pour bon voiſin un ami de Table, & de vin ; Prov. (For when you have need of him, or when your Table grows needy, he will be ſure to give you the ſlip.)",
+          "headword_as_printed": "Tenir ne faut pour bon voiſin un ami de Table, & de vin",
+          "headword_normalised": "Tenir ne faut pour bon voisin un ami de Table, & de vin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "(For when you have need of him, or when your Table grows needy, he will be ſure to give you the ſlip.)",
+          "cross_references": [],
+          "y_span": [
+            478,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Viande d'ami eſt bien toſt preſte ; Prov. A friends meat is ſoon ready ; (for giving it willingly, he provides it quickly ; or, one thinks it not, or muſt not ſeem to think it long in coming.)",
+          "headword_as_printed": "Viande d'ami eſt bien toſt preſte",
+          "headword_normalised": "Viande d'ami est bien tost preste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Ami",
+          "target_gloss": "A friends meat is ſoon ready ; (for giving it willingly, he provides it quickly ; or, one thinks it not, or muſt not ſeem to think it long in coming.)",
+          "cross_references": [],
+          "y_span": [
+            509,
+            551
+          ]
+        },
+        {
+          "raw_entry": "Amiable : com. Amiable, lovely ; friendly, comely, gracious, exceeding handſom.",
+          "headword_as_printed": "Amiable",
+          "headword_normalised": "Amiable",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Amiable, lovely ; friendly, comely, gracious, exceeding handſom.",
+          "cross_references": [],
+          "y_span": [
+            545,
+            579
+          ]
+        },
+        {
+          "raw_entry": "Amiablement. Amiably, friendly, lovingly, gently, graciouſly ; gracefully.",
+          "headword_as_printed": "Amiablement",
+          "headword_normalised": "Amiablement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Amiably, friendly, lovingly, gently, graciouſly ; gracefully.",
+          "cross_references": [],
+          "y_span": [
+            581,
+            601
+          ]
+        },
+        {
+          "raw_entry": "† Amiableté : f. Friendlineſs, lovingneſs, amiableneſs.",
+          "headword_as_printed": "Amiableté",
+          "headword_normalised": "Amiableté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Friendlineſs, lovingneſs, amiableneſs.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            615
+          ]
+        },
+        {
+          "raw_entry": "Amict : m. An amict, or Amice ; part of a maſſing-Prieſts habit.",
+          "headword_as_printed": "Amict",
+          "headword_normalised": "Amict",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An amict, or Amice ; part of a maſſing-Prieſts habit.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            621
+          ]
+        },
+        {
+          "raw_entry": "Amidon : as, Amydon.",
+          "headword_as_printed": "Amidon",
+          "headword_normalised": "Amidon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as, Amydon.",
+          "cross_references": [
+            "Amydon"
+          ],
+          "y_span": [
+            616,
+            629
+          ]
+        },
+        {
+          "raw_entry": "Amidonner. To ſtarch.",
+          "headword_as_printed": "Amidonner",
+          "headword_normalised": "Amidonner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſtarch.",
+          "cross_references": [],
+          "y_span": [
+            625,
+            638
+          ]
+        },
+        {
+          "raw_entry": "Amie : f. A love, a lemman, a ſhe-friend, a ſweet-heart ; alſo, a certain ſcaleſs fiſh, like the Bonito, which having ſwallowed a hook, ſheers the line aſunder with her teeth, and ſo eſcapes.",
+          "headword_as_printed": "Amie",
+          "headword_normalised": "Amie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A love, a lemman, a ſhe-friend, a ſweet-heart ; alſo, a certain ſcaleſs fiſh, like the Bonito, which having ſwallowed a hook, ſheers the line aſunder with her teeth, and ſo eſcapes.",
+          "cross_references": [],
+          "y_span": [
+            633,
+            679
+          ]
+        },
+        {
+          "raw_entry": "Nous verrons au Jeu qui aura belle amie : viz. Who ſhall get the victory ; a Metaphor, from ſuch as fight for their Miſtriſſes.",
+          "headword_as_printed": "Nous verrons au Jeu qui aura belle amie",
+          "headword_normalised": "Nous verrons au Jeu qui aura belle amie",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amie",
+          "target_gloss": "viz. Who ſhall get the victory ; a Metaphor, from ſuch as fight for their Miſtriſſes.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            706
+          ]
+        },
+        {
+          "raw_entry": "le couard n'aura belle amie ; Prov. We ſay, faint heart never won fair lady.",
+          "headword_as_printed": "le couard n'aura belle amie",
+          "headword_normalised": "le couard n'aura belle amie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Amie",
+          "target_gloss": "We ſay, faint heart never won fair lady.",
+          "cross_references": [],
+          "y_span": [
+            701,
+            724
+          ]
+        },
+        {
+          "raw_entry": "Amieiler. To ſweeten, intice, allure, inveagle with honyed words ; to delight, win, or toll on, by honey, or any ſweet means.",
+          "headword_as_printed": "Amieiler",
+          "headword_normalised": "Amieller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To ſweeten, intice, allure, inveagle with honyed words ; to delight, win, or toll on, by honey, or any ſweet means.",
+          "cross_references": [],
+          "y_span": [
+            721,
+            751
+          ]
+        },
+        {
+          "raw_entry": "Amielleure : f. A liniment, or oyntment of the the thickneſs and colour of honey.",
+          "headword_as_printed": "Amielleure",
+          "headword_normalised": "Amielleure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A liniment, or oyntment of the the thickneſs and colour of honey.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            766
+          ]
+        },
+        {
+          "raw_entry": "Amiette : f. A little love ; young miſtris, lemman, or ſweet-heart.",
+          "headword_as_printed": "Amiette",
+          "headword_normalised": "Amiette",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A little love ; young miſtris, lemman, or ſweet-heart.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            783
+          ]
+        },
+        {
+          "raw_entry": "Amigdale : f. An almond. Look Amygdales.",
+          "headword_as_printed": "Amigdale",
+          "headword_normalised": "Amigdale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "An almond. Look Amygdales.",
+          "cross_references": [
+            "Amygdales"
+          ],
+          "y_span": [
+            780,
+            793
+          ]
+        },
+        {
+          "raw_entry": "Amignarder. To prank, trim ; or to cocker, feddle, make a wanton of ; make much of.",
+          "headword_as_printed": "Amignarder",
+          "headword_normalised": "Amignarder",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To prank, trim ; or to cocker, feddle, make a wanton of ; make much of.",
+          "cross_references": [],
+          "y_span": [
+            789,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Amignotant. Pampering, cockering, pranking ; alſo, ſtroaking, flattering, fawning on, making much of.",
+          "headword_as_printed": "Amignotant",
+          "headword_normalised": "Amignotant",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pampering, cockering, pranking ; alſo, ſtroaking, flattering, fawning on, making much of.",
+          "cross_references": [],
+          "y_span": [
+            805,
+            834
+          ]
+        },
+        {
+          "raw_entry": "Amignotement : m. A pampering, cockering, pranking ; alſo, a ſtroaking, flattering, fawning, making much of.",
+          "headword_as_printed": "Amignotement",
+          "headword_normalised": "Amignotement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pampering, cockering, pranking ; alſo, a ſtroaking, flattering, fawning, making much of.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            856
+          ]
+        },
+        {
+          "raw_entry": "Amignoter : as, Amignarder ; Alſo, to ſtroak, flatter, fawn on.",
+          "headword_as_printed": "Amignoter",
+          "headword_normalised": "Amignoter",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as, Amignarder ; Alſo, to ſtroak, flatter, fawn on.",
+          "cross_references": [
+            "Amignarder"
+          ],
+          "y_span": [
+            851,
+            859
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Amener l'eau au moulin",
+      "headword_normalised": "Amener l'eau au moulin",
+      "merged_raw_entry": "Amener l'eau au moulin. To draw in gain, to bring in commodity; to furniſh with needful and profitable things.",
+      "merged_target_gloss": "To draw in gain, to bring in commodity; to furniſh with needful and profitable things."
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "à riche homme n'en chaut qui ami luy ſoit",
+      "headword_normalised": "à riche homme n'en chaut qui ami luy soit",
+      "merged_raw_entry": "à riche homme n'en chaut qui ami luy ſoit; Prov. The rich man needs no friends ; or needs not care who he takes to friend ; or (which is moſt ordinary, and the moſt true) reſpecteth no mans friendſhip.",
+      "merged_target_gloss": " Prov. The rich man needs no friends ; or needs not care who he takes to friend ; or (which is moſt ordinary, and the moſt true) reſpecteth no mans friendſhip."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n44/mode/1up",
+    "width": 6240,
+    "height": 10337,
+    "deskew_deg": -0.8,
+    "frame": {
+      "x_left": 480,
+      "x_div1": 2148,
+      "x_div2": 3796,
+      "x_right": 5440,
+      "y_frame_top": 900,
+      "y_header_bot": 1168,
+      "y_frame_bot": 9028
+    },
+    "vision_col_lines": [
+      85,
+      82,
+      78
+    ]
+  }
+}

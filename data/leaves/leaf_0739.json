@@ -1,0 +1,2937 @@
+{
+  "leaf_num": 739,
+  "part": "english_to_french",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PIC",
+    "PIG",
+    "PIL"
+  ],
+  "signature": null,
+  "catchword": "Set",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PIC",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Peſtilently. Pernicieuſement.",
+          "headword_as_printed": "Peſtilently",
+          "headword_normalised": "Pestilently",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pernicieuſement.",
+          "cross_references": [],
+          "y_span": [
+            121,
+            131
+          ]
+        },
+        {
+          "raw_entry": "A peſtle, or peſtel. Pilon, peſteil, piſteau, piſton.",
+          "headword_as_printed": "peſtle, or peſtel",
+          "headword_normalised": "pestle, or pestel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilon, peſteil, piſteau, piſton.",
+          "cross_references": [],
+          "y_span": [
+            130,
+            149
+          ]
+        },
+        {
+          "raw_entry": "A peſtle of Porke. Jambe de porceau.",
+          "headword_as_printed": "A peſtle of Porke",
+          "headword_normalised": "A pestle of Porke",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "peſtle, or peſtel",
+          "target_gloss": "Jambe de porceau.",
+          "cross_references": [],
+          "y_span": [
+            147,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Pet, to take the pet. Se meſcontenter de.",
+          "headword_as_printed": "Pet, to take the pet",
+          "headword_normalised": "Pet, to take the pet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Se meſcontenter de.",
+          "cross_references": [],
+          "y_span": [
+            156,
+            167
+          ]
+        },
+        {
+          "raw_entry": "A petard, or petarre. Petart, petard.",
+          "headword_as_printed": "petard, or petarre",
+          "headword_normalised": "petard, or petarre",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petart, petard.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            177
+          ]
+        },
+        {
+          "raw_entry": "A Petardier. Petardier.",
+          "headword_as_printed": "Petardier",
+          "headword_normalised": "Petardier",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petardier.",
+          "cross_references": [],
+          "y_span": [
+            174,
+            185
+          ]
+        },
+        {
+          "raw_entry": "To burſt open with a Petard. Petarder.",
+          "headword_as_printed": "To burſt open with a Petard",
+          "headword_normalised": "To burst open with a Petard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "petard, or petarre",
+          "target_gloss": "Petarder.",
+          "cross_references": [],
+          "y_span": [
+            183,
+            201
+          ]
+        },
+        {
+          "raw_entry": "Burſt open with a Petard. Petardé.",
+          "headword_as_printed": "Burſt open with a Petard",
+          "headword_normalised": "Burst open with a Petard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "petard, or petarre",
+          "target_gloss": "Petardé.",
+          "cross_references": [],
+          "y_span": [
+            200,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Peter. Pierre. Nom propre.",
+          "headword_as_printed": "Peter",
+          "headword_normalised": "Peter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pierre. Nom propre.",
+          "cross_references": [],
+          "y_span": [
+            209,
+            221
+          ]
+        },
+        {
+          "raw_entry": "A Peticoat. Cotillon, Vaſquine.",
+          "headword_as_printed": "Peticoat",
+          "headword_normalised": "Peticoat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cotillon, Vaſquine.",
+          "cross_references": [],
+          "y_span": [
+            227,
+            238
+          ]
+        },
+        {
+          "raw_entry": "A furd peticoat. Peliſſon.",
+          "headword_as_printed": "A furd peticoat",
+          "headword_normalised": "A furd peticoat",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peticoat",
+          "target_gloss": "Peliſſon.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            246
+          ]
+        },
+        {
+          "raw_entry": "The whole Peticoat (skirts and bodies.) Gonnelle.",
+          "headword_as_printed": "The whole Peticoat (skirts and bodies.)",
+          "headword_normalised": "The whole Peticoat (skirts and bodies.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Peticoat",
+          "target_gloss": "Gonnelle.",
+          "cross_references": [],
+          "y_span": [
+            236,
+            255
+          ]
+        },
+        {
+          "raw_entry": "A peticoat-maker. Vaſquinier.",
+          "headword_as_printed": "peticoat-maker",
+          "headword_normalised": "peticoat-maker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vaſquinier.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            265
+          ]
+        },
+        {
+          "raw_entry": "Petie, or pettie. Petit, pouvre, ou comme Paltry.",
+          "headword_as_printed": "Petie, or pettie",
+          "headword_normalised": "Petie, or pettie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petit, pouvre, ou comme Paltry.",
+          "cross_references": [
+            "Paltry"
+          ],
+          "y_span": [
+            263,
+            281
+          ]
+        },
+        {
+          "raw_entry": "A petie (or paltry fellow.) Homonceau.",
+          "headword_as_printed": "A petie (or paltry fellow.)",
+          "headword_normalised": "A petie (or paltry fellow.)",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Petie, or pettie",
+          "target_gloss": "Homonceau.",
+          "cross_references": [],
+          "y_span": [
+            281,
+            301
+          ]
+        },
+        {
+          "raw_entry": "A Petition. Petition, petitoire, ſupplication, requeſte, requiſitoire.",
+          "headword_as_printed": "Petition",
+          "headword_normalised": "Petition",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petition, petitoire, ſupplication, requeſte, requiſitoire.",
+          "cross_references": [],
+          "y_span": [
+            350,
+            362
+          ]
+        },
+        {
+          "raw_entry": "To anſwer a Petition in the margent of it. Apoſtiler.",
+          "headword_as_printed": "To anſwer a Petition in the margent of it",
+          "headword_normalised": "To answer a Petition in the margent of it",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Petition",
+          "target_gloss": "Apoſtiler.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Such an anſwer to a Petition. Apoſtile.",
+          "headword_as_printed": "Such an anſwer to a Petition",
+          "headword_normalised": "Such an answer to a Petition",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Petition",
+          "target_gloss": "Apoſtile.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "To petition. Supplier.",
+          "headword_as_printed": "petition",
+          "headword_normalised": "petition",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Supplier.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "A Petitioner, Suppliant.",
+          "headword_as_printed": "Petitioner",
+          "headword_normalised": "Petitioner",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Suppliant.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Petitory, Petitoire.",
+          "headword_as_printed": "Petitory",
+          "headword_normalised": "Petitory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petitoire.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "A Petrel. Pectoral, poictrail, poitral.",
+          "headword_as_printed": "Petrel",
+          "headword_normalised": "Petrel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pectoral, poictrail, poitral.",
+          "cross_references": [],
+          "y_span": [
+            359,
+            371
+          ]
+        },
+        {
+          "raw_entry": "A Petronel, or horſe-mans piece. Petrinal, poictrinal.",
+          "headword_as_printed": "Petronel",
+          "headword_normalised": "Petronel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petrinal, poictrinal.",
+          "cross_references": [],
+          "y_span": [
+            367,
+            388
+          ]
+        },
+        {
+          "raw_entry": "He that ſerves with a petronel. Poictrinalier.",
+          "headword_as_printed": "He that ſerves with a petronel",
+          "headword_normalised": "He that serves with a petronel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Petronel",
+          "target_gloss": "Poictrinalier.",
+          "cross_references": [],
+          "y_span": [
+            386,
+            409
+          ]
+        },
+        {
+          "raw_entry": "To pettifog (or play the pettifogger.) Chicaner, prevariquer.",
+          "headword_as_printed": "pettifog",
+          "headword_normalised": "pettifog",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chicaner, prevariquer.",
+          "cross_references": [],
+          "y_span": [
+            449,
+            461
+          ]
+        },
+        {
+          "raw_entry": "A Petty-fogger. Chicaneur, chicaneus, chicanoux, tricoteur de procez, Prevaricateur.",
+          "headword_as_printed": "Petty-fogger",
+          "headword_normalised": "Petty-fogger",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chicaneur, chicaneus, chicanoux, tricoteur de procez, Prevaricateur.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Pettifogging. Chicanerie, prevarication.",
+          "headword_as_printed": "Pettifogging",
+          "headword_normalised": "Pettifogging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Chicanerie, prevarication.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            468
+          ]
+        },
+        {
+          "raw_entry": "Petulancy. Petulance.",
+          "headword_as_printed": "Petulancy",
+          "headword_normalised": "Petulancy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petulance.",
+          "cross_references": [],
+          "y_span": [
+            458,
+            468
+          ]
+        },
+        {
+          "raw_entry": "A Pew (or ſeat in the Church.) Siege, ou banc, ou lon eſt aſſis au Temple.",
+          "headword_as_printed": "Pew",
+          "headword_normalised": "Pew",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Siege, ou banc, ou lon eſt aſſis au Temple.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Pewter. Eſtaim, ou eſtain ſonnant; vaiſſelle d'eſtaim.",
+          "headword_as_printed": "Pewter",
+          "headword_normalised": "Pewter",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſtaim, ou eſtain ſonnant; vaiſſelle d'eſtaim.",
+          "cross_references": [],
+          "y_span": [
+            485,
+            504
+          ]
+        },
+        {
+          "raw_entry": "A Pewterer. Eſtaingnier; qui faict, ou vend de vaiſſelle d'eſtaim, pintier, potier d'eſtain.",
+          "headword_as_printed": "Pewterer",
+          "headword_normalised": "Pewterer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſtaingnier; qui faict, ou vend de vaiſſelle d'eſtaim, pintier, potier d'eſtain.",
+          "cross_references": [],
+          "y_span": [
+            502,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Phaſells (French Beans.) Phaſeoles, phaſioles.",
+          "headword_as_printed": "Phaſells",
+          "headword_normalised": "Phasells",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Phaſeoles, phaſioles.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            539
+          ]
+        },
+        {
+          "raw_entry": "A pheaſant. Faiſant. Voyez a Feaſant.",
+          "headword_as_printed": "pheaſant",
+          "headword_normalised": "pheasant",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Faiſant. Voyez a Feaſant.",
+          "cross_references": [
+            "a Feaſant"
+          ],
+          "y_span": [
+            538,
+            549
+          ]
+        },
+        {
+          "raw_entry": "A Philoſopher. Philoſophe; naturaliſte, phycien.",
+          "headword_as_printed": "Philoſopher",
+          "headword_normalised": "Philosopher",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Philoſophe; naturaliſte, phycien.",
+          "cross_references": [],
+          "y_span": [
+            546,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Philoſophy. Philoſophie; phyſique.",
+          "headword_as_printed": "Philoſophy",
+          "headword_normalised": "Philosophy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Philoſophie; phyſique.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            576
+          ]
+        },
+        {
+          "raw_entry": "Philoſophically. Philoſophalement.",
+          "headword_as_printed": "Philoſophically",
+          "headword_normalised": "Philosophically",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Philoſophalement.",
+          "cross_references": [],
+          "y_span": [
+            574,
+            585
+          ]
+        },
+        {
+          "raw_entry": "To Philoſophize it (write or ſpeak Philophically.) Philoſopher.",
+          "headword_as_printed": "Philoſophize",
+          "headword_normalised": "Philosophize",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Philoſopher.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            602
+          ]
+        },
+        {
+          "raw_entry": "Phiſick. Medecine, l'art de medecine.",
+          "headword_as_printed": "Phiſick",
+          "headword_normalised": "Phisick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Medecine, l'art de medecine.",
+          "cross_references": [],
+          "y_span": [
+            599,
+            612
+          ]
+        },
+        {
+          "raw_entry": "To practice, or miniſter phiſick. Medeciner.",
+          "headword_as_printed": "To practice, or miniſter phiſick",
+          "headword_normalised": "To practice, or minister phisick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Phiſick",
+          "target_gloss": "Medeciner.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Phiſical, belonging to Phyſick, or a Phyſician. Medecin.",
+          "headword_as_printed": "Phiſical",
+          "headword_normalised": "Phisical",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Medecin.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            637
+          ]
+        },
+        {
+          "raw_entry": "A Phiſician. Medecin; Docteur en medecine; mire, myre.",
+          "headword_as_printed": "Phiſician",
+          "headword_normalised": "Phisician",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Medecin; Docteur en medecine; mire, myre.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            656
+          ]
+        },
+        {
+          "raw_entry": "An unskilful, or unexperienced Phiſician. Medecin d'eau douce.",
+          "headword_as_printed": "An unskilful, or unexperienced Phiſician",
+          "headword_normalised": "An unskilful, or unexperienced Phisician",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Phiſician",
+          "target_gloss": "Medecin d'eau douce.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            672
+          ]
+        },
+        {
+          "raw_entry": "Phiſiognomy. Phyſiognomie.",
+          "headword_as_printed": "Phiſiognomy",
+          "headword_normalised": "Phisiognomy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Phyſiognomie.",
+          "cross_references": [],
+          "y_span": [
+            671,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Phiſnomy, or phiſiognomy of mans face. Metaſcopie, mine, le traict du viſage.",
+          "headword_as_printed": "Phiſnomy, or phiſiognomy",
+          "headword_normalised": "Phisnomy, or phisiognomy",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Metaſcopie, mine, le traict du viſage.",
+          "cross_references": [],
+          "y_span": [
+            679,
+            700
+          ]
+        },
+        {
+          "raw_entry": "Phlebotomie (or blood letting.) Phlebotomie, la ſaignée, ſeignée.",
+          "headword_as_printed": "Phlebotomie",
+          "headword_normalised": "Phlebotomie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Phlebotomie, la ſaignée, ſeignée.",
+          "cross_references": [],
+          "y_span": [
+            696,
+            719
+          ]
+        },
+        {
+          "raw_entry": "Phlegmatick. Phlegmatique.",
+          "headword_as_printed": "Phlegmatick",
+          "headword_normalised": "Phlegmatick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Phlegmatique.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            725
+          ]
+        },
+        {
+          "raw_entry": "A phlegmon (inflamation or hot ſwelling.) Phlegmon.",
+          "headword_as_printed": "phlegmon",
+          "headword_normalised": "phlegmon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Phlegmon.",
+          "cross_references": [],
+          "y_span": [
+            722,
+            744
+          ]
+        },
+        {
+          "raw_entry": "A Piannet. Agaſſe, jaguette, jaquette.",
+          "headword_as_printed": "Piannet",
+          "headword_normalised": "Piannet",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Agaſſe, jaguette, jaquette.",
+          "cross_references": [],
+          "y_span": [
+            740,
+            754
+          ]
+        },
+        {
+          "raw_entry": "A Pickaxe. Pioche; houë, picquois.",
+          "headword_as_printed": "Pickaxe",
+          "headword_normalised": "Pickaxe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pioche; houë, picquois.",
+          "cross_references": [],
+          "y_span": [
+            749,
+            762
+          ]
+        },
+        {
+          "raw_entry": "The forked Pickaxe. Houë fourche, megle.",
+          "headword_as_printed": "The forked Pickaxe",
+          "headword_normalised": "The forked Pickaxe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pickaxe",
+          "target_gloss": "Houë fourche, megle.",
+          "cross_references": [],
+          "y_span": [
+            756,
+            773
+          ]
+        },
+        {
+          "raw_entry": "A little pickaxe. Piochon, picquét.",
+          "headword_as_printed": "A little pickaxe",
+          "headword_normalised": "A little pickaxe",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pickaxe",
+          "target_gloss": "Piochon, picquét.",
+          "cross_references": [],
+          "y_span": [
+            767,
+            780
+          ]
+        },
+        {
+          "raw_entry": "A maſons pickaxe, or pick. Pic, marteline.",
+          "headword_as_printed": "A maſons pickaxe, or pick",
+          "headword_normalised": "A masons pickaxe, or pick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pickaxe",
+          "target_gloss": "Pic, marteline.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            787
+          ]
+        },
+        {
+          "raw_entry": "To pick, or trimme. Ajoliver, ajolier. Voyez to Trick, or Trim.",
+          "headword_as_printed": "pick",
+          "headword_normalised": "pick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ajoliver, ajolier. Voyez to Trick, or Trim.",
+          "cross_references": [
+            "to Trick",
+            "Trim"
+          ],
+          "y_span": [
+            784,
+            805
+          ]
+        },
+        {
+          "raw_entry": "To pick, or pick at (as birds do.) Becquer. Voyez to Peck.",
+          "headword_as_printed": "pick, or pick at",
+          "headword_normalised": "pick, or pick at",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Becquer. Voyez to Peck.",
+          "cross_references": [
+            "to Peck"
+          ],
+          "y_span": [
+            855,
+            877
+          ]
+        },
+        {
+          "raw_entry": "To pick, or chooſe out. Eſplucher, plucquoter.",
+          "headword_as_printed": "pick",
+          "headword_normalised": "pick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Eſplucher, plucquoter.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            886
+          ]
+        },
+        {
+          "raw_entry": "To pick up. Cueillir, recueiller, pilloter. Voyez to gather up.",
+          "headword_as_printed": "To pick up",
+          "headword_normalised": "To pick up",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pick",
+          "target_gloss": "Cueillir, recueiller, pilloter. Voyez to gather up.",
+          "cross_references": [
+            "to gather up"
+          ],
+          "y_span": [
+            872,
+            886
+          ]
+        },
+        {
+          "raw_entry": "To pick a purſe, or pocket. Deſrobber, ou vuider une bourſe, &c.",
+          "headword_as_printed": "To pick a purſe, or pocket",
+          "headword_normalised": "To pick a purse, or pocket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pick",
+          "target_gloss": "Deſrobber, ou vuider une bourſe, &c.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            886
+          ]
+        },
+        {
+          "raw_entry": "To pick a quarrel. Quereller, rioter, noiſer.",
+          "headword_as_printed": "To pick a quarrel",
+          "headword_normalised": "To pick a quarrel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pick",
+          "target_gloss": "Quereller, rioter, noiſer.",
+          "cross_references": [],
+          "y_span": [
+            872,
+            886
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PIG",
+      "printed_line_count": 83,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "To pick a lock. Crocheter une ſerrure. Hence",
+          "headword_as_printed": "pick",
+          "headword_normalised": "pick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crocheter une ſerrure. Hence",
+          "cross_references": [],
+          "y_span": [
+            119,
+            137
+          ]
+        },
+        {
+          "raw_entry": "A pick-lock thief. Crocheteur de ſerrures ; and",
+          "headword_as_printed": "pick-lock",
+          "headword_normalised": "pick-lock",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Crocheteur de ſerrures ; and",
+          "cross_references": [],
+          "y_span": [
+            135,
+            154
+          ]
+        },
+        {
+          "raw_entry": "The pick-lock (inſtrument.) Roſſignol.",
+          "headword_as_printed": "pick-lock",
+          "headword_normalised": "pick-lock",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roſſignol.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            166
+          ]
+        },
+        {
+          "raw_entry": "To pick (or ſteal.) Voyez to Pilfer; to Purloin.",
+          "headword_as_printed": "pick",
+          "headword_normalised": "pick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez to Pilfer; to Purloin.",
+          "cross_references": [
+            "to Pilfer",
+            "to Purloin"
+          ],
+          "y_span": [
+            163,
+            185
+          ]
+        },
+        {
+          "raw_entry": "A pick-thank. Mouchard, barbuteur, emputeur, mouſchard.",
+          "headword_as_printed": "pick-thank",
+          "headword_normalised": "pick-thank",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mouchard, barbuteur, emputeur, mouſchard.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            202
+          ]
+        },
+        {
+          "raw_entry": "A pick or diamond (at cards.) Quarreau.",
+          "headword_as_printed": "pick",
+          "headword_normalised": "pick",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Quarreau.",
+          "cross_references": [],
+          "y_span": [
+            199,
+            219
+          ]
+        },
+        {
+          "raw_entry": "Picked. Ajolié ; auſſi, trié, eſpluché ; cueilli ; deſrobbé, crocheté, &c.",
+          "headword_as_printed": "Picked",
+          "headword_normalised": "Picked",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Ajolié ; auſſi, trié, eſpluché ; cueilli ; deſrobbé, crocheté, &c.",
+          "cross_references": [],
+          "y_span": [
+            217,
+            238
+          ]
+        },
+        {
+          "raw_entry": "Picket. Gent, miſte, godin, joli. Ou comme Neat, ſpruce.",
+          "headword_as_printed": "Picket",
+          "headword_normalised": "Picket",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gent, miſte, godin, joli. Ou comme Neat, ſpruce.",
+          "cross_references": [
+            "Neat",
+            "ſpruce"
+          ],
+          "y_span": [
+            234,
+            255
+          ]
+        },
+        {
+          "raw_entry": "A picker up. Cueilleur.",
+          "headword_as_printed": "picker",
+          "headword_normalised": "picker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cueilleur.",
+          "cross_references": [],
+          "y_span": [
+            252,
+            264
+          ]
+        },
+        {
+          "raw_entry": "A picker out. Trieur.",
+          "headword_as_printed": "picker",
+          "headword_normalised": "picker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trieur.",
+          "cross_references": [],
+          "y_span": [
+            262,
+            271
+          ]
+        },
+        {
+          "raw_entry": "A picker of quarrels. Querelleux.",
+          "headword_as_printed": "picker",
+          "headword_normalised": "picker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Querelleux.",
+          "cross_references": [],
+          "y_span": [
+            270,
+            281
+          ]
+        },
+        {
+          "raw_entry": "An ear picker, and a tooth picker. Voyez les ſoubs Eare, and tooth.",
+          "headword_as_printed": "picker",
+          "headword_normalised": "picker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Voyez les ſoubs Eare, and tooth.",
+          "cross_references": [
+            "Eare",
+            "tooth"
+          ],
+          "y_span": [
+            278,
+            299
+          ]
+        },
+        {
+          "raw_entry": "A Pickerel (fiſh.) Brocheton.",
+          "headword_as_printed": "Pickerel",
+          "headword_normalised": "Pickerel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brocheton.",
+          "cross_references": [],
+          "y_span": [
+            296,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Pickerels. Brochereux.",
+          "headword_as_printed": "Pickerels",
+          "headword_normalised": "Pickerels",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brochereux.",
+          "cross_references": [],
+          "y_span": [
+            305,
+            316
+          ]
+        },
+        {
+          "raw_entry": "A picking up. Cueilleure, cueillement, pilloterie.",
+          "headword_as_printed": "picking",
+          "headword_normalised": "picking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cueilleure, cueillement, pilloterie.",
+          "cross_references": [],
+          "y_span": [
+            311,
+            332
+          ]
+        },
+        {
+          "raw_entry": "A picking out. Trie, &c.",
+          "headword_as_printed": "picking",
+          "headword_normalised": "picking",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trie, &c.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            344
+          ]
+        },
+        {
+          "raw_entry": "Pickle. Saulmure, ſaumure.",
+          "headword_as_printed": "Pickle",
+          "headword_normalised": "Pickle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saulmure, ſaumure.",
+          "cross_references": [],
+          "y_span": [
+            349,
+            361
+          ]
+        },
+        {
+          "raw_entry": "To pickle. Saulmurer, ſaler.",
+          "headword_as_printed": "pickle",
+          "headword_normalised": "pickle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saulmurer, ſaler.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            371
+          ]
+        },
+        {
+          "raw_entry": "Pickle or fiſh. Murette de poiſſon ; garon, garum.",
+          "headword_as_printed": "Pickle",
+          "headword_normalised": "Pickle",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Murette de poiſſon ; garon, garum.",
+          "cross_references": [],
+          "y_span": [
+            358,
+            377
+          ]
+        },
+        {
+          "raw_entry": "Pickled. Saulmurlé, ſaumuré, ſalé.",
+          "headword_as_printed": "Pickled",
+          "headword_normalised": "Pickled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saulmurlé, ſaumuré, ſalé.",
+          "cross_references": [],
+          "y_span": [
+            375,
+            390
+          ]
+        },
+        {
+          "raw_entry": "A pickled herring. Caquerel.",
+          "headword_as_printed": "pickled",
+          "headword_normalised": "pickled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Caquerel.",
+          "cross_references": [],
+          "y_span": [
+            385,
+            397
+          ]
+        },
+        {
+          "raw_entry": "A pickling. Salure, ſaleure.",
+          "headword_as_printed": "pickling",
+          "headword_normalised": "pickling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Salure, ſaleure.",
+          "cross_references": [],
+          "y_span": [
+            395,
+            406
+          ]
+        },
+        {
+          "raw_entry": "A pickrel, or pickerel. Lanceron.",
+          "headword_as_printed": "pickrel, or pickerel",
+          "headword_normalised": "pickrel, or pickerel",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lanceron.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            416
+          ]
+        },
+        {
+          "raw_entry": "A Picture. Un tableau, une peincture, ou peinture ; un pourtraict, une pourtraiture.",
+          "headword_as_printed": "Picture",
+          "headword_normalised": "Picture",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Un tableau, une peincture, ou peinture ; un pourtraict, une pourtraiture.",
+          "cross_references": [],
+          "y_span": [
+            413,
+            433
+          ]
+        },
+        {
+          "raw_entry": "To picture. Peincturer, figurer, pourtraire.",
+          "headword_as_printed": "picture",
+          "headword_normalised": "picture",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peincturer, figurer, pourtraire.",
+          "cross_references": [],
+          "y_span": [
+            431,
+            442
+          ]
+        },
+        {
+          "raw_entry": "A Picture-drawer. Peinctre, peintre.",
+          "headword_as_printed": "Picture-drawer",
+          "headword_normalised": "Picture-drawer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peinctre, peintre.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Pictured. Peincturé, figuré, pourtraict.",
+          "headword_as_printed": "Pictured",
+          "headword_normalised": "Pictured",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peincturé, figuré, pourtraict.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Pide, pied (or particoloured.) Pigeaſſé, riolé, piolé, pié.",
+          "headword_as_printed": "Pide, pied",
+          "headword_normalised": "Pide, pied",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeaſſé, riolé, piolé, pié.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            487
+          ]
+        },
+        {
+          "raw_entry": "A pide , or pied ( or skude ) colour of a horſe. Pecile.",
+          "headword_as_printed": "pide , or pied",
+          "headword_normalised": "pide , or pied",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pecile.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            494
+          ]
+        },
+        {
+          "raw_entry": "A pied cow (red and white.) Vache baillette.",
+          "headword_as_printed": "pied",
+          "headword_normalised": "pied",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Vache baillette.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            528
+          ]
+        },
+        {
+          "raw_entry": "A Pie (bird.) Pie, agaſſe. Voyez a Pye.",
+          "headword_as_printed": "Pie",
+          "headword_normalised": "Pie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pie, agaſſe. Voyez a Pye.",
+          "cross_references": [
+            "a Pye"
+          ],
+          "y_span": [
+            520,
+            532
+          ]
+        },
+        {
+          "raw_entry": "A Pie (or Paſtie.) Paſté.",
+          "headword_as_printed": "Pie",
+          "headword_normalised": "Pie",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſté.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            540
+          ]
+        },
+        {
+          "raw_entry": "A pie baker. Paſticier.",
+          "headword_as_printed": "pie baker",
+          "headword_normalised": "pie baker",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Paſticier.",
+          "cross_references": [],
+          "y_span": [
+            530,
+            540
+          ]
+        },
+        {
+          "raw_entry": "A piece. Piece, ou comme a Peece, Lequel Voyez.",
+          "headword_as_printed": "piece",
+          "headword_normalised": "piece",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piece, ou comme a Peece, Lequel Voyez.",
+          "cross_references": [
+            "a Peece"
+          ],
+          "y_span": [
+            538,
+            558
+          ]
+        },
+        {
+          "raw_entry": "To Pierce. Percer ; piquer, forer, penetrer, retrouer.",
+          "headword_as_printed": "Pierce",
+          "headword_normalised": "Pierce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Percer ; piquer, forer, penetrer, retrouer.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            575
+          ]
+        },
+        {
+          "raw_entry": "To pierce through, clean or quite through. Oultrer, oultre-percer, outre-fendre.",
+          "headword_as_printed": "pierce",
+          "headword_normalised": "pierce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oultrer, oultre-percer, outre-fendre.",
+          "cross_references": [],
+          "y_span": [
+            627,
+            639
+          ]
+        },
+        {
+          "raw_entry": "To pierce with arrows. Sagetter.",
+          "headword_as_printed": "pierce",
+          "headword_normalised": "pierce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sagetter.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            648
+          ]
+        },
+        {
+          "raw_entry": "To pierce (or ſet abroach) wine. Percer un tonneau, ou vaiſſeau ; afforer, mettre en broche.",
+          "headword_as_printed": "pierce",
+          "headword_normalised": "pierce",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Percer un tonneau, ou vaiſſeau ; afforer, mettre en broche.",
+          "cross_references": [],
+          "y_span": [
+            636,
+            648
+          ]
+        },
+        {
+          "raw_entry": "Pierced. Percé, foré, piqué.",
+          "headword_as_printed": "Pierced",
+          "headword_normalised": "Pierced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Percé, foré, piqué.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Pierced clean through. Oultré, oultre-percé, outré, oultré, fendu.",
+          "headword_as_printed": "Pierced",
+          "headword_normalised": "Pierced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Oultré, oultre-percé, outré, oultré, fendu.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Pierced with arrows. Sagetté.",
+          "headword_as_printed": "Pierced",
+          "headword_normalised": "Pierced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sagetté.",
+          "cross_references": [],
+          "y_span": [
+            645,
+            655
+          ]
+        },
+        {
+          "raw_entry": "Pierced (as wine.) Percé ; afforagé.",
+          "headword_as_printed": "Pierced",
+          "headword_normalised": "Pierced",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Percé ; afforagé.",
+          "cross_references": [],
+          "y_span": [
+            653,
+            666
+          ]
+        },
+        {
+          "raw_entry": "A Piercer. Gimbelet, giblet, virolet, vrille, perſoir.",
+          "headword_as_printed": "Piercer",
+          "headword_normalised": "Piercer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Gimbelet, giblet, virolet, vrille, perſoir.",
+          "cross_references": [],
+          "y_span": [
+            663,
+            683
+          ]
+        },
+        {
+          "raw_entry": "A piercing. Percement ; affor, afforage, perſe.",
+          "headword_as_printed": "piercing",
+          "headword_normalised": "piercing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Percement ; affor, afforage, perſe.",
+          "cross_references": [],
+          "y_span": [
+            680,
+            699
+          ]
+        },
+        {
+          "raw_entry": "Piercing. Perforatif, picquant, piquant, penetratif.",
+          "headword_as_printed": "Piercing",
+          "headword_normalised": "Piercing",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Perforatif, picquant, piquant, penetratif.",
+          "cross_references": [],
+          "y_span": [
+            697,
+            718
+          ]
+        },
+        {
+          "raw_entry": "Piercingly. Aigument, picquamment.",
+          "headword_as_printed": "Piercingly",
+          "headword_normalised": "Piercingly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Aigument, picquamment.",
+          "cross_references": [],
+          "y_span": [
+            716,
+            727
+          ]
+        },
+        {
+          "raw_entry": "Piety, Pieté, Religon.",
+          "headword_as_printed": "Piety",
+          "headword_normalised": "Piety",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pieté, Religon.",
+          "cross_references": [],
+          "y_span": [
+            726,
+            737
+          ]
+        },
+        {
+          "raw_entry": "A pigeon. Pigeon, coulomb, coulon.",
+          "headword_as_printed": "pigeon",
+          "headword_normalised": "pigeon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeon, coulomb, coulon.",
+          "cross_references": [],
+          "y_span": [
+            735,
+            744
+          ]
+        },
+        {
+          "raw_entry": "A young pigeon. Pigeonneau , pigeonnelle, pigeonnet.",
+          "headword_as_printed": "pigeon",
+          "headword_normalised": "pigeon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeonneau , pigeonnelle, pigeonnet.",
+          "cross_references": [],
+          "y_span": [
+            751,
+            762
+          ]
+        },
+        {
+          "raw_entry": "A rock pigeon, a wild pigeon. Colombe rocheraye.",
+          "headword_as_printed": "pigeon",
+          "headword_normalised": "pigeon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Colombe rocheraye.",
+          "cross_references": [],
+          "y_span": [
+            760,
+            780
+          ]
+        },
+        {
+          "raw_entry": "A rough-footed pigeon (or dove.) Pigeon de pallette, pigeon patté, pigeon patu, ou pattu.",
+          "headword_as_printed": "pigeon",
+          "headword_normalised": "pigeon",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeon de pallette, pigeon patté, pigeon patu, ou pattu.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            797
+          ]
+        },
+        {
+          "raw_entry": "A pigeon-houſe. Coulombier , pigeonnier, foine, fuye.",
+          "headword_as_printed": "pigeon-houſe",
+          "headword_normalised": "pigeon-house",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Coulombier , pigeonnier, foine, fuye.",
+          "cross_references": [],
+          "y_span": [
+            795,
+            816
+          ]
+        },
+        {
+          "raw_entry": "A pigeon-hole (in a dove-coat.) Bouïotte, boulin.",
+          "headword_as_printed": "pigeon-hole",
+          "headword_normalised": "pigeon-hole",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Bouïotte, boulin.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            832
+          ]
+        },
+        {
+          "raw_entry": "A flight of pigeons. Une fuye.",
+          "headword_as_printed": "pigeons",
+          "headword_normalised": "pigeons",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Une fuye.",
+          "cross_references": [],
+          "y_span": [
+            831,
+            841
+          ]
+        },
+        {
+          "raw_entry": "A pigeon-keeper. Pigeonnier.",
+          "headword_as_printed": "pigeon-keeper",
+          "headword_normalised": "pigeon-keeper",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeonnier.",
+          "cross_references": [],
+          "y_span": [
+            849,
+            861
+          ]
+        },
+        {
+          "raw_entry": "The billing of pigeons. Pigeonnade, pigeonnerie.",
+          "headword_as_printed": "pigeons",
+          "headword_normalised": "pigeons",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeonnade, pigeonnerie.",
+          "cross_references": [],
+          "y_span": [
+            867,
+            877
+          ]
+        },
+        {
+          "raw_entry": "To catch pigeons, to bill as a pigeon. Pigeonner.",
+          "headword_as_printed": "pigeons",
+          "headword_normalised": "pigeons",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pigeonner.",
+          "cross_references": [],
+          "y_span": [
+            877,
+            886
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "PIL",
+      "printed_line_count": 82,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Pigeon-foot. Pied de Pigeon. (Herbe.)",
+          "headword_as_printed": "Pigeon-foot",
+          "headword_normalised": "Pigeon-foot",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pied de Pigeon. (Herbe.)",
+          "cross_references": [],
+          "y_span": [
+            117,
+            129
+          ]
+        },
+        {
+          "raw_entry": "A Pigge. Cochon, cochin. Hence",
+          "headword_as_printed": "Pigge",
+          "headword_normalised": "Pigge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cochon, cochin. Hence",
+          "cross_references": [],
+          "y_span": [
+            126,
+            138
+          ]
+        },
+        {
+          "raw_entry": "To pigge, breed pigges. Cochonner.",
+          "headword_as_printed": "pigge",
+          "headword_normalised": "pigge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pigge",
+          "target_gloss": "Cochonner.",
+          "cross_references": [],
+          "y_span": [
+            134,
+            148
+          ]
+        },
+        {
+          "raw_entry": "Fat as a pigge, Gras comme un cochon.",
+          "headword_as_printed": "pigge",
+          "headword_normalised": "pigge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pigge",
+          "target_gloss": "Gras comme un cochon.",
+          "cross_references": [],
+          "y_span": [
+            145,
+            155
+          ]
+        },
+        {
+          "raw_entry": "A ſow-pigge. Cochonnerie, coche.",
+          "headword_as_printed": "ſow-pigge",
+          "headword_normalised": "sow-pigge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pigge",
+          "target_gloss": "Cochonnerie, coche.",
+          "cross_references": [],
+          "y_span": [
+            153,
+            165
+          ]
+        },
+        {
+          "raw_entry": "A ſhote, ſhete, or pretty big pigge. Cochonnet.",
+          "headword_as_printed": "pigge",
+          "headword_normalised": "pigge",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pigge",
+          "target_gloss": "Cochonnet.",
+          "cross_references": [],
+          "y_span": [
+            162,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Pigged. Cochonné.",
+          "headword_as_printed": "Pigged",
+          "headword_normalised": "Pigged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cochonné.",
+          "cross_references": [],
+          "y_span": [
+            180,
+            190
+          ]
+        },
+        {
+          "raw_entry": "A piggin (to milk in.) Trayer, traïot.",
+          "headword_as_printed": "piggin",
+          "headword_normalised": "piggin",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Trayer, traïot.",
+          "cross_references": [],
+          "y_span": [
+            188,
+            201
+          ]
+        },
+        {
+          "raw_entry": "A pike (fiſh.) Brochet, lanzon, bechet, bequet, becquer.",
+          "headword_as_printed": "pike",
+          "headword_normalised": "pike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Brochet, lanzon, bechet, bequet, becquer.",
+          "cross_references": [],
+          "y_span": [
+            197,
+            218
+          ]
+        },
+        {
+          "raw_entry": "The ſea pike or cod-ffiſh. Brochet de mer, hautin.",
+          "headword_as_printed": "pike",
+          "headword_normalised": "pike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pike",
+          "target_gloss": "Brochet de mer, hautin.",
+          "cross_references": [],
+          "y_span": [
+            213,
+            236
+          ]
+        },
+        {
+          "raw_entry": "A pike. Pique, picque.",
+          "headword_as_printed": "pike",
+          "headword_normalised": "pike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pique, picque.",
+          "cross_references": [],
+          "y_span": [
+            234,
+            244
+          ]
+        },
+        {
+          "raw_entry": "A ſmall pike. Picqueron, piqueron.",
+          "headword_as_printed": "pike",
+          "headword_normalised": "pike",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pike",
+          "target_gloss": "Picqueron, piqueron.",
+          "cross_references": [],
+          "y_span": [
+            243,
+            253
+          ]
+        },
+        {
+          "raw_entry": "A pike-man. Piquier, picquier, pique, picque.",
+          "headword_as_printed": "pike-man",
+          "headword_normalised": "pike-man",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piquier, picquier, pique, picque.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            265
+          ]
+        },
+        {
+          "raw_entry": "An unarmed pikeman. Pique ſeiche.",
+          "headword_as_printed": "pikeman",
+          "headword_normalised": "pikeman",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pike-man",
+          "target_gloss": "Pique ſeiche.",
+          "cross_references": [],
+          "y_span": [
+            258,
+            271
+          ]
+        },
+        {
+          "raw_entry": "A pilaſter (or ſmall piller.) Pilaſtre.",
+          "headword_as_printed": "pilaſter",
+          "headword_normalised": "pilaster",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilaſtre.",
+          "cross_references": [],
+          "y_span": [
+            268,
+            291
+          ]
+        },
+        {
+          "raw_entry": "A pilchard. Sardine, ſardaine, ſarde, hanchois.",
+          "headword_as_printed": "pilchard",
+          "headword_normalised": "pilchard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Sardine, ſardaine, ſarde, hanchois.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            296
+          ]
+        },
+        {
+          "raw_entry": "The River pilchard. Guatte. ¶ Bayonnois.",
+          "headword_as_printed": "pilchard",
+          "headword_normalised": "pilchard",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pilchard",
+          "target_gloss": "Guatte. ¶ Bayonnois.",
+          "cross_references": [],
+          "y_span": [
+            293,
+            315
+          ]
+        },
+        {
+          "raw_entry": "To Pile, ſtrengthen with piles, lay the foundation of piles. Pilotiſer.",
+          "headword_as_printed": "Pile",
+          "headword_normalised": "Pile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilotiſer.",
+          "cross_references": [],
+          "y_span": [
+            330,
+            358
+          ]
+        },
+        {
+          "raw_entry": "A pile. Monceau, amas, tas; auſſi, pille, ou pile.",
+          "headword_as_printed": "pile",
+          "headword_normalised": "pile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Monceau, amas, tas; auſſi, pille, ou pile.",
+          "cross_references": [],
+          "y_span": [
+            356,
+            377
+          ]
+        },
+        {
+          "raw_entry": "A little pile. Moncelet, pilot, pilette.",
+          "headword_as_printed": "pile",
+          "headword_normalised": "pile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pile",
+          "target_gloss": "Moncelet, pilot, pilette.",
+          "cross_references": [],
+          "y_span": [
+            372,
+            389
+          ]
+        },
+        {
+          "raw_entry": "A pile of wood. Moule de bois, lignier, May de bois.",
+          "headword_as_printed": "pile",
+          "headword_normalised": "pile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pile",
+          "target_gloss": "Moule de bois, lignier, May de bois.",
+          "cross_references": [],
+          "y_span": [
+            391,
+            417
+          ]
+        },
+        {
+          "raw_entry": "To pile up. Monceler, amonceler, amaſſer, taſſer, entaſſer.",
+          "headword_as_printed": "pile",
+          "headword_normalised": "pile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pile",
+          "target_gloss": "Monceler, amonceler, amaſſer, taſſer, entaſſer.",
+          "cross_references": [],
+          "y_span": [
+            409,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Piles (or great round ſtakes.) Roulis, roullis.",
+          "headword_as_printed": "Piles",
+          "headword_normalised": "Piles",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Roulis, roullis.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            431
+          ]
+        },
+        {
+          "raw_entry": "The pile ſide of a piece of mony. Pile.",
+          "headword_as_printed": "pile",
+          "headword_normalised": "pile",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pile",
+          "target_gloss": "Pile.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Piled, founded or ſet on piles. Pilotiſé.",
+          "headword_as_printed": "Piled",
+          "headword_normalised": "Piled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilotiſé.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Piled. Moncelé, amoncelé, amaſſé, taſſé, entaſſé.",
+          "headword_as_printed": "Piled",
+          "headword_normalised": "Piled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moncelé, amoncelé, amaſſé, taſſé, entaſſé.",
+          "cross_references": [],
+          "y_span": [
+            421,
+            431
+          ]
+        },
+        {
+          "raw_entry": "Ill piled up. Mal-taſſé.",
+          "headword_as_printed": "piled",
+          "headword_normalised": "piled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Piled",
+          "target_gloss": "Mal-taſſé.",
+          "cross_references": [],
+          "y_span": [
+            428,
+            440
+          ]
+        },
+        {
+          "raw_entry": "A piler up. Amaſſeur, amaſſereſſe, entaſſeur.",
+          "headword_as_printed": "piler",
+          "headword_normalised": "piler",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Amaſſeur, amaſſereſſe, entaſſeur.",
+          "cross_references": [],
+          "y_span": [
+            439,
+            451
+          ]
+        },
+        {
+          "raw_entry": "The piles. Les hemoirroides, emorrhoides, crevaſſes du fondement, morenes, mourrues.",
+          "headword_as_printed": "The piles",
+          "headword_normalised": "The piles",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Les hemoirroides, emorrhoides, crevaſſes du fondement, morenes, mourrues.",
+          "cross_references": [],
+          "y_span": [
+            448,
+            480
+          ]
+        },
+        {
+          "raw_entry": "Pilewort. Petite eſclere, petite celidoine, herbe des eſcroüelles, ſcrophulaire, ſcrofulaire.",
+          "headword_as_printed": "Pilewort",
+          "headword_normalised": "Pilewort",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Petite eſclere, petite celidoine, herbe des eſcroüelles, ſcrophulaire, ſcrofulaire.",
+          "cross_references": [],
+          "y_span": [
+            475,
+            503
+          ]
+        },
+        {
+          "raw_entry": "To pilfer. Deſrobber, larronner, gaſconner.",
+          "headword_as_printed": "pilfer",
+          "headword_normalised": "pilfer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſrobber, larronner, gaſconner.",
+          "cross_references": [],
+          "y_span": [
+            501,
+            514
+          ]
+        },
+        {
+          "raw_entry": "Pilfered. Deſrobbé, furtif.",
+          "headword_as_printed": "Pilfered",
+          "headword_normalised": "Pilfered",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſrobbé, furtif.",
+          "cross_references": [],
+          "y_span": [
+            509,
+            523
+          ]
+        },
+        {
+          "raw_entry": "A Pilferer. Larronneau, deſrobbeur, poiſſard, pillard, larron, larronceau.",
+          "headword_as_printed": "Pilferer",
+          "headword_normalised": "Pilferer",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Larronneau, deſrobbeur, poiſſard, pillard, larron, larronceau.",
+          "cross_references": [],
+          "y_span": [
+            519,
+            540
+          ]
+        },
+        {
+          "raw_entry": "A pilfering. Deſrobbement, larronnerie, larrecin, furt, ſubreption, robice.",
+          "headword_as_printed": "pilfering",
+          "headword_normalised": "pilfering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Deſrobbement, larronnerie, larrecin, furt, ſubreption, robice.",
+          "cross_references": [],
+          "y_span": [
+            536,
+            557
+          ]
+        },
+        {
+          "raw_entry": "Pilfering. Larrecineux.",
+          "headword_as_printed": "Pilfering",
+          "headword_normalised": "Pilfering",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Larrecineux.",
+          "cross_references": [],
+          "y_span": [
+            555,
+            566
+          ]
+        },
+        {
+          "raw_entry": "Pilferingly. Larrecineuſement, ſubreptivement.",
+          "headword_as_printed": "Pilferingly",
+          "headword_normalised": "Pilferingly",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Larrecineuſement, ſubreptivement.",
+          "cross_references": [],
+          "y_span": [
+            563,
+            583
+          ]
+        },
+        {
+          "raw_entry": "A pilgrim. Pelerin; pelerine.",
+          "headword_as_printed": "pilgrim",
+          "headword_normalised": "pilgrim",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pelerin; pelerine.",
+          "cross_references": [],
+          "y_span": [
+            582,
+            594
+          ]
+        },
+        {
+          "raw_entry": "A pilgrimage. Pelerinage.",
+          "headword_as_printed": "pilgrimage",
+          "headword_normalised": "pilgrimage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pelerinage.",
+          "cross_references": [],
+          "y_span": [
+            590,
+            605
+          ]
+        },
+        {
+          "raw_entry": "A pilgrims cloak, pelt, or gaberdine. Clamme de pelerin, ſcarvine.",
+          "headword_as_printed": "pilgrims",
+          "headword_normalised": "pilgrims",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pilgrim",
+          "target_gloss": "Clamme de pelerin, ſcarvine.",
+          "cross_references": [],
+          "y_span": [
+            598,
+            620
+          ]
+        },
+        {
+          "raw_entry": "A piling (or heaping) up. Entaſſement, amaſſement.",
+          "headword_as_printed": "piling",
+          "headword_normalised": "piling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Entaſſement, amaſſement.",
+          "cross_references": [],
+          "y_span": [
+            618,
+            637
+          ]
+        },
+        {
+          "raw_entry": "A piling, pile-work, a driving down of piles. Pillotage, pilotis.",
+          "headword_as_printed": "piling",
+          "headword_normalised": "piling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pillotage, pilotis.",
+          "cross_references": [],
+          "y_span": [
+            644,
+            654
+          ]
+        },
+        {
+          "raw_entry": "The pill (skin, rind, paring) or pilling. Pelure; pelaſſe; peluſſe.",
+          "headword_as_printed": "pill",
+          "headword_normalised": "pill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pelure; pelaſſe; peluſſe.",
+          "cross_references": [],
+          "y_span": [
+            652,
+            673
+          ]
+        },
+        {
+          "raw_entry": "To pill (pare, bark, unskin, &c.) Peler.",
+          "headword_as_printed": "pill",
+          "headword_normalised": "pill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peler.",
+          "cross_references": [],
+          "y_span": [
+            670,
+            682
+          ]
+        },
+        {
+          "raw_entry": "Pilled. Pelé, mondé. Whence",
+          "headword_as_printed": "Pilled",
+          "headword_normalised": "Pilled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pelé, mondé. Whence",
+          "cross_references": [],
+          "y_span": [
+            679,
+            691
+          ]
+        },
+        {
+          "raw_entry": "Pilled barley. Orge mondé.",
+          "headword_as_printed": "Pilled",
+          "headword_normalised": "Pilled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pilled",
+          "target_gloss": "Orge mondé.",
+          "cross_references": [],
+          "y_span": [
+            688,
+            700
+          ]
+        },
+        {
+          "raw_entry": "A pilling. Pelement, pelaſſe.",
+          "headword_as_printed": "pilling",
+          "headword_normalised": "pilling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pelement, pelaſſe.",
+          "cross_references": [],
+          "y_span": [
+            715,
+            726
+          ]
+        },
+        {
+          "raw_entry": "To pill (or ſhale) hemp. Teiller.",
+          "headword_as_printed": "pill",
+          "headword_normalised": "pill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pill",
+          "target_gloss": "Teiller.",
+          "cross_references": [],
+          "y_span": [
+            732,
+            745
+          ]
+        },
+        {
+          "raw_entry": "The pill, or pilling of hemp. Teille.",
+          "headword_as_printed": "pill, or pilling",
+          "headword_normalised": "pill, or pilling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pill",
+          "target_gloss": "Teille.",
+          "cross_references": [],
+          "y_span": [
+            768,
+            780
+          ]
+        },
+        {
+          "raw_entry": "A (Phyſical) pill. Pilule, pillule; pilure.",
+          "headword_as_printed": "pill",
+          "headword_normalised": "pill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilule, pillule; pilure.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            788
+          ]
+        },
+        {
+          "raw_entry": "To pill (ranſack, rifle, &c.) Piller, ſaccager.",
+          "headword_as_printed": "pill",
+          "headword_normalised": "pill",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Piller, ſaccager.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            788
+          ]
+        },
+        {
+          "raw_entry": "To pillage. Saccager.",
+          "headword_as_printed": "pillage",
+          "headword_normalised": "pillage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saccager.",
+          "cross_references": [],
+          "y_span": [
+            777,
+            788
+          ]
+        },
+        {
+          "raw_entry": "A Pillage. Pillage, butin, ſac, fourrie, ripaille.",
+          "headword_as_printed": "Pillage",
+          "headword_normalised": "Pillage",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pillage, butin, ſac, fourrie, ripaille.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            815
+          ]
+        },
+        {
+          "raw_entry": "Pillaged. Saccagé.",
+          "headword_as_printed": "Pillaged",
+          "headword_normalised": "Pillaged",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saccagé.",
+          "cross_references": [],
+          "y_span": [
+            785,
+            815
+          ]
+        },
+        {
+          "raw_entry": "A pillager. Butineur.",
+          "headword_as_printed": "pillager",
+          "headword_normalised": "pillager",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Butineur.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "A pillaging. Saccagement, butinement.",
+          "headword_as_printed": "pillaging",
+          "headword_normalised": "pillaging",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Saccagement, butinement.",
+          "cross_references": [],
+          "y_span": [
+            812,
+            822
+          ]
+        },
+        {
+          "raw_entry": "Pilled (ranſacked, or robbed.) Pillé.",
+          "headword_as_printed": "Pilled",
+          "headword_normalised": "Pilled",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pillé.",
+          "cross_references": [],
+          "y_span": [
+            822,
+            831
+          ]
+        },
+        {
+          "raw_entry": "A piller (or ranſacker.) Pilleur.",
+          "headword_as_printed": "piller",
+          "headword_normalised": "piller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilleur.",
+          "cross_references": [],
+          "y_span": [
+            829,
+            841
+          ]
+        },
+        {
+          "raw_entry": "A piller. Pilier.",
+          "headword_as_printed": "piller",
+          "headword_normalised": "piller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilier.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Bowing pillers. Piliers boutans.",
+          "headword_as_printed": "pillers",
+          "headword_normalised": "pillers",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "piller",
+          "target_gloss": "Piliers boutans.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            850
+          ]
+        },
+        {
+          "raw_entry": "The body of a piller (between the chapiter and baſe.) Scape.",
+          "headword_as_printed": "piller",
+          "headword_normalised": "piller",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "piller",
+          "target_gloss": "Scape.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            850
+          ]
+        },
+        {
+          "raw_entry": "A pilling (ranſacking, or rifling.) Pillerie.",
+          "headword_as_printed": "pilling",
+          "headword_normalised": "pilling",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pillerie.",
+          "cross_references": [],
+          "y_span": [
+            847,
+            870
+          ]
+        },
+        {
+          "raw_entry": "A pillory. Pilori, pillori.",
+          "headword_as_printed": "pillory",
+          "headword_normalised": "pillory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pilori, pillori.",
+          "cross_references": [],
+          "y_span": [
+            865,
+            878
+          ]
+        },
+        {
+          "raw_entry": "To ſet on the pillory. Pilorier, pilloriſer. Hence",
+          "headword_as_printed": "pillory",
+          "headword_normalised": "pillory",
+          "headword_typeface": "blackletter",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "pillory",
+          "target_gloss": "Pilorier, pilloriſer. Hence",
+          "cross_references": [],
+          "y_span": [
+            875,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n739/mode/1up",
+    "width": 6256,
+    "height": 10352,
+    "deskew_deg": -0.23,
+    "frame": {
+      "x_left": 748,
+      "x_div1": 2416,
+      "x_div2": 4084,
+      "x_right": 5768,
+      "y_frame_top": 912,
+      "y_header_bot": 1176,
+      "y_frame_bot": 9260
+    },
+    "vision_col_lines": [
+      86,
+      83,
+      83
+    ]
+  }
+}

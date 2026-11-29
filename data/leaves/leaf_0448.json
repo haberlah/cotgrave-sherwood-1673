@@ -1,0 +1,1900 @@
+{
+  "leaf_num": 448,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "PEN",
+    "PER",
+    "PER"
+  ],
+  "signature": "K k k",
+  "catchword": "Per",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "PEN",
+      "printed_line_count": 73,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Pennarol de Chirurgien. A Chirurgion's Caſe or Ettuy ; the box wherein he carries his Inſtruments.",
+          "headword_as_printed": "Pennarol de Chirurgien",
+          "headword_normalised": "Pennarol de Chirurgien",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Chirurgion's Caſe or Ettuy ; the box wherein he carries his Inſtruments.",
+          "cross_references": [],
+          "y_span": [
+            105,
+            132
+          ]
+        },
+        {
+          "raw_entry": "Penne : f. A quill, or hard feather ; a pen-feather ; alſo, the feather of an arrow ; alſo, fur, or furring.",
+          "headword_as_printed": "Penne",
+          "headword_normalised": "Penne",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A quill, or hard feather ; a pen-feather ; alſo, the feather of an arrow ; alſo, fur, or furring.",
+          "cross_references": [],
+          "y_span": [
+            128,
+            158
+          ]
+        },
+        {
+          "raw_entry": "Pennes. The rafters on the roof of a houſe ; called ſo, becauſe they ſomewhat reſemble the ſpread wings of a bird.",
+          "headword_as_printed": "Pennes",
+          "headword_normalised": "Pennes",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penne",
+          "target_gloss": "The rafters on the roof of a houſe ; called ſo, becauſe they ſomewhat reſemble the ſpread wings of a bird.",
+          "cross_references": [],
+          "y_span": [
+            155,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Penne de foye, as Lobe.",
+          "headword_as_printed": "Penne de foye",
+          "headword_normalised": "Penne de foye",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penne",
+          "target_gloss": "as Lobe.",
+          "cross_references": [
+            "Lobe"
+          ],
+          "y_span": [
+            188,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Penne d'un voille : ceſt l'aile de la voile enfilée en bouline. We call it the Leech of a ſail.",
+          "headword_as_printed": "Penne d'un voille",
+          "headword_normalised": "Penne d'un voille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penne",
+          "target_gloss": "ceſt l'aile de la voile enfilée en bouline. We call it the Leech of a ſail.",
+          "cross_references": [],
+          "y_span": [
+            254,
+            273
+          ]
+        },
+        {
+          "raw_entry": "Bouter vent en penne. To bring a ſhip upon the lee.",
+          "headword_as_printed": "Bouter vent en penne",
+          "headword_normalised": "Bouter vent en penne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penne",
+          "target_gloss": "To bring a ſhip upon the lee.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Mettre en penne. The wind to take a ſhip upon upon the ſtays.",
+          "headword_as_printed": "Mettre en penne",
+          "headword_normalised": "Mettre en penne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penne",
+          "target_gloss": "The wind to take a ſhip upon upon the ſtays.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Penneton d'un clef. The bit, or neb of a key.",
+          "headword_as_printed": "Penneton d'un clef",
+          "headword_normalised": "Penneton d'un clef",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The bit, or neb of a key.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Pennon : m. A Pennon, Flag, or Streamer.",
+          "headword_as_printed": "Pennon",
+          "headword_normalised": "Pennon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pennon, Flag, or Streamer.",
+          "cross_references": [],
+          "y_span": [
+            274,
+            290
+          ]
+        },
+        {
+          "raw_entry": "Les pennons d'une fleiche. The Feathers of an arrow.",
+          "headword_as_printed": "Les pennons d'une fleiche",
+          "headword_normalised": "Les pennons d'une fleiche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pennon",
+          "target_gloss": "The Feathers of an arrow.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            301
+          ]
+        },
+        {
+          "raw_entry": "Pennonceau ; ou Pennoncel : m. A Pennon on the top of a Launce ; a little Flag, or ſtreamer.",
+          "headword_as_printed": "Pennonceau ; ou Pennoncel",
+          "headword_normalised": "Pennonceau ; ou Pennoncel",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pennon on the top of a Launce ; a little Flag, or ſtreamer.",
+          "cross_references": [],
+          "y_span": [
+            302,
+            330
+          ]
+        },
+        {
+          "raw_entry": "Pennule. (The diminutive of Penon.) A ſmall piece, part of a thing (eſpecially of fleſh, or of our body) not altogether ſeparated from the whole.",
+          "headword_as_printed": "Pennule",
+          "headword_normalised": "Pennule",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(The diminutive of Penon.) A ſmall piece, part of a thing (eſpecially of fleſh, or of our body) not altogether ſeparated from the whole.",
+          "cross_references": [
+            "Penon"
+          ],
+          "y_span": [
+            328,
+            366
+          ]
+        },
+        {
+          "raw_entry": "Penon : m. A piece, or part of a thing, not altogether ſeparated from it ; ſuch as be the laps, or napes of the liver ; called Penons by the vulgar of Languedoc.",
+          "headword_as_printed": "Penon",
+          "headword_normalised": "Penon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A piece, or part of a thing, not altogether ſeparated from it ; ſuch as be the laps, or napes of the liver ; called Penons by the vulgar of Languedoc.",
+          "cross_references": [],
+          "y_span": [
+            363,
+            410
+          ]
+        },
+        {
+          "raw_entry": "Pens. as Penſée ; or Penſement ; whence,",
+          "headword_as_printed": "Pens",
+          "headword_normalised": "Pens",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Penſée ; or Penſement ; whence,",
+          "cross_references": [
+            "Penſée",
+            "Penſement"
+          ],
+          "y_span": [
+            405,
+            418
+          ]
+        },
+        {
+          "raw_entry": "De guet à pens. Wittingly, willingly ; with premeditation, of ſet purpoſe.",
+          "headword_as_printed": "De guet à pens",
+          "headword_normalised": "De guet à pens",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pens",
+          "target_gloss": "Wittingly, willingly ; with premeditation, of ſet purpoſe.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            437
+          ]
+        },
+        {
+          "raw_entry": "Penſé : m. ée : f. Thought, weened, deemed, imagined, ſuppoſed, conjectured ; weighed in mind, perpended, examined, conſidered of.",
+          "headword_as_printed": "Penſé",
+          "headword_normalised": "Pensé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thought, weened, deemed, imagined, ſuppoſed, conjectured ; weighed in mind, perpended, examined, conſidered of.",
+          "cross_references": [],
+          "y_span": [
+            430,
+            464
+          ]
+        },
+        {
+          "raw_entry": "De faict à penſé. as De guet à pens.",
+          "headword_as_printed": "De faict à penſé",
+          "headword_normalised": "De faict à pensé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſé",
+          "target_gloss": "as De guet à pens.",
+          "cross_references": [
+            "De guet à pens"
+          ],
+          "y_span": [
+            458,
+            472
+          ]
+        },
+        {
+          "raw_entry": "Penſée : f. A thought, ſuppoſal, conjecture, ſurmiſe, cogitation, imagination ; ones heart, mind, inward conceit, opinion, fancy, or judgment ; alſo, the flower Paunſie.",
+          "headword_as_printed": "Penſée",
+          "headword_normalised": "Pensée",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thought, ſuppoſal, conjecture, ſurmiſe, cogitation, imagination ; ones heart, mind, inward conceit, opinion, fancy, or judgment ; alſo, the flower Paunſie.",
+          "cross_references": [],
+          "y_span": [
+            466,
+            499
+          ]
+        },
+        {
+          "raw_entry": "De guet à penſée, as De guet à pens.",
+          "headword_as_printed": "De guet à penſée",
+          "headword_normalised": "De guet à pensée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſée",
+          "target_gloss": "as De guet à pens.",
+          "cross_references": [
+            "De guet à pens"
+          ],
+          "y_span": [
+            494,
+            518
+          ]
+        },
+        {
+          "raw_entry": "Il me vient en penſée que. My mind gives me, my heart tells me, it comes into my head, that.",
+          "headword_as_printed": "Il me vient en penſée que",
+          "headword_normalised": "Il me vient en pensée que",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſée",
+          "target_gloss": "My mind gives me, my heart tells me, it comes into my head, that.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Penſement : m. as Penſée ; or, a thinking, weening, imagining ; alſo, a tending, dreſſing, or looking to ; a curing, or Phyſicking of.",
+          "headword_as_printed": "Penſement",
+          "headword_normalised": "Pensement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Penſée ; or, a thinking, weening, imagining ; alſo, a tending, dreſſing, or looking to ; a curing, or Phyſicking of.",
+          "cross_references": [
+            "Penſée"
+          ],
+          "y_span": [
+            538,
+            570
+          ]
+        },
+        {
+          "raw_entry": "Penſer. To think, ween, deem, judge, imagine ; ſuppoſe, conjecture ſurmiſe ; have an opinion, or be of opinion, that ; alſo, to ſtudy, muſe, meditate, conſider of ; pauſe, or deliberate upon ; examine, weigh, ponder, perpend, revolve, or caſt in mind ; alſo, to dreſs, tend, look unto, have a care of, provide ſfor, furniſh with all neceſſaries ; alſo, to dreſs, Phyſick, apply medicines unto.",
+          "headword_as_printed": "Penſer",
+          "headword_normalised": "Penser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To think, ween, deem, judge, imagine ; ſuppoſe, conjecture ſurmiſe ; have an opinion, or be of opinion, that ; alſo, to ſtudy, muſe, meditate, conſider of ; pauſe, or deliberate upon ; examine, weigh, ponder, perpend, revolve, or caſt in mind ; alſo, to dreſs, tend, look unto, have a care of, provide ſfor, furniſh with all neceſſaries ; alſo, to dreſs, Phyſick, apply medicines unto.",
+          "cross_references": [],
+          "y_span": [
+            566,
+            649
+          ]
+        },
+        {
+          "raw_entry": "Penſer à ſoy. To bethink himſelf, to call unto mind.",
+          "headword_as_printed": "Penſer à ſoy",
+          "headword_normalised": "Penser à soy",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "To bethink himſelf, to call unto mind.",
+          "cross_references": [],
+          "y_span": [
+            648,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Penſer ailleurs. The mind to be upon ſomewhat elſe, the wits to run a wool gathering ; no way to mind what's gone about.",
+          "headword_as_printed": "Penſer ailleurs",
+          "headword_normalised": "Penser ailleurs",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "The mind to be upon ſomewhat elſe, the wits to run a wool gathering ; no way to mind what's gone about.",
+          "cross_references": [],
+          "y_span": [
+            665,
+            697
+          ]
+        },
+        {
+          "raw_entry": "Mal penſe qui ne repenſe ; Prov. He thinks not well that thinks of all at once ; or thinks not more then once.",
+          "headword_as_printed": "Mal penſe qui ne repenſe",
+          "headword_normalised": "Mal pense qui ne repense",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "He thinks not well that thinks of all at once ; or thinks not more then once.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            721
+          ]
+        },
+        {
+          "raw_entry": "Il eſt bien toſt deceu qui mal ne penſe ; Prov. The harmleſs minded man is ſoon deceived.",
+          "headword_as_printed": "Il eſt bien toſt deceu qui mal ne penſe",
+          "headword_normalised": "Il est bien tost deceu qui mal ne pense",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "The harmleſs minded man is ſoon deceived.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Le loup ſçait bien que male beſte penſe ; Prov. One knave can eaſily gueſs at the drift of another.",
+          "headword_as_printed": "Le loup ſçait bien que male beſte penſe",
+          "headword_normalised": "Le loup sçait bien que male beste pense",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "One knave can eaſily gueſs at the drift of another.",
+          "cross_references": [],
+          "y_span": [
+            747,
+            774
+          ]
+        },
+        {
+          "raw_entry": "Mettez fol à par ſoy il penſera ; Prov. Look Fol.",
+          "headword_as_printed": "Mettez fol à par ſoy il penſera",
+          "headword_normalised": "Mettez fol à par soy il pensera",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "Look Fol.",
+          "cross_references": [
+            "Fol"
+          ],
+          "y_span": [
+            773,
+            788
+          ]
+        },
+        {
+          "raw_entry": "Quand les yeux voyent ce que ne veirent oncques, le coeur penſe ce qu'il ne penſa oncques ; Prov. When the eyes behold unwonted things, unwonted thoughts poſſeſs the heart.",
+          "headword_as_printed": "Quand les yeux voyent ce que ne veirent oncques, le coeur penſe ce qu'il ne penſa oncques",
+          "headword_normalised": "Quand les yeux voyent ce que ne veirent oncques, le coeur pense ce qu'il ne pensa oncques",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſer",
+          "target_gloss": "When the eyes behold unwonted things, unwonted thoughts poſſeſs the heart.",
+          "cross_references": [],
+          "y_span": [
+            792,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Penſereſſe : f. A woman that thinketh imagineth ; muſeth, or careth much.",
+          "headword_as_printed": "Penſereſſe",
+          "headword_normalised": "Penseresse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A woman that thinketh imagineth ; muſeth, or careth much.",
+          "cross_references": [],
+          "y_span": [
+            828,
+            848
+          ]
+        },
+        {
+          "raw_entry": "Penſeur : m. A thinker, imaginer, ſuppoſer ; alſo, one that uſes to ſtudy, muſe, or deliberate, on matters.",
+          "headword_as_printed": "Penſeur",
+          "headword_normalised": "Penseur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A thinker, imaginer, ſuppoſer ; alſo, one that uſes to ſtudy, muſe, or deliberate, on matters.",
+          "cross_references": [],
+          "y_span": [
+            846,
+            867
+          ]
+        },
+        {
+          "raw_entry": "Penſeuſe : f. as Penſereſſe.",
+          "headword_as_printed": "Penſeuſe",
+          "headword_normalised": "Penseuse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Penſereſſe.",
+          "cross_references": [
+            "Penſereſſe"
+          ],
+          "y_span": [
+            866,
+            874
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 2,
+      "header": "PER",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Penſif : m. iue : f. Penſive, heavy, thoughtful, careful; alſo, thinking of; and hence;",
+          "headword_as_printed": "Penſif",
+          "headword_normalised": "Pensif",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. iue : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Penſive, heavy, thoughtful, careful; alſo, thinking of; and hence;",
+          "cross_references": [],
+          "y_span": [
+            103,
+            127
+          ]
+        },
+        {
+          "raw_entry": "Fille oiſive à mal penſive; Prov.",
+          "headword_as_printed": "Fille oiſive à mal penſive",
+          "headword_normalised": "Fille oisive à mal pensive",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſif",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            122,
+            136
+          ]
+        },
+        {
+          "raw_entry": "Penſil : m. ile : f. (Slightly) hanging.",
+          "headword_as_printed": "Penſil",
+          "headword_normalised": "Pensil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ile : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Slightly) hanging.",
+          "cross_references": [],
+          "y_span": [
+            132,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Verruë penſile. A great wart that hangs but by a ſmall thred or root.",
+          "headword_as_printed": "Verruë penſile",
+          "headword_normalised": "Verruë pensile",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Penſil",
+          "target_gloss": "A great wart that hangs but by a ſmall thred or root.",
+          "cross_references": [],
+          "y_span": [
+            141,
+            161
+          ]
+        },
+        {
+          "raw_entry": "Penſion : f. A penſion, ſtipend, fee; a yearly payment; alſo, mony payed for the tabling, or boarding of children, &c.",
+          "headword_as_printed": "Penſion",
+          "headword_normalised": "Pension",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A penſion, ſtipend, fee; a yearly payment; alſo, mony payed for the tabling, or boarding of children, &c.",
+          "cross_references": [],
+          "y_span": [
+            159,
+            189
+          ]
+        },
+        {
+          "raw_entry": "† Penſioniſte : m. A Penſioner.",
+          "headword_as_printed": "Penſioniſte",
+          "headword_normalised": "Pensioniste",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Penſioner.",
+          "cross_references": [],
+          "y_span": [
+            186,
+            198
+          ]
+        },
+        {
+          "raw_entry": "Penſionnaire : com. A Penſioner; one that hath, or payeth a yearly penſion; alſo, a tabler, or boarder; alſo, a Schollar, who lies within a Colledge, and is tied, and ſubject, only unto it; therein differing from Galloche; who lying abroad, is at more liberty.",
+          "headword_as_printed": "Penſionnaire",
+          "headword_normalised": "Pensionnaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Penſioner; one that hath, or payeth a yearly penſion; alſo, a tabler, or boarder; alſo, a Schollar, who lies within a Colledge, and is tied, and ſubject, only unto it; therein differing from Galloche; who lying abroad, is at more liberty.",
+          "cross_references": [
+            "Galloche"
+          ],
+          "y_span": [
+            195,
+            251
+          ]
+        },
+        {
+          "raw_entry": "Penſionné : m. ée : f. Penſioned, ſtipended, hired by penſion, that takes a yearly ſtipend.",
+          "headword_as_printed": "Penſionné",
+          "headword_normalised": "Pensionné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Penſioned, ſtipended, hired by penſion, that takes a yearly ſtipend.",
+          "cross_references": [],
+          "y_span": [
+            248,
+            282
+          ]
+        },
+        {
+          "raw_entry": "Penſiveté : f. Penſiveneſs, cark, ſorrow, heavineſs.",
+          "headword_as_printed": "Penſiveté",
+          "headword_normalised": "Pensiveté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Penſiveneſs, cark, ſorrow, heavineſs.",
+          "cross_references": [],
+          "y_span": [
+            275,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Pent d'un rets. A whole pane, piece, or fold of a Net.",
+          "headword_as_printed": "Pent d'un rets",
+          "headword_normalised": "Pent d'un rets",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A whole pane, piece, or fold of a Net.",
+          "cross_references": [],
+          "y_span": [
+            285,
+            306
+          ]
+        },
+        {
+          "raw_entry": "La figure hexagone à ſix pents. Having ſix Cants.",
+          "headword_as_printed": "La figure hexagone à ſix pents",
+          "headword_normalised": "La figure hexagone à six pents",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pent d'un rets",
+          "target_gloss": "Having ſix Cants.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            323
+          ]
+        },
+        {
+          "raw_entry": "Pentagone : com. Five-cornered.",
+          "headword_as_printed": "Pentagone",
+          "headword_normalised": "Pentagone",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Five-cornered.",
+          "cross_references": [],
+          "y_span": [
+            322,
+            333
+          ]
+        },
+        {
+          "raw_entry": "Pentametre : m. A Pentameter, or verſe conſiſting of five feet.",
+          "headword_as_printed": "Pentametre",
+          "headword_normalised": "Pentametre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pentameter, or verſe conſiſting of five feet.",
+          "cross_references": [],
+          "y_span": [
+            332,
+            352
+          ]
+        },
+        {
+          "raw_entry": "Pentaphylle. Cinkfoil, Sinkefield, Five-finger-graſs, Five-leaved graſs.",
+          "headword_as_printed": "Pentaphylle",
+          "headword_normalised": "Pentaphylle",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cinkfoil, Sinkefield, Five-finger-graſs, Five-leaved graſs.",
+          "cross_references": [],
+          "y_span": [
+            350,
+            370
+          ]
+        },
+        {
+          "raw_entry": "Pente : f. The declining, downward bent, ſlopeneſs, or ſlope-hanging of a hill, ditch, roof, &c. alſo, a piece of hanging; alſo, an inclining towards a fall.",
+          "headword_as_printed": "Pente",
+          "headword_normalised": "Pente",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The declining, downward bent, ſlopeneſs, or ſlope-hanging of a hill, ditch, roof, &c. alſo, a piece of hanging; alſo, an inclining towards a fall.",
+          "cross_references": [],
+          "y_span": [
+            366,
+            406
+          ]
+        },
+        {
+          "raw_entry": "Les pentes d'un lict. The Valance.",
+          "headword_as_printed": "Les pentes d'un lict",
+          "headword_normalised": "Les pentes d'un lict",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pente",
+          "target_gloss": "The Valance.",
+          "cross_references": [],
+          "y_span": [
+            403,
+            415
+          ]
+        },
+        {
+          "raw_entry": "Donner de pente à. (In wraſtling) to give an advantage unto.",
+          "headword_as_printed": "Donner de pente à",
+          "headword_normalised": "Donner de pente à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pente",
+          "target_gloss": "(In wraſtling) to give an advantage unto.",
+          "cross_references": [],
+          "y_span": [
+            412,
+            433
+          ]
+        },
+        {
+          "raw_entry": "Penteur : m. A Penant; the name of one of the ropes which paſs over the top, or upper part of a Maſt.",
+          "headword_as_printed": "Penteur",
+          "headword_normalised": "Penteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Penant; the name of one of the ropes which paſs over the top, or upper part of a Maſt.",
+          "cross_references": [],
+          "y_span": [
+            432,
+            460
+          ]
+        },
+        {
+          "raw_entry": "Penthiere, as Panthiere.",
+          "headword_as_printed": "Penthiere",
+          "headword_normalised": "Penthiere",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Panthiere.",
+          "cross_references": [
+            "Panthiere"
+          ],
+          "y_span": [
+            458,
+            470
+          ]
+        },
+        {
+          "raw_entry": "Penture : f. The hindge of a door.",
+          "headword_as_printed": "Penture",
+          "headword_normalised": "Penture",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The hindge of a door.",
+          "cross_references": [],
+          "y_span": [
+            467,
+            479
+          ]
+        },
+        {
+          "raw_entry": "Penule : f. A long cloak, fit to be worn in rainy weather.",
+          "headword_as_printed": "Penule",
+          "headword_normalised": "Penule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A long cloak, fit to be worn in rainy weather.",
+          "cross_references": [],
+          "y_span": [
+            476,
+            495
+          ]
+        },
+        {
+          "raw_entry": "Penurie : f. Penury, ſcarcity, need, neceſſity, dearth, lack, want.",
+          "headword_as_printed": "Penurie",
+          "headword_normalised": "Penurie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Penury, ſcarcity, need, neceſſity, dearth, lack, want.",
+          "cross_references": [],
+          "y_span": [
+            495,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Peone : f. Peony, Kings-bloom, roſe of the Mount.",
+          "headword_as_printed": "Peone",
+          "headword_normalised": "Peone",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peony, Kings-bloom, roſe of the Mount.",
+          "cross_references": [],
+          "y_span": [
+            511,
+            532
+          ]
+        },
+        {
+          "raw_entry": "Pepelon : m. The nipple of a dug.",
+          "headword_as_printed": "Pepelon",
+          "headword_normalised": "Pepelon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The nipple of a dug.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            541
+          ]
+        },
+        {
+          "raw_entry": "Pepetiller. To crackle, or ſparkle often.",
+          "headword_as_printed": "Pepetiller",
+          "headword_normalised": "Pepetiller",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To crackle, or ſparkle often.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Pephage. Look Pamphage.",
+          "headword_as_printed": "Pephage",
+          "headword_normalised": "Pephage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Pamphage.",
+          "cross_references": [
+            "Pamphage"
+          ],
+          "y_span": [
+            547,
+            559
+          ]
+        },
+        {
+          "raw_entry": "Pepiant : m. ante : f. Cheeping, peeping, puling, or crying like a young bird; alſo, liſping.",
+          "headword_as_printed": "Pepiant",
+          "headword_normalised": "Pepiant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ante : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cheeping, peeping, puling, or crying like a young bird; alſo, liſping.",
+          "cross_references": [],
+          "y_span": [
+            556,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Pepie : f. The pip.",
+          "headword_as_printed": "Pepie",
+          "headword_normalised": "Pepie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The pip.",
+          "cross_references": [],
+          "y_span": [
+            584,
+            595
+          ]
+        },
+        {
+          "raw_entry": "† Pepiement : m. The cheeping, or peeping of young birds; any ſuch puling noiſe; alſo, a liſping, or faultering in ſpeech.",
+          "headword_as_printed": "Pepiement",
+          "headword_normalised": "Pepiement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The cheeping, or peeping of young birds; any ſuch puling noiſe; alſo, a liſping, or faultering in ſpeech.",
+          "cross_references": [],
+          "y_span": [
+            646,
+            668
+          ]
+        },
+        {
+          "raw_entry": "Pepier : m. as Pepiement.",
+          "headword_as_printed": "Pepier",
+          "headword_normalised": "Pepier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pepiement.",
+          "cross_references": [
+            "Pepiement"
+          ],
+          "y_span": [
+            665,
+            678
+          ]
+        },
+        {
+          "raw_entry": "† Pepier, To peep, cheep, or pule, as a young bird in the neaſt; alſo, to liſp.",
+          "headword_as_printed": "Pepier",
+          "headword_normalised": "Pepier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To peep, cheep, or pule, as a young bird in the neaſt; alſo, to liſp.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Pepier de ſoif. The tongue to peel by reaſon of an extreme thirſt.",
+          "headword_as_printed": "Pepier de ſoif",
+          "headword_normalised": "Pepier de soif",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pepier",
+          "target_gloss": "The tongue to peel by reaſon of an extreme thirſt.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Pepieur : m. A peeper, cheeper, puler.",
+          "headword_as_printed": "Pepieur",
+          "headword_normalised": "Pepieur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A peeper, cheeper, puler.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Pepin : m. A Pippin, or kernel; the ſeed of fruit.",
+          "headword_as_printed": "Pepin",
+          "headword_normalised": "Pepin",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pippin, or kernel; the ſeed of fruit.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            695
+          ]
+        },
+        {
+          "raw_entry": "Les pepins des raiſins. The ſtones of grapes.",
+          "headword_as_printed": "Les pepins des raiſins",
+          "headword_normalised": "Les pepins des raisins",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pepin",
+          "target_gloss": "The ſtones of grapes.",
+          "cross_references": [],
+          "y_span": [
+            692,
+            704
+          ]
+        },
+        {
+          "raw_entry": "Or de pepin: Look Or.",
+          "headword_as_printed": "Or de pepin",
+          "headword_normalised": "Or de pepin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Pepin",
+          "target_gloss": "Look Or.",
+          "cross_references": [
+            "Or"
+          ],
+          "y_span": [
+            703,
+            713
+          ]
+        },
+        {
+          "raw_entry": "Pepinerie : f, A Seed-plot; Nurſery, Nurſing Orchard, or part of an Orchard, wherein the pippins, kernels, or ſtones of fruit be ſowen.",
+          "headword_as_printed": "Pepinerie",
+          "headword_normalised": "Pepinerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f,",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Seed-plot; Nurſery, Nurſing Orchard, or part of an Orchard, wherein the pippins, kernels, or ſtones of fruit be ſowen.",
+          "cross_references": [],
+          "y_span": [
+            711,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Pepiniere : f. as Pepinerie.",
+          "headword_as_printed": "Pepiniere",
+          "headword_normalised": "Pepiniere",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pepinerie.",
+          "cross_references": [
+            "Pepinerie"
+          ],
+          "y_span": [
+            747,
+            758
+          ]
+        },
+        {
+          "raw_entry": "Pepin-percé. (The name of) a certain dry ſweet apple.",
+          "headword_as_printed": "Pepin-percé",
+          "headword_normalised": "Pepin-percé",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(The name of) a certain dry ſweet apple.",
+          "cross_references": [],
+          "y_span": [
+            757,
+            768
+          ]
+        },
+        {
+          "raw_entry": "Pepon : m. A Pompion, or Melon.",
+          "headword_as_printed": "Pepon",
+          "headword_normalised": "Pepon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pompion, or Melon.",
+          "cross_references": [],
+          "y_span": [
+            765,
+            777
+          ]
+        },
+        {
+          "raw_entry": "Pepon Turquois, as Pompon Turquois.",
+          "headword_as_printed": "Pepon Turquois",
+          "headword_normalised": "Pepon Turquois",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pompon Turquois.",
+          "cross_references": [
+            "Pompon Turquois"
+          ],
+          "y_span": [
+            774,
+            785
+          ]
+        },
+        {
+          "raw_entry": "Pepré : m. ée : f. Peppered; ſeaſoned with pepper.",
+          "headword_as_printed": "Pepré",
+          "headword_normalised": "Pepré",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Peppered; ſeaſoned with pepper.",
+          "cross_references": [],
+          "y_span": [
+            782,
+            803
+          ]
+        },
+        {
+          "raw_entry": "Pequatille : f. A Peccadillo; or, as Peccadille.",
+          "headword_as_printed": "Pequatille",
+          "headword_normalised": "Pequatille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Peccadillo; or, as Peccadille.",
+          "cross_references": [
+            "Peccadille"
+          ],
+          "y_span": [
+            800,
+            822
+          ]
+        },
+        {
+          "raw_entry": "† Peque : f. A mare.",
+          "headword_as_printed": "Peque",
+          "headword_normalised": "Peque",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mare.",
+          "cross_references": [],
+          "y_span": [
+            819,
+            830
+          ]
+        },
+        {
+          "raw_entry": "Per : m. as Pair. A Peer; or Paragon; alſo, a match, mate, fellow, companion; alſo, a pair, at game; alſo, a game at Cards, wherein four rewes be laid; one for a pair; the ſecond for moſt of a ſuit; the third for fluſh; and the fourth for a ſequence.",
+          "headword_as_printed": "Per",
+          "headword_normalised": "Per",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Pair. A Peer; or Paragon; alſo, a match, mate, fellow, companion; alſo, a pair, at game; alſo, a game at Cards, wherein four rewes be laid; one for a pair; the ſecond for moſt of a ſuit; the third for fluſh; and the fourth for a ſequence.",
+          "cross_references": [
+            "Pair"
+          ],
+          "y_span": [
+            828,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    },
+    {
+      "col_index": 3,
+      "header": "PER",
+      "printed_line_count": 86,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Per à compaignon. A Peer, match, mate, equal, fellow, comerade.",
+          "headword_as_printed": "Per à compaignon",
+          "headword_normalised": "Per à compaignon",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Per",
+          "target_gloss": "A Peer, match, mate, equal, fellow, comerade.",
+          "cross_references": [],
+          "y_span": [
+            105,
+            127
+          ]
+        },
+        {
+          "raw_entry": "Per ou non per. The game called even and odd.",
+          "headword_as_printed": "Per ou non per",
+          "headword_normalised": "Per ou non per",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Per",
+          "target_gloss": "The game called even and odd.",
+          "cross_references": [],
+          "y_span": [
+            124,
+            143
+          ]
+        },
+        {
+          "raw_entry": "Il entend bien ſon per. He underſtands well enough what he goes about.",
+          "headword_as_printed": "Il entend bien ſon per",
+          "headword_normalised": "Il entend bien son per",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Per",
+          "target_gloss": "He underſtands well enough what he goes about.",
+          "cross_references": [],
+          "y_span": [
+            141,
+            163
+          ]
+        },
+        {
+          "raw_entry": "Pris à per & à la couche, as in Pris.",
+          "headword_as_printed": "Pris à per & à la couche",
+          "headword_normalised": "Pris à per & à la couche",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Per",
+          "target_gloss": "as in Pris.",
+          "cross_references": [
+            "Pris"
+          ],
+          "y_span": [
+            159,
+            172
+          ]
+        },
+        {
+          "raw_entry": "Peragration : f. A peragration, going a-bout, wandering through, travelling over.",
+          "headword_as_printed": "Peragration",
+          "headword_normalised": "Peragration",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A peragration, going a-bout, wandering through, travelling over.",
+          "cross_references": [],
+          "y_span": [
+            168,
+            190
+          ]
+        },
+        {
+          "raw_entry": "Perameſe : f. A ninth, or a proportion of nine, in Muſick.",
+          "headword_as_printed": "Perameſe",
+          "headword_normalised": "Peramese",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ninth, or a proportion of nine, in Muſick.",
+          "cross_references": [],
+          "y_span": [
+            186,
+            209
+          ]
+        },
+        {
+          "raw_entry": "Peratre, as Peraſtre.",
+          "headword_as_printed": "Peratre",
+          "headword_normalised": "Peratre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Peraſtre.",
+          "cross_references": [
+            "Peraſtre"
+          ],
+          "y_span": [
+            205,
+            217
+          ]
+        },
+        {
+          "raw_entry": "Perattendre. To attend throughly, or ſeaſon-ably ; to attend until he have a fit opportunity ; whence ;",
+          "headword_as_printed": "Perattendre",
+          "headword_normalised": "Perattendre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To attend throughly, or ſeaſon-ably ; to attend until he have a fit opportunity ; whence ;",
+          "cross_references": [],
+          "y_span": [
+            213,
+            242
+          ]
+        },
+        {
+          "raw_entry": "Mal attend que ne perattend ; Prov.",
+          "headword_as_printed": "Mal attend que ne perattend",
+          "headword_normalised": "Mal attend que ne perattend",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Perattendre",
+          "target_gloss": "Prov.",
+          "cross_references": [],
+          "y_span": [
+            241,
+            254
+          ]
+        },
+        {
+          "raw_entry": "Perce : f. as Percement ; alſo, that kind of Loach which hath a prickle near unto either of her gills.",
+          "headword_as_printed": "Perce",
+          "headword_normalised": "Perce",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Percement ; alſo, that kind of Loach which hath a prickle near unto either of her gills.",
+          "cross_references": [
+            "Percement"
+          ],
+          "y_span": [
+            251,
+            280
+          ]
+        },
+        {
+          "raw_entry": "Mettre le vin en perce. To pierce or broach wine.",
+          "headword_as_printed": "Mettre le vin en perce",
+          "headword_normalised": "Mettre le vin en perce",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Perce",
+          "target_gloss": "To pierce or broach wine.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            296
+          ]
+        },
+        {
+          "raw_entry": "Percé : m. ée : f. Pierced, bored, gored, thruſt into, or through ; transfixed ; open, full of holes, or windows.",
+          "headword_as_printed": "Percé",
+          "headword_normalised": "Percé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pierced, bored, gored, thruſt into, or through ; transfixed ; open, full of holes, or windows.",
+          "cross_references": [],
+          "y_span": [
+            350,
+            365
+          ]
+        },
+        {
+          "raw_entry": "Chaire percée. A cloſe ſtool.",
+          "headword_as_printed": "Chaire percée",
+          "headword_normalised": "Chaire percée",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Percé",
+          "target_gloss": "A cloſe ſtool.",
+          "cross_references": [],
+          "y_span": [
+            360,
+            370
+          ]
+        },
+        {
+          "raw_entry": "Perce-fueille : f. Through-wax, through-leaf ; (an herb.)",
+          "headword_as_printed": "Perce-fueille",
+          "headword_normalised": "Perce-fueille",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Through-wax, through-leaf ; (an herb.)",
+          "cross_references": [],
+          "y_span": [
+            367,
+            390
+          ]
+        },
+        {
+          "raw_entry": "Percele. Blue-bottle, Blue-blaw, Corn-flower.",
+          "headword_as_printed": "Percele",
+          "headword_normalised": "Percele",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Blue-bottle, Blue-blaw, Corn-flower.",
+          "cross_references": [],
+          "y_span": [
+            396,
+            418
+          ]
+        },
+        {
+          "raw_entry": "Perce-lettre : f. The little inſtrument where-with Secretaries make overtures for the labels with which they cloſe their letters.",
+          "headword_as_printed": "Perce-lettre",
+          "headword_normalised": "Perce-lettre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The little inſtrument where-with Secretaries make overtures for the labels with which they cloſe their letters.",
+          "cross_references": [],
+          "y_span": [
+            422,
+            461
+          ]
+        },
+        {
+          "raw_entry": "Percellé : m. ée : f. Pierced, ſtrucken ; overthrown, beaten down ; abated, abaſhed, ap-paled ; vexed, troubled.",
+          "headword_as_printed": "Percellé",
+          "headword_normalised": "Percellé",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pierced, ſtrucken ; overthrown, beaten down ; abated, abaſhed, ap-paled ; vexed, troubled.",
+          "cross_references": [],
+          "y_span": [
+            459,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Percement : m. A piercing, boring, or go-ring ; a thruſting into, or through.",
+          "headword_as_printed": "Percement",
+          "headword_normalised": "Percement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A piercing, boring, or go-ring ; a thruſting into, or through.",
+          "cross_references": [],
+          "y_span": [
+            486,
+            506
+          ]
+        },
+        {
+          "raw_entry": "Perc'-oreille. (The worm, or inſect, called) an Ear-wig.",
+          "headword_as_printed": "Perc'-oreille",
+          "headword_normalised": "Perc'-oreille",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(The worm, or inſect, called) an Ear-wig.",
+          "cross_references": [],
+          "y_span": [
+            503,
+            516
+          ]
+        },
+        {
+          "raw_entry": "Perce-pain, as Perce-oreille.",
+          "headword_as_printed": "Perce-pain",
+          "headword_normalised": "Perce-pain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Perce-oreille.",
+          "cross_references": [
+            "Perce-oreille"
+          ],
+          "y_span": [
+            512,
+            523
+          ]
+        },
+        {
+          "raw_entry": "† Percepceux : m. euſe : f. (fruicts per-cepceus.) Taken, gathered, received.",
+          "headword_as_printed": "Percepceux",
+          "headword_normalised": "Percepceux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": true,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(fruicts per-cepceus.) Taken, gathered, received.",
+          "cross_references": [],
+          "y_span": [
+            522,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Percepierre : f. (A general name for moſt ſtone-breaking herbs ; but chiefly, for thoſe which we call) Saxifrage, and Sam-phire.",
+          "headword_as_printed": "Percepierre",
+          "headword_normalised": "Percepierre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(A general name for moſt ſtone-breaking herbs ; but chiefly, for thoſe which we call) Saxifrage, and Sam-phire.",
+          "cross_references": [],
+          "y_span": [
+            539,
+            569
+          ]
+        },
+        {
+          "raw_entry": "Percepierre rouge. Red Saxifrage, Felipen-dula, Dropwort.",
+          "headword_as_printed": "Percepierre rouge",
+          "headword_normalised": "Percepierre rouge",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Percepierre",
+          "target_gloss": "Red Saxifrage, Felipen-dula, Dropwort.",
+          "cross_references": [],
+          "y_span": [
+            565,
+            587
+          ]
+        },
+        {
+          "raw_entry": "Perceptible : com. Perceptible, perceive-able, apprehenſible, ſenſible ; alſo, takable, ga-therable, receivable.",
+          "headword_as_printed": "Perceptible",
+          "headword_normalised": "Perceptible",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Perceptible, perceive-able, apprehenſible, ſenſible ; alſo, takable, ga-therable, receivable.",
+          "cross_references": [],
+          "y_span": [
+            592,
+            613
+          ]
+        },
+        {
+          "raw_entry": "Perception : f. A perception ; a perceiving, apprehending, underſtanding ; alſo, a gathering, taking, receiving of.",
+          "headword_as_printed": "Perception",
+          "headword_normalised": "Perception",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A perception ; a perceiving, apprehending, underſtanding ; alſo, a gathering, taking, receiving of.",
+          "cross_references": [],
+          "y_span": [
+            610,
+            631
+          ]
+        },
+        {
+          "raw_entry": "Percer. To pierce, gore, transfix ; thruſt in-to, bore through.",
+          "headword_as_printed": "Percer",
+          "headword_normalised": "Percer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To pierce, gore, transfix ; thruſt in-to, bore through.",
+          "cross_references": [],
+          "y_span": [
+            628,
+            651
+          ]
+        },
+        {
+          "raw_entry": "Percer une maiſon. To break open, or into, a houſe.",
+          "headword_as_printed": "Percer une maiſon",
+          "headword_normalised": "Percer une maison",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Percer",
+          "target_gloss": "To break open, or into, a houſe.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            669
+          ]
+        },
+        {
+          "raw_entry": "Percer le mors. A horſe to thruſt his tongue with eaſe, and at liberty, under the Port of his Bit.",
+          "headword_as_printed": "Percer le mors",
+          "headword_normalised": "Percer le mors",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Percer",
+          "target_gloss": "A horſe to thruſt his tongue with eaſe, and at liberty, under the Port of his Bit.",
+          "cross_references": [],
+          "y_span": [
+            666,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Percet : m, A Peach.",
+          "headword_as_printed": "Percet",
+          "headword_normalised": "Percet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Peach.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Perceu : m. euë : f. Taken, gathered, re-ceived.",
+          "headword_as_printed": "Perceu",
+          "headword_normalised": "Perceu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Taken, gathered, re-ceived.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            686
+          ]
+        },
+        {
+          "raw_entry": "Perche : f. A pearch to hang things, or ſet Hawks on ; alſo, the Pearch-fiſh ; alſo, the beam of a Bucks head, and the broach of a Stags ; al-ſo, the pearch, pole, or big rod wherewith land is meaſured ; and which though it contain not, all France over, one and the ſame number of feet (for in ſome places it is 20, in others 22, in others 25, and in others but 18. the moſt gene-ral, and moſt uſual one) yet is it every where ſix fathoms, or Toiſes, the different ſcantling where-of cauſes ſo great a difference of Perches, in ſeveral places.",
+          "headword_as_printed": "Perche",
+          "headword_normalised": "Perche",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A pearch to hang things, or ſet Hawks on ; alſo, the Pearch-fiſh ; alſo, the beam of a Bucks head, and the broach of a Stags ; al-ſo, the pearch, pole, or big rod wherewith land is meaſured ; and which though it contain not, all France over, one and the ſame number of feet (for in ſome places it is 20, in others 22, in others 25, and in others but 18. the moſt gene-ral, and moſt uſual one) yet is it every where ſix fathoms, or Toiſes, the different ſcantling where-of cauſes ſo great a difference of Perches, in ſeveral places.",
+          "cross_references": [],
+          "y_span": [
+            685,
+            794
+          ]
+        },
+        {
+          "raw_entry": "Les perches d'un bouc ſauvage. The head, or or horns of a wild Goat.",
+          "headword_as_printed": "Les perches d'un bouc ſauvage",
+          "headword_normalised": "Les perches d'un bouc sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Perche",
+          "target_gloss": "The head, or or horns of a wild Goat.",
+          "cross_references": [],
+          "y_span": [
+            790,
+            812
+          ]
+        },
+        {
+          "raw_entry": "Perche de mer. The ſea Pearch, a wholſom, rough-finn'd, and tongueleſs, rock-fiſh.",
+          "headword_as_printed": "Perche de mer",
+          "headword_normalised": "Perche de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Perche",
+          "target_gloss": "The ſea Pearch, a wholſom, rough-finn'd, and tongueleſs, rock-fiſh.",
+          "cross_references": [],
+          "y_span": [
+            809,
+            831
+          ]
+        },
+        {
+          "raw_entry": "Perché : m. ée : f. Pearched, placed, or ſet (as a bird) on a pearch, or on the bough of a tree ; alſo, propped, ſupported, or underſet with pearches, or poles.",
+          "headword_as_printed": "Perché",
+          "headword_normalised": "Perché",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Pearched, placed, or ſet (as a bird) on a pearch, or on the bough of a tree ; alſo, propped, ſupported, or underſet with pearches, or poles.",
+          "cross_references": [],
+          "y_span": [
+            827,
+            859
+          ]
+        },
+        {
+          "raw_entry": "Il l'a perchè à un arbre. He hath hanged him on a tree.",
+          "headword_as_printed": "Il l'a perchè à un arbre",
+          "headword_normalised": "Il l'a perchè à un arbre",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Perché",
+          "target_gloss": "He hath hanged him on a tree.",
+          "cross_references": [],
+          "y_span": [
+            855,
+            885
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": false
+    }
+  ],
+  "stitched_continuations": [],
+  "_meta": {
+    "source_pass": "pass1",
+    "audit_passed": true,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n448/mode/1up",
+    "width": 6144,
+    "height": 10288,
+    "deskew_deg": 0.16,
+    "frame": {
+      "x_left": 344,
+      "x_div1": 2012,
+      "x_div2": 3672,
+      "x_right": 5344,
+      "y_frame_top": 792,
+      "y_header_bot": 1048,
+      "y_frame_bot": 9184
+    },
+    "vision_col_lines": [
+      73,
+      85,
+      83
+    ]
+  }
+}

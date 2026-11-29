@@ -1,0 +1,1782 @@
+{
+  "leaf_num": 394,
+  "part": "french_to_english",
+  "layout_type": "three_column_dictionary",
+  "running_headers": [
+    "MEN",
+    "MER",
+    "MER"
+  ],
+  "signature": "B bb 2",
+  "catchword": "every",
+  "columns": [
+    {
+      "col_index": 1,
+      "header": "MEN",
+      "printed_line_count": 78,
+      "leading_continuation_text": null,
+      "entries": [
+        {
+          "raw_entry": "Mente ſauvage. Horſe mint, wild mints; al- ſo, water mint.",
+          "headword_as_printed": "Mente ſauvage",
+          "headword_normalised": "Mente sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mente",
+          "target_gloss": "Horſe mint, wild mints; al- ſo, water mint.",
+          "cross_references": [],
+          "y_span": [
+            115,
+            144
+          ]
+        },
+        {
+          "raw_entry": "Mentereau : m. A fabler, fibber, pretty lyer.",
+          "headword_as_printed": "Mentereau",
+          "headword_normalised": "Mentereau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A fabler, fibber, pretty lyer.",
+          "cross_references": [],
+          "y_span": [
+            160,
+            181
+          ]
+        },
+        {
+          "raw_entry": "Menterie : f. A lying, cogging, foiſting, fabling, fibbing ; alſo, a lye.",
+          "headword_as_printed": "Menterie",
+          "headword_normalised": "Menterie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lying, cogging, foiſting, fabling, fibbing ; alſo, a lye.",
+          "cross_references": [],
+          "y_span": [
+            193,
+            206
+          ]
+        },
+        {
+          "raw_entry": "Menteur : m. A lyer, fibber, foiſter, fabler, cogger, leaſing-munger, falſe limmer.",
+          "headword_as_printed": "Menteur",
+          "headword_normalised": "Menteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A lyer, fibber, foiſter, fabler, cogger, leaſing-munger, falſe limmer.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            213
+          ]
+        },
+        {
+          "raw_entry": "Homme plaideur menteur ; Prov. See Plaideur.",
+          "headword_as_printed": "Homme plaideur menteur",
+          "headword_normalised": "Homme plaideur menteur",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menteur",
+          "target_gloss": "Prov. See Plaideur.",
+          "cross_references": [
+            "Plaideur"
+          ],
+          "y_span": [
+            211,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Menteuſement. Moſt untruly, very falſly.",
+          "headword_as_printed": "Menteuſement",
+          "headword_normalised": "Menteusement",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Moſt untruly, very falſly.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Menteux: m. euſe : f. Full of lyes, fraught with leaſings, fables, untruths.",
+          "headword_as_printed": "Menteux",
+          "headword_normalised": "Menteux",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. euſe : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Full of lyes, fraught with leaſings, fables, untruths.",
+          "cross_references": [],
+          "y_span": [
+            211,
+            224
+          ]
+        },
+        {
+          "raw_entry": "Menthaſtre : m. Calamint, mountain mint.",
+          "headword_as_printed": "Menthaſtre",
+          "headword_normalised": "Menthastre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Calamint, mountain mint.",
+          "cross_references": [],
+          "y_span": [
+            219,
+            231
+          ]
+        },
+        {
+          "raw_entry": "Menthe. Look Mente.",
+          "headword_as_printed": "Menthe",
+          "headword_normalised": "Menthe",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Look Mente.",
+          "cross_references": [
+            "Mente"
+          ],
+          "y_span": [
+            228,
+            240
+          ]
+        },
+        {
+          "raw_entry": "Menti: m. ie: f. Lyed, feigned, foiſted, fabled.",
+          "headword_as_printed": "Menti",
+          "headword_normalised": "Menti",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Lyed, feigned, foiſted, fabled.",
+          "cross_references": [],
+          "y_span": [
+            235,
+            248
+          ]
+        },
+        {
+          "raw_entry": "Mentibules : f. The jaws.",
+          "headword_as_printed": "Mentibules",
+          "headword_normalised": "Mentibules",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The jaws.",
+          "cross_references": [],
+          "y_span": [
+            245,
+            255
+          ]
+        },
+        {
+          "raw_entry": "Mention : f. Mention; remembrance ; a no- mination, or naming of ; talk had, ſpeech paſ- ſed, of.",
+          "headword_as_printed": "Mention",
+          "headword_normalised": "Mention",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mention; remembrance ; a no- mination, or naming of ; talk had, ſpeech paſ- ſed, of.",
+          "cross_references": [],
+          "y_span": [
+            253,
+            283
+          ]
+        },
+        {
+          "raw_entry": "Mentionné : m. ée: f. Mentioned ; nomi- nated ; named, remembred ; ſomewhat ſpoken, or talked of ; touched in diſcourſe.",
+          "headword_as_printed": "Mentionné",
+          "headword_normalised": "Mentionné",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ée: f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mentioned ; nomi- nated ; named, remembred ; ſomewhat ſpoken, or talked of ; touched in diſcourſe.",
+          "cross_references": [],
+          "y_span": [
+            278,
+            308
+          ]
+        },
+        {
+          "raw_entry": "Mentionner. To mention ; remember ; no- minate, name ; ſpeak or talk of ; touch in diſcourſe.",
+          "headword_as_printed": "Mentionner",
+          "headword_normalised": "Mentionner",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To mention ; remember ; no- minate, name ; ſpeak or talk of ; touch in diſcourſe.",
+          "cross_references": [],
+          "y_span": [
+            304,
+            333
+          ]
+        },
+        {
+          "raw_entry": "Mentir. To lye, fib, fable, cog, foiſt, feign, forge untruths, coin leaſings ; tell a lye ; alſo , to do any thing contrary to it ſelf ; whence",
+          "headword_as_printed": "Mentir",
+          "headword_normalised": "Mentir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To lye, fib, fable, cog, foiſt, feign, forge untruths, coin leaſings ; tell a lye ; alſo , to do any thing contrary to it ſelf ; whence",
+          "cross_references": [],
+          "y_span": [
+            331,
+            367
+          ]
+        },
+        {
+          "raw_entry": "Bon cœur ne peut mentir ; Prov. An ho- neſt heart cannot utter (or be the Author of) an untruth; and",
+          "headword_as_printed": "Bon cœur ne peut mentir",
+          "headword_normalised": "Bon cœur ne peut mentir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mentir",
+          "target_gloss": "Prov. An ho- neſt heart cannot utter (or be the Author of) an untruth; and",
+          "cross_references": [],
+          "y_span": [
+            364,
+            393
+          ]
+        },
+        {
+          "raw_entry": "Le bon ſang ne peut mentir. A noble nature will not yield unto baſe conditions ; or cannot, when occaſion is offered, conceal it ſelf.",
+          "headword_as_printed": "Le bon ſang ne peut mentir",
+          "headword_normalised": "Le bon sang ne peut mentir",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mentir",
+          "target_gloss": "A noble nature will not yield unto baſe conditions ; or cannot, when occaſion is offered, conceal it ſelf.",
+          "cross_references": [],
+          "y_span": [
+            390,
+            422
+          ]
+        },
+        {
+          "raw_entry": "Mentir comme un arracheur de dents. To lye like a tooth-drawer ; (we ſay that Bar- bers have all the news in a Country ; and they that tell much news tell many a lye.)",
+          "headword_as_printed": "Mentir comme un arracheur de dents",
+          "headword_normalised": "Mentir comme un arracheur de dents",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mentir",
+          "target_gloss": "To lye like a tooth-drawer ; (we ſay that Bar- bers have all the news in a Country ; and they that tell much news tell many a lye.)",
+          "cross_references": [],
+          "y_span": [
+            425,
+            461
+          ]
+        },
+        {
+          "raw_entry": "On ne doit point mentir en Vin ; Prov. Wine telleth truth, and ſhould not be belyed.",
+          "headword_as_printed": "On ne doit point mentir en Vin",
+          "headword_normalised": "On ne doit point mentir en Vin",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mentir",
+          "target_gloss": "Prov. Wine telleth truth, and ſhould not be belyed.",
+          "cross_references": [],
+          "y_span": [
+            460,
+            489
+          ]
+        },
+        {
+          "raw_entry": "Menton : m. The chin.",
+          "headword_as_printed": "Menton",
+          "headword_normalised": "Menton",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The chin.",
+          "cross_references": [],
+          "y_span": [
+            487,
+            497
+          ]
+        },
+        {
+          "raw_entry": "Lever le menton à. To harden, aſſure, hearten, imbolden, incourage.",
+          "headword_as_printed": "Lever le menton à",
+          "headword_normalised": "Lever le menton à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menton",
+          "target_gloss": "To harden, aſſure, hearten, imbolden, incourage.",
+          "cross_references": [],
+          "y_span": [
+            494,
+            515
+          ]
+        },
+        {
+          "raw_entry": "Rabaiſſer le menton à. To humble, deject, bring low, pluck down.",
+          "headword_as_printed": "Rabaiſſer le menton à",
+          "headword_normalised": "Rabaisser le menton à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menton",
+          "target_gloss": "To humble, deject, bring low, pluck down.",
+          "cross_references": [],
+          "y_span": [
+            512,
+            533
+          ]
+        },
+        {
+          "raw_entry": "Tenir le menton à. To ſuccour, favour, ſup- port, maintain, uphold.",
+          "headword_as_printed": "Tenir le menton à",
+          "headword_normalised": "Tenir le menton à",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menton",
+          "target_gloss": "To ſuccour, favour, ſup- port, maintain, uphold.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            550
+          ]
+        },
+        {
+          "raw_entry": "Celuy peut hardiment nager à qui l'on ſouſtient le menton ; Prov. He muſt needs ſwim that is held up by the chin (ſay we.)",
+          "headword_as_printed": "Celuy peut hardiment nager à qui l'on ſouſtient le menton",
+          "headword_normalised": "Celuy peut hardiment nager à qui l'on soustient le menton",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menton",
+          "target_gloss": "Prov. He muſt needs ſwim that is held up by the chin (ſay we.)",
+          "cross_references": [],
+          "y_span": [
+            547,
+            585
+          ]
+        },
+        {
+          "raw_entry": "La vertu ne fut jamais à menton blanc ; Prov. Vertue never grew old, the vigour there- of did never decay.",
+          "headword_as_printed": "La vertu ne fut jamais à menton blanc",
+          "headword_normalised": "La vertu ne fut jamais à menton blanc",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menton",
+          "target_gloss": "Prov. Vertue never grew old, the vigour there- of did never decay.",
+          "cross_references": [],
+          "y_span": [
+            591,
+            610
+          ]
+        },
+        {
+          "raw_entry": "Mentonnier : m. ere : f. Of, or belonging to, the chin.",
+          "headword_as_printed": "Mentonnier",
+          "headword_normalised": "Mentonnier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to, the chin.",
+          "cross_references": [],
+          "y_span": [
+            608,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Mentule : f. A mans yard. ¶ Rab.",
+          "headword_as_printed": "Mentule",
+          "headword_normalised": "Mentule",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A mans yard. ¶ Rab.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            634
+          ]
+        },
+        {
+          "raw_entry": "Menu. Le menu. The pretty diſhes, or fine meat at Table ; alſo, the head, feet, and paunch of a ſheep.",
+          "headword_as_printed": "Menu",
+          "headword_normalised": "Menu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Le menu. The pretty diſhes, or fine meat at Table ; alſo, the head, feet, and paunch of a ſheep.",
+          "cross_references": [],
+          "y_span": [
+            634,
+            661
+          ]
+        },
+        {
+          "raw_entry": "Menu : m. uë : f. Little, ſmall, fine, thin, ſlender, ſubtil, exile.",
+          "headword_as_printed": "Menu",
+          "headword_normalised": "Menu",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. uë : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Little, ſmall, fine, thin, ſlender, ſubtil, exile.",
+          "cross_references": [],
+          "y_span": [
+            659,
+            714
+          ]
+        },
+        {
+          "raw_entry": "Menus droicts. All vails, or fees belonging to an officer ; and particularly, the head, feet , skin , and intrals of a ſlaughtered beaſt ; or all ſuch parts as a Cook , or yeoman of the ſlaughter-houſe, reſerves for him- ſelf.",
+          "headword_as_printed": "Menus droicts",
+          "headword_normalised": "Menus droicts",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "All vails, or fees belonging to an officer ; and particularly, the head, feet , skin , and intrals of a ſlaughtered beaſt ; or all ſuch parts as a Cook , or yeoman of the ſlaughter-houſe, reſerves for him- ſelf.",
+          "cross_references": [],
+          "y_span": [
+            729,
+            792
+          ]
+        },
+        {
+          "raw_entry": "Menus panais. The white Mallow, marſh Mallow, mooriſh Mallow.",
+          "headword_as_printed": "Menus panais",
+          "headword_normalised": "Menus panais",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "The white Mallow, marſh Mallow, mooriſh Mallow.",
+          "cross_references": [],
+          "y_span": [
+            797,
+            810
+          ]
+        },
+        {
+          "raw_entry": "Menues penſées. Paunſies, Hearts-eaſe, love or live in idleneſſe ; alſo, idle, private, or pretty thoughts.",
+          "headword_as_printed": "Menues penſées",
+          "headword_normalised": "Menues pensées",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "Paunſies, Hearts-eaſe, love or live in idleneſſe ; alſo, idle, private, or pretty thoughts.",
+          "cross_references": [],
+          "y_span": [
+            806,
+            835
+          ]
+        },
+        {
+          "raw_entry": "Le menu peuple. The vulgar ; the rude mul- titude ; the meaner ſort ; the raſcal, or common people.",
+          "headword_as_printed": "Le menu peuple",
+          "headword_normalised": "Le menu peuple",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "The vulgar ; the rude mul- titude ; the meaner ſort ; the raſcal, or common people.",
+          "cross_references": [],
+          "y_span": [
+            833,
+            843
+          ]
+        },
+        {
+          "raw_entry": "Menus poetaſtres. Common, paultry, trivial, ignorant, Poets.",
+          "headword_as_printed": "Menus poetaſtres",
+          "headword_normalised": "Menus poetastres",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "Common, paultry, trivial, ignorant, Poets.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Menus propos. Short ſpeeches, pretty ſayings, pleaſant conferences ; alſo, idle chat.",
+          "headword_as_printed": "Menus propos",
+          "headword_normalised": "Menus propos",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "Short ſpeeches, pretty ſayings, pleaſant conferences ; alſo, idle chat.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Menu ver, ou verd. The fur Minever ; alſo, the beaſt that bears it.",
+          "headword_as_printed": "Menu ver, ou verd",
+          "headword_normalised": "Menu ver, ou verd",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "The fur Minever ; alſo, the beaſt that bears it.",
+          "cross_references": [],
+          "y_span": [
+            840,
+            850
+          ]
+        },
+        {
+          "raw_entry": "Par le menu. By parcels, by pieces, by re-",
+          "headword_as_printed": "Par le menu",
+          "headword_normalised": "Par le menu",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Menu",
+          "target_gloss": "By parcels, by pieces, by re-",
+          "cross_references": [],
+          "y_span": [
+            848,
+            863
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 2,
+      "header": "MER",
+      "printed_line_count": 85,
+      "leading_continuation_text": "tail, piecemeal.",
+      "entries": [
+        {
+          "raw_entry": "Menüailles : f. Small ware, ſmall traſh, ſmall offals; a great ſort of little pieces, trinkets, or trifles.",
+          "headword_as_printed": "Menüailles",
+          "headword_normalised": "Menüailles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small ware, ſmall traſh, ſmall offals; a great ſort of little pieces, trinkets, or trifles.",
+          "cross_references": [],
+          "y_span": [
+            123,
+            152
+          ]
+        },
+        {
+          "raw_entry": "Menuëment. Smally, ſlenderly, thinly, by little parcels, or pieces.",
+          "headword_as_printed": "Menuëment",
+          "headword_normalised": "Menuëment",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smally, ſlenderly, thinly, by little parcels, or pieces.",
+          "cross_references": [],
+          "y_span": [
+            149,
+            170
+          ]
+        },
+        {
+          "raw_entry": "Menuet : m. The name of a ſweet apple, that yields excellent Cyder.",
+          "headword_as_printed": "Menuet",
+          "headword_normalised": "Menuet",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The name of a ſweet apple, that yields excellent Cyder.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            186
+          ]
+        },
+        {
+          "raw_entry": "Menuët : m. ette : f. Smalliſh, little, pretty, fine, thin.",
+          "headword_as_printed": "Menuët",
+          "headword_normalised": "Menuët",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ette : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smalliſh, little, pretty, fine, thin.",
+          "cross_references": [],
+          "y_span": [
+            182,
+            204
+          ]
+        },
+        {
+          "raw_entry": "Menuëté : f. Smalneſs, littleneſſe, exility, ſlenderneſſe, fineneſſe, thinneſſe.",
+          "headword_as_printed": "Menuëté",
+          "headword_normalised": "Menuëté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smalneſs, littleneſſe, exility, ſlenderneſſe, fineneſſe, thinneſſe.",
+          "cross_references": [],
+          "y_span": [
+            201,
+            229
+          ]
+        },
+        {
+          "raw_entry": "Menuïſailles : f. Small traſh, ſlender toyes, little trifles, or offals; alſo, as Menus droicts; or, the head, feet, and paunch of an edible creature.",
+          "headword_as_printed": "Menuïſailles",
+          "headword_normalised": "Menuïsailles",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small traſh, ſlender toyes, little trifles, or offals; alſo, as Menus droicts; or, the head, feet, and paunch of an edible creature.",
+          "cross_references": [
+            "Menus droicts"
+          ],
+          "y_span": [
+            252,
+            272
+          ]
+        },
+        {
+          "raw_entry": "Menuïſe : f. Small fiſh of divers ſorts; or the ſmall fry of fiſh caſt into a Pond, &c. for the ſtoring thereof; alſo, a kind of net wherewith ſuch fiſh may be caught; alſo, any ſmall traſh, guts or garbage; and the gobbets or parings of fiſh, cut and caſt away by Fiſhmongers; alſo, a ſmall Gudgeon, or fiſh bred of the ſpawn, but never growing to the bigneſſe of a Gudgeon.",
+          "headword_as_printed": "Menuïſe",
+          "headword_normalised": "Menuïse",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small fiſh of divers ſorts; or the ſmall fry of fiſh caſt into a Pond, &c. for the ſtoring thereof; alſo, a kind of net wherewith ſuch fiſh may be caught; alſo, any ſmall traſh, guts or garbage; and the gobbets or parings of fiſh, cut and caſt away by Fiſhmongers; alſo, a ſmall Gudgeon, or fiſh bred of the ſpawn, but never growing to the bigneſſe of a Gudgeon.",
+          "cross_references": [],
+          "y_span": [
+            269,
+            332
+          ]
+        },
+        {
+          "raw_entry": "Menniſement : m. A miniſhing, extenuating, making ſmall; a crumbling, or breaking very ſmall.",
+          "headword_as_printed": "Menniſement",
+          "headword_normalised": "Mennisement",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A miniſhing, extenuating, making ſmall; a crumbling, or breaking very ſmall.",
+          "cross_references": [],
+          "y_span": [
+            327,
+            358
+          ]
+        },
+        {
+          "raw_entry": "Menuïſer. To miniſh, extenuate, impair very much, make very ſmall; to crumble; to grind, break, or cut ſmall.",
+          "headword_as_printed": "Menuïſer",
+          "headword_normalised": "Menuïser",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "To miniſh, extenuate, impair very much, make very ſmall; to crumble; to grind, break, or cut ſmall.",
+          "cross_references": [],
+          "y_span": [
+            355,
+            384
+          ]
+        },
+        {
+          "raw_entry": "Menuiſerie : f. Cieling, wainſcotting, Joyners work; alſo, any ſmall work.",
+          "headword_as_printed": "Menuiſerie",
+          "headword_normalised": "Menuiserie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Cieling, wainſcotting, Joyners work; alſo, any ſmall work.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            401
+          ]
+        },
+        {
+          "raw_entry": "Menuïſeté : f. Smalneſſe, littleneſſe, thinneſſe, fineneſſe, exility, ſlenderneſſe.",
+          "headword_as_printed": "Menuïſeté",
+          "headword_normalised": "Menuïseté",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Smalneſſe, littleneſſe, thinneſſe, fineneſſe, exility, ſlenderneſſe.",
+          "cross_references": [],
+          "y_span": [
+            398,
+            427
+          ]
+        },
+        {
+          "raw_entry": "Menuiſier : m. A Joyner.",
+          "headword_as_printed": "Menuiſier",
+          "headword_normalised": "Menuisier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Joyner.",
+          "cross_references": [],
+          "y_span": [
+            426,
+            436
+          ]
+        },
+        {
+          "raw_entry": "Menuiſier : m. ere : f. Of, or belonging to, a Joyner, or to Joyners work.",
+          "headword_as_printed": "Menuiſier",
+          "headword_normalised": "Menuisier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ere : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of, or belonging to, a Joyner, or to Joyners work.",
+          "cross_references": [],
+          "y_span": [
+            434,
+            444
+          ]
+        },
+        {
+          "raw_entry": "Menuſaillerie : f. Small ſtuff.",
+          "headword_as_printed": "Menuſaillerie",
+          "headword_normalised": "Menusaillerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small ſtuff.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            453
+          ]
+        },
+        {
+          "raw_entry": "Menuville : f. as Manivelle (in the laſt ſence.)",
+          "headword_as_printed": "Menuville",
+          "headword_normalised": "Menuville",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Manivelle (in the laſt ſence.)",
+          "cross_references": [
+            "Manivelle"
+          ],
+          "y_span": [
+            450,
+            471
+          ]
+        },
+        {
+          "raw_entry": "Meon : m. Mew, Spignel, Baldimony, Bear-wort.",
+          "headword_as_printed": "Meon",
+          "headword_normalised": "Meon",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mew, Spignel, Baldimony, Bear-wort.",
+          "cross_references": [],
+          "y_span": [
+            469,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Mequine : as Mechine. ¶ Pic.",
+          "headword_as_printed": "Mequine",
+          "headword_normalised": "Mequine",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mechine. ¶ Pic.",
+          "cross_references": [
+            "Mechine"
+          ],
+          "y_span": [
+            484,
+            498
+          ]
+        },
+        {
+          "raw_entry": "Mer : f. The Sea; the Main; alſo, the hollowneſſe, or channel of a Wine-preſs; the round concavity wherein the grapes are preſſed.",
+          "headword_as_printed": "Mer",
+          "headword_normalised": "Mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The Sea; the Main; alſo, the hollowneſſe, or channel of a Wine-preſs; the round concavity wherein the grapes are preſſed.",
+          "cross_references": [],
+          "y_span": [
+            529,
+            565
+          ]
+        },
+        {
+          "raw_entry": "Mer d'amont. The Adriatick Sea; the Sea wherein Venice doth ſtand.",
+          "headword_as_printed": "Mer d'amont",
+          "headword_normalised": "Mer d'amont",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "The Adriatick Sea; the Sea wherein Venice doth ſtand.",
+          "cross_references": [],
+          "y_span": [
+            564,
+            583
+          ]
+        },
+        {
+          "raw_entry": "Mer d'aval. The Tyrrhenian, or Tuſcane Sea.",
+          "headword_as_printed": "Mer d'aval",
+          "headword_normalised": "Mer d'aval",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "The Tyrrhenian, or Tuſcane Sea.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            601
+          ]
+        },
+        {
+          "raw_entry": "Mer majour. The Euxine Sea; the ſea which divides Europe from Aſia.",
+          "headword_as_printed": "Mer majour",
+          "headword_normalised": "Mer majour",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "The Euxine Sea; the ſea which divides Europe from Aſia.",
+          "cross_references": [],
+          "y_span": [
+            606,
+            628
+          ]
+        },
+        {
+          "raw_entry": "Mer de procez. An infinite, or endleſs ſute.",
+          "headword_as_printed": "Mer de procez",
+          "headword_normalised": "Mer de procez",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "An infinite, or endleſs ſute.",
+          "cross_references": [],
+          "y_span": [
+            634,
+            644
+          ]
+        },
+        {
+          "raw_entry": "Diable de mer. A ſea-Coot, or Cormorant.",
+          "headword_as_printed": "Diable de mer",
+          "headword_normalised": "Diable de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "A ſea-Coot, or Cormorant.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            652
+          ]
+        },
+        {
+          "raw_entry": "La grande mer. The firſt bull of Priviledges granted (by Paulus tertius) unto the Jeſuits.",
+          "headword_as_printed": "La grande mer",
+          "headword_normalised": "La grande mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "The firſt bull of Priviledges granted (by Paulus tertius) unto the Jeſuits.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Verd de mer. Sea-green colour.",
+          "headword_as_printed": "Verd de mer",
+          "headword_normalised": "Verd de mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "Sea-green colour.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            652
+          ]
+        },
+        {
+          "raw_entry": "Entre deux mers. Is underſtood of the Country that lyes between the two large Gaſcon Rivers Dordonne, and Garonne.",
+          "headword_as_printed": "Entre deux mers",
+          "headword_normalised": "Entre deux mers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "Is underſtood of the Country that lyes between the two large Gaſcon Rivers Dordonne, and Garonne.",
+          "cross_references": [],
+          "y_span": [
+            641,
+            678
+          ]
+        },
+        {
+          "raw_entry": "Meſler la mer, & le ciel. To make a horrible confuſion.",
+          "headword_as_printed": "Meſler la mer, & le ciel",
+          "headword_normalised": "Mesler la mer, & le ciel",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "To make a horrible confuſion.",
+          "cross_references": [],
+          "y_span": [
+            676,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Singler en haute mer. To ſail in the Main; to have ſtuff enough to work on, the world at will.",
+          "headword_as_printed": "Singler en haute mer",
+          "headword_normalised": "Singler en haute mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "To ſail in the Main; to have ſtuff enough to work on, the world at will.",
+          "cross_references": [],
+          "y_span": [
+            693,
+            722
+          ]
+        },
+        {
+          "raw_entry": "Tenir la mer. To command at, or be maſter of, the Sea.",
+          "headword_as_printed": "Tenir la mer",
+          "headword_normalised": "Tenir la mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "To command at, or be maſter of, the Sea.",
+          "cross_references": [],
+          "y_span": [
+            719,
+            740
+          ]
+        },
+        {
+          "raw_entry": "Tenir à la mer. To work, or ſail againſt the tyde.",
+          "headword_as_printed": "Tenir à la mer",
+          "headword_normalised": "Tenir à la mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "To work, or ſail againſt the tyde.",
+          "cross_references": [],
+          "y_span": [
+            737,
+            756
+          ]
+        },
+        {
+          "raw_entry": "Celuy qui ſe met ſur la mer, ou il eſt fol, ou il eſt pouvre, ou il a envie de mourir; Prov. He that unto the ſea commits his body, is either poor, or deſperate, or a noddy.",
+          "headword_as_printed": "Celuy qui ſe met ſur la mer, ou il eſt fol, ou il eſt pouvre, ou il a envie de mourir",
+          "headword_normalised": "Celuy qui se met sur la mer, ou il est fol, ou il est pouvre, ou il a envie de mourir",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "He that unto the ſea commits his body, is either poor, or deſperate, or a noddy.",
+          "cross_references": [],
+          "y_span": [
+            770,
+            800
+          ]
+        },
+        {
+          "raw_entry": "Goutte à goutte la mer s'eſgoute; Prov. Look Eſgouter.",
+          "headword_as_printed": "Goutte à goutte la mer s'eſgoute",
+          "headword_normalised": "Goutte à goutte la mer s'esgoute",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "Look Eſgouter.",
+          "cross_references": [
+            "Eſgouter"
+          ],
+          "y_span": [
+            796,
+            817
+          ]
+        },
+        {
+          "raw_entry": "Les Rivieres retournent en la mer; Prov. (Said when Princes do ſqueeze out of their ſpungie Officers, the moiſture which they have purloyned from them.)",
+          "headword_as_printed": "Les Rivieres retournent en la mer",
+          "headword_normalised": "Les Rivieres retournent en la mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "(Said when Princes do ſqueeze out of their ſpungie Officers, the moiſture which they have purloyned from them.)",
+          "cross_references": [],
+          "y_span": [
+            815,
+            851
+          ]
+        },
+        {
+          "raw_entry": "Qui envoye chetif à la mer il n'en rap-",
+          "headword_as_printed": "Qui envoye chetif à la mer il n'en rap-",
+          "headword_normalised": "Qui envoye chetif à la mer il n'en rap-",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "",
+          "cross_references": [],
+          "y_span": [
+            848,
+            861
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    },
+    {
+      "col_index": 3,
+      "header": "MER",
+      "printed_line_count": 84,
+      "leading_continuation_text": "porte ne poiſſon, ne ſel ; Prov. A man either loſes, or gets naught, by ſending an unfit meſſenger.",
+      "entries": [
+        {
+          "raw_entry": "Qui eſt ſur la mer ne fait pas des vents ce qu'il veut ; Prov. Winds are not ſubject unto thoſe that ſail.",
+          "headword_as_printed": "Qui eſt ſur la mer ne fait pas des vents ce qu'il veut",
+          "headword_normalised": "Qui est sur la mer ne fait pas des vents ce qu'il veut",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "Winds are not ſubject unto thoſe that ſail.",
+          "cross_references": [],
+          "y_span": [
+            139,
+            166
+          ]
+        },
+        {
+          "raw_entry": "Qui veut apprendre à prier aille ſouvent ſur la mer ; Prov. He that will learn to pray, let him go oft to ſea.",
+          "headword_as_printed": "Qui veut apprendre à prier aille ſouvent ſur la mer",
+          "headword_normalised": "Qui veut apprendre à prier aille souvent sur la mer",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mer",
+          "target_gloss": "He that will learn to pray, let him go oft to ſea.",
+          "cross_references": [],
+          "y_span": [
+            165,
+            194
+          ]
+        },
+        {
+          "raw_entry": "Merane : for Mejane. ¶ Rab.",
+          "headword_as_printed": "Merane",
+          "headword_normalised": "Merane",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "for Mejane. ¶ Rab.",
+          "cross_references": [
+            "Mejane"
+          ],
+          "y_span": [
+            191,
+            202
+          ]
+        },
+        {
+          "raw_entry": "Meratre : f. A ſtepmother.",
+          "headword_as_printed": "Meratre",
+          "headword_normalised": "Meratre",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A ſtepmother.",
+          "cross_references": [],
+          "y_span": [
+            199,
+            211
+          ]
+        },
+        {
+          "raw_entry": "Merc de Chaſtel ; du Gibet ; de la Juſtice. The ſeat, the place, or mark of the houſe of a Lord Chaſtelain, and of (his) Gibbet, or Gallows, which be ſigns of high Juriſdiction.",
+          "headword_as_printed": "Merc de Chaſtel ; du Gibet ; de la Juſtice",
+          "headword_normalised": "Merc de Chastel ; du Gibet ; de la Justice",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The ſeat, the place, or mark of the houſe of a Lord Chaſtelain, and of (his) Gibbet, or Gallows, which be ſigns of high Juriſdiction.",
+          "cross_references": [],
+          "y_span": [
+            205,
+            245
+          ]
+        },
+        {
+          "raw_entry": "Mercadant : m. A poor merchant, paultry tradeſman ; one that deals but for ſmall, or ſleight ware.",
+          "headword_as_printed": "Mercadant",
+          "headword_normalised": "Mercadant",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A poor merchant, paultry tradeſman ; one that deals but for ſmall, or ſleight ware.",
+          "cross_references": [],
+          "y_span": [
+            251,
+            279
+          ]
+        },
+        {
+          "raw_entry": "Mercadence : f. Small traffick.",
+          "headword_as_printed": "Mercadence",
+          "headword_normalised": "Mercadence",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small traffick.",
+          "cross_references": [],
+          "y_span": [
+            277,
+            289
+          ]
+        },
+        {
+          "raw_entry": "Mercader : m. A Merchant, or Tradeſman.",
+          "headword_as_printed": "Mercader",
+          "headword_normalised": "Mercader",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Merchant, or Tradeſman.",
+          "cross_references": [],
+          "y_span": [
+            286,
+            307
+          ]
+        },
+        {
+          "raw_entry": "Mercandeau : m. A paultry merchant, poor bargainer, ſorry chafferer, beggarly chapman.",
+          "headword_as_printed": "Mercandeau",
+          "headword_normalised": "Mercandeau",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A paultry merchant, poor bargainer, ſorry chafferer, beggarly chapman.",
+          "cross_references": [],
+          "y_span": [
+            317,
+            336
+          ]
+        },
+        {
+          "raw_entry": "Mercandier : m. as Mercandeau.",
+          "headword_as_printed": "Mercandier",
+          "headword_normalised": "Mercandier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mercandeau.",
+          "cross_references": [
+            "Mercandeau"
+          ],
+          "y_span": [
+            329,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Mercantil : m. ile : f. Merchantly, Merchant-like.",
+          "headword_as_printed": "Mercantil",
+          "headword_normalised": "Mercantil",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ile : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Merchantly, Merchant-like.",
+          "cross_references": [],
+          "y_span": [
+            329,
+            339
+          ]
+        },
+        {
+          "raw_entry": "Mercenaire : com. Mercenary, hireling, or hired ; that takes hire, wages, or bribes.",
+          "headword_as_printed": "Mercenaire",
+          "headword_normalised": "Mercenaire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "com.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mercenary, hireling, or hired ; that takes hire, wages, or bribes.",
+          "cross_references": [],
+          "y_span": [
+            335,
+            360
+          ]
+        },
+        {
+          "raw_entry": "Mercerie : f. Small ware, chaffer.",
+          "headword_as_printed": "Mercerie",
+          "headword_normalised": "Mercerie",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Small ware, chaffer.",
+          "cross_references": [],
+          "y_span": [
+            354,
+            368
+          ]
+        },
+        {
+          "raw_entry": "Mercerot : m. A Pedlar, a paltry Haberdaſher.",
+          "headword_as_printed": "Mercerot",
+          "headword_normalised": "Mercerot",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A Pedlar, a paltry Haberdaſher.",
+          "cross_references": [],
+          "y_span": [
+            364,
+            382
+          ]
+        },
+        {
+          "raw_entry": "Merci : f. Mercy ; alſo, pity, compaſſion ; tender-heartedneſſe ; alſo, pardon, remiſſion, forgiveneſſe ; alſo, a benefit or favour ; alſo, thanks given for a benefit.",
+          "headword_as_printed": "Merci",
+          "headword_normalised": "Merci",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mercy ; alſo, pity, compaſſion ; tender-heartedneſſe ; alſo, pardon, remiſſion, forgiveneſſe ; alſo, a benefit or favour ; alſo, thanks given for a benefit.",
+          "cross_references": [],
+          "y_span": [
+            381,
+            417
+          ]
+        },
+        {
+          "raw_entry": "Relief à merci. The revenue of one, or (as in ſome places) of every third year, yielded for a Relief.",
+          "headword_as_printed": "Relief à merci",
+          "headword_normalised": "Relief à merci",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Merci",
+          "target_gloss": "The revenue of one, or (as in ſome places) of every third year, yielded for a Relief.",
+          "cross_references": [],
+          "y_span": [
+            416,
+            443
+          ]
+        },
+        {
+          "raw_entry": "Merci : m. ie : f. Thanked ; as in Dieu merci, God be thanked.",
+          "headword_as_printed": "Merci",
+          "headword_normalised": "Merci",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ie : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Thanked ; as in Dieu merci, God be thanked.",
+          "cross_references": [],
+          "y_span": [
+            441,
+            463
+          ]
+        },
+        {
+          "raw_entry": "Merci-dieu vilain. Gods mercy villain ; or though I ſay it, you rogue (an angry womans oath.)",
+          "headword_as_printed": "Merci-dieu vilain",
+          "headword_normalised": "Merci-dieu vilain",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Merci",
+          "target_gloss": "Gods mercy villain ; or though I ſay it, you rogue (an angry womans oath.)",
+          "cross_references": [],
+          "y_span": [
+            459,
+            487
+          ]
+        },
+        {
+          "raw_entry": "Mercier : m. A good Pedlar, or mean Haberdaſher of ſmall wares ; a tradeſman that retails all manner of ſmall ware, and hath no better than a ſhed, or booth for his ſhop.",
+          "headword_as_printed": "Mercier",
+          "headword_normalised": "Mercier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "A good Pedlar, or mean Haberdaſher of ſmall wares ; a tradeſman that retails all manner of ſmall ware, and hath no better than a ſhed, or booth for his ſhop.",
+          "cross_references": [],
+          "y_span": [
+            484,
+            531
+          ]
+        },
+        {
+          "raw_entry": "Roy des merciers. Look Roy.",
+          "headword_as_printed": "Roy des merciers",
+          "headword_normalised": "Roy des merciers",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercier",
+          "target_gloss": "Look Roy.",
+          "cross_references": [
+            "Roy"
+          ],
+          "y_span": [
+            528,
+            542
+          ]
+        },
+        {
+          "raw_entry": "Tuer un mercier pour un peigne. To puniſh light faults with heavy penalties ; or, to take a great revenge of a ſmall wrong.",
+          "headword_as_printed": "Tuer un mercier pour un peigne",
+          "headword_normalised": "Tuer un mercier pour un peigne",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercier",
+          "target_gloss": "To puniſh light faults with heavy penalties ; or, to take a great revenge of a ſmall wrong.",
+          "cross_references": [],
+          "y_span": [
+            538,
+            575
+          ]
+        },
+        {
+          "raw_entry": "Chaſcun mercier priſe ſes aiguilles, & ſon panier ; Prov. To every one his own ſeems fair.",
+          "headword_as_printed": "Chaſcun mercier priſe ſes aiguilles, & ſon panier",
+          "headword_normalised": "Chascun mercier prise ses aiguilles, & son panier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercier",
+          "target_gloss": "To every one his own ſeems fair.",
+          "cross_references": [],
+          "y_span": [
+            580,
+            611
+          ]
+        },
+        {
+          "raw_entry": "A chaſque mercier ſon panier ; Prov. Let each man his own burden bear.",
+          "headword_as_printed": "A chaſque mercier ſon panier",
+          "headword_normalised": "A chasque mercier son panier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercier",
+          "target_gloss": "Let each man his own burden bear.",
+          "cross_references": [],
+          "y_span": [
+            607,
+            627
+          ]
+        },
+        {
+          "raw_entry": "Il n'eſt pas mercier qui ne ſçait faire ſa loge ; Prov. The Pedlars gain will be but ſmall, that cannot rear himſelf a ſtall.",
+          "headword_as_printed": "Il n'eſt pas mercier qui ne ſçait faire ſa loge",
+          "headword_normalised": "Il n'est pas mercier qui ne sçait faire sa loge",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercier",
+          "target_gloss": "The Pedlars gain will be but ſmall, that cannot rear himſelf a ſtall.",
+          "cross_references": [],
+          "y_span": [
+            626,
+            645
+          ]
+        },
+        {
+          "raw_entry": "Petit mercier petit pannier ; Prov. The little Pedlar a little pack doth ſerve.",
+          "headword_as_printed": "Petit mercier petit pannier",
+          "headword_normalised": "Petit mercier petit pannier",
+          "headword_typeface": "roman",
+          "pos_or_gender": "Prov.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercier",
+          "target_gloss": "The little Pedlar a little pack doth ſerve.",
+          "cross_references": [],
+          "y_span": [
+            642,
+            662
+          ]
+        },
+        {
+          "raw_entry": "Mercier. (Of three ſyllables) to thank, or give thanks.",
+          "headword_as_printed": "Mercier",
+          "headword_normalised": "Mercier",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "(Of three ſyllables) to thank, or give thanks.",
+          "cross_references": [],
+          "y_span": [
+            656,
+            680
+          ]
+        },
+        {
+          "raw_entry": "Mercredi. Wedneſday.",
+          "headword_as_printed": "Mercredi",
+          "headword_normalised": "Mercredi",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Wedneſday.",
+          "cross_references": [],
+          "y_span": [
+            674,
+            688
+          ]
+        },
+        {
+          "raw_entry": "Mercuire : f. as Mercuriale.",
+          "headword_as_printed": "Mercuire",
+          "headword_normalised": "Mercuire",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "as Mercuriale.",
+          "cross_references": [
+            "Mercuriale"
+          ],
+          "y_span": [
+            686,
+            696
+          ]
+        },
+        {
+          "raw_entry": "Mercure : m. The good Mercury ; Planet Mercury ; drug Mercury ; alſo, Quick-ſilver ; or a News-book or Hiſtory.",
+          "headword_as_printed": "Mercure",
+          "headword_normalised": "Mercure",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "The good Mercury ; Planet Mercury ; drug Mercury ; alſo, Quick-ſilver ; or a News-book or Hiſtory.",
+          "cross_references": [],
+          "y_span": [
+            695,
+            723
+          ]
+        },
+        {
+          "raw_entry": "Il a du mercure à la teſte. He is fantaſtical, humorous, new-fangled, giddy-headed ; alſo, he is very crafty.",
+          "headword_as_printed": "Il a du mercure à la teſte",
+          "headword_normalised": "Il a du mercure à la teste",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercure",
+          "target_gloss": "He is fantaſtical, humorous, new-fangled, giddy-headed ; alſo, he is very crafty.",
+          "cross_references": [],
+          "y_span": [
+            720,
+            749
+          ]
+        },
+        {
+          "raw_entry": "Mercurial : m. ale : f. Of Mercury ; made of Mercury ; born under the Planet Mercury ; hence, humorous, fantaſtical, new-fangled ; alſo, prating, talkative, long-tongued ; alſo, crafty, ſubtil, deceitful, thieviſh.",
+          "headword_as_printed": "Mercurial",
+          "headword_normalised": "Mercurial",
+          "headword_typeface": "roman",
+          "pos_or_gender": "m. ale : f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Of Mercury ; made of Mercury ; born under the Planet Mercury ; hence, humorous, fantaſtical, new-fangled ; alſo, prating, talkative, long-tongued ; alſo, crafty, ſubtil, deceitful, thieviſh.",
+          "cross_references": [],
+          "y_span": [
+            746,
+            800
+          ]
+        },
+        {
+          "raw_entry": "Mercuriale : f. Mercury, French Mercury ; an herb, whereof there be three kinds ; a male, female ; and",
+          "headword_as_printed": "Mercuriale",
+          "headword_normalised": "Mercuriale",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Mercury, French Mercury ; an herb, whereof there be three kinds ; a male, female ; and",
+          "cross_references": [],
+          "y_span": [
+            798,
+            826
+          ]
+        },
+        {
+          "raw_entry": "Mercuriale ſauvage. Wild Mercury, dogs Mercury, dogs Cawle.",
+          "headword_as_printed": "Mercuriale ſauvage",
+          "headword_normalised": "Mercuriale sauvage",
+          "headword_typeface": "roman",
+          "pos_or_gender": null,
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": true,
+          "parent_headword": "Mercuriale",
+          "target_gloss": "Wild Mercury, dogs Mercury, dogs Cawle.",
+          "cross_references": [],
+          "y_span": [
+            824,
+            845
+          ]
+        },
+        {
+          "raw_entry": "Mercuriales : f. Afternoon Sittings, appointed to be held on Wedneſdayes, at firſt",
+          "headword_as_printed": "Mercuriales",
+          "headword_normalised": "Mercuriales",
+          "headword_typeface": "roman",
+          "pos_or_gender": "f.",
+          "is_obsolete_dagger": false,
+          "is_subentry_or_idiom": false,
+          "parent_headword": null,
+          "target_gloss": "Afternoon Sittings, appointed to be held on Wedneſdayes, at firſt",
+          "cross_references": [],
+          "y_span": [
+            839,
+            863
+          ]
+        }
+      ],
+      "trailing_incomplete_entry": true
+    }
+  ],
+  "stitched_continuations": [
+    {
+      "from_col": 1,
+      "to_col": 2,
+      "headword_as_printed": "Par le menu",
+      "headword_normalised": "Par le menu",
+      "merged_raw_entry": "Par le menu. By parcels, by pieces, by retail, piecemeal.",
+      "merged_target_gloss": "By parcels, by pieces, by retail, piecemeal."
+    },
+    {
+      "from_col": 2,
+      "to_col": 3,
+      "headword_as_printed": "Qui envoye chetif à la mer il n'en rap-",
+      "headword_normalised": "Qui envoye chetif à la mer il n'en rap-",
+      "merged_raw_entry": "Qui envoye chetif à la mer il n'en rapporte ne poiſſon, ne ſel ; Prov. A man either loſes, or gets naught, by ſending an unfit meſſenger.",
+      "merged_target_gloss": " porte ne poiſſon, ne ſel ; Prov. A man either loſes, or gets naught, by ſending an unfit meſſenger."
+    }
+  ],
+  "_meta": {
+    "source_pass": "pass2_verified",
+    "audit_passed": false,
+    "catchword_ok": true,
+    "source_url": "https://archive.org/details/bim_early-english-books-1641-1700_a-french-and-english-dic_cotgrave-randle_1673/page/n394/mode/1up",
+    "width": 6170,
+    "height": 10400,
+    "deskew_deg": -0.0,
+    "frame": {
+      "x_left": 440,
+      "x_div1": 2076,
+      "x_div2": 3724,
+      "x_right": 5360,
+      "y_frame_top": 872,
+      "y_header_bot": 1144,
+      "y_frame_bot": 9032
+    },
+    "vision_col_lines": [
+      79,
+      84,
+      85
+    ]
+  }
+}
