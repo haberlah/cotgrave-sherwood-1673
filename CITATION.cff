@@ -4,11 +4,16 @@ message: "If you use this corpus, SQLite database, Excel workbook, or offline br
 type: dataset
 version: "1.0.0"
 date-released: "2026-11-30"
+doi: "10.5281/zenodo.24669044"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24669044"
+    description: "Permanent Zenodo archival dataset release (v1.0.0)"
 authors:
   - family-names: "Haberlah"
     given-names: "David"
 repository-code: "https://github.com/haberlah/cotgrave-sherwood-1673"
-url: "https://github.com/haberlah/cotgrave-sherwood-1673"
+url: "https://haberlah.github.io/cotgrave-sherwood-1673/"
 license: "MIT"
 keywords:
   - "Randle Cotgrave"

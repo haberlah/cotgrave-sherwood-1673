@@ -22,8 +22,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Primary archival scan source (updated to Zenodo record URL once DOI is published)
-  SCANS_ARCHIVE_URL: "https://github.com/haberlah/cotgrave-sherwood-1673/releases/download/v1.0.0/cotgrave-sherwood-1673-offline-app-v1.0.0.zip"
+  # Primary archival scan source hosted permanently on Zenodo (DOI: 10.5281/zenodo.24669044)
+  SCANS_ARCHIVE_URL: "https://zenodo.org/records/24669044/files/cotgrave-sherwood-1673-offline-app-v1.0.0.zip?download=1"
 
 jobs:
   build:
