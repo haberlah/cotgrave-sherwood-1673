@@ -1,7 +1,8 @@
 # Cotgrave & Sherwood (1673): A French and English Dictionary
 
 [![Live Explorer](https://img.shields.io/badge/live%20explorer-haberlah.github.io-9c2b2e)](https://haberlah.github.io/cotgrave-sherwood-1673/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24669044.svg)](https://doi.org/10.5281/zenodo.24669044)
+[![Zenodo DOI 10.5281/zenodo.24669044](https://zenodo.org/badge/DOI/10.5281/zenodo.24669044.svg)](https://doi.org/10.5281/zenodo.24669044)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-dataset-ffd21e)](https://huggingface.co/datasets/haberlah/cotgrave-sherwood-1673)
 [![CI](https://github.com/haberlah/cotgrave-sherwood-1673/actions/workflows/ci.yml/badge.svg)](https://github.com/haberlah/cotgrave-sherwood-1673/actions/workflows/ci.yml)
 [![Entries](https://img.shields.io/badge/entries-104%2C481-9c2b2e)](docs/SCHEMA.md)
 [![Leaves](https://img.shields.io/badge/leaves-815%20%2F%20815-2f6f4e)](docs/METHODOLOGY.md)
@@ -25,6 +26,17 @@ Browse directly online at <https://haberlah.github.io/cotgrave-sherwood-1673/>, 
 3. Double-click `01_OPEN_1673_FR-EN_Dictionary.html` inside the extracted `1673 FR-EN` folder.
 
 The application runs locally over `file://` or `http://` with zero runtime network requests, bundled Paper Design System typography, instant search across all 104,481 entries, a live toggle between modernised `s` and verbatim 1673 long-s (`ſ`), zoomable 1400 px greyscale page scans with entry-level highlight boxes, and direct per-leaf links to the primary 800 PPI scans on the Internet Archive.
+
+### Load in Python via Hugging Face Datasets
+
+The tabular corpus is also mirrored as 4 Zstd Parquet tables (`entries`, `leaves`, `cross_references`, `glossary`) at <https://huggingface.co/datasets/haberlah/cotgrave-sherwood-1673>:
+
+```python
+from datasets import load_dataset
+
+entries = load_dataset("haberlah/cotgrave-sherwood-1673", split="train")
+leaves = load_dataset("haberlah/cotgrave-sherwood-1673", "leaves", split="train")
+```
 
 ### Query from Python or SQLite
 
